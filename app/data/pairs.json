@@ -1,0 +1,5271 @@
+{
+ "contrast": [
+  "ㅂ",
+  "ㅍ"
+ ],
+ "source": "한국어기초사전 (Basic Korean Dictionary), National Institute of Korean Language — CC BY-SA 2.0 KR",
+ "pairs": [
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "갈비",
+    "pron": "갈비",
+    "glosses": [
+     "galbi"
+    ],
+    "audio": [
+     "audio/cad815740d61d5ed.wav"
+    ],
+    "level": "beginner",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/galbi.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "갈피",
+    "pron": "갈피",
+    "glosses": [
+     "space between layers"
+    ],
+    "audio": [
+     "audio/b059b079008f5c73.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/galpi.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "개변",
+    "pron": "개변",
+    "glosses": [
+     "change; reformation; renovation"
+    ],
+    "audio": [
+     "audio/5f2039d12a8fb444.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/33000/23489_gae-byeon.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "개편",
+    "pron": "개편",
+    "glosses": [
+     "reorganization; reshuffling"
+    ],
+    "audio": [
+     "audio/4509b7666405b914.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/33000/23390_gae-pyeon.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "거부",
+    "pron": "거부",
+    "glosses": [
+     "great wealth",
+     "refusal; rejection"
+    ],
+    "audio": [
+     "audio/064b4cc61126f1e9.wav",
+     "audio/d4868ba9d8c0223d.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/34000/27274_geo-bu.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/geo-bu.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "거푸",
+    "pron": "거푸",
+    "glosses": [
+     "successively"
+    ],
+    "audio": [
+     "audio/cb82b505f3d28b05.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/geopu.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "공병",
+    "pron": "공병",
+    "glosses": [
+     "military engineer"
+    ],
+    "audio": [
+     "audio/7bd0f76136a00670.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/gongbyeong.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "공평",
+    "pron": "공평",
+    "glosses": [
+     "fairness"
+    ],
+    "audio": [
+     "audio/e930ba499c193c1d.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2006/gongpyeong.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "공보",
+    "pron": "공보",
+    "glosses": [
+     "official report"
+    ],
+    "audio": [
+     "audio/381e22c1d613489e.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2006/gongbo.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "공포",
+    "pron": "공포",
+    "glosses": [
+     "announcement; declaration",
+     "fear"
+    ],
+    "audio": [
+     "audio/7745059fb4fc38a1.wav",
+     "audio/49346494e0ae5956.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2006/gongpo.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/38000/25282_gong-po.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "광복",
+    "pron": "광복",
+    "glosses": [
+     "independence"
+    ],
+    "audio": [
+     "audio/e6d6ca2f862b19b8.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/gwangbok.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "광폭",
+    "pron": "광폭",
+    "glosses": [
+     "broad width"
+    ],
+    "audio": [
+     "audio/242e112ff976643f.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/40000/30821_gwang-pog.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "광복하다",
+    "pron": "광보카다",
+    "glosses": [
+     "regain independence"
+    ],
+    "audio": [
+     "audio/8a3311c46a036fd5.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2006/gwangbokada.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "광폭하다",
+    "pron": "광포카다",
+    "glosses": [
+     "violent; wild"
+    ],
+    "audio": [
+     "audio/1e936a7c5f02bfb4.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/40000/88321_gwangpokada.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "기복",
+    "pron": "기복",
+    "glosses": [
+     "praying for good luck",
+     "undulation"
+    ],
+    "audio": [
+     "audio/2bd9df883b5a8359.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/gibok.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "기폭",
+    "pron": "기폭",
+    "glosses": [
+     "detonation; detonator"
+    ],
+    "audio": [
+     "audio/4ea59836cd015cf7.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/gipok.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "나발",
+    "pron": "나발",
+    "glosses": [
+     "nabal; bugle; horn"
+    ],
+    "audio": [
+     "audio/47bbe06966f41a73.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/nieun_2005/nabal.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "나팔",
+    "pron": "나팔",
+    "glosses": [
+     "trumpet"
+    ],
+    "audio": [
+     "audio/08ab0fd0b1d08e3a.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/nieun_2005/napal.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "나불거리다",
+    "pron": "나불거리다",
+    "glosses": [
+     "flutter",
+     "rattle; chatter"
+    ],
+    "audio": [
+     "audio/5ed146156ebc4842.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/nieun_2006/nabulgeorida.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "나풀거리다",
+    "pron": "나풀거리다",
+    "glosses": [
+     "flutter; flap"
+    ],
+    "audio": [
+     "audio/6a9adaee3137b308.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/30000/22000/38931_napulgeolida.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "나불대다",
+    "pron": "나불대다",
+    "glosses": [
+     "flutter",
+     "rattle; chatter"
+    ],
+    "audio": [
+     "audio/0ef25c2fcd34b30f.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/13000/88190_nabuldaeda.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "나풀대다",
+    "pron": "나풀대다",
+    "glosses": [
+     "flutter; flap"
+    ],
+    "audio": [
+     "audio/0d6ebd9e5103084f.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/30000/22000/38937_napuldaeda.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "대비",
+    "pron": "대비",
+    "glosses": [
+     "comparison; contrast",
+     "being prepared; preparation"
+    ],
+    "audio": [
+     "audio/d2455467e4881b41.wav",
+     "audio/ac7ec4002988327e.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/35000/56049_dae-bi.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/digeut_2006/dae-bi.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "대피",
+    "pron": "대피",
+    "glosses": [
+     "taking shelter"
+    ],
+    "audio": [
+     "audio/a0ddcc9fbfd2a095.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/50000/50000/46969_dae-pi.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "대비하다",
+    "pron": "대비하다",
+    "glosses": [
+     "contrast",
+     "prepare; be ready"
+    ],
+    "audio": [
+     "audio/800f7452bbbf3d86.wav",
+     "audio/02e3f429ba1dcf9e.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/50000/50000/56047_dae-bihada.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/digeut_2006/dae-bihada.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "대피하다",
+    "pron": "대피하다",
+    "glosses": [
+     "evacuate; take shelter"
+    ],
+    "audio": [
+     "audio/95d2a418eee5a757.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/36000/46971_dae-pihada.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "도보",
+    "pron": "도보",
+    "glosses": [
+     "walking"
+    ],
+    "audio": [
+     "audio/dc95226d9ea8675d.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/digeut_2005/dobo.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "도포",
+    "pron": "도포",
+    "glosses": [
+     "dopo; gentlemen's gown"
+    ],
+    "audio": [
+     "audio/77b4c170f4cedba7.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/37000/46679_do-po.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "등반",
+    "pron": "등반",
+    "glosses": [
+     "mountain climbing"
+    ],
+    "audio": [
+     "audio/34e03c104604a5f4.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/digeut_2005/deungban.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "등판",
+    "pron": "등판",
+    "glosses": [
+     "back",
+     "going up to the mound"
+    ],
+    "audio": [
+     "audio/bb60a21756126960.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/19000/52820_deungpan.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "등반하다",
+    "pron": "등반하다",
+    "glosses": [
+     "climb a mountain"
+    ],
+    "audio": [
+     "audio/09dca406dd25a9e8.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/digeut_2006/deungbanhada.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "등판하다",
+    "pron": "등판하다",
+    "glosses": [
+     "go up to the mound"
+    ],
+    "audio": [
+     "audio/2961b8edbefa998b.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/39000/52833_deungpanhada.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "만반",
+    "pron": "만반",
+    "glosses": [
+     "being fully ready"
+    ],
+    "audio": [
+     "audio/2057023ea3ca1f97.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/50000/41000/50370_man-ban.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "만판",
+    "pron": "만판",
+    "glosses": [
+     "to one's heart's content; to the full"
+    ],
+    "audio": [
+     "audio/a99f344563cc5e32.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/mieum_2006/manpan.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "만병",
+    "pron": "만병",
+    "glosses": [
+     "every disease"
+    ],
+    "audio": [
+     "audio/a5643ae90b3e2097.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/50000/41000/50361_man-byeong.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "만평",
+    "pron": "만평",
+    "glosses": [
+     "criticism; comment"
+    ],
+    "audio": [
+     "audio/aee8d64abeb49c4f.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/50000/41000/53011_man-pyeong.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "물불",
+    "pron": "물불",
+    "glosses": [
+     "lengths"
+    ],
+    "audio": [
+     "audio/b2bfa54569cbf23d.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/19000/56315_mulbul.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "물풀",
+    "pron": "물풀",
+    "glosses": [
+     "water plant"
+    ],
+    "audio": [
+     "audio/aa35aacf8f299258.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/19000/56151_mulpul.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "바",
+    "pron": "바",
+    "glosses": [
+     "ba"
+    ],
+    "audio": [
+     "audio/44605186b0a0b2d3.mp3"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2012/10000/002899.mp3"
+    ]
+   },
+   "ㅍ": {
+    "word": "파",
+    "pron": "파",
+    "glosses": [
+     "green onion; scallion",
+     "faction; party"
+    ],
+    "audio": [
+     "audio/d9eaaea4767807b8.wav"
+    ],
+    "level": "beginner",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/38000/71303_pa.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "바다",
+    "pron": "바다",
+    "glosses": [
+     "sea"
+    ],
+    "audio": [
+     "audio/6bc395e9d4a61f18.wav"
+    ],
+    "level": "beginner",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/30000/28000/66636_bada.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "파다",
+    "pron": "파다",
+    "glosses": [
+     "dig"
+    ],
+    "audio": [
+     "audio/f48e7d1c7388b0a4.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/38000/82176_pada.wav"
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "바랑",
+    "pron": "바랑",
+    "glosses": [
+     "knapsack; rucksack"
+    ],
+    "audio": [
+     "audio/9fd92453f554cb57.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/56527_ba-rang.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "파랑",
+    "pron": "파랑",
+    "glosses": [
+     "blue",
+     "ripple; wave"
+    ],
+    "audio": [
+     "audio/80b140c15250383d.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/pieup_2005/parang.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "바르르",
+    "pron": "바르르",
+    "glosses": [
+     "bubblingly"
+    ],
+    "audio": [
+     "audio/5200e7c8efcbeaab.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bareureu.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "파르르",
+    "pron": "파르르",
+    "glosses": [
+     "bubblingly"
+    ],
+    "audio": [
+     "audio/361d695af32d66cd.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/pieup_2005/pareureu.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "바지",
+    "pron": "바지",
+    "glosses": [
+     "pants"
+    ],
+    "audio": [
+     "audio/218880e40f889b5d.wav"
+    ],
+    "level": "beginner",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/baji.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "파지",
+    "pron": "파지",
+    "glosses": [
+     "scrap paper"
+    ],
+    "audio": [
+     "audio/887147d1fc8f79ed.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/01000/80551_pa-ji.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "박",
+    "pron": "박",
+    "glosses": [
+     "gourd",
+     "night"
+    ],
+    "audio": [
+     "audio/8d48f2381a0f1b24.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bak.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "팍",
+    "pron": "팍",
+    "glosses": [
+     "out loud"
+    ],
+    "audio": [
+     "audio/51ec730341f62aa0.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/pieup_2005/pak.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "반",
+    "pron": "반",
+    "glosses": [
+     "half",
+     "group; party"
+    ],
+    "audio": [
+     "audio/52595c7ddc6ef9a5.wav",
+     "audio/9097a166ded8a6a9.wav"
+    ],
+    "level": "beginner",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/32000/57623_ban-.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/ban.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "판",
+    "pron": "판",
+    "glosses": [
+     "occasion; scene",
+     "situation",
+     "board"
+    ],
+    "audio": [
+     "audio/9a31e385681f827c.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/pieup_2005/pan.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "반도",
+    "pron": "반도",
+    "glosses": [
+     "peninsula"
+    ],
+    "audio": [
+     "audio/2b653d318907ad1f.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/32000/56777_ban-do.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "판도",
+    "pron": "판도",
+    "glosses": [
+     "territory"
+    ],
+    "audio": [
+     "audio/99c5881d001437ad.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/pieup_2005/pando.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "반발",
+    "pron": "반발",
+    "glosses": [
+     "opposition; resistance"
+    ],
+    "audio": [
+     "audio/6d736ecbb712f4d1.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/32000/15846_ban-bal.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "반팔",
+    "pron": "반팔",
+    "glosses": [
+     "short-sleeved shirt; half-sleeved shirt"
+    ],
+    "audio": [
+     "audio/c3e6d40b8bac3204.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/32000/57628_ban-pal.wav"
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "반보",
+    "pron": "반보",
+    "glosses": [
+     "half step"
+    ],
+    "audio": [
+     "audio/dfda8cd886857845.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/32000/56166_ban-bo.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "반포",
+    "pron": "반포",
+    "glosses": [
+     "proclamation; promulgation"
+    ],
+    "audio": [
+     "audio/3f5cb9e7a98420fc.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/banpo.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "반사",
+    "pron": "반사",
+    "glosses": [
+     "reflection"
+    ],
+    "audio": [
+     "audio/29342ec31eb603ce.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/32000/57124_ban-sa.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "판사",
+    "pron": "판사",
+    "glosses": [
+     "judge"
+    ],
+    "audio": [
+     "audio/b6012de6bad6a2a4.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/01000/80801_pansa.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "반정",
+    "pron": "반정",
+    "glosses": [
+     "rectifying; restoring things to a proper state "
+    ],
+    "audio": [
+     "audio/3371790607c9da1e.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/32000/61469_ban-jeong.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "판정",
+    "pron": "판정",
+    "glosses": [
+     "judgment; decision"
+    ],
+    "audio": [
+     "audio/2277a183409331c9.mp3"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2012/10000/006965.mp3"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "발",
+    "pron": "발",
+    "glosses": [
+     "foot",
+     "bal",
+     "strand"
+    ],
+    "audio": [
+     "audio/350b89ffcde91979.wav",
+     "audio/0dd7a8336308279c.wav",
+     "audio/0753f77a13691280.wav"
+    ],
+    "level": "beginner",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bal.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/56556_bar-.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bal-.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "팔",
+    "pron": "팔",
+    "glosses": [
+     "arm",
+     "eight"
+    ],
+    "audio": [
+     "audio/7404cf15e9a28c12.wav"
+    ],
+    "level": "beginner",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/pieup_2005/pal.wav"
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "발걸이",
+    "pron": "발거리",
+    "glosses": [
+     "footrest; footrail; rung"
+    ],
+    "audio": [
+     "audio/35f436e87b8076fe.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/balgeori.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "팔걸이",
+    "pron": "팔거리",
+    "glosses": [
+     "armrest"
+    ],
+    "audio": [
+     "audio/23250da83db125a1.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/38000/82865_palgeori.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "발꿈치",
+    "pron": "발꿈치",
+    "glosses": [
+     "heel"
+    ],
+    "audio": [
+     "audio/886c7eedf78ee8a2.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/56611_balkkumchi.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "팔꿈치",
+    "pron": "팔꿈치",
+    "glosses": [
+     "elbow"
+    ],
+    "audio": [
+     "audio/35391b063d0a820e.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/pieup_2005/palkkumchi.wav"
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "발딱",
+    "pron": "발딱",
+    "glosses": [
+     "all of a sudden; quickly"
+    ],
+    "audio": [
+     "audio/2ba44502c85ff647.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/balttak.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "팔딱",
+    "pron": "팔딱",
+    "glosses": [
+     "hoppingly; lively"
+    ],
+    "audio": [
+     "audio/651f242361eaa74e.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/38000/82858_palttak.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "발랑",
+    "pron": "발랑",
+    "glosses": [
+     "on one's back"
+    ],
+    "audio": [
+     "audio/a268428f00407e18.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/13000/91217_ballang.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "팔랑",
+    "pron": "팔랑",
+    "glosses": [
+     "in a sway"
+    ],
+    "audio": [
+     "audio/1cd5078b4b9c2a40.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/38000/82852_pallang.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "발리다",
+    "pron": "발리다",
+    "glosses": [
+     "remain on; be spread; be stuck to"
+    ],
+    "audio": [
+     "audio/340eb2e510e42da4.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/balrida.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "팔리다",
+    "pron": "팔리다",
+    "glosses": [
+     "be sold"
+    ],
+    "audio": [
+     "audio/4b882aacabecac33.wav"
+    ],
+    "level": "beginner",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/38000/71483_pallida.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "발목",
+    "pron": "발목",
+    "glosses": [
+     "ankle"
+    ],
+    "audio": [
+     "audio/0c592a5453844c9a.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/56817_balmok.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "팔목",
+    "pron": "팔목",
+    "glosses": [
+     "wrist "
+    ],
+    "audio": [
+     "audio/b3fa6c2800a7c3cc.mp3"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2012/20000/014963.mp3"
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "발찌",
+    "pron": "발찌",
+    "glosses": [
+     "anklet; ankle bracelet"
+    ],
+    "audio": [
+     "audio/a9269c59990743d9.wav"
+    ],
+    "level": "beginner",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/57013_baljji.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "팔찌",
+    "pron": "팔찌",
+    "glosses": [
+     "bracelet"
+    ],
+    "audio": [
+     "audio/56967c44d7fc0a88.wav"
+    ],
+    "level": "beginner",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/pieup_2005/paljji.wav"
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "밭",
+    "pron": "받",
+    "glosses": [
+     "field"
+    ],
+    "audio": [
+     "audio/0fc9e8948652ca4a.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bat.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "팥",
+    "pron": "팓",
+    "glosses": [
+     "red bean"
+    ],
+    "audio": [
+     "audio/4d6b298643cbe14e.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/38000/80742_pat.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "배",
+    "pron": "배",
+    "glosses": [
+     "abdomen; belly",
+     "boat; ship; vessel",
+     "pear"
+    ],
+    "audio": [
+     "audio/cec6205ed1e82cf3.wav",
+     "audio/8b24b3ca2bda0439.wav",
+     "audio/59d6671ea357791e.wav"
+    ],
+    "level": "beginner",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/33000/15901_bae.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/50000/47000/58782_bae-.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/bae.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "패",
+    "pron": "패",
+    "glosses": [
+     "failure; loss; defeat",
+     "tag; label",
+     "group; party"
+    ],
+    "audio": [
+     "audio/29d61b0147dd441c.wav",
+     "audio/6a05b03edc588cbb.wav",
+     "audio/2dc6ff817808b234.wav",
+     "audio/5ca5ef223ee11410.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/01000/80758_pae-.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/pieup_2005/pae.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/pieup_2005/pae-.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/50000/47000/80903_pae-.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "배기",
+    "pron": "배기",
+    "glosses": [
+     "exhaust; emission; ventilation"
+    ],
+    "audio": [
+     "audio/ef53740553ccb6c5.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/34000/36018_baegi.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "패기",
+    "pron": "패기",
+    "glosses": [
+     "spirit; vigor"
+    ],
+    "audio": [
+     "audio/79cb21762cba3bc8.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/01000/80889_pae-gi.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "배다",
+    "pron": "배다",
+    "glosses": [
+     "permeate; soak into",
+     "bear; conceive; get pregnant"
+    ],
+    "audio": [
+     "audio/ec791bdea0b4e4e0.wav",
+     "audio/e495f36d0f4706a1.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/15904_bae-da.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/bae-da.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "패다",
+    "pron": "패다",
+    "glosses": [
+     "come out",
+     "beat",
+     "sink; cave in"
+    ],
+    "audio": [
+     "audio/4ca4551cecc01420.wav",
+     "audio/f80e24cbdabd0816.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/38000/80899_paeda.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/38000/80907_pae-da.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "배배",
+    "pron": "배배",
+    "glosses": [
+     "twistingly; windingly"
+    ],
+    "audio": [
+     "audio/f123a184c86cb65e.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/17000/58899_baebae.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "패배",
+    "pron": "패배",
+    "glosses": [
+     "loss; defeat"
+    ],
+    "audio": [
+     "audio/31a997abda657775.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/01000/80929_pae-bae.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "배변",
+    "pron": "배변",
+    "glosses": [
+     "defecation"
+    ],
+    "audio": [
+     "audio/6080b14e17e79742.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/17000/58901_baebyeon.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "배편",
+    "pron": "배편",
+    "glosses": [
+     "going by ship"
+    ],
+    "audio": [
+     "audio/e8fb3d7b0613178c.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/01000/58298_baepyeon.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "배전",
+    "pron": "배전",
+    "glosses": [
+     "being more than ever"
+    ],
+    "audio": [
+     "audio/c4e0c369336e1d7b.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/34000/58220_bae-jeon.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "패전",
+    "pron": "패전",
+    "glosses": [
+     "lost battle; defeat"
+    ],
+    "audio": [
+     "audio/4021c6372a02ad29.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/01000/80989_pae-jeon.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "벌떡",
+    "pron": "벌떡",
+    "glosses": [
+     "suddenly"
+    ],
+    "audio": [
+     "audio/b6627316356fe3f2.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/beoltteok.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "펄떡",
+    "pron": "펄떡",
+    "glosses": [
+     "hoppingly"
+    ],
+    "audio": [
+     "audio/39dd4c9f7453dfdf.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/38000/81927_peoltteok.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "벌떡거리다",
+    "pron": "벌떡꺼리다",
+    "glosses": [
+     "beat; palpitate; throb"
+    ],
+    "audio": [
+     "audio/256f628a28afffe7.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/59113_beoltteokkkeorida.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "펄떡거리다",
+    "pron": "펄떡꺼리다",
+    "glosses": [
+     "jump; hop; leap"
+    ],
+    "audio": [
+     "audio/155d522e651815b0.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/38000/81928_peoltteokkkeorida.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "벌떡대다",
+    "pron": "벌떡때다",
+    "glosses": [
+     "beat; palpitate; throb"
+    ],
+    "audio": [
+     "audio/a50764f5ad378803.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/beoltteokttaeda.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "펄떡대다",
+    "pron": "펄떡때다",
+    "glosses": [
+     "jump; hop; leap"
+    ],
+    "audio": [
+     "audio/b56fa0dff1020b87.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/38000/90263_peoltteokttaeda.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "변",
+    "pron": "변",
+    "glosses": [
+     "feces; stool",
+     "side",
+     "mishap; mischance"
+    ],
+    "audio": [
+     "audio/4cf7cb04054d1ec5.wav",
+     "audio/b4b36f8be1803aeb.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/byeon.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/35000/58234_byeon-.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "편",
+    "pron": "편",
+    "glosses": [
+     "party; side",
+     "being compiled; being edited",
+     "direction"
+    ],
+    "audio": [
+     "audio/351e6ba1330f8f71.wav",
+     "audio/409ac6ae5ec580ab.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/pieup_2005/pyeon.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/01000/71321_pyeon.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "변모",
+    "pron": "변모",
+    "glosses": [
+     "transformation"
+    ],
+    "audio": [
+     "audio/71dd8479038f0226.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/35000/58610_byeon-mo.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "편모",
+    "pron": "편모",
+    "glosses": [
+     "single mother"
+    ],
+    "audio": [
+     "audio/8b740ad4fc05dafc.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/pieup_2006/pyeonmo.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "변의",
+    "pron": "벼늬",
+    "glosses": [
+     "urge to relieve oneself"
+    ],
+    "audio": [
+     "audio/1a35169e3f56034f.wav",
+     "audio/b142e6ee6ac315b4.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/byeonui.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/byeoni.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "편의",
+    "pron": "펴늬",
+    "glosses": [
+     "convenience"
+    ],
+    "audio": [
+     "audio/7040d40e7e9fb9c1.wav",
+     "audio/4b6c768871c7b4c8.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/02000/87700_pyeonui.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/02000/87700_pyeoni.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "변하다",
+    "pron": "변하다",
+    "glosses": [
+     "change; turn; become different"
+    ],
+    "audio": [
+     "audio/528b5f1ad237856f.wav"
+    ],
+    "level": "beginner",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/35000/58881_byeon-hada.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "편하다",
+    "pron": "편하다",
+    "glosses": [
+     "comfortable; easy; peaceful"
+    ],
+    "audio": [
+     "audio/8100dce3b18696fd.wav"
+    ],
+    "level": "beginner",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/01000/71334_pyeonhada.wav"
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "병",
+    "pron": "병",
+    "glosses": [
+     "disease",
+     "bottle"
+    ],
+    "audio": [
+     "audio/2581433a57d62293.wav",
+     "audio/358490fb334652f6.wav"
+    ],
+    "level": "beginner",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/35000/62694_byeong-.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/byeong.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "평",
+    "pron": "평",
+    "glosses": [
+     "criticism; comment; review",
+     "pyeong"
+    ],
+    "audio": [
+     "audio/eccb8f572b119778.wav",
+     "audio/c8762a9becbb299d.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/13000/88046_pyeong-.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/pieup_2005/pyeong.wav"
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "병균",
+    "pron": "병균",
+    "glosses": [
+     "pathogen; germ"
+    ],
+    "audio": [
+     "audio/30d54ab2996aa752.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/35000/59005_byeong-gyun.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "평균",
+    "pron": "평균",
+    "glosses": [
+     "average; mean"
+    ],
+    "audio": [
+     "audio/e46c9a1a5c18e28a.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/pieup_2005/pyeonggyun.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "병상",
+    "pron": "병상",
+    "glosses": [
+     "sickbed"
+    ],
+    "audio": [
+     "audio/dd141d66d1e9cf68.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/35000/58827_byeong-sang.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "평상",
+    "pron": "평상",
+    "glosses": [
+     "flat bench; wooden bedstead",
+     "ordinary times"
+    ],
+    "audio": [
+     "audio/2b116fdd70d3c235.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/pieup_2005/pyeongsang.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "병영",
+    "pron": "병영",
+    "glosses": [
+     "barracks"
+    ],
+    "audio": [
+     "audio/60cd68da6ea18aa7.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/byeongyeong1.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "평영",
+    "pron": "평영",
+    "glosses": [
+     "breaststroke"
+    ],
+    "audio": [
+     "audio/b10d48c9f59f900b.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/pieup_2005/pyeongyeong.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "병원",
+    "pron": "병원",
+    "glosses": [
+     "hospital; clinic"
+    ],
+    "audio": [
+     "audio/6b8eff364840b376.wav"
+    ],
+    "level": "beginner",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/36000/62271_byeong-won.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "평원",
+    "pron": "평원",
+    "glosses": [
+     "plain; prairie"
+    ],
+    "audio": [
+     "audio/0133a5fa9611244a.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/pieup_2005/pyeongwon.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "병자",
+    "pron": "병자",
+    "glosses": [
+     "sick person; patient"
+    ],
+    "audio": [
+     "audio/6ed3c560e03bd295.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/36000/91306_byeong-ja.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "평자",
+    "pron": "평자",
+    "glosses": [
+     "critic; reviewer"
+    ],
+    "audio": [
+     "audio/2c660dbc41b16653.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/02000/81330_pyeong-ja.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "병정",
+    "pron": "병정",
+    "glosses": [
+     "serviceman"
+    ],
+    "audio": [
+     "audio/cf0dd91907a56195.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/byeongjeong.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "평정",
+    "pron": "평정",
+    "glosses": [
+     "suppression; repression",
+     "composure; peace of mind"
+    ],
+    "audio": [
+     "audio/11a78cbba5e23941.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/pieup_2005/pyeongjeong.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "병행",
+    "pron": "병행",
+    "glosses": [
+     "doing things simultaneously"
+    ],
+    "audio": [
+     "audio/b2e25e945ed43090.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/36000/58896_byeong-haeng.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "평행",
+    "pron": "평행",
+    "glosses": [
+     "going side by side"
+    ],
+    "audio": [
+     "audio/9e8554d20e1bad94.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/pieup_2005/pyeonghaeng.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "병행하다",
+    "pron": "병행하다",
+    "glosses": [
+     "do things simultaneously"
+    ],
+    "audio": [
+     "audio/bbddbe0f7bdac5b0.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/36000/59664_byeong-haenghada.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "평행하다",
+    "pron": "평행하다",
+    "glosses": [
+     "go side by side",
+     "parallel"
+    ],
+    "audio": [
+     "audio/dc899597c313a134.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/pieup_2006/pyeonghaenghada.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "보",
+    "pron": "보",
+    "glosses": [
+     "reservoir for irrigation",
+     "bo"
+    ],
+    "audio": [
+     "audio/f190a389cfb94c5a.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bo.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "포",
+    "pron": "포",
+    "glosses": [
+     "po"
+    ],
+    "audio": [
+     "audio/16c1edab996acc42.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/pieup_2005/po.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "보고",
+    "pron": "보고",
+    "glosses": [
+     "report",
+     "repository; treasure house"
+    ],
+    "audio": [
+     "audio/a5315e5ab5b1d0da.wav",
+     "audio/b1a478ee0e67cd63.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/36000/59392_bo-go.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/bo-go.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "포고",
+    "pron": "포고",
+    "glosses": [
+     "announcement; declaration"
+    ],
+    "audio": [
+     "audio/8b12d7a08c72e310.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/02000/83334_po-go.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "보고되다",
+    "pron": "보고되다",
+    "glosses": [
+     "be reported"
+    ],
+    "audio": [
+     "audio/642dc9980e197817.wav",
+     "audio/c2120840269552b7.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/36000/59651_bo-godoeda.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/bo-godweda.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "포고되다",
+    "pron": "포고되다",
+    "glosses": [
+     "be announced; be declared"
+    ],
+    "audio": [
+     "audio/338161329fec3785.wav",
+     "audio/4faa787e95ae9585.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/02000/83335_po-godoeda.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/02000/83335_po-godweda.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "보고하다",
+    "pron": "보고하다",
+    "glosses": [
+     "report"
+    ],
+    "audio": [
+     "audio/7e5302453bd765dc.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/36000/14485_bo-gohada.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "포고하다",
+    "pron": "포고하다",
+    "glosses": [
+     "announce; declare"
+    ],
+    "audio": [
+     "audio/32a6f7401adf0aa2.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/02000/83336_po-gohada.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "보기",
+    "pron": "보기",
+    "glosses": [
+     "example"
+    ],
+    "audio": [
+     "audio/b0a55c8321ef444f.wav"
+    ],
+    "level": "beginner",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/58787_bogi.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "포기",
+    "pron": "포기",
+    "glosses": [
+     "head",
+     "giving up"
+    ],
+    "audio": [
+     "audio/70902b48e2e2ac5e.wav",
+     "audio/7b14c686d78894e4.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/38000/83346_pogi.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/02000/83347_po-gi.wav"
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "보도",
+    "pron": "보도",
+    "glosses": [
+     "sidewalk",
+     "news; report; reporting"
+    ],
+    "audio": [
+     "audio/85807bd72231dd05.wav",
+     "audio/d8da470c4471c3cd.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/36000/58355_bo-do.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/bo-do.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "포도",
+    "pron": "포도",
+    "glosses": [
+     "grape"
+    ],
+    "audio": [
+     "audio/94eedd0b9f9b31a5.wav"
+    ],
+    "level": "beginner",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/02000/62808_podo.wav"
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "보병",
+    "pron": "보병",
+    "glosses": [
+     "infantry"
+    ],
+    "audio": [
+     "audio/c350e38bf0d6ac74.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/36000/58555_bo-byeong.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "포병",
+    "pron": "포병",
+    "glosses": [
+     "gunner; artillery; artilleryman"
+    ],
+    "audio": [
+     "audio/e867d631039dd060.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/pieup_2005/pobyeong.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "보복",
+    "pron": "보복",
+    "glosses": [
+     "revenge; retaliation"
+    ],
+    "audio": [
+     "audio/4b0bdf77748e7f9e.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/36000/58553_bo-bok.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "보폭",
+    "pron": "보폭",
+    "glosses": [
+     "stride"
+    ],
+    "audio": [
+     "audio/d4d298c08a25a78b.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/50000/50000/59641_bo-pok.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "보복",
+    "pron": "보복",
+    "glosses": [
+     "revenge; retaliation"
+    ],
+    "audio": [
+     "audio/4b0bdf77748e7f9e.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/36000/58553_bo-bok.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "포복",
+    "pron": "포복",
+    "glosses": [
+     "crawling "
+    ],
+    "audio": [
+     "audio/53f0580611b9163a.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/pieup_2005/pobok.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "보복하다",
+    "pron": "보보카다",
+    "glosses": [
+     "revenge; retaliate"
+    ],
+    "audio": [
+     "audio/7cd3291c22ef413b.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/36000/58665_bo-bokada.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "포복하다",
+    "pron": "포보카다",
+    "glosses": [
+     "crawl"
+    ],
+    "audio": [
+     "audio/1d67522ebcc555e5.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/02000/83365_pobokada.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "보상",
+    "pron": "보상",
+    "glosses": [
+     "compensation",
+     "compensation; indemnification"
+    ],
+    "audio": [
+     "audio/3b929862e319a1bc.wav",
+     "audio/7452ee0167df8b10.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/36000/58655_bo-sang.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bo-sang.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "포상",
+    "pron": "포상",
+    "glosses": [
+     "prize; reward"
+    ],
+    "audio": [
+     "audio/a5661d4e24eb6494.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/pieup_2005/posang.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "보상금",
+    "pron": "보상금",
+    "glosses": [
+     "compensation"
+    ],
+    "audio": [
+     "audio/ec69c191268f53ef.wav",
+     "audio/f3b298eb1d4388e8.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/36000/58658_bo-sanggeum.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bo-sanggeum.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "포상금",
+    "pron": "포상금",
+    "glosses": [
+     "prize money; reward"
+    ],
+    "audio": [
+     "audio/aa2724a8defc673d.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/02000/83369_posanggeum.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "보석",
+    "pron": "보석",
+    "glosses": [
+     "bail",
+     "jewel"
+    ],
+    "audio": [
+     "audio/a9c3650dc5e799f3.wav",
+     "audio/791215b5cf059f94.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/36000/59247_bo-seok.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bo-seok.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "포석",
+    "pron": "포석",
+    "glosses": [
+     "strategic move"
+    ],
+    "audio": [
+     "audio/0f9635e1cfd87d7a.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/02000/83370_po-seok.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "보수",
+    "pron": "보수",
+    "glosses": [
+     "conservation",
+     "reward; repay",
+     "repair"
+    ],
+    "audio": [
+     "audio/8a6aa5f07f53309b.wav",
+     "audio/b8d48879f42cebf5.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/36000/14511_bo-su.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bo-su.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "포수",
+    "pron": "포수",
+    "glosses": [
+     "catcher ",
+     "hunter"
+    ],
+    "audio": [
+     "audio/298506164dc4130e.wav",
+     "audio/b0ddfabe5014c3f9.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/02000/83375_po-su.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/pieup_2005/po-su.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "보위",
+    "pron": "보위",
+    "glosses": [
+     "protection; defense"
+    ],
+    "audio": [
+     "audio/8ea74935ef99aa8f.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/36000/59462_bo-wi.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "포위",
+    "pron": "포위",
+    "glosses": [
+     "surrounding; encircling; enveloping"
+    ],
+    "audio": [
+     "audio/d096935ce93cc74f.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/02000/84591_po-wi.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "보위하다",
+    "pron": "보위하다",
+    "glosses": [
+     "protect; defend"
+    ],
+    "audio": [
+     "audio/bac70b4b3f22d443.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/36000/59464_bo-wihada.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "포위하다",
+    "pron": "포위하다",
+    "glosses": [
+     "surround; encircle; envelop"
+    ],
+    "audio": [
+     "audio/0bccca126130eefe.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/02000/84596_po-wihada.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "보장",
+    "pron": "보장",
+    "glosses": [
+     "guarantee"
+    ],
+    "audio": [
+     "audio/ed6378ff484e925f.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/36000/14520_bo-jang.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "포장",
+    "pron": "포장",
+    "glosses": [
+     "wrapping; gift-wrapping; package; packaging material",
+     "pavement; surfacing "
+    ],
+    "audio": [
+     "audio/e5927d25e47287a3.wav"
+    ],
+    "level": "beginner",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/02000/71349_pojang.wav"
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "보장되다",
+    "pron": "보장되다",
+    "glosses": [
+     "be guaranteed"
+    ],
+    "audio": [
+     "audio/23272a3d743a6127.wav",
+     "audio/fae8c0c93edd0b9d.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/36000/14522_bo-jangdoeda.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bo-jangdweda.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "포장되다",
+    "pron": "포장되다",
+    "glosses": [
+     "be wrapped; be gift-wrapped; be packed",
+     "be paved; be surfaced"
+    ],
+    "audio": [
+     "audio/70196e9027987bea.wav",
+     "audio/a1c37c5a34553893.wav"
+    ],
+    "level": "beginner",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/pieup_2005/pojangdoeda.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/pieup_2005/pojangdweda.wav"
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "보장하다",
+    "pron": "보장하다",
+    "glosses": [
+     "guarantee"
+    ],
+    "audio": [
+     "audio/1c4b64adbb5e3606.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/36000/14524_bo-janghada.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "포장하다",
+    "pron": "포장하다",
+    "glosses": [
+     "wrap; gift-wrap; pack",
+     "pave; surface"
+    ],
+    "audio": [
+     "audio/15e015a206d5d21c.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/02000/84696_pojanghada.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "보화",
+    "pron": "보화",
+    "glosses": [
+     "treasure; valuables"
+    ],
+    "audio": [
+     "audio/8644131a9957ab4c.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/36000/60044_bo-hwa.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "포화",
+    "pron": "포화",
+    "glosses": [
+     "gunfire",
+     "saturation"
+    ],
+    "audio": [
+     "audio/cda8171a93901206.wav",
+     "audio/6f0b0582dfdbeeab.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/pieup_2005/pohwa.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/02000/84832_po-hwa.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "복",
+    "pron": "복",
+    "glosses": [
+     "luck; fortune"
+    ],
+    "audio": [
+     "audio/37fb330957abbcd2.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bok.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "폭",
+    "pron": "폭",
+    "glosses": [
+     "width; breadth"
+    ],
+    "audio": [
+     "audio/42f03719cae9c0bc.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/pieup_2005/pok.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "복도",
+    "pron": "복또",
+    "glosses": [
+     "corridor; hallway"
+    ],
+    "audio": [
+     "audio/53d5a8fad74f9fe7.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/36000/14541_boktto.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "폭도",
+    "pron": "폭또",
+    "glosses": [
+     "rioters; mob; insurgents"
+    ],
+    "audio": [
+     "audio/3954a05f6edc220f.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/13000/73265_poktto.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "복락",
+    "pron": "봉낙",
+    "glosses": [
+     "good fortune and pleasure"
+    ],
+    "audio": [
+     "audio/b08e031f928677b1.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bongnak.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "폭락",
+    "pron": "퐁낙",
+    "glosses": [
+     "plunge; nosedive"
+    ],
+    "audio": [
+     "audio/c8d23477d3073107.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/pieup_2005/pongnak.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "복리",
+    "pron": "봉니",
+    "glosses": [
+     "welfare",
+     "compound interest"
+    ],
+    "audio": [
+     "audio/b0928dfa70e6cfc0.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bongni.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "폭리",
+    "pron": "퐁니",
+    "glosses": [
+     "excessive profits"
+    ],
+    "audio": [
+     "audio/af0c8ea76e333456.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/pieup_2005/pongni.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "복식",
+    "pron": "복씩",
+    "glosses": [
+     "dress; attire",
+     "doubles"
+    ],
+    "audio": [
+     "audio/672f485bfbf78fe8.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bokssik.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "폭식",
+    "pron": "폭씩",
+    "glosses": [
+     "binge; eating too much"
+    ],
+    "audio": [
+     "audio/85af182a23602597.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/02000/83502_pokssik.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "복음",
+    "pron": "보금",
+    "glosses": [
+     "gospel"
+    ],
+    "audio": [
+     "audio/8c9f4c5a0ec0702c.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bogeum.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "폭음",
+    "pron": "포금",
+    "glosses": [
+     "heavy drinking; drinking binge"
+    ],
+    "audio": [
+     "audio/72300623b65049c8.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/pieup_2005/pogeum.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "부르다",
+    "pron": "부르다",
+    "glosses": [
+     "call for; call out for; gesture",
+     "full"
+    ],
+    "audio": [
+     "audio/14d3072b00d935e2.wav"
+    ],
+    "level": "beginner",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bureuda.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "푸르다",
+    "pron": "푸르다",
+    "glosses": [
+     "blue; green"
+    ],
+    "audio": [
+     "audio/aba3a2cfc3cede6d.wav"
+    ],
+    "level": "beginner",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/38000/73266_pureuda.wav"
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "부르르",
+    "pron": "부르르",
+    "glosses": [
+     "tremblingly; shiveringly"
+    ],
+    "audio": [
+     "audio/5981ca7adfd8a694.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bureureu.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "푸르르",
+    "pron": "푸르르",
+    "glosses": [
+     "tremblingly; quiveringly"
+    ],
+    "audio": [
+     "audio/eb339475d87db45e.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/pieup_2006/pureureu.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "북",
+    "pron": "북",
+    "glosses": [
+     "drum",
+     "north"
+    ],
+    "audio": [
+     "audio/e21991551f49d178.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/buk.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "푹",
+    "pron": "푹",
+    "glosses": [
+     "soundly"
+    ],
+    "audio": [
+     "audio/952fd46e88692a77.wav"
+    ],
+    "level": "beginner",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/38000/83605_puk.wav"
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "분",
+    "pron": "분",
+    "glosses": [
+     "powder",
+     "anger; wrath",
+     "minute"
+    ],
+    "audio": [
+     "audio/044acdbf9ddfb4e1.wav",
+     "audio/cf49a2f7ad6d6486.wav"
+    ],
+    "level": "beginner",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bun.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/07000/59407_bun-.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "푼",
+    "pron": "푼",
+    "glosses": [
+     "pun"
+    ],
+    "audio": [
+     "audio/4d8aee1847e7cc81.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/38000/83614_pun-.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "분배",
+    "pron": "분배",
+    "glosses": [
+     "allocation; allotment"
+    ],
+    "audio": [
+     "audio/a1ee3046a11d4e5a.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bunbae.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "분패",
+    "pron": "분패",
+    "glosses": [
+     "regrettable defeat"
+    ],
+    "audio": [
+     "audio/6f3a473b1a841fb1.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/07000/60255_bun-pae.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "분배하다",
+    "pron": "분배하다",
+    "glosses": [
+     "allocate; allot"
+    ],
+    "audio": [
+     "audio/01392b547afe011a.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/07000/60596_bunbaehada.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "분패하다",
+    "pron": "분패하다",
+    "glosses": [
+     "defeat narrowly"
+    ],
+    "audio": [
+     "audio/172f1648083ee67b.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/14000/60256_bun-paehada.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "분수",
+    "pron": "분수",
+    "glosses": [
+     "judgment",
+     "fraction",
+     "fountain"
+    ],
+    "audio": [
+     "audio/465d20177a6af075.wav",
+     "audio/32304996f70da33f.wav",
+     "audio/fdcc942c67db9fed.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/07000/60871_bun-su.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bunsu.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bun-su.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "푼수",
+    "pron": "푼수",
+    "glosses": [
+     "situation; state"
+    ],
+    "audio": [
+     "audio/f64bcfe0f8a10b73.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/38000/83617_pun-su.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "불",
+    "pron": "불",
+    "glosses": [
+     "fire",
+     "dollar"
+    ],
+    "audio": [
+     "audio/bf53111ec1055cf7.wav"
+    ],
+    "level": "beginner",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bul.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "풀",
+    "pron": "풀",
+    "glosses": [
+     "starch; adhesive",
+     "grass; herb; weed",
+     "spirit; heart"
+    ],
+    "audio": [
+     "audio/3deddfc20245a006.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/50000/43000/83621_pul.wav"
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "불기",
+    "pron": "불끼",
+    "glosses": [
+     "heat of fire"
+    ],
+    "audio": [
+     "audio/d4d76bca681be55f.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bulkki.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "풀기",
+    "pron": "풀끼",
+    "glosses": [
+     "being well-starched"
+    ],
+    "audio": [
+     "audio/8a42205fea65f878.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/pieup_2005/pulkki.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "불꽃",
+    "pron": "불꼳",
+    "glosses": [
+     "flame"
+    ],
+    "audio": [
+     "audio/f4e43de20aa2c0f0.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bulkkot.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "풀꽃",
+    "pron": "풀꼳",
+    "glosses": [
+     "grass flower"
+    ],
+    "audio": [
+     "audio/e2082d560f1df06e.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/38000/83623_pulkkot.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "불다",
+    "pron": "불다",
+    "glosses": [
+     "blow"
+    ],
+    "audio": [
+     "audio/c135bc88b627ec49.wav"
+    ],
+    "level": "beginner",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/74179_bur-da.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "풀다",
+    "pron": "풀다",
+    "glosses": [
+     "untie"
+    ],
+    "audio": [
+     "audio/bab66575d8f09dee.wav"
+    ],
+    "level": "beginner",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/pieup_2005/pulda.wav"
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "불리다",
+    "pron": "불리다",
+    "glosses": [
+     "be called",
+     "soak; sodden"
+    ],
+    "audio": [
+     "audio/86646856a6dcf76d.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bulrida.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "풀리다",
+    "pron": "풀리다",
+    "glosses": [
+     "be untied"
+    ],
+    "audio": [
+     "audio/c50170aa6bd93b2c.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/38000/62314_pullida.wav"
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "불변",
+    "pron": "불변",
+    "glosses": [
+     "invariability; unchangeability"
+    ],
+    "audio": [
+     "audio/cea7aa81fb5402d0.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bulbyeon.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "불편",
+    "pron": "불편",
+    "glosses": [
+     "inconvenience"
+    ],
+    "audio": [
+     "audio/c6ffc0ded6204c84.wav"
+    ],
+    "level": "beginner",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bulpyeon.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "불변하다",
+    "pron": "불변하다",
+    "glosses": [
+     "be invariant; be unchangeable"
+    ],
+    "audio": [
+     "audio/61ed3ebdc7f3ebcf.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/07000/60608_bulbyeonhada.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "불편하다",
+    "pron": "불편하다",
+    "glosses": [
+     "inconvenient"
+    ],
+    "audio": [
+     "audio/6e0a235c753ea052.wav"
+    ],
+    "level": "beginner",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/07000/71049_bulpyeonhada.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "불빛",
+    "pron": "불삗",
+    "glosses": [
+     "firelight; glow"
+    ],
+    "audio": [
+     "audio/ef43bbc3ce493790.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/bulppit.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "풀빛",
+    "pron": "풀삗",
+    "glosses": [
+     "grass green"
+    ],
+    "audio": [
+     "audio/8a14dc4f2ec798ad.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/pieup_2006/pulppit.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "붓",
+    "pron": "붇",
+    "glosses": [
+     "brush"
+    ],
+    "audio": [
+     "audio/29fe8b8ceff67506.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/but.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "풋",
+    "pron": "푿",
+    "glosses": [
+     "with laughter"
+    ],
+    "audio": [
+     "audio/64017b1343c28b18.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/38000/88716_put.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "붕",
+    "pron": "붕",
+    "glosses": [
+     "with a humming sound"
+    ],
+    "audio": [
+     "audio/0bbe01214c6c1e1e.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bung.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "풍",
+    "pron": "풍",
+    "glosses": [
+     "look; image"
+    ],
+    "audio": [
+     "audio/d8f1edd936d88d65.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/pieup_2006/pung.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "비",
+    "pron": "비",
+    "glosses": [
+     "rain",
+     "broom",
+     "proportion; ratio"
+    ],
+    "audio": [
+     "audio/c25f0c0a2c83ebf6.wav",
+     "audio/f0c7b50f4af377ed.wav"
+    ],
+    "level": "beginner",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bi.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/07000/91514_bi-.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "피",
+    "pron": "피",
+    "glosses": [
+     "blood",
+     "pah; huh"
+    ],
+    "audio": [
+     "audio/93bb2f10ff479756.wav"
+    ],
+    "level": "beginner",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/pieup_2005/pi.wav"
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "비난",
+    "pron": "비난",
+    "glosses": [
+     "blame; condemnation; criticism"
+    ],
+    "audio": [
+     "audio/a853500ea45a25ee.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/07000/25665_bi-nan.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "피난",
+    "pron": "피난",
+    "glosses": [
+     "taking refuge; evacuation; flight"
+    ],
+    "audio": [
+     "audio/6f2e52dc5fd6f244.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/02000/83816_pi-nan.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "비난하다",
+    "pron": "비난하다",
+    "glosses": [
+     "blame; condemn; criticize"
+    ],
+    "audio": [
+     "audio/8873b11c513d4ddb.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/07000/60910_bi-nanhada.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "피난하다",
+    "pron": "피난하다",
+    "glosses": [
+     "take refuge; be evacuated; flee"
+    ],
+    "audio": [
+     "audio/8e8d8c7c97da1048.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/02000/83823_pi-nanhada.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "비다",
+    "pron": "비다",
+    "glosses": [
+     "be empty; be vacant"
+    ],
+    "audio": [
+     "audio/12fcca700dfa6974.wav"
+    ],
+    "level": "beginner",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/15680_bi-da.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "피다",
+    "pron": "피다",
+    "glosses": [
+     "bloom; blossom"
+    ],
+    "audio": [
+     "audio/8537834fcb30e948.wav"
+    ],
+    "level": "beginner",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/38000/73270_pida.wav"
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "비리",
+    "pron": "비리",
+    "glosses": [
+     "irregularity; corruption"
+    ],
+    "audio": [
+     "audio/bb9438f0e8fd2392.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/07000/60892_bi-ri.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "피리",
+    "pron": "피리",
+    "glosses": [
+     "piri"
+    ],
+    "audio": [
+     "audio/ce0f1eb50ace508f.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/pieup_2005/piri.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "비서",
+    "pron": "비서",
+    "glosses": [
+     "secretary; personal assistant"
+    ],
+    "audio": [
+     "audio/657f6971d160141c.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/14000/60650_bi-seo.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "피서",
+    "pron": "피서",
+    "glosses": [
+     "summer vacation"
+    ],
+    "audio": [
+     "audio/74421e0c2a0db6c0.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/02000/84071_pi-seo.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "비우다",
+    "pron": "비우다",
+    "glosses": [
+     "empty"
+    ],
+    "audio": [
+     "audio/0640f43f182c1e8a.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/15631_biuda.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "피우다",
+    "pron": "피우다",
+    "glosses": [
+     "make bloom; open up"
+    ],
+    "audio": [
+     "audio/f2d1cc825484173a.wav"
+    ],
+    "level": "beginner",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/60000/51000/73272_piuda.wav"
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "비지",
+    "pron": "비지",
+    "glosses": [
+     "bean curd dregs"
+    ],
+    "audio": [
+     "audio/8d646daa4dd93bb9.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/30000/29000/15818_biji.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "피지",
+    "pron": "피지",
+    "glosses": [
+     "sebum"
+    ],
+    "audio": [
+     "audio/ff13bdaed42f5b57.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/02000/85433_piji.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "비하다",
+    "pron": "비하다",
+    "glosses": [
+     "compare; be comparable"
+    ],
+    "audio": [
+     "audio/734d12cfe07f0ede.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/07000/15641_bi-hada.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "피하다",
+    "pron": "피하다",
+    "glosses": [
+     "avoid"
+    ],
+    "audio": [
+     "audio/72244af005951a1b.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/02000/85911_pi-hada.wav"
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "빗발",
+    "pron": "비빨",
+    "glosses": [
+     "rain streaks; rainfall; rain"
+    ],
+    "audio": [
+     "audio/890f3cd81d824e8d.wav",
+     "audio/4efed1a60714a0a5.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/bippal.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/bitppal.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "핏발",
+    "pron": "피빨",
+    "glosses": [
+     "being bloodshot; being congested"
+    ],
+    "audio": [
+     "audio/f1b3aed58fa5f04f.wav",
+     "audio/f3ed42dafa30920c.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/pieup_2005/pippal.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/pieup_2005/pitppal.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "빗방울",
+    "pron": "비빵울",
+    "glosses": [
+     "raindrop; rain"
+    ],
+    "audio": [
+     "audio/53a51972262f881f.wav",
+     "audio/4b6f9e581618a531.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bippangul.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bitppangul.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "핏방울",
+    "pron": "피빵울",
+    "glosses": [
+     "drops of blood"
+    ],
+    "audio": [
+     "audio/05fce5328f8ee086.wav",
+     "audio/cd0c5b31a7741e59.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/pieup_2005/pippangul.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/pieup_2005/pitppangul.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "빗줄기",
+    "pron": "비쭐기",
+    "glosses": [
+     "rain streak; sheets of rain; rain"
+    ],
+    "audio": [
+     "audio/67632f5c0d0129ac.wav",
+     "audio/958a77d31ba662b7.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bijjulgi.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/bitjjulgi.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "핏줄기",
+    "pron": "피쭐기",
+    "glosses": [
+     "streams of blood"
+    ],
+    "audio": [
+     "audio/1c187d55d6e370b1.wav",
+     "audio/9036e3c8318a98c5.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/pieup_2005/pijjulgi.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/pieup_2005/pitjjulgi.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "빙",
+    "pron": "빙",
+    "glosses": [
+     "round; around"
+    ],
+    "audio": [
+     "audio/8c13eff371095de1.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bing.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "핑",
+    "pron": "핑",
+    "glosses": [
+     "round; around",
+     "swish; whoosh"
+    ],
+    "audio": [
+     "audio/c71d60457eca9155.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/pieup_2005/ping.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅂ": {
+    "word": "빙그르르",
+    "pron": "빙그르르",
+    "glosses": [
+     "in a circle "
+    ],
+    "audio": [
+     "audio/c5b1307a8956df77.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/binggeureureu.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "핑그르르",
+    "pron": "핑그르르",
+    "glosses": [
+     "around; round"
+    ],
+    "audio": [
+     "audio/1806cc7a68bccd86.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/pieup_2005/pinggeureureu.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "사보",
+    "pron": "사보",
+    "glosses": [
+     "company newsletter; house organ; corporate magazine"
+    ],
+    "audio": [
+     "audio/839e687bfdc6d34c.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/sabo.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "사포",
+    "pron": "사포",
+    "glosses": [
+     "sandpaper; glass paper"
+    ],
+    "audio": [
+     "audio/ece48fdd25f40b04.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/sapo.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "소복",
+    "pron": "소복",
+    "glosses": [
+     "sobok"
+    ],
+    "audio": [
+     "audio/163371a975f1a288.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/05000/63773_so-bok.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "소폭",
+    "pron": "소폭",
+    "glosses": [
+     "small margin",
+     "slightly; by a small margin"
+    ],
+    "audio": [
+     "audio/00600b787513bb85.wav",
+     "audio/6698c5f3d177dbe0.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/05000/64062_so-pok.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/so-pok.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "소비",
+    "pron": "소비",
+    "glosses": [
+     "consumption"
+    ],
+    "audio": [
+     "audio/d4de9cbf8102ee1b.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/sobi.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "소피",
+    "pron": "소피",
+    "glosses": [
+     "urine"
+    ],
+    "audio": [
+     "audio/4a69c557a5f0e876.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/05000/64072_so-pi.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "수반",
+    "pron": "수반",
+    "glosses": [
+     "top; first "
+    ],
+    "audio": [
+     "audio/3b1ac113f824b735.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/suban.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "수판",
+    "pron": "수판",
+    "glosses": [
+     "abacus"
+    ],
+    "audio": [
+     "audio/84008b345c3cb1e2.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/06000/64950_su-pan.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "양분",
+    "pron": "양분",
+    "glosses": [
+     "bisection; dividing into two",
+     "nourishment; nutrient"
+    ],
+    "audio": [
+     "audio/9bbcb787f0502e03.wav",
+     "audio/8a441a0780fae93f.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/30000/26000/17463_yang-bun.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/ieung_2005/yang-bun.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "양푼",
+    "pron": "양푼",
+    "glosses": [
+     "brass bowl"
+    ],
+    "audio": [
+     "audio/33052921f78ea835.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/ieung_2005/yangpun.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "연배",
+    "pron": "연배",
+    "glosses": [
+     "age"
+    ],
+    "audio": [
+     "audio/d3a82cd7e96d7e6a.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/30000/26000/67463_yeonbae.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "연패",
+    "pron": "연패",
+    "glosses": [
+     "successive defeats",
+     "successive victories"
+    ],
+    "audio": [
+     "audio/26aeb7e1a9f35a92.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/ieung_2005/yeonpae.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "오른발",
+    "pron": "오른발",
+    "glosses": [
+     "right foot"
+    ],
+    "audio": [
+     "audio/47bc8756cae82d81.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/ieung_2005/oreunbal.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "오른팔",
+    "pron": "오른팔",
+    "glosses": [
+     "right arm"
+    ],
+    "audio": [
+     "audio/058b9a7d1b2f0bea.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/30000/21000/68106_oreunpal.wav"
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "왼발",
+    "pron": "왼발",
+    "glosses": [
+     "left foot"
+    ],
+    "audio": [
+     "audio/9953dc4ca691f993.wav",
+     "audio/3d5e2b4a13a62565.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/13000/67860_oen-bal.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/30000/21000/67860_wen-bal.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "왼팔",
+    "pron": "왼팔",
+    "glosses": [
+     "left arm"
+    ],
+    "audio": [
+     "audio/8658c8459eb928af.wav",
+     "audio/3b8a0c2d1a3989d6.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/13000/69178_oen-pal.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/30000/21000/69178_wen-pal.wav"
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "원반",
+    "pron": "원반",
+    "glosses": [
+     "disc"
+    ],
+    "audio": [
+     "audio/697c88339a0a7888.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/ieung_2005/wonban.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "원판",
+    "pron": "원판",
+    "glosses": [
+     "original edition; original book",
+     "disk"
+    ],
+    "audio": [
+     "audio/6c8bab2e17e470c1.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/ieung_2005/wonpan.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "위배",
+    "pron": "위배",
+    "glosses": [
+     "violation; contravention; infringement"
+    ],
+    "audio": [
+     "audio/a90f1fea9caaea2f.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/30000/24000/69595_wibae.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "위패",
+    "pron": "위패",
+    "glosses": [
+     "spirit tablet; ancestral tablet"
+    ],
+    "audio": [
+     "audio/2280cbec3e2e5724.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/ieung_2005/wipae.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "유보",
+    "pron": "유보",
+    "glosses": [
+     "reservation"
+    ],
+    "audio": [
+     "audio/1ed87342d03fcff9.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/ieung_2005/yubo.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "유포",
+    "pron": "유포",
+    "glosses": [
+     "circulation; spread"
+    ],
+    "audio": [
+     "audio/248cc2789e5422c0.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/ieung_2005/yupo.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "유보되다",
+    "pron": "유보되다",
+    "glosses": [
+     "be reserved"
+    ],
+    "audio": [
+     "audio/2faafd3a8fd12cc0.wav",
+     "audio/4c0fc6ab70837473.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/ieung_2005/yubodoeda.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/ieung_2005/yubodweda.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "유포되다",
+    "pron": "유포되다",
+    "glosses": [
+     "be circulated; be spread"
+    ],
+    "audio": [
+     "audio/7614a3ea620a7491.wav",
+     "audio/18bde89f8bee4601.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/ieung_2005/yupodoeda.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/ieung_2005/yupodweda.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "유보하다",
+    "pron": "유보하다",
+    "glosses": [
+     "reserve"
+    ],
+    "audio": [
+     "audio/9760e8c09bd4b376.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/40000/70739_yubohada.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "유포하다",
+    "pron": "유포하다",
+    "glosses": [
+     "circulate; spread"
+    ],
+    "audio": [
+     "audio/4c12a4ccd81c3f36.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/30000/24000/70241_yupohada.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "이변",
+    "pron": "이변",
+    "glosses": [
+     "something unusual; extraordinary event; unforeseen occurrence"
+    ],
+    "audio": [
+     "audio/90f6fe57eb92c54b.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/30000/25000/71977_i-byeon.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "이편",
+    "pron": "이편",
+    "glosses": [
+     "this side"
+    ],
+    "audio": [
+     "audio/f403e98b7f3357f3.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/01000/72926_ipyeon.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "일반",
+    "pron": "일반",
+    "glosses": [
+     "the same; one and the same"
+    ],
+    "audio": [
+     "audio/b7ce330f41444b7b.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/ieung_2005/ilban.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "일판",
+    "pron": "일판",
+    "glosses": [
+     "place of work; status of work"
+    ],
+    "audio": [
+     "audio/403dd4b0985ecb51.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/13000/73088_ir-pan.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "일변",
+    "pron": "일변",
+    "glosses": [
+     "complete change"
+    ],
+    "audio": [
+     "audio/24e887066a8c5387.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/ieung_2005/ilbyeon.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "일편",
+    "pron": "일편",
+    "glosses": [
+     "piece; bit; fragment",
+     "one side; one aspect"
+    ],
+    "audio": [
+     "audio/e8f7a5abe23c30cd.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/30000/25000/73089_ilpyeon.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "자반",
+    "pron": "자반",
+    "glosses": [
+     "jaban"
+    ],
+    "audio": [
+     "audio/5a272a54ca83587e.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/30000/21000/73554_ja-ban.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "자판",
+    "pron": "자판",
+    "glosses": [
+     "keyboard"
+    ],
+    "audio": [
+     "audio/9fff2abbd7edebb6.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/japan.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "저변",
+    "pron": "저변",
+    "glosses": [
+     "bottom"
+    ],
+    "audio": [
+     "audio/f2f6bbe15e8cb2db.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/11000/74868_jeo-byeon.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "저편",
+    "pron": "저편",
+    "glosses": [
+     "far side"
+    ],
+    "audio": [
+     "audio/998f32baeec3d2f8.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jeopyeon.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "전복",
+    "pron": "전복",
+    "glosses": [
+     "abalone",
+     "flipping"
+    ],
+    "audio": [
+     "audio/80319c5ccb9724eb.wav",
+     "audio/d902316611783687.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/11000/74851_jeonbok.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/11000/74852_jeon-bok.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "전폭",
+    "pron": "전폭",
+    "glosses": [
+     "being complete; being full"
+    ],
+    "audio": [
+     "audio/d61ac4c2a930dce7.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/12000/75100_jeonpok.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "절반",
+    "pron": "절반",
+    "glosses": [
+     "half"
+    ],
+    "audio": [
+     "audio/c057473dbfdd2433.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2006/jeolban.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "절판",
+    "pron": "절판",
+    "glosses": [
+     "sold out; sellout"
+    ],
+    "audio": [
+     "audio/4823dedab24240f0.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2006/jeolpan.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "조반",
+    "pron": "조반",
+    "glosses": [
+     "breakfast"
+    ],
+    "audio": [
+     "audio/d008837384b5267b.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/08000/75301_joban.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "조판",
+    "pron": "조판",
+    "glosses": [
+     "typesetting"
+    ],
+    "audio": [
+     "audio/003d40ac996910fa.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2006/jopan.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "지병",
+    "pron": "지병",
+    "glosses": [
+     "chronic disease"
+    ],
+    "audio": [
+     "audio/8084bd51b4a851d9.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jibyeong.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "지평",
+    "pron": "지평",
+    "glosses": [
+     "plains"
+    ],
+    "audio": [
+     "audio/c1047f31379b58e1.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jipyeong.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "질벅거리다",
+    "pron": "질벅꺼리다",
+    "glosses": [
+     "be muddy; be watery"
+    ],
+    "audio": [
+     "audio/e82fb52224816cc0.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut2_2005/jilbeokkkeorida.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "질퍽거리다",
+    "pron": "질퍽꺼리다",
+    "glosses": [
+     "be muddy; be watery"
+    ],
+    "audio": [
+     "audio/0251a521fe6a80e8.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/30000/26000/78443_jilpeokkkeorida.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "질벅대다",
+    "pron": "질벅때다",
+    "glosses": [
+     "be muddy; be watery"
+    ],
+    "audio": [
+     "audio/9d380f0b9f9ec90c.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2006/jilbeokttaeda.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "질퍽대다",
+    "pron": "질퍽때다",
+    "glosses": [
+     "be muddy; be watery"
+    ],
+    "audio": [
+     "audio/08d970d145f7207b.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2006/jilpeokttaeda.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "질벅하다",
+    "pron": "질버카다",
+    "glosses": [
+     "muddy; watery"
+    ],
+    "audio": [
+     "audio/f9e180b23f9c2de0.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2006/jilbeokada.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "질퍽하다",
+    "pron": "질퍼카다",
+    "glosses": [
+     "muddy; watery"
+    ],
+    "audio": [
+     "audio/4836789945675731.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/30000/26000/78445_jilpeokada.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "참배",
+    "pron": "참배",
+    "glosses": [
+     "worship"
+    ],
+    "audio": [
+     "audio/47e40ab78c1993e2.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/chieut_2005/chambae.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "참패",
+    "pron": "참패",
+    "glosses": [
+     "crushing defeat; terrible defeat"
+    ],
+    "audio": [
+     "audio/1e23ea83ace9fd2e.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/chieut2_2005/champae.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "참배하다",
+    "pron": "참배하다",
+    "glosses": [
+     "worship"
+    ],
+    "audio": [
+     "audio/d78d5f61d70e67e6.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/chieut2_2005/chambaehada.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "참패하다",
+    "pron": "참패하다",
+    "glosses": [
+     "suffer crushing defeat; be terribly defeated"
+    ],
+    "audio": [
+     "audio/d9475804cbe55415.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/chieut2_2005/champaehada.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "철버덕",
+    "pron": "철버덕",
+    "glosses": [
+     "with a splash; with a splosh"
+    ],
+    "audio": [
+     "audio/d4736ef37ad14fc4.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/chieut_2006/cheolbeodeok.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "철퍼덕",
+    "pron": "철퍼덕",
+    "glosses": [
+     "with a splash; with a splosh"
+    ],
+    "audio": [
+     "audio/19e2ea675e8cf2f7.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/chieut_2005/cheolpeodeok.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "철벅",
+    "pron": "철벅",
+    "glosses": [
+     "with a splash; with a splosh"
+    ],
+    "audio": [
+     "audio/867a964d7b7d181d.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/chieut_2006/cheolbeok.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "철퍽",
+    "pron": "철퍽",
+    "glosses": [
+     "with a splash; with a splosh"
+    ],
+    "audio": [
+     "audio/189ba7100ee0234c.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/chieut_2006/cheolpeok.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "초반",
+    "pron": "초반",
+    "glosses": [
+     "early stage; initial phase"
+    ],
+    "audio": [
+     "audio/fa5b96de7b51373d.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/chieut_2005/choban.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "초판",
+    "pron": "초판",
+    "glosses": [
+     "first round; opening of a game ",
+     "first edition; first book"
+    ],
+    "audio": [
+     "audio/82e8c82f168a07d9.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/chieut2_2005/chopan.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "피복",
+    "pron": "피복",
+    "glosses": [
+     "clothing; garment"
+    ],
+    "audio": [
+     "audio/ee874ec240323c20.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/02000/84047_pi-bok.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "피폭",
+    "pron": "피폭",
+    "glosses": [
+     "being bombed"
+    ],
+    "audio": [
+     "audio/6231e0e613cb161c.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/13000/85545_pi-pok.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "화병",
+    "pron": "화병",
+    "glosses": [
+     "vase"
+    ],
+    "audio": [
+     "audio/5d754aa4efe6d0ae.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/hieut_2005/hwabyeong.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "화평",
+    "pron": "화평",
+    "glosses": [
+     "peace; harmony"
+    ],
+    "audio": [
+     "audio/5471851a572ac8dc.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/hieut_2005/hwapyeong.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "화보",
+    "pron": "화보",
+    "glosses": [
+     "poster; art print; collection of pictures; book of photos ",
+     "art book; book of paintings"
+    ],
+    "audio": [
+     "audio/c25a18efa093391f.wav",
+     "audio/4ee375c66243fe7e.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/03000/88007_hwa-bo.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/hieut_2005/hwa-bo.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "화포",
+    "pron": "화포",
+    "glosses": [
+     "artillery"
+    ],
+    "audio": [
+     "audio/bf4d8f3f45208828.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/03000/87705_hwa-po.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "회보",
+    "pron": "회보",
+    "glosses": [
+     "newsletter; newssheet; bulletin"
+    ],
+    "audio": [
+     "audio/031757ec730a3ccc.wav",
+     "audio/a405eeb0117a713b.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/04000/88129_hoe-bo.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/04000/88129_hwe-bo.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "회포",
+    "pron": "회포",
+    "glosses": [
+     "thought; feeling"
+    ],
+    "audio": [
+     "audio/049a2cf0d90ce1f7.wav",
+     "audio/e011bb37bc79f5dd.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/hieut_2005/hoepo.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/hieut_2005/hwepo.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅂ": {
+    "word": "회비",
+    "pron": "회비",
+    "glosses": [
+     "membership fee; dues"
+    ],
+    "audio": [
+     "audio/641efc796053b6cd.wav",
+     "audio/a4f0b6526e10b1f1.wav"
+    ],
+    "level": "intermediate",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/04000/88133_hoe-bi.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/04000/88133_hwe-bi.wav"
+    ]
+   },
+   "ㅍ": {
+    "word": "회피",
+    "pron": "회피",
+    "glosses": [
+     "avoidance; evasion"
+    ],
+    "audio": [
+     "audio/41554ec4bd5297ed.wav",
+     "audio/4e88db94662724c1.wav"
+    ],
+    "level": "advanced",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/hieut_2005/hoepi.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/hieut_2005/hwepi.wav"
+    ]
+   },
+   "level": "advanced"
+  }
+ ]
+}
