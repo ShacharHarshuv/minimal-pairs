@@ -13,6 +13,7 @@ python -m http.server 8765
 ```
 
 It's a static site (`app/index.html` + `app/data/pairs.json` + `app/audio/`), so you can host it anywhere.
+On Vercel, `vercel.json` serves `app/` as the site root with no build step.
 Keys: `1`/`2` (or ←/→) choose, `Space` replay, `Enter` next.
 
 ## Data

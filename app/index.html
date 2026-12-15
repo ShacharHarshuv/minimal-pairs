@@ -50,10 +50,17 @@ main{flex:1;padding-block:28px 24px}
 .card.bad{border-color:var(--bad);background:var(--bad-bg)}
 .card.ok .w i,.card.bad .w i{text-decoration:underline;text-underline-offset:.15em;text-decoration-thickness:3px}
 .card.playing{box-shadow:0 0 0 4px var(--accent)}
-.fb{min-height:56px;margin-top:20px;display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between}
-#msg{font-size:17px;flex:1 1 280px}
-#msg b.ok{color:var(--ok)}#msg b.bad{color:var(--bad)}
-#next{min-height:48px;padding:0 28px;border-radius:12px;border:0;background:var(--stage);color:#fff;font-weight:600;cursor:pointer}
+.fb{min-height:96px;margin-top:20px;padding:16px 20px;border-radius:18px;border:3px dashed var(--line);display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between}
+.fb.ok,.fb.bad{border:0;color:#fff;animation:pop .25s ease-out}
+.fb.ok{background:light-dark(#0f7a50,#178a5c)}.fb.bad{background:light-dark(#c62e1f,#c43a2a)}
+@keyframes pop{from{transform:scale(.96);opacity:.4}}
+.res{flex:1 1 280px}
+#verdict{display:flex;gap:10px;align-items:center;font:800 clamp(28px,5vw,38px)/1.1 "Gothic A1",sans-serif}
+#verdict svg{width:1em;height:1em;flex:none}
+#msg{font-size:17px;margin-top:4px}
+.fb:not(.ok):not(.bad) #msg{color:var(--mute)}
+#next{min-height:52px;padding:0 28px;border-radius:12px;border:0;background:var(--stage);color:#fff;font-weight:600;cursor:pointer}
+.fb.ok #next,.fb.bad #next{background:#fff;color:#121624}
 #next:disabled{opacity:.35;cursor:default}
 .opts{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;margin-top:28px;padding-top:18px;border-top:1px solid var(--line);font-size:15px;color:var(--mute)}
 .opts label{display:flex;gap:8px;align-items:center}
@@ -63,7 +70,7 @@ kbd{font:13px/1 ui-monospace,monospace;border:1px solid var(--line);border-botto
 footer{font-size:13px;color:var(--mute);padding-block:14px 20px}
 footer a{color:inherit}
 @media(max-width:520px){.card{min-height:140px}.keys{display:none}}
-@media(prefers-reduced-motion:reduce){#play.on{animation:none}*{transition:none!important}}
+@media(prefers-reduced-motion:reduce){#play.on,.fb{animation:none!important}*{transition:none!important}}
 </style>
 </head>
 <body>
@@ -89,8 +96,8 @@ footer a{color:inherit}
 <main class="band">
   <div class="wrap">
     <div class="cards" id="cards"></div>
-    <div class="fb">
-      <div id="msg" aria-live="polite"></div>
+    <div class="fb" id="fb">
+      <div class="res" aria-live="polite"><div id="verdict"></div><div id="msg">Pick the word you heard.</div></div>
       <button id="next" disabled>Next word</button>
     </div>
     <div class="opts">
@@ -185,10 +192,27 @@ function newRound() {
   const [a, b] = data.contrast;
   const sides = shuffle([a, b]).map(k => ({ key: k, ...p[k], src: pick(p[k].audio) }));
   cur = { pair: p, target: Math.random() < 0.5 ? a : b, sides, answer: null };
-  $('#msg').textContent = '';
+  setBanner(null);
   $('#hint').textContent = 'Which word did you hear?';
   render();
   playTarget();
+}
+
+const ICON_OK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>';
+const ICON_BAD = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>';
+// ok: true / false shows the result banner; null resets it to the waiting state.
+function setBanner(ok, html) {
+  const fb = $('#fb');
+  fb.classList.remove('ok', 'bad');
+  if (ok == null) {
+    $('#verdict').innerHTML = '';
+    $('#msg').textContent = 'Pick the word you heard.';
+    return;
+  }
+  void fb.offsetWidth; // restart the pop animation
+  fb.classList.add(ok ? 'ok' : 'bad');
+  $('#verdict').innerHTML = ok ? ICON_OK + 'Correct!' : ICON_BAD + 'Wrong';
+  $('#msg').innerHTML = html;
 }
 
 const targetSide = () => cur.sides.find(s => s.key === cur.target);
@@ -212,12 +236,12 @@ function choose(i) {
   $('#sStreak').textContent = score.streak;
   render();
   const gloss = s => s.glosses[0] ? ` (${esc(s.glosses[0])})` : '';
-  if (ok) {
-    $('#msg').innerHTML = `<b class="ok">Correct.</b> You heard <span lang="ko">${esc(right.word)}</span>${gloss(right)}.`;
-  } else {
-    $('#msg').innerHTML = `<b class="bad">Not quite.</b> You heard <span lang="ko">${esc(right.word)}</span>${gloss(right)}. Now playing <span lang="ko">${esc(chosen.word)}</span>, the one you picked.`;
-    play(chosen.src, i);
-  }
+  const said = `You heard <span lang="ko">${esc(right.word)}</span>${gloss(right)}.`;
+  setBanner(ok,
+    ok ? `${said} Playing it again.`
+       : `${said} Now playing <span lang="ko">${esc(chosen.word)}</span>, the one you picked.`);
+  // Correct: hear the word once more. Wrong: hear the word you picked.
+  play(chosen.src, i);
   $('#hint').textContent = 'Tap either word to compare them.';
   $('#next').focus({ preventScroll: true });
 }
