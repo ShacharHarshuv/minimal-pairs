@@ -403,6 +403,12 @@
 
     <main class="band">
       <div class="wrap">
+        <div
+          id="keySink"
+          tabindex="-1"
+          aria-hidden="true"
+          style="position: absolute; width: 0; height: 0; overflow: hidden"
+        ></div>
         <div class="cards" id="cards"></div>
         <div class="fb" id="fb">
           <div class="res" aria-live="polite">
@@ -582,6 +588,7 @@
             })
             .join("");
           $("#next").disabled = !done;
+          $("#keySink").focus({ preventScroll: true });
         }
 
         function newRound() {
@@ -653,22 +660,32 @@
           $("#hint").textContent = "Tap either word to compare them.";
         }
 
-        function cardIndexFromKey(e) {
-          if (
-            e.key === "1" ||
-            e.code === "Digit1" ||
-            e.code === "Numpad1" ||
-            e.key === "ArrowLeft"
-          )
-            return 0;
-          if (
-            e.key === "2" ||
-            e.code === "Digit2" ||
-            e.code === "Numpad2" ||
-            e.key === "ArrowRight"
-          )
-            return 1;
+        let lastDigitPick = 0;
+
+        function digitCardIndex(e) {
+          if (/^(?:Digit|Numpad)[12]$/.test(e.code))
+            return e.code.endsWith("1") ? 0 : 1;
+          if (e.keyCode === 49 || e.keyCode === 97) return 0;
+          if (e.keyCode === 50 || e.keyCode === 98) return 1;
+          if (e.key === "1" || e.key === "2") return e.key === "1" ? 0 : 1;
           return null;
+        }
+
+        function tryDigitPick(e) {
+          const ci = digitCardIndex(e);
+          if (ci === null || !cur) return;
+          const now = performance.now();
+          if (now - lastDigitPick < 80) return;
+          lastDigitPick = now;
+          e.preventDefault();
+          e.stopImmediatePropagation();
+          choose(ci);
+        }
+
+        function keyChordBlocked(e) {
+          return (
+            e.target.tagName === "SELECT" || e.metaKey || e.ctrlKey || e.altKey
+          );
         }
 
         $("#cards").addEventListener("click", (e) => {
@@ -680,32 +697,38 @@
           else newRound();
         });
         $("#next").addEventListener("click", newRound);
-        document.addEventListener(
-          "keydown",
+        function onKeydown(e) {
+          if (keyChordBlocked(e)) return;
+          if (e.key === "ArrowLeft") {
+            if (!cur) return;
+            e.preventDefault();
+            choose(0);
+            return;
+          }
+          if (e.key === "ArrowRight") {
+            if (!cur) return;
+            e.preventDefault();
+            choose(1);
+            return;
+          }
+          tryDigitPick(e);
+          if (e.key === " " || e.key === "r") {
+            e.preventDefault();
+            cur ? playTarget() : newRound();
+          } else if (e.key === "Enter" || e.key === "n") {
+            if (!cur) return;
+            e.preventDefault();
+            if (cur.answer != null) newRound();
+            else playTarget();
+          }
+        }
+
+        window.addEventListener("keydown", onKeydown, true);
+        window.addEventListener(
+          "keyup",
           (e) => {
-            if (
-              e.target.tagName === "SELECT" ||
-              e.metaKey ||
-              e.ctrlKey ||
-              e.altKey
-            )
-              return;
-            const ci = cardIndexFromKey(e);
-            if (ci !== null) {
-              if (!cur) return;
-              e.preventDefault();
-              choose(ci);
-              return;
-            }
-            if (e.key === " " || e.key === "r") {
-              e.preventDefault();
-              cur ? playTarget() : newRound();
-            } else if (e.key === "Enter" || e.key === "n") {
-              if (!cur) return;
-              e.preventDefault();
-              if (cur.answer != null) newRound();
-              else playTarget();
-            }
+            if (keyChordBlocked(e)) return;
+            tryDigitPick(e);
           },
           true
         );
