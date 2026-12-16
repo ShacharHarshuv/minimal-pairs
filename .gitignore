@@ -1,3 +1,4 @@
 data/krdict/
 data/raw_audio.json
 __pycache__/
+.history/

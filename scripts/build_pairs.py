@@ -6,13 +6,13 @@ Output: app/data/pairs.json (+ audio files in app/audio/ unless --no-download)
 A pair (w1, w2) is kept only if
   * both are single-word entries (lexicalUnit=단어) written purely in Hangul,
   * both have a native-speaker recording,
-  * their *dictionary pronunciations* are identical except that one syllable onset is
-    CONTRAST[0] in one word and CONTRAST[1] in the other, and their spellings differ in exactly
-    the same way.
+  * their *dictionary pronunciations* are identical except that one syllable onset (default) or
+    coda (--position coda) is CONTRAST[0] in one word and CONTRAST[1] in the other, and their
+    spellings differ in exactly the same way.
 Comparing pronunciations (not spellings) guarantees the audible difference really is the target
 contrast, e.g. it rejects pairs where tensification turns the ㅂ into [ㅃ].
 
-Usage: python scripts/build_pairs.py [--no-download] [--contrast ㅂ ㅍ]
+Usage: python scripts/build_pairs.py [--no-download] [--contrast ㅂ ㅍ] [--position onset|coda]
 """
 import argparse
 import hashlib
@@ -26,7 +26,8 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from hangul import CHO, decompose  # noqa: E402
+from hangul import CHO, JONG, coda_swaps, compose, decompose, onset_swaps  # noqa: E402
+from ipa import pron_ipa_markup  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 HANGUL = re.compile(r"^[가-힣]+$")
@@ -83,12 +84,20 @@ def norm_pron(p):
     return p if HANGUL.match(p) else None
 
 
-def onset_variants(pron, a, b):
-    ia, ib = CHO.index(a), CHO.index(b)
+def contrast_variants(pron, a, b, position):
+    ia = CHO.index(a) if position == "onset" else JONG.index(a)
+    ib = CHO.index(b) if position == "onset" else JONG.index(b)
     for i, s in enumerate(pron):
         cho, jung, jong = decompose(s)
-        if cho == ia:
-            yield i, pron[:i] + chr(0xAC00 + (ib * 21 + jung) * 28 + jong) + pron[i + 1 :]
+        if position == "onset" and cho == ia:
+            yield i, pron[:i] + compose(ib, jung, jong) + pron[i + 1 :]
+        elif position == "coda" and jong == ia:
+            yield i, pron[:i] + compose(cho, jung, ib) + pron[i + 1 :]
+
+
+def spelling_variants(word, a, b, position):
+    swaps = onset_swaps if position == "onset" else coda_swaps
+    return set(swaps(word, a, b))
 
 
 LEVEL_RANK = {"beginner": 0, "intermediate": 1, "advanced": 2, "none": 3}
@@ -98,8 +107,10 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--no-download", action="store_true")
     ap.add_argument("--contrast", nargs=2, default=["ㅂ", "ㅍ"])
+    ap.add_argument("--position", choices=("onset", "coda"), default="onset")
     args = ap.parse_args()
     a, b = args.contrast
+    position = args.position
 
     # pronunciation -> list of (entry, sound_url)
     by_pron = defaultdict(list)
@@ -114,7 +125,7 @@ def main():
 
     pairs = {}
     for p_a, items_a in by_pron.items():
-        for pos, p_b in onset_variants(p_a, a, b):
+        for pos, p_b in contrast_variants(p_a, a, b, position):
             if p_b not in by_pron:
                 continue
             items_b = by_pron[p_b]
@@ -124,7 +135,7 @@ def main():
                 for eb, ub in items_b:
                     wa, wb = ea["word"], eb["word"]
                     # Also require the *spelling* to differ only in that onset (rejects e.g. 비료/필요).
-                    if (pos, wb) not in set(onset_variants(wa, a, b)):
+                    if (pos, wb) not in spelling_variants(wa, a, b, position):
                         continue
                     key = (wa, wb)
                     side = pairs.setdefault(
@@ -149,6 +160,7 @@ def main():
             lv = sorted(pr[k].pop("levels"), key=LEVEL_RANK.get)
             pr[k]["level"] = lv[0]
             pr[k]["glosses"] = pr[k]["glosses"][:3]
+            pr[k]["ipa"] = pron_ipa_markup(pr[k]["pron"], pr["position"], position, k)
         pr["level"] = max(pr[a]["level"], pr[b]["level"], key=LEVEL_RANK.get)
         out_pairs.append(pr)
 
@@ -188,6 +200,7 @@ def main():
 
     out = {
         "contrast": [a, b],
+        "contrastPosition": position,
         "source": "한국어기초사전 (Basic Korean Dictionary), National Institute of Korean Language — CC BY-SA 2.0 KR",
         "pairs": out_pairs,
     }

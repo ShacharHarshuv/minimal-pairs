@@ -3,6 +3,8 @@
 BASE = 0xAC00
 N_JUNG, N_JONG = 21, 28
 CHO = list("ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ")
+JONG = list(" ㄱㄲㄳㄴㄵㄶㄷㄹㄺㄻㄼㄽㄾㄿㅀㅁㅂㅄㅅㅆㅇㅈㅊㅋㅌㅍㅎ")
+# Leading space = no coda (Unicode jongseong index 0).
 
 
 def decompose(syl):
@@ -21,3 +23,12 @@ def onset_swaps(word, a, b):
         cho, jung, jong = decompose(s)
         if cho == ia:
             yield i, word[:i] + compose(ib, jung, jong) + word[i + 1 :]
+
+
+def coda_swaps(word, a, b):
+    """Yield (index, swapped_word) for each syllable whose coda is `a`, replaced by `b`."""
+    ia, ib = JONG.index(a), JONG.index(b)
+    for i, s in enumerate(word):
+        cho, jung, jong = decompose(s)
+        if jong == ia:
+            yield i, word[:i] + compose(cho, jung, ib) + word[i + 1 :]

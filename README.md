@@ -18,17 +18,19 @@ Keys: `1`/`2` (or ←/→) choose, `Space` replay, `Enter` next.
 
 ## Data
 
-| What | Source | License |
-|---|---|---|
+| What                                                         | Source                                                                                                                                                        | License         |
+| ------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------- |
 | Words, pronunciations, English glosses, native-speaker audio | 한국어기초사전 (Basic Korean Dictionary, NIKL), full XML dump mirrored at [spellcheck-ko/korean-dict-nikl](https://github.com/spellcheck-ko/korean-dict-nikl) | CC BY-SA 2.0 KR |
-| (evaluated, not used) | Wikimedia Commons / Lingua Libre Korean recordings: ~1.4k words, only 5 ㅂ/ㅍ pairs | various CC |
+| (evaluated, not used)                                        | Wikimedia Commons / Lingua Libre Korean recordings: ~1.4k words, only 5 ㅂ/ㅍ pairs                                                                           | various CC      |
 
 The dictionary has about 45k single-word entries with recordings. `scripts/build_pairs.py` finds the
 pairs automatically. It keeps a pair only if:
 
 1. both words have recordings,
-2. their **dictionary pronunciations** are identical except for ㅂ↔ㅍ at one syllable onset. This drops
-   pairs where a sound change hides the contrast (e.g. tensing: 국밥 → [국빱]),
+2. their **dictionary pronunciations** (NIKL’s Hangul transcription, not the written word) are identical
+   except for the target contrast at one syllable — e.g. ㅂ↔ㅍ onsets or ㄴ↔ㅇ codas. Assimilations are
+   already in that field (`한국말` is stored as `한ː궁말`, not as spelled `한국말`), so matching is by
+   sound. This also drops pairs where a sound change hides the contrast (e.g. tensing: 국밥 → [국빱]).
 3. their **spellings** differ in exactly the same way. This drops pairs that sound minimal but are spelled
    differently, like 비료/필요 [비료/피료].
 
