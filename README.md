@@ -48,7 +48,7 @@ for i in 001 002 003 004 005 006 007 008 009 010 011; do
   curl -sfO https://raw.githubusercontent.com/spellcheck-ko/korean-dict-nikl/master/krdict/$i.xml
 done
 cd ../..
-python scripts/build_pairs.py                    # writes app/data/pairs.json, downloads audio to app/audio/
+python scripts/build_pairs.py                    # writes app/data/pairs.json; mirrors audio as MP3 in app/audio/ (needs ffmpeg)
 python scripts/build_pairs.py --contrast ㄱ ㅋ   # any other onset contrast, e.g. ㄷ ㅌ, ㅈ ㅊ, ㅂ ㅃ
 ```
 

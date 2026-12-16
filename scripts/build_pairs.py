@@ -18,6 +18,7 @@ import argparse
 import hashlib
 import json
 import re
+import subprocess
 import sys
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -101,6 +102,32 @@ def spelling_variants(word, a, b, position):
 
 
 LEVEL_RANK = {"beginner": 0, "intermediate": 1, "advanced": 2, "none": 3}
+AUDIO_EXT = ".mp3"
+
+
+def to_mp3(src: Path, dest: Path) -> None:
+    subprocess.run(
+        [
+            "ffmpeg",
+            "-y",
+            "-nostdin",
+            "-hide_banner",
+            "-loglevel",
+            "error",
+            "-i",
+            str(src),
+            "-ac",
+            "1",
+            "-ar",
+            "24000",
+            "-codec:a",
+            "libmp3lame",
+            "-qscale:a",
+            "4",
+            str(dest),
+        ],
+        check=True,
+    )
 
 
 def main():
@@ -171,18 +198,23 @@ def main():
         urls = {u for pr in out_pairs for k in (a, b) for u in pr[k]["audio"]}
 
         def local_name(u):
-            return hashlib.sha1(u.encode()).hexdigest()[:16] + Path(u).suffix.lower()
+            return hashlib.sha1(u.encode()).hexdigest()[:16] + AUDIO_EXT
 
         def fetch(u):
             dest = audio_dir / local_name(u)
             if dest.exists() and dest.stat().st_size > 0:
                 return u, True
+            raw = audio_dir / (dest.stem + Path(u).suffix.lower())
             try:
                 req = urllib.request.Request(u, headers={"User-Agent": "minimal-pairs-poc/0.1"})
                 with urllib.request.urlopen(req, timeout=60) as r:
-                    dest.write_bytes(r.read())
+                    raw.write_bytes(r.read())
+                to_mp3(raw, dest)
+                raw.unlink(missing_ok=True)
                 return u, True
             except Exception as ex:  # noqa: BLE001
+                raw.unlink(missing_ok=True)
+                dest.unlink(missing_ok=True)
                 print("download failed", u, ex, file=sys.stderr)
                 return u, False
 
