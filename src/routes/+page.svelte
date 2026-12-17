@@ -308,7 +308,7 @@
 						onchange={onDrillChange}
 					/>
 					<p class="m-0 mt-1.5 text-base font-medium opacity-80">{drill.blurb}</p>
-					<div class="m-0 mt-1 flex flex-wrap items-center gap-x-1.5 text-[14px] opacity-65">
+					<div class="m-0 mt-1 flex flex-wrap items-center gap-x-2 text-[14px] text-[var(--stage-ink)]">
 						<HeaderPicker
 							label="Word level"
 							options={[
@@ -321,7 +321,7 @@
 								onPrefChange();
 							}}
 						/>
-						<span aria-hidden="true">·</span>
+						<span class="opacity-75" aria-hidden="true">·</span>
 						<HeaderPicker
 							label="Contrast position"
 							options={[
@@ -334,8 +334,8 @@
 								onPrefChange();
 							}}
 						/>
-						<span aria-hidden="true">·</span>
-						<span>{pool.length} pairs</span>
+						<span class="opacity-75" aria-hidden="true">·</span>
+						<span class="font-medium opacity-80">{pool.length} pairs</span>
 					</div>
 				</div>
 				<div class="flex gap-[18px] text-[15px] opacity-95" aria-live="polite">

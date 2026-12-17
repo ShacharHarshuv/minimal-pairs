@@ -27,7 +27,7 @@
 	const triggerClass = $derived(
 		variant === 'title'
 			? 'header-ghost header-ghost--title m-0 flex w-fit max-w-full items-center gap-2 py-0.5 pr-1 pl-0 text-left font-[family-name:var(--font-display)] text-[clamp(32px,6vw,48px)] leading-[1.05] font-extrabold text-[var(--stage-ink)]'
-			: 'header-ghost header-ghost--meta px-1 py-0.5 text-[14px] font-medium text-inherit'
+			: 'header-ghost header-ghost--meta inline-flex items-center gap-1 px-1.5 py-1 text-[14px] font-semibold leading-none text-[var(--stage-ink)]'
 	);
 
 	async function openMenu() {
@@ -91,7 +91,7 @@
 	});
 </script>
 
-<div class="relative inline-block max-w-full align-baseline" bind:this={root}>
+<div class="relative inline-flex max-w-full items-center align-middle" bind:this={root}>
 	<button
 		type="button"
 		bind:this={trigger}
@@ -106,7 +106,7 @@
 		<svg
 			class="header-chevron shrink-0 transition-opacity duration-150 {variant === 'title'
 				? 'size-[0.45em] min-w-3 opacity-0'
-				: 'size-3 opacity-0'}"
+				: 'size-3.5 opacity-50'}"
 			viewBox="0 0 24 24"
 			fill="none"
 			aria-hidden="true"
@@ -178,7 +178,7 @@
 	.header-ghost--meta:hover .header-chevron,
 	.header-ghost--meta:focus-visible .header-chevron,
 	.header-ghost--meta[aria-expanded='true'] .header-chevron {
-		opacity: 0.7;
+		opacity: 1;
 	}
 
 	.picker-menu {
