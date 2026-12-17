@@ -1,0 +1,1151 @@
+{
+ "drillId": "j-ch-onset",
+ "contrast": [
+  "ㅈ",
+  "ㅊ"
+ ],
+ "contrastPosition": "onset",
+ "source": "한국어기초사전 (Basic Korean Dictionary), National Institute of Korean Language — CC BY-SA 2.0 KR",
+ "pairs": [
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅈ": {
+    "word": "감전",
+    "pron": "감전",
+    "glosses": [
+     "electric shock"
+    ],
+    "audio": [
+     "audio/34452f79dfab13b2.mp3"
+    ],
+    "level": "intermediate",
+    "ipa": "[kam<b>tɕ</b>ʌn]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/50000/46000/15217_gam-jeon.wav"
+    ]
+   },
+   "ㅊ": {
+    "word": "감천",
+    "pron": "감천",
+    "glosses": [
+     "divine reward"
+    ],
+    "audio": [
+     "audio/95785092dbda7c26.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[kam<b>tɕʰ</b>ʌn]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/50000/46000/20188_gam-cheon.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅈ": {
+    "word": "감정",
+    "pron": "감정",
+    "glosses": [
+     "emotion; feeling; sentiment",
+     "grudge; animosity",
+     "judgment; expert opinion"
+    ],
+    "audio": [
+     "audio/f73c537892074a72.mp3",
+     "audio/b82ab2a77ca4c099.mp3",
+     "audio/ad8f549286f4c487.mp3"
+    ],
+    "level": "intermediate",
+    "ipa": "[kam<b>tɕ</b>ʌŋ]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/50000/46000/17312_gam-jeong.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2006/gam-jeong.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2006/gamjeong.wav"
+    ]
+   },
+   "ㅊ": {
+    "word": "감청",
+    "pron": "감청",
+    "glosses": [
+     "deep blue; navy blue",
+     "wiretapping; eavesdropping"
+    ],
+    "audio": [
+     "audio/b63ba09fe543344b.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[kam<b>tɕʰ</b>ʌŋ]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/gamcheong.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅈ": {
+    "word": "구전",
+    "pron": "구전",
+    "glosses": [
+     "oral transmission; word of mouth"
+    ],
+    "audio": [
+     "audio/d736711934ebba88.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[ku<b>tɕ</b>ʌn]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/50000/42000/35773_gu-jeon.wav"
+    ]
+   },
+   "ㅊ": {
+    "word": "구천",
+    "pron": "구천",
+    "glosses": [
+     "the other world"
+    ],
+    "audio": [
+     "audio/df28a36a9675b1c2.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[ku<b>tɕʰ</b>ʌn]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/gucheon.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅈ": {
+    "word": "구정",
+    "pron": "구정",
+    "glosses": [
+     "gujeong; Lunar New Year&apos;s Day"
+    ],
+    "audio": [
+     "audio/7c33c7dab2aa5106.mp3"
+    ],
+    "level": "none",
+    "ipa": "[ku<b>tɕ</b>ʌŋ]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/50000/42000/35781_gu-jeong.wav"
+    ]
+   },
+   "ㅊ": {
+    "word": "구청",
+    "pron": "구청",
+    "glosses": [
+     "gu office"
+    ],
+    "audio": [
+     "audio/7c2b0f3631d9f58e.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[ku<b>tɕʰ</b>ʌŋ]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2006/gucheong.wav"
+    ]
+   },
+   "level": "none"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅈ": {
+    "word": "잔",
+    "pron": "잔",
+    "glosses": [
+     "cup; glass"
+    ],
+    "audio": [
+     "audio/4a77091c92eda462.mp3"
+    ],
+    "level": "beginner",
+    "ipa": "[<b>tɕ</b>an]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jan.wav"
+    ]
+   },
+   "ㅊ": {
+    "word": "찬",
+    "pron": "찬",
+    "glosses": [
+     "side dish"
+    ],
+    "audio": [
+     "audio/7ac6ec2d26679fbb.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>tɕʰ</b>an]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/10000/79228_chan-.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅈ": {
+    "word": "장",
+    "pron": "장",
+    "glosses": [
+     "head",
+     "chapter",
+     "market"
+    ],
+    "audio": [
+     "audio/9fb9c6a380c7cfa6.mp3",
+     "audio/b0bda292f113e804.mp3"
+    ],
+    "level": "beginner",
+    "ipa": "[<b>tɕ</b>aŋ]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2006/jang-.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jang.wav"
+    ]
+   },
+   "ㅊ": {
+    "word": "창",
+    "pron": "창",
+    "glosses": [
+     "inner sole",
+     "chang",
+     "window"
+    ],
+    "audio": [
+     "audio/34fc4682974c7144.mp3",
+     "audio/068c5d7ec8f6cbf5.mp3"
+    ],
+    "level": "intermediate",
+    "ipa": "[<b>tɕʰ</b>aŋ]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/chieut_2005/chang.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/10000/78773_chang-.wav"
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅈ": {
+    "word": "전",
+    "pron": "전",
+    "glosses": [
+     "earlier time",
+     "jeon",
+     "climax"
+    ],
+    "audio": [
+     "audio/7f7ede12c7fb2db6.mp3",
+     "audio/64f0ba6ab147be86.mp3"
+    ],
+    "level": "beginner",
+    "ipa": "[<b>tɕ</b>ʌn]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/11000/17301_jeon.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jeon-.wav"
+    ]
+   },
+   "ㅊ": {
+    "word": "천",
+    "pron": "천",
+    "glosses": [
+     "cloth; fabric",
+     "thousand"
+    ],
+    "audio": [
+     "audio/12e21d4478ed3041.mp3",
+     "audio/0d8b5491b66db72b.mp3"
+    ],
+    "level": "beginner",
+    "ipa": "[<b>tɕʰ</b>ʌn]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/37000/24936_cheon-.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/10000/17169_cheon.wav"
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅈ": {
+    "word": "전년",
+    "pron": "전년",
+    "glosses": [
+     "previous year"
+    ],
+    "audio": [
+     "audio/216938276092341d.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>tɕ</b>ʌnnjʌn]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut2_2005/jeonnyeon.wav"
+    ]
+   },
+   "ㅊ": {
+    "word": "천년",
+    "pron": "천년",
+    "glosses": [
+     "thousand years"
+    ],
+    "audio": [
+     "audio/517d3d53f15bb1dc.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>tɕʰ</b>ʌnnjʌn]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/10000/78100_cheonnyeon.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅈ": {
+    "word": "전명",
+    "pron": "전명",
+    "glosses": [
+     "messenger"
+    ],
+    "audio": [
+     "audio/c77be65ee221e019.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>tɕ</b>ʌnmjʌŋ]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2006/jeonmyeong.wav"
+    ]
+   },
+   "ㅊ": {
+    "word": "천명",
+    "pron": "천명",
+    "glosses": [
+     "divine order",
+     "clarification; elucidation"
+    ],
+    "audio": [
+     "audio/c152f21d117f695b.mp3",
+     "audio/c14f5712cd503c3e.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>tɕʰ</b>ʌnmjʌŋ]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/chieut2_2005/cheonmyeong.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/10000/77559_cheon-myeong.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅈ": {
+    "word": "전사",
+    "pron": "전사",
+    "glosses": [
+     "death at war",
+     "transcription"
+    ],
+    "audio": [
+     "audio/8cf3c93289b80e3f.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>tɕ</b>ʌnsa]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jeon-sa.wav"
+    ]
+   },
+   "ㅊ": {
+    "word": "천사",
+    "pron": "천사",
+    "glosses": [
+     "angel"
+    ],
+    "audio": [
+     "audio/c8a1259b32bb5930.mp3"
+    ],
+    "level": "intermediate",
+    "ipa": "[<b>tɕʰ</b>ʌnsa]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/chieut2_2005/cheonsa.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅈ": {
+    "word": "전자",
+    "pron": "전자",
+    "glosses": [
+     "the former",
+     "electron"
+    ],
+    "audio": [
+     "audio/c10d073043f941b0.mp3",
+     "audio/8d76e48084d46954.mp3"
+    ],
+    "level": "intermediate",
+    "ipa": "[tɕʌn<b>tɕ</b>a]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/12000/74504_jeonja.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/12000/70835_jeon-ja.wav"
+    ]
+   },
+   "ㅊ": {
+    "word": "전차",
+    "pron": "전차",
+    "glosses": [
+     "tram; tramcar"
+    ],
+    "audio": [
+     "audio/63428d70958db86a.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕʌn<b>tɕʰ</b>a]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/12000/74562_jeon-cha.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅈ": {
+    "word": "전장",
+    "pron": "전장",
+    "glosses": [
+     "battlefield"
+    ],
+    "audio": [
+     "audio/ef43eeb268ad217b.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>tɕ</b>ʌntɕaŋ]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/12000/74512_jeon-jang.wav"
+    ]
+   },
+   "ㅊ": {
+    "word": "천장",
+    "pron": "천장",
+    "glosses": [
+     "ceiling"
+    ],
+    "audio": [
+     "audio/6e8d8bb50a688c69.mp3"
+    ],
+    "level": "intermediate",
+    "ipa": "[<b>tɕʰ</b>ʌntɕaŋ]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/chieut_2005/cheonjang.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅈ": {
+    "word": "전제",
+    "pron": "전제",
+    "glosses": [
+     "assumption; condition"
+    ],
+    "audio": [
+     "audio/c2f233000a57ae8e.mp3"
+    ],
+    "level": "intermediate",
+    "ipa": "[tɕʌn<b>tɕ</b>e]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jeonje.wav"
+    ]
+   },
+   "ㅊ": {
+    "word": "전체",
+    "pron": "전체",
+    "glosses": [
+     "whole"
+    ],
+    "audio": [
+     "audio/24672673aca98b92.mp3"
+    ],
+    "level": "beginner",
+    "ipa": "[tɕʌn<b>tɕʰ</b>e]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2006/jeonche.wav"
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅈ": {
+    "word": "전하다",
+    "pron": "전하다",
+    "glosses": [
+     "deliver; pass on; tell"
+    ],
+    "audio": [
+     "audio/64de9e28836bea2f.mp3"
+    ],
+    "level": "beginner",
+    "ipa": "[<b>tɕ</b>ʌnhata]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/11000/75767_jeonhada.wav"
+    ]
+   },
+   "ㅊ": {
+    "word": "천하다",
+    "pron": "천하다",
+    "glosses": [
+     "indecent; vulgar"
+    ],
+    "audio": [
+     "audio/f3fb909fdff796a8.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>tɕʰ</b>ʌnhata]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/10000/77786_cheon-hada.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅈ": {
+    "word": "정",
+    "pron": "정",
+    "glosses": [
+     "chisel",
+     "really",
+     "right"
+    ],
+    "audio": [
+     "audio/a14f4b873d98f416.mp3",
+     "audio/29b6322cf0475f49.mp3",
+     "audio/4a3bfa1bbcdfd3b1.mp3"
+    ],
+    "level": "intermediate",
+    "ipa": "[<b>tɕ</b>ʌŋ]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/30000/26000/77507_jeong-.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2006/jeong-.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2006/jeong.wav"
+    ]
+   },
+   "ㅊ": {
+    "word": "청",
+    "pron": "청",
+    "glosses": [
+     "favor; request"
+    ],
+    "audio": [
+     "audio/a660cd8f927bffb3.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>tɕʰ</b>ʌŋ]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/chieut_2005/cheong.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅈ": {
+    "word": "정년",
+    "pron": "정년",
+    "glosses": [
+     "retirement age"
+    ],
+    "audio": [
+     "audio/7368bdea0c9a1774.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>tɕ</b>ʌŋnjʌn]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2006/jeongnyeon.wav"
+    ]
+   },
+   "ㅊ": {
+    "word": "청년",
+    "pron": "청년",
+    "glosses": [
+     "young person; youth"
+    ],
+    "audio": [
+     "audio/b002731f39f1e436.mp3"
+    ],
+    "level": "beginner",
+    "ipa": "[<b>tɕʰ</b>ʌŋnjʌn]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/chieut_2005/cheongnyeon.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅈ": {
+    "word": "정사",
+    "pron": "정사",
+    "glosses": [
+     "orthodox history",
+     "national affairs; politics",
+     "sex"
+    ],
+    "audio": [
+     "audio/72257a86b77c112f.mp3",
+     "audio/e91d91d3eb878160.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>tɕ</b>ʌŋsa]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut2_2005/jeong-sa.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jeongsa.wav"
+    ]
+   },
+   "ㅊ": {
+    "word": "청사",
+    "pron": "청사",
+    "glosses": [
+     "history",
+     "government office building"
+    ],
+    "audio": [
+     "audio/6bab7d4398d56b11.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>tɕʰ</b>ʌŋsa]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/chieut_2005/cheongsa.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅈ": {
+    "word": "정산",
+    "pron": "정산",
+    "glosses": [
+     "calculation; settlement and payment"
+    ],
+    "audio": [
+     "audio/728e6f217f153eab.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>tɕ</b>ʌŋsan]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2006/jeongsan.wav"
+    ]
+   },
+   "ㅊ": {
+    "word": "청산",
+    "pron": "청산",
+    "glosses": [
+     "green mountain",
+     "settlement"
+    ],
+    "audio": [
+     "audio/2be375eca98f72c0.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>tɕʰ</b>ʌŋsan]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/chieut_2005/cheongsan.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅈ": {
+    "word": "정상",
+    "pron": "정상",
+    "glosses": [
+     "normality; normalcy",
+     "circumstances",
+     "leader"
+    ],
+    "audio": [
+     "audio/b21501c77a9c0e00.mp3",
+     "audio/e90483f0c7524627.mp3"
+    ],
+    "level": "intermediate",
+    "ipa": "[<b>tɕ</b>ʌŋsaŋ]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jeong-sang.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jeongsang.wav"
+    ]
+   },
+   "ㅊ": {
+    "word": "청상",
+    "pron": "청상",
+    "glosses": [
+     "young widow"
+    ],
+    "audio": [
+     "audio/ba69885dfa7e1c19.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>tɕʰ</b>ʌŋsaŋ]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/chieut_2006/cheongsang.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅈ": {
+    "word": "정자",
+    "pron": "정자",
+    "glosses": [
+     "pavilion",
+     "sperm"
+    ],
+    "audio": [
+     "audio/6a00f9de0f98b53c.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕʌŋ<b>tɕ</b>a]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut2_2005/jeongja.wav"
+    ]
+   },
+   "ㅊ": {
+    "word": "정차",
+    "pron": "정차",
+    "glosses": [
+     "stopping"
+    ],
+    "audio": [
+     "audio/883d5235efadd8de.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕʌŋ<b>tɕʰ</b>a]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/12000/75612_jeongcha.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅈ": {
+    "word": "정장",
+    "pron": "정장",
+    "glosses": [
+     "formal wear; suit"
+    ],
+    "audio": [
+     "audio/e5c730ae61db1393.mp3"
+    ],
+    "level": "intermediate",
+    "ipa": "[<b>tɕ</b>ʌŋtɕaŋ]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jeong-jang.wav"
+    ]
+   },
+   "ㅊ": {
+    "word": "청장",
+    "pron": "청장",
+    "glosses": [
+     "chief; director"
+    ],
+    "audio": [
+     "audio/10f980261cef4598.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>tɕʰ</b>ʌŋtɕaŋ]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/10000/79327_cheongjang.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅈ": {
+    "word": "정제",
+    "pron": "정제",
+    "glosses": [
+     "refinement"
+    ],
+    "audio": [
+     "audio/712686ef8fa5551e.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕʌŋ<b>tɕ</b>e]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jeongje.wav"
+    ]
+   },
+   "ㅊ": {
+    "word": "정체",
+    "pron": "정체",
+    "glosses": [
+     "clean handwriting",
+     "traffic jam"
+    ],
+    "audio": [
+     "audio/1fce21366358af35.mp3",
+     "audio/1e66bc6e5167cb45.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕʌŋ<b>tɕʰ</b>e]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2006/jeong-che.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2006/jeongche.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅈ": {
+    "word": "정하다",
+    "pron": "정하다",
+    "glosses": [
+     "make up; set",
+     "fair; upright",
+     "neat"
+    ],
+    "audio": [
+     "audio/714f9fd5f533baf3.mp3",
+     "audio/7e4a7a7c3c83064f.mp3"
+    ],
+    "level": "beginner",
+    "ipa": "[<b>tɕ</b>ʌŋhata]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2006/jeong-hada.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2006/jeonghada.wav"
+    ]
+   },
+   "ㅊ": {
+    "word": "청하다",
+    "pron": "청하다",
+    "glosses": [
+     "try to sleep"
+    ],
+    "audio": [
+     "audio/6f29214095615883.mp3"
+    ],
+    "level": "intermediate",
+    "ipa": "[<b>tɕʰ</b>ʌŋhata]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/12000/25350_cheonghada.wav"
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅈ": {
+    "word": "조반",
+    "pron": "조반",
+    "glosses": [
+     "breakfast"
+    ],
+    "audio": [
+     "audio/d008837384b5267b.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>tɕ</b>opan]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/08000/75301_joban.wav"
+    ]
+   },
+   "ㅊ": {
+    "word": "초반",
+    "pron": "초반",
+    "glosses": [
+     "early stage; initial phase"
+    ],
+    "audio": [
+     "audio/fa5b96de7b51373d.mp3"
+    ],
+    "level": "intermediate",
+    "ipa": "[<b>tɕʰ</b>opan]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/chieut_2005/choban.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅈ": {
+    "word": "조산",
+    "pron": "조산",
+    "glosses": [
+     "premature delivery; premature birth"
+    ],
+    "audio": [
+     "audio/fd85bf2e553f1075.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>tɕ</b>osan]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/08000/75310_jo-san.wav"
+    ]
+   },
+   "ㅊ": {
+    "word": "초산",
+    "pron": "초산",
+    "glosses": [
+     "first childbirth; first delivery"
+    ],
+    "audio": [
+     "audio/aa1f95e6115d2177.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>tɕʰ</b>osan]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/chieut_2005/chosan.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅈ": {
+    "word": "조상",
+    "pron": "조상",
+    "glosses": [
+     "ancestor"
+    ],
+    "audio": [
+     "audio/f187cb94268db0a0.mp3"
+    ],
+    "level": "intermediate",
+    "ipa": "[<b>tɕ</b>osaŋ]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/josang.wav"
+    ]
+   },
+   "ㅊ": {
+    "word": "초상",
+    "pron": "초상",
+    "glosses": [
+     "funeral",
+     "reflection; depiction"
+    ],
+    "audio": [
+     "audio/2bd29c391cabe283.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>tɕʰ</b>osaŋ]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/chieut_2005/chosang.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅈ": {
+    "word": "조선",
+    "pron": "조선",
+    "glosses": [
+     "Joseon"
+    ],
+    "audio": [
+     "audio/f857fd385828a022.mp3"
+    ],
+    "level": "none",
+    "ipa": "[<b>tɕ</b>osʌn]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut2_2005/joseon.wav"
+    ]
+   },
+   "ㅊ": {
+    "word": "초선",
+    "pron": "초선",
+    "glosses": [
+     "being newly-elected; being elected for the first time"
+    ],
+    "audio": [
+     "audio/4d89148091063a21.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>tɕʰ</b>osʌn]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/chieut_2005/choseon.wav"
+    ]
+   },
+   "level": "none"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅈ": {
+    "word": "조성",
+    "pron": "조성",
+    "glosses": [
+     "fostering; promotion; instigation"
+    ],
+    "audio": [
+     "audio/83fb315dcebc479b.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>tɕ</b>osʌŋ]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/08000/76347_jo-seong.wav"
+    ]
+   },
+   "ㅊ": {
+    "word": "초성",
+    "pron": "초성",
+    "glosses": [
+     "onset; initial sound"
+    ],
+    "audio": [
+     "audio/e0b2e3cd8f11d1de.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>tɕʰ</b>osʌŋ]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/chieut2_2005/choseong.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅈ": {
+    "word": "조판",
+    "pron": "조판",
+    "glosses": [
+     "typesetting"
+    ],
+    "audio": [
+     "audio/003d40ac996910fa.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>tɕ</b>opʰan]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2006/jopan.wav"
+    ]
+   },
+   "ㅊ": {
+    "word": "초판",
+    "pron": "초판",
+    "glosses": [
+     "first round; opening of a game ",
+     "first edition; first book"
+    ],
+    "audio": [
+     "audio/82e8c82f168a07d9.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>tɕʰ</b>opʰan]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/chieut2_2005/chopan.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅈ": {
+    "word": "주산",
+    "pron": "주산",
+    "glosses": [
+     "calculating with an abacus"
+    ],
+    "audio": [
+     "audio/5b0f5975e5965306.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>tɕ</b>usan]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jusan.wav"
+    ]
+   },
+   "ㅊ": {
+    "word": "추산",
+    "pron": "추산",
+    "glosses": [
+     "estimation"
+    ],
+    "audio": [
+     "audio/40396cdc11669ee8.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>tɕʰ</b>usan]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/chieut2_2005/chusan.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅈ": {
+    "word": "주상",
+    "pron": "주상",
+    "glosses": [
+     "king"
+    ],
+    "audio": [
+     "audio/8490f895398d9808.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>tɕ</b>usaŋ]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jusang.wav"
+    ]
+   },
+   "ㅊ": {
+    "word": "추상",
+    "pron": "추상",
+    "glosses": [
+     "abstracting"
+    ],
+    "audio": [
+     "audio/e3dd2c10cf3bc419.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>tɕʰ</b>usaŋ]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/chieut_2005/chusang.wav"
+    ]
+   },
+   "level": "advanced"
+  }
+ ]
+}

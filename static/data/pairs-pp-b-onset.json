@@ -1,0 +1,84 @@
+{
+ "drillId": "pp-b-onset",
+ "contrast": [
+  "ㅃ",
+  "ㅂ"
+ ],
+ "contrastPosition": "onset",
+ "source": "한국어기초사전 (Basic Korean Dictionary), National Institute of Korean Language — CC BY-SA 2.0 KR",
+ "pairs": [
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅃ": {
+    "word": "뻔하다",
+    "pron": "뻔하다",
+    "glosses": [
+     "evident; palpable; plain",
+     "ppeonhada"
+    ],
+    "audio": [
+     "audio/b5c39d63ae66f788.mp3",
+     "audio/e4cd9977b0252140.mp3"
+    ],
+    "level": "intermediate",
+    "ipa": "[<b>p</b>ʌnhata]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/15651_ppeon-hada.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/66639_ppeonhada.wav"
+    ]
+   },
+   "ㅂ": {
+    "word": "번하다",
+    "pron": "번하다",
+    "glosses": [
+     "have little worries"
+    ],
+    "audio": [
+     "audio/7e87d00b2b0b3267.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>ʌnhata]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/59111_beon-hada.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅃ": {
+    "word": "뻥하다",
+    "pron": "뻥하다",
+    "glosses": [
+     "dumbfounded; bemused; stunned"
+    ],
+    "audio": [
+     "audio/d89e1d84e44dd2e7.mp3"
+    ],
+    "level": "intermediate",
+    "ipa": "[<b>p</b>ʌŋhata]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/61312_ppeong-hada.wav"
+    ]
+   },
+   "ㅂ": {
+    "word": "벙하다",
+    "pron": "벙하다",
+    "glosses": [
+     "dumbfounded; bemused; stunned\t"
+    ],
+    "audio": [
+     "audio/cb3829ddcb7c6060.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>ʌŋhata]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/58519_beong-hada.wav"
+    ]
+   },
+   "level": "advanced"
+  }
+ ]
+}

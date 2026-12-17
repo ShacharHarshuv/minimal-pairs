@@ -1,4 +1,5 @@
 {
+ "drillId": "n-ng-coda",
  "contrast": [
   "ㄴ",
   "ㅇ"
@@ -13,7 +14,7 @@
     "word": "가만",
     "pron": "가만",
     "glosses": [
-     "quietly; motionlessly",
+     "deliberately; carefully",
      "wait; hold on"
     ],
     "audio": [
@@ -49,7 +50,7 @@
     "word": "가면",
     "pron": "가면",
     "glosses": [
-     "mask"
+     "disguise"
     ],
     "audio": [
      "audio/4d7775d98314dd8f.mp3"
@@ -84,7 +85,7 @@
     "word": "가산",
     "pron": "가산",
     "glosses": [
-     "addition",
+     "addition; adding up",
      "family fortune; family property"
     ],
     "audio": [
@@ -174,7 +175,7 @@
     "pron": "가정",
     "glosses": [
      "home; family",
-     "assumption; supposition; proposition"
+     "proposition; assumption"
     ],
     "audio": [
      "audio/5187ca3597b55b41.mp3",
@@ -231,7 +232,7 @@
     "word": "간",
     "pron": "간",
     "glosses": [
-     "salty seasoning; seasoning",
+     "saltiness",
      "publication; issuing",
      "liver"
     ],
@@ -343,7 +344,7 @@
     "word": "간사",
     "pron": "간사",
     "glosses": [
-     "cunning; slyness",
+     "ingratiation",
      "administrative secretary; assistant administrator "
     ],
     "audio": [
@@ -384,7 +385,7 @@
     "glosses": [
      "keeping; storage; safekeeping",
      "brine; salty water",
-     "keeping; treasuring; safekeeping"
+     "guard; prison officer"
     ],
     "audio": [
      "audio/7862973cb9ee2068.mp3"
@@ -434,7 +435,7 @@
     "word": "강신",
     "pron": "강신",
     "glosses": [
-     "gangsin; spirit summoning ritual"
+     "gangsin; receiving a spirit"
     ],
     "audio": [
      "audio/640c3fba4bf77c9c.mp3"
@@ -489,7 +490,7 @@
     "word": "간직하다",
     "pron": "간지카다",
     "glosses": [
-     "keep; store"
+     "keep; cherish"
     ],
     "audio": [
      "audio/f2bed05be2089b3c.mp3"
@@ -524,7 +525,7 @@
     "word": "간판",
     "pron": "간판",
     "glosses": [
-     "sign; signboard"
+     "background; qualification"
     ],
     "audio": [
      "audio/f13b5b87c8176556.mp3"
@@ -581,8 +582,8 @@
     "word": "강하다",
     "pron": "강하다",
     "glosses": [
-     "hard; solid",
-     "strong; powerful"
+     "strong; firm",
+     "resistant"
     ],
     "audio": [
      "audio/758adccd55ecd50b.mp3"
@@ -617,7 +618,7 @@
     "word": "강행",
     "pron": "강행",
     "glosses": [
-     "pushing ahead"
+     "enforcement"
     ],
     "audio": [
      "audio/f679f170dd74db76.mp3"
@@ -654,7 +655,7 @@
     "word": "강행되다",
     "pron": "강행되다",
     "glosses": [
-     "be pushed"
+     "be enforced"
     ],
     "audio": [
      "audio/0c43e20eb598b7a0.mp3",
@@ -691,7 +692,7 @@
     "word": "강행하다",
     "pron": "강행하다",
     "glosses": [
-     "push ahead"
+     "enforce"
     ],
     "audio": [
      "audio/ee9761e08583ec20.mp3"
@@ -726,7 +727,7 @@
     "word": "강호",
     "pron": "강호",
     "glosses": [
-     "rivers and lakes",
+     "countryside; nature",
      "powerful person; powerful group"
     ],
     "audio": [
@@ -1293,7 +1294,7 @@
     "word": "견고하다",
     "pron": "견고하다",
     "glosses": [
-     "solid; robust"
+     "firm; unshakable"
     ],
     "audio": [
      "audio/ff206b7013642918.mp3"
@@ -1343,7 +1344,7 @@
     "word": "경과",
     "pron": "경과",
     "glosses": [
-     "passing; lapse"
+     "progress; development"
     ],
     "audio": [
      "audio/1e9b43dbd4148cea.mp3"
@@ -1489,7 +1490,7 @@
     "word": "경제",
     "pron": "경제",
     "glosses": [
-     "economy"
+     "being economical"
     ],
     "audio": [
      "audio/cfa8c4e00c30bf82.mp3"
@@ -1524,7 +1525,7 @@
     "word": "경지",
     "pron": "경지",
     "glosses": [
-     "scope; area; field"
+     "level; stage"
     ],
     "audio": [
      "audio/a807a2ecd68ead80.mp3"
@@ -1544,7 +1545,7 @@
     "word": "결선",
     "pron": "결썬",
     "glosses": [
-     "finals; final contest"
+     "final vote; final election"
     ],
     "audio": [
      "audio/a5f8af7dd8cfb3c1.mp3"
@@ -1595,7 +1596,7 @@
     "pron": "결쩡",
     "glosses": [
      "decision",
-     "crystal"
+     "fruit; result"
     ],
     "audio": [
      "audio/80f8842a39c05736.mp3"
@@ -1685,8 +1686,8 @@
     "word": "고전",
     "pron": "고전",
     "glosses": [
-     "convenience; customary",
-     "tough game; fighting hard"
+     "old book",
+     "desperate struggle"
     ],
     "audio": [
      "audio/2334be8b9aa9f72d.mp3",
@@ -1703,7 +1704,7 @@
     "word": "고정",
     "pron": "고정",
     "glosses": [
-     "being fixed; being regular "
+     "being fixed; being the same"
     ],
     "audio": [
      "audio/a2a4e2741411638f.mp3"
@@ -1723,8 +1724,8 @@
     "word": "고전적",
     "pron": "고전적",
     "glosses": [
-     "being classical; being old-fashioned",
-     "classical; old-fashioned"
+     "being classic",
+     "classic"
     ],
     "audio": [
      "audio/808ccad95f66a25d.mp3",
@@ -1741,8 +1742,8 @@
     "word": "고정적",
     "pron": "고정적",
     "glosses": [
-     "being fixed; being regular",
-     "fixed; regular"
+     "being fixed",
+     "fixed; unmoving nailed to one spot"
     ],
     "audio": [
      "audio/7e4c9d469184336a.mp3"
@@ -1762,7 +1763,7 @@
     "word": "고전하다",
     "pron": "고전하다",
     "glosses": [
-     "have a tough game; fight hard"
+     "struggle desperately"
     ],
     "audio": [
      "audio/5b0672a9205189a4.mp3"
@@ -2045,7 +2046,7 @@
     "word": "곤하다",
     "pron": "곤하다",
     "glosses": [
-     "weary; tired; exhausted"
+     "fast asleep"
     ],
     "audio": [
      "audio/7cae3b9c3de2d46d.mp3"
@@ -2080,7 +2081,7 @@
     "word": "곤히",
     "pron": "곤히",
     "glosses": [
-     "tiredly; wearily"
+     "deeply"
     ],
     "audio": [
      "audio/c27130558e04edb5.mp3"
@@ -2296,7 +2297,7 @@
     "pron": "공전하다",
     "glosses": [
      "revolve",
-     "run idle"
+     "go round in circles"
     ],
     "audio": [
      "audio/6a3e373e3908d86e.mp3"
@@ -2384,7 +2385,7 @@
     "pron": "광",
     "glosses": [
      "storage",
-     "shine; light"
+     "gwang"
     ],
     "audio": [
      "audio/e972ffcd92299e9e.mp3",
@@ -2600,7 +2601,7 @@
     "word": "광장",
     "pron": "광장",
     "glosses": [
-     "square"
+     "venue; place"
     ],
     "audio": [
      "audio/3eb9eadad442942c.mp3"
@@ -2637,7 +2638,7 @@
     "glosses": [
      "proofreading",
      "school grounds",
-     "correction"
+     "correction; remediation"
     ],
     "audio": [
      "audio/6c8ad1e7cdb31dd5.mp3",
@@ -2675,7 +2676,7 @@
     "pron": "교정하다",
     "glosses": [
      "proofread",
-     "correct; rectify"
+     "correct; reform"
     ],
     "audio": [
      "audio/38d6437caf03ede6.mp3",
@@ -3062,7 +3063,8 @@
     "word": "군",
     "pron": "군",
     "glosses": [
-     "military; army",
+     "the military; military authorities",
+     "gun office ",
      "gun"
     ],
     "audio": [
@@ -3101,7 +3103,7 @@
     "word": "군상",
     "pron": "군상",
     "glosses": [
-     "crowd"
+     "group"
     ],
     "audio": [
      "audio/cc72de96e5eae4e3.mp3"
@@ -3136,7 +3138,7 @@
     "word": "군색하다",
     "pron": "군새카다",
     "glosses": [
-     "destitute"
+     "lame"
     ],
     "audio": [
      "audio/b99fd51adcd682af.mp3"
@@ -3151,7 +3153,7 @@
     "word": "궁색하다",
     "pron": "궁새카다",
     "glosses": [
-     "impoverished "
+     "lame"
     ],
     "audio": [
      "audio/345f4f1b0ce532a5.mp3"
@@ -3329,7 +3331,7 @@
     "word": "금광",
     "pron": "금광",
     "glosses": [
-     "gold mine"
+     "gold ore"
     ],
     "audio": [
      "audio/a40545b44099fd66.mp3"
@@ -3436,7 +3438,7 @@
     "word": "기종",
     "pron": "기종",
     "glosses": [
-     "airplane type"
+     "machine type"
     ],
     "audio": [
      "audio/2ec8c7cebfd0f386.mp3"
@@ -3456,7 +3458,7 @@
     "word": "깐",
     "pron": "깐",
     "glosses": [
-     "calculation; estimation; judgment"
+     "considering; seeing"
     ],
     "audio": [
      "audio/8f03bad918ee5143.mp3"
@@ -3526,7 +3528,7 @@
     "word": "끈",
     "pron": "끈",
     "glosses": [
-     "string; rope"
+     "tenacity"
     ],
     "audio": [
      "audio/d3a9de978fd036f1.mp3"
@@ -3614,7 +3616,7 @@
     "word": "낭자하다",
     "pron": "낭자하다",
     "glosses": [
-     "being in wild disorder"
+     "clamorous"
     ],
     "audio": [
      "audio/c6b81b944fda42d2.mp3"
@@ -3757,7 +3759,7 @@
     "word": "내정",
     "pron": "내정",
     "glosses": [
-     "deciding secretly",
+     "deciding internally",
      "internal affairs; domestic administration",
      "internal circumstances"
     ],
@@ -3819,7 +3821,7 @@
     "word": "냉전",
     "pron": "냉전",
     "glosses": [
-     "cold war"
+     "conflict; opposition"
     ],
     "audio": [
      "audio/ee1aca51ef715f4a.mp3"
@@ -3869,7 +3871,7 @@
     "word": "노병",
     "pron": "노병",
     "glosses": [
-     "old soldier"
+     "veteran; expert"
     ],
     "audio": [
      "audio/ed49c4551953b85a.mp3"
@@ -3965,7 +3967,7 @@
     "word": "논고",
     "pron": "논고",
     "glosses": [
-     "assertion; contention; argument "
+     "closing argument"
     ],
     "audio": [
      "audio/b15b2dcb5cfeff25.mp3"
@@ -4106,7 +4108,7 @@
     "pron": "단",
     "glosses": [
      "hem",
-     "column",
+     "step; stair",
      "gear"
     ],
     "audio": [
@@ -4128,7 +4130,7 @@
     "glosses": [
      "sugar",
      "political party",
-     "something spoken"
+     "the present"
     ],
     "audio": [
      "audio/309dd5b4a60931e8.mp3"
@@ -4149,7 +4151,7 @@
     "pron": "단내",
     "glosses": [
      "sweet smell",
-     "burning smell"
+     "stuffy smell"
     ],
     "audio": [
      "audio/b3a84596dd7b7daa.mp3",
@@ -4201,7 +4203,7 @@
     "word": "당대",
     "pron": "당대",
     "glosses": [
-     "the time"
+     "one's own time; one's own age"
     ],
     "audio": [
      "audio/5cf422cc3edc73bf.mp3"
@@ -4256,7 +4258,7 @@
     "word": "단면",
     "pron": "단면",
     "glosses": [
-     "cross section"
+     "single aspect; single phase"
     ],
     "audio": [
      "audio/38e0b2aec87774f9.mp3"
@@ -4271,7 +4273,7 @@
     "word": "단명",
     "pron": "단명",
     "glosses": [
-     "early death; dying young"
+     "being short-lived"
     ],
     "audio": [
      "audio/e5e4208fb887ad7e.mp3"
@@ -4291,7 +4293,7 @@
     "word": "단면",
     "pron": "단면",
     "glosses": [
-     "cross section"
+     "single aspect; single phase"
     ],
     "audio": [
      "audio/38e0b2aec87774f9.mp3"
@@ -4365,7 +4367,7 @@
     "word": "단선",
     "pron": "단선",
     "glosses": [
-     "single line"
+     "single track; single path"
     ],
     "audio": [
      "audio/63379152adf4bd5d.mp3"
@@ -4380,7 +4382,7 @@
     "word": "당선",
     "pron": "당선",
     "glosses": [
-     "being elected"
+     "being selected; winning a prize"
     ],
     "audio": [
      "audio/7d3ba4e9d014f278.mp3"
@@ -4441,7 +4443,7 @@
     "word": "단장",
     "pron": "단장",
     "glosses": [
-     "adorning oneself"
+     "decoration"
     ],
     "audio": [
      "audio/f5bd7cbc05591f0a.mp3"
@@ -4707,7 +4709,7 @@
     "word": "대항",
     "pron": "대항",
     "glosses": [
-     "opposition; resistance"
+     "match"
     ],
     "audio": [
      "audio/486db78dfb6720a5.mp3"
@@ -4743,7 +4745,7 @@
     "pron": "도정",
     "glosses": [
      "provincial government",
-     "distance"
+     "course; route"
     ],
     "audio": [
      "audio/8f715d4ef62d9179.mp3",
@@ -4765,7 +4767,7 @@
     "word": "도전하다",
     "pron": "도전하다",
     "glosses": [
-     "be defiant; challenge"
+     "challenge"
     ],
     "audio": [
      "audio/e176417448ea898a.mp3"
@@ -4835,7 +4837,7 @@
     "word": "돈",
     "pron": "돈",
     "glosses": [
-     "money",
+     "money; riches",
      "don"
     ],
     "audio": [
@@ -4854,7 +4856,7 @@
     "pron": "동",
     "glosses": [
      "east",
-     "dong",
+     "dong office",
      "copper"
     ],
     "audio": [
@@ -4912,7 +4914,7 @@
     "word": "동반",
     "pron": "동반",
     "glosses": [
-     "company"
+     "accompanying"
     ],
     "audio": [
      "audio/a493076a91f774e6.mp3"
@@ -4948,7 +4950,7 @@
     "word": "동산",
     "pron": "동산",
     "glosses": [
-     "hillock",
+     "artificial hill",
      "movable assets; movables"
     ],
     "audio": [
@@ -5042,7 +5044,7 @@
     "pron": "동정",
     "glosses": [
      "dongjeong",
-     "sympathy; compassion",
+     "help",
      "state"
     ],
     "audio": [
@@ -5115,7 +5117,7 @@
     "word": "등장",
     "pron": "등장",
     "glosses": [
-     "appearance; entrance"
+     "appearance"
     ],
     "audio": [
      "audio/762dec0606d72ad7.mp3"
@@ -5151,7 +5153,7 @@
     "word": "땅",
     "pron": "땅",
     "glosses": [
-     "ground; land"
+     "land"
     ],
     "audio": [
      "audio/b469684cc98be4a8.mp3"
@@ -5171,7 +5173,7 @@
     "word": "막간",
     "pron": "막깐",
     "glosses": [
-     "intermission; pause"
+     "intermission"
     ],
     "audio": [
      "audio/a632566fda3bfa8c.mp3"
@@ -5227,7 +5229,7 @@
     "glosses": [
      "net",
      "guard",
-     "mesh; net; web"
+     "network"
     ],
     "audio": [
      "audio/6edfebdfd237e52d.mp3",
@@ -5264,7 +5266,7 @@
     "word": "망국",
     "pron": "망국",
     "glosses": [
-     "ruined country"
+     "national ruin"
     ],
     "audio": [
      "audio/27140237b9a15340.mp3"
@@ -5465,7 +5467,7 @@
     "word": "만선",
     "pron": "만선",
     "glosses": [
-     "being fully loaded; fully-loaded ship "
+     "being fully loaded; fully-loaded ship"
     ],
     "audio": [
      "audio/f0a929f890890f63.mp3"
@@ -5480,7 +5482,7 @@
     "word": "만성",
     "pron": "만성",
     "glosses": [
-     "being chronic; being deep-seated"
+     "being chronic "
     ],
     "audio": [
      "audio/86449763c467fd86.mp3"
@@ -5621,7 +5623,7 @@
     "word": "망하다",
     "pron": "망하다",
     "glosses": [
-     "be ruined; be destroyed "
+     "damn you"
     ],
     "audio": [
      "audio/1057a57be62035d4.mp3"
@@ -5642,7 +5644,7 @@
     "pron": "면",
     "glosses": [
      "myeon; township",
-     "side; face",
+     "page",
      "cotton"
     ],
     "audio": [
@@ -5663,7 +5665,7 @@
     "pron": "명",
     "glosses": [
      "name",
-     "life; living",
+     "destiny; fate",
      "order"
     ],
     "audio": [
@@ -5688,7 +5690,7 @@
     "word": "면도",
     "pron": "면도",
     "glosses": [
-     "shave"
+     "razor blade"
     ],
     "audio": [
      "audio/66a547ee6b2adb54.mp3"
@@ -5723,7 +5725,7 @@
     "word": "면목",
     "pron": "면목",
     "glosses": [
-     "appearance; characteristic"
+     "face"
     ],
     "audio": [
      "audio/9d402136c20d8b14.mp3"
@@ -5738,7 +5740,7 @@
     "word": "명목",
     "pron": "명목",
     "glosses": [
-     "being something in name only; being nominal"
+     "pretext; cause; being under the pretext"
     ],
     "audio": [
      "audio/b5f48d9ced8b664c.mp3"
@@ -5866,8 +5868,8 @@
     "word": "면하다",
     "pron": "면하다",
     "glosses": [
-     "avoid; evade; be exempt from",
-     "face; front"
+     "escape; evade",
+     "face; encounter"
     ],
     "audio": [
      "audio/3db4fd4aa8f4da45.mp3",
@@ -5885,7 +5887,7 @@
     "pron": "명하다",
     "glosses": [
      "name",
-     "order; command"
+     "entrust; assign"
     ],
     "audio": [
      "audio/2f14d9a86f034399.mp3",
@@ -5922,7 +5924,7 @@
     "word": "명당",
     "pron": "명당",
     "glosses": [
-     "myeongdang"
+     "perfect site; ideal place"
     ],
     "audio": [
      "audio/6386aa658617b01d.mp3"
@@ -5942,7 +5944,7 @@
     "word": "명란",
     "pron": "명난",
     "glosses": [
-     "pollack roe"
+     "salted pollack roe"
     ],
     "audio": [
      "audio/628c700a79fc6e57.mp3"
@@ -6012,7 +6014,7 @@
     "word": "모반",
     "pron": "모반",
     "glosses": [
-     "conspiracy; betrayal"
+     "treason; rebellion"
     ],
     "audio": [
      "audio/e9c8cd477696d944.mp3"
@@ -6047,7 +6049,7 @@
     "word": "모반하다",
     "pron": "모반하다",
     "glosses": [
-     "betray"
+     "revolt; rebel"
     ],
     "audio": [
      "audio/930344894634c2e5.mp3"
@@ -6241,7 +6243,7 @@
     "word": "미궁",
     "pron": "미궁",
     "glosses": [
-     "maze; labyrinth"
+     "maze; mystery; labyrinth"
     ],
     "audio": [
      "audio/2e1e2ed02168f55f.mp3"
@@ -6297,7 +6299,7 @@
     "pron": "반",
     "glosses": [
      "half",
-     "group; party"
+     "class"
     ],
     "audio": [
      "audio/52595c7ddc6ef9a5.mp3",
@@ -6315,7 +6317,7 @@
     "pron": "방",
     "glosses": [
      "room",
-     "shot"
+     "bang"
     ],
     "audio": [
      "audio/50282eb024608ffb.mp3",
@@ -6536,7 +6538,7 @@
     "word": "방면",
     "pron": "방면",
     "glosses": [
-     "direction; side",
+     "area; field",
      "release; discharge"
     ],
     "audio": [
@@ -6740,7 +6742,7 @@
     "word": "반사",
     "pron": "반사",
     "glosses": [
-     "reflection"
+     "reflex"
     ],
     "audio": [
      "audio/29342ec31eb603ce.mp3"
@@ -6845,7 +6847,7 @@
     "word": "반석",
     "pron": "반석",
     "glosses": [
-     "rock"
+     "foundation"
     ],
     "audio": [
      "audio/14284e4f6d961ee5.mp3"
@@ -7024,7 +7026,7 @@
     "word": "반전",
     "pron": "반전",
     "glosses": [
-     "reverse"
+     "twist"
     ],
     "audio": [
      "audio/7a830b0d1742ad1f.mp3"
@@ -7059,7 +7061,7 @@
     "word": "반전되다",
     "pron": "반전되다",
     "glosses": [
-     "be reversed"
+     "be twisted"
     ],
     "audio": [
      "audio/de4f1e5784b749bf.mp3",
@@ -7133,7 +7135,7 @@
     "word": "반죽",
     "pron": "반죽",
     "glosses": [
-     "kneading; dough"
+     "mixture; mix"
     ],
     "audio": [
      "audio/bf967dbbe1ccfceb.mp3"
@@ -7288,7 +7290,7 @@
     "word": "방출",
     "pron": "방출",
     "glosses": [
-     "release; distribution"
+     "emission"
     ],
     "audio": [
      "audio/964d7f24caba5b61.mp3"
@@ -7325,7 +7327,7 @@
     "word": "방출되다",
     "pron": "방출되다",
     "glosses": [
-     "be released; be distributed"
+     "be emitted"
     ],
     "audio": [
      "audio/7fb580a6596be8dc.mp3",
@@ -7362,7 +7364,7 @@
     "word": "방출하다",
     "pron": "방출하다",
     "glosses": [
-     "release; distribute"
+     "emit"
     ],
     "audio": [
      "audio/5c0c6f580c62cf45.mp3"
@@ -7382,7 +7384,7 @@
     "word": "반향",
     "pron": "반향",
     "glosses": [
-     "reverberation; resonance"
+     "echo; reverberation"
     ],
     "audio": [
      "audio/ccd4247d058a15c7.mp3"
@@ -7397,7 +7399,7 @@
     "word": "방향",
     "pron": "방향",
     "glosses": [
-     "direction; side"
+     "direction; way"
     ],
     "audio": [
      "audio/e4cb5ebcb838f0a7.mp3"
@@ -7417,7 +7419,7 @@
     "word": "발산",
     "pron": "발싼",
     "glosses": [
-     "release"
+     "diffusion"
     ],
     "audio": [
      "audio/738de0b49c341325.mp3"
@@ -7453,7 +7455,7 @@
     "word": "발산하다",
     "pron": "발싼하다",
     "glosses": [
-     "release"
+     "diffuse"
     ],
     "audio": [
      "audio/af9994b88d334dff.mp3"
@@ -7489,7 +7491,7 @@
     "word": "발전",
     "pron": "발쩐",
     "glosses": [
-     "development; advancement",
+     "progress; growth",
      "electricity generation"
     ],
     "audio": [
@@ -7505,7 +7507,7 @@
     "word": "발정",
     "pron": "발쩡",
     "glosses": [
-     "rut; estrus"
+     "sexual excitement"
     ],
     "audio": [
      "audio/aabdc5d23d88bbb1.mp3"
@@ -7525,7 +7527,7 @@
     "word": "발전하다",
     "pron": "발쩐하다",
     "glosses": [
-     "develop"
+     "progress; develop"
     ],
     "audio": [
      "audio/115fed28e3213cf1.mp3"
@@ -7540,7 +7542,7 @@
     "word": "발정하다",
     "pron": "발쩡하다",
     "glosses": [
-     "be in rut"
+     "be sexually excited"
     ],
     "audio": [
      "audio/dd55589f645d903b.mp3"
@@ -7700,7 +7702,7 @@
     "word": "번하다",
     "pron": "번하다",
     "glosses": [
-     "dimly lit; only slightly illuminated"
+     "have little worries"
     ],
     "audio": [
      "audio/7e87d00b2b0b3267.mp3"
@@ -7715,7 +7717,7 @@
     "word": "벙하다",
     "pron": "벙하다",
     "glosses": [
-     "dumbfounded; bemused; stunned "
+     "dumbfounded; bemused; stunned\t"
     ],
     "audio": [
      "audio/cb3829ddcb7c6060.mp3"
@@ -7790,7 +7792,7 @@
     "word": "병",
     "pron": "병",
     "glosses": [
-     "disease",
+     "bad habit",
      "bottle"
     ],
     "audio": [
@@ -7995,7 +7997,7 @@
     "word": "변상",
     "pron": "변상",
     "glosses": [
-     "paying back; reimbursement"
+     "indemnification"
     ],
     "audio": [
      "audio/1ae41b9bcdc9c944.mp3"
@@ -8030,7 +8032,7 @@
     "word": "변색",
     "pron": "변색",
     "glosses": [
-     "discoloration"
+     "camouflage"
     ],
     "audio": [
      "audio/924a9ea435e23392.mp3"
@@ -8080,7 +8082,7 @@
     "word": "병신",
     "pron": "병신",
     "glosses": [
-     "handicapped; disabled"
+     "being misshapen; being damaged"
     ],
     "audio": [
      "audio/194615382b84d6a1.mp3"
@@ -8240,7 +8242,7 @@
     "word": "본",
     "pron": "본",
     "glosses": [
-     "pattern",
+     "example",
      "this"
     ],
     "audio": [
@@ -8258,7 +8260,7 @@
     "glosses": [
      "bong",
      "pole",
-     "phoenix"
+     "dupe"
     ],
     "audio": [
      "audio/570fb96d725739c5.mp3",
@@ -8315,7 +8317,7 @@
     "word": "본사",
     "pron": "본사",
     "glosses": [
-     "headquarters"
+     "our company; my company"
     ],
     "audio": [
      "audio/def5b963ae9b2f4d.mp3"
@@ -8388,7 +8390,7 @@
     "word": "본지",
     "pron": "본지",
     "glosses": [
-     "basic meaning; basic purpose"
+     "original meaning; original purpose"
     ],
     "audio": [
      "audio/ee100f93cdca4b56.mp3"
@@ -8423,7 +8425,7 @@
     "word": "부단하다",
     "pron": "부단하다",
     "glosses": [
-     "continual; ceaseless; constant"
+     "indecisive"
     ],
     "audio": [
      "audio/f974ce59a5d38e4f.mp3"
@@ -8510,7 +8512,7 @@
     "pron": "부상",
     "glosses": [
      "injury",
-     "floating",
+     "emergence",
      "additional prize"
     ],
     "audio": [
@@ -8551,7 +8553,7 @@
     "pron": "부상하다",
     "glosses": [
      "be injured",
-     "float"
+     "emerge"
     ],
     "audio": [
      "audio/960e5a580e9068d7.mp3",
@@ -8573,9 +8575,9 @@
     "word": "분",
     "pron": "분",
     "glosses": [
+     "person",
      "powder",
-     "anger; wrath",
-     "minute"
+     "anger; wrath"
     ],
     "audio": [
      "audio/044acdbf9ddfb4e1.mp3",
@@ -8592,7 +8594,7 @@
     "word": "붕",
     "pron": "붕",
     "glosses": [
-     "with a humming sound"
+     "in vain"
     ],
     "audio": [
      "audio/0bbe01214c6c1e1e.mp3"
@@ -8612,7 +8614,7 @@
     "word": "분단",
     "pron": "분단",
     "glosses": [
-     "division; partition",
+     "section",
      "partition; division"
     ],
     "audio": [
@@ -8648,7 +8650,7 @@
     "word": "불면",
     "pron": "불면",
     "glosses": [
-     "sleeplessness; insomnia"
+     "sleeplessness"
     ],
     "audio": [
      "audio/326ba49afc2f2c67.mp3"
@@ -8663,7 +8665,7 @@
     "word": "불명",
     "pron": "불명",
     "glosses": [
-     "being unknown"
+     "indecent behavior"
     ],
     "audio": [
      "audio/8d2cfc532ebc2936.mp3"
@@ -8718,7 +8720,7 @@
     "word": "불편",
     "pron": "불편",
     "glosses": [
-     "inconvenience"
+     "awkwardness"
     ],
     "audio": [
      "audio/c6ffc0ded6204c84.mp3"
@@ -8753,7 +8755,7 @@
     "word": "불편스럽다",
     "pron": "불편스럽따",
     "glosses": [
-     "inconvenient"
+     "uncomfortable"
     ],
     "audio": [
      "audio/f2cb8c4549490ace.mp3"
@@ -8788,7 +8790,7 @@
     "word": "불편하다",
     "pron": "불편하다",
     "glosses": [
-     "inconvenient"
+     "awkward"
     ],
     "audio": [
      "audio/6e0a235c753ea052.mp3"
@@ -9040,7 +9042,7 @@
     "word": "사돈",
     "pron": "사돈",
     "glosses": [
-     "son-in-law's parents; daughter-in-law's parents"
+     "a relation by marriage; in-law"
     ],
     "audio": [
      "audio/e3ee86d0de740363.mp3"
@@ -9075,7 +9077,7 @@
     "word": "사면",
     "pron": "사면",
     "glosses": [
-     "all sides",
+     "four sides",
      "pardon; amnesty"
     ],
     "audio": [
@@ -9113,7 +9115,7 @@
     "word": "사변",
     "pron": "사변",
     "glosses": [
-     "big event; disaster"
+     "war"
     ],
     "audio": [
      "audio/18e8477e00539ff3.mp3"
@@ -9164,7 +9166,7 @@
     "pron": "사상",
     "glosses": [
      "being in history",
-     "thought; idea"
+     "thinking; thought"
     ],
     "audio": [
      "audio/d351354f38b3fa52.mp3",
@@ -9204,7 +9206,7 @@
     "word": "사정",
     "pron": "사정",
     "glosses": [
-     "situation; circumstances",
+     "pleading; begging",
      "assessment; evaluation",
      "ejaculation"
     ],
@@ -9379,7 +9381,7 @@
     "word": "산소",
     "pron": "산소",
     "glosses": [
-     "grave; tomb",
+     "graveyard; burial ground",
      "oxygen"
     ],
     "audio": [
@@ -9433,7 +9435,7 @@
     "word": "상수",
     "pron": "상수",
     "glosses": [
-     "portable water; service water"
+     "waterworks; water supplies"
     ],
     "audio": [
      "audio/105d371ea27d2c9c.mp3"
@@ -9488,7 +9490,7 @@
     "word": "산실",
     "pron": "산실",
     "glosses": [
-     "delivery room"
+     "cradle"
     ],
     "audio": [
      "audio/74540c418b5f7a8d.mp3"
@@ -9837,7 +9839,7 @@
     "word": "상통",
     "pron": "상통",
     "glosses": [
-     "communication"
+     "having something in common"
     ],
     "audio": [
      "audio/21582229b443a96c.mp3"
@@ -9873,7 +9875,7 @@
     "word": "상하",
     "pron": "상하",
     "glosses": [
-     "top and bottom"
+     "the first and second volumes"
     ],
     "audio": [
      "audio/2ff1a58a9983ca33.mp3"
@@ -9908,7 +9910,7 @@
     "word": "상행",
     "pron": "상행",
     "glosses": [
-     "going up"
+     "being bound to Seoul"
     ],
     "audio": [
      "audio/3abdb234168873c3.mp3"
@@ -9965,7 +9967,7 @@
     "word": "상단",
     "pron": "상단",
     "glosses": [
-     "top; upper end"
+     "top; upper part"
     ],
     "audio": [
      "audio/db5ecedc8c1383ce.mp3"
@@ -10396,8 +10398,8 @@
     "word": "선",
     "pron": "선",
     "glosses": [
-     "blind date with a potential spouse",
-     "the first",
+     "launch; unveiling; display",
+     "moving first; first move",
      "good; goodness"
     ],
     "audio": [
@@ -10419,7 +10421,7 @@
     "glosses": [
      "anger; rage",
      "surname; family name",
-     "personality"
+     "sex"
     ],
     "audio": [
      "audio/3495f22bb2193245.mp3",
@@ -10563,7 +10565,7 @@
     "word": "성녀",
     "pron": "성녀",
     "glosses": [
-     "wise woman; virtuous woman"
+     "female saint"
     ],
     "audio": [
      "audio/aa2fe92c0190aded.mp3"
@@ -10777,7 +10779,7 @@
     "word": "성분",
     "pron": "성분",
     "glosses": [
-     "constituent; component"
+     "ingredient"
     ],
     "audio": [
      "audio/76e91f1ba71f0384.mp3"
@@ -10812,7 +10814,7 @@
     "word": "성불",
     "pron": "성불",
     "glosses": [
-     "attaining Buddhahood"
+     "death"
     ],
     "audio": [
      "audio/ef4bef730a6d6f53.mp3"
@@ -10847,7 +10849,7 @@
     "word": "성불하다",
     "pron": "성불하다",
     "glosses": [
-     "attain Buddhahood"
+     "die; pass away"
     ],
     "audio": [
      "audio/a6ce0436c30da12a.mp3"
@@ -10989,8 +10991,8 @@
     "word": "선상",
     "pron": "선상",
     "glosses": [
-     "being on the deck",
-     "being on the line"
+     "being on board",
+     "line"
     ],
     "audio": [
      "audio/08f058f1abb4981d.mp3"
@@ -11010,8 +11012,8 @@
     "word": "선상",
     "pron": "선상",
     "glosses": [
-     "being on the deck",
-     "being on the line"
+     "being on board",
+     "line"
     ],
     "audio": [
      "audio/08f058f1abb4981d.mp3"
@@ -11026,7 +11028,7 @@
     "word": "성상",
     "pron": "성상",
     "glosses": [
-     "character and behavior"
+     "quality and state"
     ],
     "audio": [
      "audio/44755aae7407bea6.mp3"
@@ -11061,7 +11063,7 @@
     "word": "성서",
     "pron": "성서",
     "glosses": [
-     "Bible"
+     "bible; scripture"
     ],
     "audio": [
      "audio/848eb306175b097d.mp3"
@@ -11116,7 +11118,7 @@
     "word": "선심",
     "pron": "선심",
     "glosses": [
-     "kind heart; virtuous attitude"
+     "mercy; generosity"
     ],
     "audio": [
      "audio/2134b59af7415a3f.mp3"
@@ -11166,7 +11168,7 @@
     "word": "성장",
     "pron": "성장",
     "glosses": [
-     "growth"
+     "development"
     ],
     "audio": [
      "audio/65fe5839034095cf.mp3"
@@ -11201,7 +11203,7 @@
     "word": "성적",
     "pron": "성적",
     "glosses": [
-     "record; results"
+     "grade; record"
     ],
     "audio": [
      "audio/97ccf4e08ce97115.mp3"
@@ -11281,7 +11283,7 @@
     "pron": "성전",
     "glosses": [
      "church; chapel; sanctuary",
-     "holy war"
+     "religious war"
     ],
     "audio": [
      "audio/04ed010144dd1872.mp3",
@@ -11593,7 +11595,7 @@
     "word": "선하다",
     "pron": "선하다",
     "glosses": [
-     "vivid; fresh ",
+     "vivid; fresh\t",
      "nice; good-natured"
     ],
     "audio": [
@@ -11611,9 +11613,9 @@
     "word": "성하다",
     "pron": "성하다",
     "glosses": [
-     "intact",
+     "healthy; safe",
      "thrive; flourish",
-     "lively; flourishing "
+     "thick; dense"
     ],
     "audio": [
      "audio/88de0be30f559a5d.mp3",
@@ -11637,7 +11639,7 @@
     "word": "선행",
     "pron": "선행",
     "glosses": [
-     "going ahead; being ahead",
+     "preceding",
      "virtue; beneficence"
     ],
     "audio": [
@@ -11714,7 +11716,7 @@
     "word": "선행하다",
     "pron": "선행하다",
     "glosses": [
-     "go ahead; be ahead"
+     "precede"
     ],
     "audio": [
      "audio/7c72d0576e7c41dd.mp3"
@@ -11890,7 +11892,7 @@
     "pron": "성전",
     "glosses": [
      "church; chapel; sanctuary",
-     "holy war"
+     "religious war"
     ],
     "audio": [
      "audio/04ed010144dd1872.mp3",
@@ -11942,7 +11944,7 @@
     "word": "성형",
     "pron": "성형",
     "glosses": [
-     "shaping"
+     "plastic surgery"
     ],
     "audio": [
      "audio/acdb4aea1c172910.mp3"
@@ -12012,7 +12014,7 @@
     "word": "소경",
     "pron": "소경",
     "glosses": [
-     "the blind"
+     "the blind; the ignorant"
     ],
     "audio": [
      "audio/a4fb1fee1dd89bd8.mp3"
@@ -12137,7 +12139,7 @@
     "word": "수단",
     "pron": "수단",
     "glosses": [
-     "means; method"
+     "trick; scheme; skill"
     ],
     "audio": [
      "audio/7495f65fc7bec2ec.mp3"
@@ -12261,7 +12263,7 @@
     "word": "수명",
     "pron": "수명",
     "glosses": [
-     "lifespan; lifetime"
+     "lifespan; life cycle"
     ],
     "audio": [
      "audio/876e783da63c364c.mp3"
@@ -12296,7 +12298,7 @@
     "word": "수상",
     "pron": "수상",
     "glosses": [
-     "water way; being on the water",
+     "upstream; upriver",
      "being awarded",
      "prime minister"
     ],
@@ -12355,7 +12357,7 @@
     "word": "수준",
     "pron": "수준",
     "glosses": [
-     "standard; norm"
+     "average; standard"
     ],
     "audio": [
      "audio/04ba1cf186f556f6.mp3"
@@ -12370,7 +12372,7 @@
     "word": "수중",
     "pron": "수중",
     "glosses": [
-     "being in hand; clutch",
+     "one's clutch; one's grasp",
      "being underwater"
     ],
     "audio": [
@@ -12549,7 +12551,7 @@
     "word": "식당",
     "pron": "식땅",
     "glosses": [
-     "cafeteria; restaurant"
+     "restaurant; eating place"
     ],
     "audio": [
      "audio/43bbdefc1bcb3ef7.mp3"
@@ -12640,7 +12642,7 @@
     "word": "신선하다",
     "pron": "신선하다",
     "glosses": [
-     "novel; original"
+     "fresh"
     ],
     "audio": [
      "audio/2b6907c06d12f2dc.mp3"
@@ -12851,7 +12853,7 @@
     "word": "악단",
     "pron": "악딴",
     "glosses": [
-     "band; orchestra"
+     "musical troupe"
     ],
     "audio": [
      "audio/8fb2201695e236dd.mp3"
@@ -12866,7 +12868,7 @@
     "word": "악당",
     "pron": "악땅",
     "glosses": [
-     "villain; bad guy"
+     "wicked fellow; villain"
     ],
     "audio": [
      "audio/97e25545a79aaab7.mp3"
@@ -13032,7 +13034,7 @@
     "word": "야단",
     "pron": "야단",
     "glosses": [
-     "uproar; tumult; clamor"
+     "trouble; predicament; quandary"
     ],
     "audio": [
      "audio/39d04b97a1bf8bad.mp3"
@@ -13067,7 +13069,7 @@
     "word": "야만",
     "pron": "야만",
     "glosses": [
-     "barbarism"
+     "barbarity; savagery"
     ],
     "audio": [
      "audio/b0c4025cf3c3d09c.mp3"
@@ -13102,7 +13104,7 @@
     "word": "양반",
     "pron": "양반",
     "glosses": [
-     "yangban"
+     "breeze; nothing"
     ],
     "audio": [
      "audio/7414838846895f69.mp3"
@@ -13211,7 +13213,7 @@
     "glosses": [
      "year",
      "kite",
-     "tie; connection; relationship"
+     "knot; bond"
     ],
     "audio": [
      "audio/d9c7d920d7b6153e.mp3"
@@ -13226,9 +13228,9 @@
     "word": "영",
     "pron": "영",
     "glosses": [
-     "not in the least",
+     "totally; absolutely; entirely",
      "zero",
-     "god; deity"
+     "spirit; soul"
     ],
     "audio": [
      "audio/d548e990281cb0f9.mp3"
@@ -13263,8 +13265,8 @@
     "word": "영감",
     "pron": "영감",
     "glosses": [
-     "lord; sir",
-     "mysterious feeling; queer foreboding"
+     "high official; government dignitary",
+     "inspiration"
     ],
     "audio": [
      "audio/48bad0dd5990bf11.mp3",
@@ -13286,7 +13288,7 @@
     "word": "연계",
     "pron": "연계",
     "glosses": [
-     "connection; link"
+     "association; connection"
     ],
     "audio": [
      "audio/4d793eae37539923.mp3",
@@ -13303,7 +13305,7 @@
     "word": "영계",
     "pron": "영계",
     "glosses": [
-     "chick; young chicken"
+     "chick"
     ],
     "audio": [
      "audio/22a3913e23d9b9e2.mp3",
@@ -13552,7 +13554,7 @@
     "word": "영상",
     "pron": "영상",
     "glosses": [
-     "picture; image",
+     "image",
      "temperature above zero"
     ],
     "audio": [
@@ -13971,7 +13973,7 @@
     "word": "연차",
     "pron": "연차",
     "glosses": [
-     "the order of age; the order of number of years"
+     "being annual; being yearly"
     ],
     "audio": [
      "audio/1d3a6a6410bb0ab1.mp3"
@@ -14056,7 +14058,7 @@
     "word": "영합",
     "pron": "영합",
     "glosses": [
-     "flattery; adulation; ingratiation"
+     "agreement; understanding"
     ],
     "audio": [
      "audio/76472def27ce9fea.mp3"
@@ -14091,7 +14093,7 @@
     "word": "영합하다",
     "pron": "영하파다",
     "glosses": [
-     "flatter; adulate; ingratiate"
+     "agree; understand"
     ],
     "audio": [
      "audio/55c25b94ef1bcbf9.mp3"
@@ -14111,7 +14113,7 @@
     "word": "연해",
     "pron": "연해",
     "glosses": [
-     "coastal area"
+     "inshore; onshore"
     ],
     "audio": [
      "audio/0201249b8f28c779.mp3"
@@ -14358,7 +14360,7 @@
     "word": "온기",
     "pron": "온기",
     "glosses": [
-     "warm air; warmth"
+     "warmth"
     ],
     "audio": [
      "audio/0e95057f68105e54.mp3"
@@ -14408,7 +14410,7 @@
     "word": "완강하다",
     "pron": "완강하다",
     "glosses": [
-     "stubborn; obstinate"
+     "stocky; sturdy"
     ],
     "audio": [
      "audio/6a3255c158f84c31.mp3"
@@ -14548,7 +14550,8 @@
     "word": "왕자",
     "pron": "왕자",
     "glosses": [
-     "prince"
+     "prince",
+     "prince; champion"
     ],
     "audio": [
      "audio/6786d75aeb978939.mp3"
@@ -14584,7 +14587,7 @@
     "word": "요망",
     "pron": "요망",
     "glosses": [
-     "cunningness; slyness",
+     "carelessness; recklessness",
      "wish; desire; request"
     ],
     "audio": [
@@ -14620,7 +14623,7 @@
     "word": "요망하다",
     "pron": "요망하다",
     "glosses": [
-     "cunning; sly",
+     "careless; reckless",
      "wish; desire; request"
     ],
     "audio": [
@@ -14691,7 +14694,7 @@
     "word": "우상",
     "pron": "우상",
     "glosses": [
-     "image; statue"
+     "idol"
     ],
     "audio": [
      "audio/cfef279e5938fb85.mp3"
@@ -14712,7 +14715,7 @@
     "pron": "우선",
     "glosses": [
      "priority; preference",
-     "first of all; to begin with; before everything"
+     "for now; lacking anything better"
     ],
     "audio": [
      "audio/59539d0ac7433c09.mp3"
@@ -14782,7 +14785,7 @@
     "word": "원만하다",
     "pron": "원만하다",
     "glosses": [
-     "mild; good-tempered; good-natured"
+     "friendly; intimate"
     ],
     "audio": [
      "audio/32c0f334ba81a073.mp3"
@@ -14832,7 +14835,7 @@
     "word": "원앙",
     "pron": "워낭",
     "glosses": [
-     "mandarin duck"
+     "lovebird"
     ],
     "audio": [
      "audio/22510adb64a290ee.mp3"
@@ -14852,7 +14855,7 @@
     "word": "원전",
     "pron": "원전",
     "glosses": [
-     "original text; original document",
+     "original book",
      "nuclear power plant"
     ],
     "audio": [
@@ -14868,7 +14871,7 @@
     "word": "원정",
     "pron": "원정",
     "glosses": [
-     "military expedition"
+     "expedition"
     ],
     "audio": [
      "audio/a7de8ac737096cfa.mp3"
@@ -14958,8 +14961,8 @@
     "word": "유산",
     "pron": "유산",
     "glosses": [
-     "miscarriage",
-     "inheritance"
+     "failure",
+     "legacy"
     ],
     "audio": [
      "audio/ad3e41f71dcadd4e.mp3"
@@ -14994,7 +14997,7 @@
     "word": "유선",
     "pron": "유선",
     "glosses": [
-     "cable"
+     "wire"
     ],
     "audio": [
      "audio/c051c103cf092512.mp3"
@@ -15045,7 +15048,7 @@
     "word": "응",
     "pron": "응",
     "glosses": [
-     "yes"
+     "hm; eh"
     ],
     "audio": [
      "audio/e1c3f093faf481c0.mp3"
@@ -15205,7 +15208,7 @@
     "word": "이면",
     "pron": "이면",
     "glosses": [
-     "back; rear"
+     "inside; the other side"
     ],
     "audio": [
      "audio/dc9020891c6c345e.mp3"
@@ -15290,7 +15293,7 @@
     "word": "이상",
     "pron": "이상",
     "glosses": [
-     "or more; and over",
+     "the end",
      "ideal",
      "abnormality"
     ],
@@ -15401,7 +15404,7 @@
     "word": "인성",
     "pron": "인성",
     "glosses": [
-     "personality"
+     "character"
     ],
     "audio": [
      "audio/21460cabb6e310a6.mp3"
@@ -15526,8 +15529,8 @@
     "word": "일단",
     "pron": "일딴",
     "glosses": [
-     "one end",
-     "first; in the first place; to begin with"
+     "part",
+     "once"
     ],
     "audio": [
      "audio/3650e9215a872a08.mp3"
@@ -15563,7 +15566,7 @@
     "word": "일반",
     "pron": "일반",
     "glosses": [
-     "the same; one and the same"
+     "universality; generality"
     ],
     "audio": [
      "audio/b7ce330f41444b7b.mp3"
@@ -15598,8 +15601,8 @@
     "word": "일반적",
     "pron": "일반적",
     "glosses": [
-     "being general; being popular; being universal",
-     "general; popular; universal"
+     "being ordinary; being common; being usual",
+     "ordinary; common; usual"
     ],
     "audio": [
      "audio/0a03909a833b2f83.mp3"
@@ -15688,7 +15691,7 @@
     "pron": "일쩡",
     "glosses": [
      "being fixed; being regular",
-     "program; schedule"
+     "itinerary"
     ],
     "audio": [
      "audio/92601cd2dfa1c7c4.mp3"
@@ -15778,7 +15781,7 @@
     "word": "입산",
     "pron": "입싼",
     "glosses": [
-     "entrance into a mountain"
+     "joining a Buddhist monastry"
     ],
     "audio": [
      "audio/e49ff9559faf8ed9.mp3"
@@ -15813,7 +15816,7 @@
     "word": "입산하다",
     "pron": "입싼하다",
     "glosses": [
-     "enter into a mountain"
+     "join a Buddhist monastry"
     ],
     "audio": [
      "audio/235a101674fc4558.mp3"
@@ -15988,7 +15991,7 @@
     "word": "자연",
     "pron": "자연",
     "glosses": [
-     "nature",
+     "being natural",
      "naturally "
     ],
     "audio": [
@@ -16061,7 +16064,7 @@
     "word": "작전",
     "pron": "작쩐",
     "glosses": [
-     "maneuver; tactics; strategy"
+     "operation"
     ],
     "audio": [
      "audio/a15968e3745cb255.mp3"
@@ -16096,7 +16099,7 @@
     "word": "작전하다",
     "pron": "작쩐하다",
     "glosses": [
-     "launch a maneuver; plan a strategy"
+     "carry out military operations"
     ],
     "audio": [
      "audio/d9f7f82af8e74826.mp3"
@@ -16131,7 +16134,7 @@
     "word": "잔",
     "pron": "잔",
     "glosses": [
-     "cup"
+     "cup; glass"
     ],
     "audio": [
      "audio/4a77091c92eda462.mp3"
@@ -16290,7 +16293,7 @@
     "word": "장치",
     "pron": "장치",
     "glosses": [
-     "device; apparatus; equipment"
+     "solution; measure"
     ],
     "audio": [
      "audio/6d369f2c1eeecb87.mp3"
@@ -16345,7 +16348,7 @@
     "word": "잔해",
     "pron": "잔해",
     "glosses": [
-     "remains"
+     "ruins; debris"
     ],
     "audio": [
      "audio/3f71e7e00e5d6792.mp3"
@@ -16416,7 +16419,7 @@
     "pron": "적썬",
     "glosses": [
      "enemy ship",
-     "help; sharing"
+     "giving"
     ],
     "audio": [
      "audio/b85829b37e647bd3.mp3"
@@ -16451,7 +16454,7 @@
     "word": "전",
     "pron": "전",
     "glosses": [
-     "past",
+     "earlier time",
      "jeon",
      "climax"
     ],
@@ -16496,7 +16499,7 @@
     "word": "전가",
     "pron": "전가",
     "glosses": [
-     "bequeathal",
+     "being passed on",
      "passing"
     ],
     "audio": [
@@ -16534,7 +16537,7 @@
     "word": "전각",
     "pron": "전각",
     "glosses": [
-     "royal quarters"
+     "quarters; house"
     ],
     "audio": [
      "audio/f38cfdcb5fbbe8d2.mp3"
@@ -16626,7 +16629,7 @@
     "word": "정곡",
     "pron": "정곡",
     "glosses": [
-     "bull's eye"
+     "precision"
     ],
     "audio": [
      "audio/de1cc4321e0a6f9d.mp3"
@@ -16646,7 +16649,7 @@
     "word": "전공",
     "pron": "전공",
     "glosses": [
-     "major; specialty",
+     "major",
      "fine war record; distinguished services in war"
     ],
     "audio": [
@@ -16664,7 +16667,7 @@
     "word": "정공",
     "pron": "정공",
     "glosses": [
-     "head-on attack"
+     "straightforward attack"
     ],
     "audio": [
      "audio/52468dd2512d03c5.mp3"
@@ -16699,7 +16702,7 @@
     "word": "전광",
     "pron": "전광",
     "glosses": [
-     "lightning"
+     "being electric"
     ],
     "audio": [
      "audio/09a315f04851ecf0.mp3"
@@ -16847,7 +16850,7 @@
     "pron": "정기",
     "glosses": [
      "being periodic",
-     "fundamental energy"
+     "energy"
     ],
     "audio": [
      "audio/2cac6fbea1aaac1b.mp3",
@@ -16869,7 +16872,7 @@
     "word": "전년",
     "pron": "전년",
     "glosses": [
-     "past year; last year"
+     "previous year"
     ],
     "audio": [
      "audio/216938276092341d.mp3"
@@ -16990,7 +16993,7 @@
     "word": "정담",
     "pron": "정담",
     "glosses": [
-     "warm conversation"
+     "truthful conversation"
     ],
     "audio": [
      "audio/8faa7bb72a2acc6e.mp3"
@@ -17081,7 +17084,7 @@
     "pron": "전도",
     "glosses": [
      "full map",
-     "prospect; future",
+     "future; road ahead",
      "promotion; propagation"
     ],
     "audio": [
@@ -17098,7 +17101,7 @@
     "pron": "정도",
     "glosses": [
      "right way",
-     "degree"
+     "being approximate"
     ],
     "audio": [
      "audio/bfcd078a66580c02.mp3",
@@ -17137,7 +17140,7 @@
     "glosses": [
      "fact",
      "really",
-     "oh no; darn it"
+     "darn it; damn"
     ],
     "audio": [
      "audio/be315befce6461d2.mp3",
@@ -17159,8 +17162,8 @@
     "word": "전면",
     "pron": "전면",
     "glosses": [
-     "being complete; being entire",
-     "facade; front"
+     "entire page; whole side",
+     "front; forefront"
     ],
     "audio": [
      "audio/1b81937c875ee194.mp3"
@@ -17175,7 +17178,7 @@
     "word": "전명",
     "pron": "전명",
     "glosses": [
-     "order; message; communication"
+     "messenger"
     ],
     "audio": [
      "audio/c77be65ee221e019.mp3"
@@ -17195,8 +17198,8 @@
     "word": "전면",
     "pron": "전면",
     "glosses": [
-     "being complete; being entire",
-     "facade; front"
+     "entire page; whole side",
+     "front; forefront"
     ],
     "audio": [
      "audio/1b81937c875ee194.mp3"
@@ -17211,7 +17214,7 @@
     "word": "정면",
     "pron": "정면",
     "glosses": [
-     "front"
+     "facing head on"
     ],
     "audio": [
      "audio/894ca12491f1a9ef.mp3"
@@ -17360,7 +17363,7 @@
     "word": "전방",
     "pron": "전방",
     "glosses": [
-     "front"
+     "frontline"
     ],
     "audio": [
      "audio/365d432608974dab.mp3"
@@ -17419,7 +17422,7 @@
     "pron": "전복",
     "glosses": [
      "abalone",
-     "flipping"
+     "overthrow"
     ],
     "audio": [
      "audio/80319c5ccb9724eb.mp3",
@@ -17456,7 +17459,7 @@
     "word": "전복되다",
     "pron": "전복뙤다",
     "glosses": [
-     "flip"
+     "be toppled; be overthrown"
     ],
     "audio": [
      "audio/e5045251bc9f4e90.mp3",
@@ -17495,7 +17498,7 @@
     "word": "전복하다",
     "pron": "전보카다",
     "glosses": [
-     "flip"
+     "overthrow"
     ],
     "audio": [
      "audio/3dd515816a6a7d50.mp3"
@@ -17604,7 +17607,7 @@
     "pron": "전사",
     "glosses": [
      "death at war",
-     "copying"
+     "transcription"
     ],
     "audio": [
      "audio/8cf3c93289b80e3f.mp3"
@@ -17678,7 +17681,7 @@
     "word": "전서",
     "pron": "전서",
     "glosses": [
-     "compendium"
+     "collection"
     ],
     "audio": [
      "audio/8c51d6fd5298427a.mp3"
@@ -17713,9 +17716,8 @@
     "word": "전선",
     "pron": "전선",
     "glosses": [
-     "life; activity",
-     "cable",
-     "front"
+     "front",
+     "cable"
     ],
     "audio": [
      "audio/21711aff829bea95.mp3",
@@ -17974,7 +17976,7 @@
     "pron": "전신",
     "glosses": [
      "whole body; full body",
-     "former entity",
+     "former identity",
      "telegraph"
     ],
     "audio": [
@@ -17992,7 +17994,7 @@
     "word": "정신",
     "pron": "정신",
     "glosses": [
-     "spirit; mind"
+     "philosophy; spirit"
     ],
     "audio": [
      "audio/9232eebc98f8ba28.mp3"
@@ -18050,7 +18052,7 @@
     "word": "전자",
     "pron": "전자",
     "glosses": [
-     "earlier; the other day",
+     "the former",
      "electron"
     ],
     "audio": [
@@ -18089,7 +18091,7 @@
     "word": "전작",
     "pron": "전작",
     "glosses": [
-     "full collection"
+     "being full"
     ],
     "audio": [
      "audio/e8b23a1e5999b541.mp3"
@@ -18160,7 +18162,7 @@
     "word": "전쟁",
     "pron": "전쟁",
     "glosses": [
-     "war"
+     "war; hell"
     ],
     "audio": [
      "audio/75e23b9547934546.mp3"
@@ -18401,7 +18403,7 @@
     "word": "정조",
     "pron": "정조",
     "glosses": [
-     "chastity"
+     "virginity"
     ],
     "audio": [
      "audio/9db2b98b4e617afb.mp3"
@@ -18497,7 +18499,7 @@
     "word": "전진",
     "pron": "전진",
     "glosses": [
-     "moving forward"
+     "improvement; advances"
     ],
     "audio": [
      "audio/7bf8c1cd1da571c7.mp3"
@@ -18532,7 +18534,7 @@
     "word": "전진하다",
     "pron": "전진하다",
     "glosses": [
-     "move forward"
+     "improve; push ahead"
     ],
     "audio": [
      "audio/4b4fec0be3c5bbde.mp3"
@@ -18652,8 +18654,8 @@
     "word": "정체",
     "pron": "정체",
     "glosses": [
-     "identity",
-     "rut; being stalled"
+     "clean handwriting",
+     "traffic jam"
     ],
     "audio": [
      "audio/1fce21366358af35.mp3",
@@ -18725,7 +18727,7 @@
     "word": "정통",
     "pron": "정통",
     "glosses": [
-     "being authentic"
+     "being direct"
     ],
     "audio": [
      "audio/0563f307a59bed2c.mp3"
@@ -18855,7 +18857,7 @@
     "word": "전하다",
     "pron": "전하다",
     "glosses": [
-     "remain; be passed on"
+     "deliver; pass on; tell"
     ],
     "audio": [
      "audio/64de9e28836bea2f.mp3"
@@ -18870,9 +18872,9 @@
     "word": "정하다",
     "pron": "정하다",
     "glosses": [
-     "decide",
-     "straight; upright",
-     "clean"
+     "make up; set",
+     "fair; upright",
+     "neat"
     ],
     "audio": [
      "audio/714f9fd5f533baf3.mp3",
@@ -18932,7 +18934,7 @@
     "word": "전화",
     "pron": "전화",
     "glosses": [
-     "call; phone call"
+     "telephone"
     ],
     "audio": [
      "audio/d423b2719485aa35.mp3"
@@ -18948,7 +18950,7 @@
     "pron": "정화",
     "glosses": [
      "purification",
-     "core; the best part"
+     "essence; core; culmination"
     ],
     "audio": [
      "audio/d2832f3c9f2eb87a.mp3"
@@ -18983,7 +18985,7 @@
     "word": "정화하다",
     "pron": "정화하다",
     "glosses": [
-     "purify"
+     "purify; cleanse"
     ],
     "audio": [
      "audio/d79f6d76634138f2.mp3"
@@ -19073,7 +19075,7 @@
     "word": "전회",
     "pron": "전회",
     "glosses": [
-     "last time"
+     "last one; last year"
     ],
     "audio": [
      "audio/2c667e6b3216816c.mp3",
@@ -19341,7 +19343,7 @@
     "glosses": [
      "normality; normalcy",
      "circumstances",
-     "peak"
+     "leader"
     ],
     "audio": [
      "audio/b21501c77a9c0e00.mp3",
@@ -19433,7 +19435,7 @@
     "word": "제전",
     "pron": "제전",
     "glosses": [
-     "ritual"
+     "festival"
     ],
     "audio": [
      "audio/9dbc79cf1036f4d9.mp3"
@@ -19518,7 +19520,7 @@
     "word": "조망하다",
     "pron": "조망하다",
     "glosses": [
-     "overlook"
+     "view"
     ],
     "audio": [
      "audio/d65f874d7b665d18.mp3"
@@ -19588,7 +19590,7 @@
     "word": "조성",
     "pron": "조성",
     "glosses": [
-     "building; development"
+     "fostering; promotion; instigation"
     ],
     "audio": [
      "audio/83fb315dcebc479b.mp3"
@@ -19608,7 +19610,7 @@
     "word": "존대",
     "pron": "존대",
     "glosses": [
-     "respect"
+     "honorific"
     ],
     "audio": [
      "audio/0b42ad134e2e90f1.mp3"
@@ -20020,7 +20022,7 @@
     "word": "중하다",
     "pron": "중하다",
     "glosses": [
-     "important"
+     "heavy"
     ],
     "audio": [
      "audio/60d317254109ceff.mp3"
@@ -20112,7 +20114,7 @@
     "word": "지반",
     "pron": "지반",
     "glosses": [
-     "ground"
+     "foundation; base"
     ],
     "audio": [
      "audio/c607018267ffcb8e.mp3"
@@ -20127,7 +20129,7 @@
     "word": "지방",
     "pron": "지방",
     "glosses": [
-     "area; district",
+     "provinces; countryside",
      "jibang",
      "fat"
     ],
@@ -20184,8 +20186,8 @@
     "word": "진",
     "pron": "진",
     "glosses": [
-     "resin; sap",
-     "outpost; camp"
+     "filth; refuse",
+     "outpost"
     ],
     "audio": [
      "audio/421fac45c9b0cc11.mp3",
@@ -20238,7 +20240,7 @@
     "word": "징수",
     "pron": "징수",
     "glosses": [
-     "seizure"
+     "levy"
     ],
     "audio": [
      "audio/9570640ebc97d869.mp3"
@@ -20274,7 +20276,7 @@
     "pron": "진정",
     "glosses": [
      "sincerely; truthfully",
-     "truth; sincerity",
+     "true reasons",
      "statement of actual circumstances"
     ],
     "audio": [
@@ -20316,7 +20318,7 @@
     "word": "진정되다",
     "pron": "진정되다",
     "glosses": [
-     "be settled"
+     "be relaxed; be soothed"
     ],
     "audio": [
      "audio/21a174251ee23409.mp3",
@@ -20353,7 +20355,7 @@
     "word": "진정시키다",
     "pron": "진정시키다",
     "glosses": [
-     "settle"
+     "relax; soothe"
     ],
     "audio": [
      "audio/58a52ed2b2968142.mp3"
@@ -20389,7 +20391,7 @@
     "pron": "진정하다",
     "glosses": [
      "file a petition; request",
-     "settle",
+     "relax; soothe",
      "true; sincere"
     ],
     "audio": [
@@ -20467,7 +20469,7 @@
     "word": "창",
     "pron": "창",
     "glosses": [
-     "sole",
+     "inner sole",
      "chang",
      "window"
     ],
@@ -20541,7 +20543,7 @@
     "word": "창조",
     "pron": "창조",
     "glosses": [
-     "creation"
+     "the Creation"
     ],
     "audio": [
      "audio/3e58d2596505b6dc.mp3"
@@ -20774,7 +20776,7 @@
     "word": "천명",
     "pron": "천명",
     "glosses": [
-     "life span",
+     "divine order",
      "clarification; elucidation"
     ],
     "audio": [
@@ -20827,7 +20829,7 @@
     "word": "청명하다",
     "pron": "청명하다",
     "glosses": [
-     "clear"
+     "vivid"
     ],
     "audio": [
      "audio/e73bfdab278ba6ed.mp3"
@@ -20953,7 +20955,7 @@
     "word": "천하다",
     "pron": "천하다",
     "glosses": [
-     "lowly"
+     "indecent; vulgar"
     ],
     "audio": [
      "audio/f3fb909fdff796a8.mp3"
@@ -20968,7 +20970,7 @@
     "word": "청하다",
     "pron": "청하다",
     "glosses": [
-     "request; appeal"
+     "try to sleep"
     ],
     "audio": [
      "audio/6f29214095615883.mp3"
@@ -21040,7 +21042,7 @@
     "pron": "초상",
     "glosses": [
      "funeral",
-     "portrait"
+     "reflection; depiction"
     ],
     "audio": [
      "audio/2bd29c391cabe283.mp3"
@@ -21095,7 +21097,7 @@
     "word": "촌",
     "pron": "촌",
     "glosses": [
-     "rural area; countryside",
+     "village",
      "chon"
     ],
     "audio": [
@@ -21151,7 +21153,7 @@
     "word": "총각",
     "pron": "총각",
     "glosses": [
-     "bachelor; single man"
+     "virgin; male virgin"
     ],
     "audio": [
      "audio/3c0ec494a1c99133.mp3"
@@ -21186,7 +21188,7 @@
     "word": "총장",
     "pron": "총장",
     "glosses": [
-     "secretary general; chief of staff"
+     "university president"
     ],
     "audio": [
      "audio/835645bcfaf91436.mp3"
@@ -21311,7 +21313,7 @@
     "word": "추진",
     "pron": "추진",
     "glosses": [
-     "propulsion; pushing; driving"
+     "pushing ahead; promotion"
     ],
     "audio": [
      "audio/414d4ec664af8e59.mp3"
@@ -21346,7 +21348,7 @@
     "word": "추진하다",
     "pron": "추진하다",
     "glosses": [
-     "propel; push; drive"
+     "push ahead; promote"
     ],
     "audio": [
      "audio/b4f4963e5567958d.mp3"
@@ -21381,7 +21383,7 @@
     "word": "춘심",
     "pron": "춘심",
     "glosses": [
-     "sexual desire; lust"
+     "spring sentiments"
     ],
     "audio": [
      "audio/9384d18fde3ed673.mp3"
@@ -21416,7 +21418,7 @@
     "word": "춘정",
     "pron": "춘정",
     "glosses": [
-     "sexual desire; lust"
+     "spring sentiments"
     ],
     "audio": [
      "audio/6aac97c9c1c5d5ef.mp3"
@@ -21592,7 +21594,7 @@
     "word": "출전",
     "pron": "출쩐",
     "glosses": [
-     "going to war"
+     "go to a sports game"
     ],
     "audio": [
      "audio/8310008527398a57.mp3"
@@ -21607,7 +21609,7 @@
     "word": "출정",
     "pron": "출쩡",
     "glosses": [
-     "joining the army"
+     "going to war; attack"
     ],
     "audio": [
      "audio/be0830a1da7410a7.mp3"
@@ -21627,7 +21629,7 @@
     "word": "출전하다",
     "pron": "출쩐하다",
     "glosses": [
-     "go to war"
+     "go to a sports game"
     ],
     "audio": [
      "audio/2785db48ef30d0bf.mp3"
@@ -21642,7 +21644,7 @@
     "word": "출정하다",
     "pron": "출쩡하다",
     "glosses": [
-     "join the army"
+     "go to war; attack"
     ],
     "audio": [
      "audio/12d5e0342593e636.mp3"
@@ -21663,7 +21665,7 @@
     "pron": "충전",
     "glosses": [
      "filling in; filling up",
-     "recharging"
+     "refreshment; relaxation"
     ],
     "audio": [
      "audio/36d943f85f4cdc34.mp3"
@@ -21784,7 +21786,7 @@
     "word": "타성",
     "pron": "타성",
     "glosses": [
-     "habit"
+     "inertia"
     ],
     "audio": [
      "audio/4433bf6fcc4e038c.mp3"
@@ -21820,9 +21822,9 @@
     "word": "탕",
     "pron": "탕",
     "glosses": [
-     "tang",
-     "public bath",
-     "number of trips"
+     "thick soup",
+     "bath tub",
+     "number of doing something"
     ],
     "audio": [
      "audio/49b1631a4275a1a5.mp3",
@@ -21846,7 +21848,7 @@
     "word": "특선",
     "pron": "특썬",
     "glosses": [
-     "special selection; specially-selected thing"
+     "special selection; specially-selected work"
     ],
     "audio": [
      "audio/e1271e95c2365341.mp3"
@@ -21987,7 +21989,7 @@
     "word": "파란",
     "pron": "파란",
     "glosses": [
-     "ripple; wave"
+     "trouble; change"
     ],
     "audio": [
      "audio/1d4ed584cf5d2d13.mp3"
@@ -22023,7 +22025,7 @@
     "word": "파산",
     "pron": "파산",
     "glosses": [
-     "going bankrupt; going broke"
+     "bankruptcy process"
     ],
     "audio": [
      "audio/1a47f345186ac87f.mp3"
@@ -22038,7 +22040,7 @@
     "word": "파상",
     "pron": "파상",
     "glosses": [
-     "being wavy"
+     "being repetitive; being on and off"
     ],
     "audio": [
      "audio/e5b55cb286c37c1c.mp3"
@@ -22169,7 +22171,7 @@
     "glosses": [
      "party; side",
      "being compiled; being edited",
-     "direction"
+     "side; party"
     ],
     "audio": [
      "audio/351e6ba1330f8f71.mp3",
@@ -22294,7 +22296,7 @@
     "word": "평평하다",
     "pron": "평평하다",
     "glosses": [
-     "even; flat; wide"
+     "plain; common"
     ],
     "audio": [
      "audio/ed2fd74429762d03.mp3"
@@ -22314,7 +22316,7 @@
     "word": "편하다",
     "pron": "편하다",
     "glosses": [
-     "comfortable; easy; peaceful"
+     "handy; easy; simple; convenient"
     ],
     "audio": [
      "audio/8100dce3b18696fd.mp3"
@@ -22364,7 +22366,7 @@
     "word": "평정",
     "pron": "평정",
     "glosses": [
-     "suppression; repression",
+     "subjugation",
      "composure; peace of mind"
     ],
     "audio": [
@@ -22385,7 +22387,7 @@
     "word": "표면",
     "pron": "표면",
     "glosses": [
-     "surface"
+     "outside"
     ],
     "audio": [
      "audio/2da9a039feb9d88e.mp3"
@@ -22435,7 +22437,7 @@
     "word": "풍",
     "pron": "풍",
     "glosses": [
-     "look; image"
+     "manners"
     ],
     "audio": [
      "audio/d8f1edd936d88d65.mp3"
@@ -22455,7 +22457,7 @@
     "word": "푼수",
     "pron": "푼수",
     "glosses": [
-     "situation; state"
+     "idiot"
     ],
     "audio": [
      "audio/f64bcfe0f8a10b73.mp3"
@@ -22469,7 +22471,9 @@
    "ㅇ": {
     "word": "풍수",
     "pron": "풍수",
-    "glosses": [],
+    "glosses": [
+     "feng-shui"
+    ],
     "audio": [
      "audio/08e5133017fedcd3.mp3"
     ],
@@ -22488,7 +22492,7 @@
     "word": "풍선",
     "pron": "풍선",
     "glosses": [
-     "balloon"
+     "rubber balloon"
     ],
     "audio": [
      "audio/83c71dc1295b442c.mp3"
@@ -22558,9 +22562,9 @@
     "word": "한",
     "pron": "한",
     "glosses": [
-     "one",
+     "approximate",
      "han",
-     "limit; end; bound"
+     "being as long as; being as far as"
     ],
     "audio": [
      "audio/e62e0fe39ac40261.mp3",
@@ -22632,7 +22636,7 @@
     "word": "한문",
     "pron": "한문",
     "glosses": [
-     "classical Chinese"
+     "Chinese text"
     ],
     "audio": [
      "audio/69223a1acf29d618.mp3"
@@ -22702,7 +22706,7 @@
     "word": "한시",
     "pron": "한시",
     "glosses": [
-     "same time",
+     "moment",
      "Chinese poem; Chinese poetry"
     ],
     "audio": [
@@ -22826,7 +22830,7 @@
     "word": "합성",
     "pron": "합썽",
     "glosses": [
-     "synthesis; compound"
+     "compounding; compound formation"
     ],
     "audio": [
      "audio/461162ae3af867eb.mp3"
@@ -22861,7 +22865,7 @@
     "word": "해병",
     "pron": "해병",
     "glosses": [
-     "marine"
+     "sailor"
     ],
     "audio": [
      "audio/ee03658fd72e21a6.mp3"
@@ -22882,7 +22886,7 @@
     "pron": "해산",
     "glosses": [
      "delivery; childbirth",
-     "dispersal; breakup"
+     "dissolution; disbandment"
     ],
     "audio": [
      "audio/7a038a5d20c19a4f.mp3"
@@ -22932,6 +22936,7 @@
     "word": "형",
     "pron": "형",
     "glosses": [
+     "big brother",
      "older brother",
      "type; form; kind"
     ],
@@ -22992,7 +22997,7 @@
     "word": "현세",
     "pron": "현세",
     "glosses": [
-     "this world; real world; today's world"
+     "this world; mundane world"
     ],
     "audio": [
      "audio/20e697674233c751.mp3"
@@ -23007,7 +23012,7 @@
     "word": "형세",
     "pron": "형세",
     "glosses": [
-     "condition; circumstances; situation"
+     "shape; geographical feature"
     ],
     "audio": [
      "audio/c643c86532a73d87.mp3"
@@ -23027,7 +23032,7 @@
     "word": "형편",
     "pron": "형편",
     "glosses": [
-     "situation; state"
+     "situation; condition; circumstances"
     ],
     "audio": [
      "audio/a7ff55de007ee499.mp3"
@@ -23077,7 +23082,7 @@
     "word": "호황",
     "pron": "호황",
     "glosses": [
-     "boom; prosperity; success"
+     "boom; prosperity"
     ],
     "audio": [
      "audio/67af64a0a9ad468d.mp3"
@@ -23132,7 +23137,7 @@
     "word": "혼돈",
     "pron": "혼돈",
     "glosses": [
-     "chaos; confusion; mix"
+     "chaos"
     ],
     "audio": [
      "audio/324410c3d10ff361.mp3"
@@ -23147,7 +23152,7 @@
     "word": "혼동",
     "pron": "혼동",
     "glosses": [
-     "confusion; muddledness; mix-up"
+     "fusion; mixture; merger"
     ],
     "audio": [
      "audio/a3b278291d983bf2.mp3"
@@ -23184,7 +23189,7 @@
     "word": "혼동되다",
     "pron": "혼동되다",
     "glosses": [
-     "get confused; get muddled up; be mixed up"
+     "be fused; be mixed; be merged"
     ],
     "audio": [
      "audio/9d8d9bd2524d3e52.mp3",
@@ -23241,8 +23246,8 @@
     "word": "혼수",
     "pron": "혼수",
     "glosses": [
-     "deep sleep; sound sleep; sopor",
-     "marriage articles"
+     "coma",
+     "wedding expenses"
     ],
     "audio": [
      "audio/e127846ee60da937.mp3"
@@ -23328,7 +23333,7 @@
     "pron": "화상",
     "glosses": [
      "burn; scald",
-     "picture; portrait"
+     "video; image"
     ],
     "audio": [
      "audio/186fadb7291f984f.mp3",
@@ -23456,7 +23461,7 @@
     "word": "환금",
     "pron": "환금",
     "glosses": [
-     "conversion"
+     "exchange; change"
     ],
     "audio": [
      "audio/9f4970253f622eb0.mp3"
@@ -23648,7 +23653,7 @@
     "word": "회항",
     "pron": "회항",
     "glosses": [
-     "flight; sailing"
+     "flight; sailing; operation; navigation"
     ],
     "audio": [
      "audio/9386a68e37f32073.mp3",
@@ -23687,7 +23692,7 @@
     "word": "회항하다",
     "pron": "회항하다",
     "glosses": [
-     "fly; sail"
+     "fly; sail; operate; navigate"
     ],
     "audio": [
      "audio/de37a9cff77f3169.mp3",
@@ -23724,7 +23729,7 @@
     "word": "후방",
     "pron": "후방",
     "glosses": [
-     "rear; back"
+     "rear"
     ],
     "audio": [
      "audio/0f01ca01ba06c3da.mp3"

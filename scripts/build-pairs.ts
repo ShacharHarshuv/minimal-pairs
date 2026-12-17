@@ -181,32 +181,79 @@ function toMp3(src: string, dest: string) {
   if (r.status !== 0) throw new Error("ffmpeg failed");
 }
 
+function audioHash(url: string) {
+  return createHash("sha1").update(url).digest("hex").slice(0, 16);
+}
+
 function localName(url: string) {
-  return createHash("sha1").update(url).digest("hex").slice(0, 16) + AUDIO_EXT;
+  return audioHash(url) + AUDIO_EXT;
 }
 
 async function fetchAudio(url: string, audioDir: string): Promise<boolean> {
   const dest = path.join(audioDir, localName(url));
   if (fs.existsSync(dest) && fs.statSync(dest).size > 0) return true;
-  const raw = path.join(
-    audioDir,
-    path.basename(localName(url), AUDIO_EXT) + path.extname(url).toLowerCase()
-  );
-  try {
-    const res = await fetch(url, {
-      headers: { "User-Agent": "minimal-pairs/0.2" },
-    });
-    if (!res.ok) throw new Error(String(res.status));
-    fs.writeFileSync(raw, Buffer.from(await res.arrayBuffer()));
-    toMp3(raw, dest);
-    fs.unlinkSync(raw);
-    return true;
-  } catch (e) {
+  const raw = path.join(audioDir, `.dl-${audioHash(url)}`);
+  for (let attempt = 0; attempt < 5; attempt++) {
     fs.rmSync(raw, { force: true });
-    fs.rmSync(dest, { force: true });
-    console.error("download failed", url, e);
-    return false;
+    const r = spawnSync(
+      "curl",
+      [
+        "-sfL",
+        "--connect-timeout",
+        "60",
+        "--max-time",
+        "120",
+        "-A",
+        "minimal-pairs/0.2",
+        "-o",
+        raw,
+        url,
+      ],
+      { stdio: "pipe" }
+    );
+    if (r.status === 0 && fs.existsSync(raw) && fs.statSync(raw).size > 0) {
+      try {
+        toMp3(raw, dest);
+        fs.unlinkSync(raw);
+        return true;
+      } catch (e) {
+        fs.rmSync(raw, { force: true });
+        fs.rmSync(dest, { force: true });
+        if (attempt === 4) console.error("transcode failed", url, e);
+      }
+    } else {
+      fs.rmSync(raw, { force: true });
+      fs.rmSync(dest, { force: true });
+      if (attempt === 4) {
+        console.error(
+          "download failed",
+          url,
+          r.stderr?.toString().trim() || r.status
+        );
+      }
+    }
+    if (attempt < 4) await new Promise((res) => setTimeout(res, 1000 * (attempt + 1)));
   }
+  return false;
+}
+
+async function mapPool<T, R>(
+  items: T[],
+  concurrency: number,
+  fn: (item: T) => Promise<R>
+) {
+  const out: R[] = new Array(items.length);
+  let i = 0;
+  async function worker() {
+    while (i < items.length) {
+      const j = i++;
+      out[j] = await fn(items[j]!);
+    }
+  }
+  await Promise.all(
+    Array.from({ length: Math.min(concurrency, items.length) }, () => worker())
+  );
+  return out;
 }
 
 function parseArgs() {
@@ -377,11 +424,9 @@ async function buildOneDrill(
       }
     }
     const ok = new Map<string, boolean>();
-    await Promise.all(
-      [...urls].sort().map(async (u) => {
-        ok.set(u, await fetchAudio(u, audioDir));
-      })
-    );
+    const sorted = [...urls].sort();
+    const results = await mapPool(sorted, 4, (u) => fetchAudio(u, audioDir));
+    for (let i = 0; i < sorted.length; i++) ok.set(sorted[i]!, results[i]!);
     console.error(
       `audio: ${[...ok.values()].filter(Boolean).length}/${
         urls.size

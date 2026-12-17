@@ -1,0 +1,85 @@
+{
+ "drillId": "kk-g-onset",
+ "contrast": [
+  "ㄲ",
+  "ㄱ"
+ ],
+ "contrastPosition": "onset",
+ "source": "한국어기초사전 (Basic Korean Dictionary), National Institute of Korean Language — CC BY-SA 2.0 KR",
+ "pairs": [
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㄲ": {
+    "word": "깐",
+    "pron": "깐",
+    "glosses": [
+     "considering; seeing"
+    ],
+    "audio": [
+     "audio/8f03bad918ee5143.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>k</b>an]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/30000/22000/38432_kkan.wav"
+    ]
+   },
+   "ㄱ": {
+    "word": "간",
+    "pron": "간",
+    "glosses": [
+     "saltiness",
+     "publication; issuing",
+     "liver"
+    ],
+    "audio": [
+     "audio/51fc35f761667b93.mp3",
+     "audio/6f20924b83328ce0.mp3"
+    ],
+    "level": "intermediate",
+    "ipa": "[<b>k</b>an]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/gan.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/50000/46000/16269_gan-.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㄲ": {
+    "word": "깡",
+    "pron": "깡",
+    "glosses": [
+     "guts; tenacity; persistence"
+    ],
+    "audio": [
+     "audio/3e66772225a6a030.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>k</b>aŋ]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/kkang.wav"
+    ]
+   },
+   "ㄱ": {
+    "word": "강",
+    "pron": "강",
+    "glosses": [
+     "river"
+    ],
+    "audio": [
+     "audio/73bfd84b6d60dace.mp3"
+    ],
+    "level": "beginner",
+    "ipa": "[<b>k</b>aŋ]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/gang.wav"
+    ]
+   },
+   "level": "advanced"
+  }
+ ]
+}

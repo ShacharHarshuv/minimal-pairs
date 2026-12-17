@@ -1,4 +1,7 @@
 node_modules
+build-pairs*.log
+static/audio/.dl-*
+
 data/krdict/
 data/raw_audio.json
 .history/

@@ -1,0 +1,187 @@
+{
+ "drillId": "m-ng-coda",
+ "contrast": [
+  "ㅁ",
+  "ㅇ"
+ ],
+ "contrastPosition": "coda",
+ "source": "한국어기초사전 (Basic Korean Dictionary), National Institute of Korean Language — CC BY-SA 2.0 KR",
+ "pairs": [
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "전담",
+    "pron": "전담",
+    "glosses": [
+     "being entirely responsible for; paying for something alone",
+     "specializing; being dedicated"
+    ],
+    "audio": [
+     "audio/21e2a2b489596ae5.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕʌnta<b>m</b>]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut2_2005/jeondam.wav"
+    ]
+   },
+   "ㅇ": {
+    "word": "전당",
+    "pron": "전당",
+    "glosses": [
+     "hall"
+    ],
+    "audio": [
+     "audio/58e4d4ae90ba6907.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕʌnta<b>ŋ</b>]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/11000/74318_jeon-dang.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "점성",
+    "pron": "점성",
+    "glosses": [
+     "viscosity"
+    ],
+    "audio": [
+     "audio/fc3e4a85954b8b4a.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕʌ<b>m</b>sʌŋ]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2006/jeomseong.wav"
+    ]
+   },
+   "ㅇ": {
+    "word": "정성",
+    "pron": "정성",
+    "glosses": [
+     "heart"
+    ],
+    "audio": [
+     "audio/536ef696f31ac395.mp3"
+    ],
+    "level": "intermediate",
+    "ipa": "[tɕʌ<b>ŋ</b>sʌŋ]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jeongseong.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "점장",
+    "pron": "점장",
+    "glosses": [
+     "store manager"
+    ],
+    "audio": [
+     "audio/e407354503e2b59d.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕʌ<b>m</b>tɕaŋ]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jeom-jang.wav"
+    ]
+   },
+   "ㅇ": {
+    "word": "정장",
+    "pron": "정장",
+    "glosses": [
+     "formal wear; suit"
+    ],
+    "audio": [
+     "audio/e5c730ae61db1393.mp3"
+    ],
+    "level": "intermediate",
+    "ipa": "[tɕʌ<b>ŋ</b>tɕaŋ]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jeong-jang.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "정념",
+    "pron": "정념",
+    "glosses": [
+     "emotion"
+    ],
+    "audio": [
+     "audio/bacf85403b332d1b.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕʌŋnjʌ<b>m</b>]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jeongnyeom.wav"
+    ]
+   },
+   "ㅇ": {
+    "word": "정녕",
+    "pron": "정녕",
+    "glosses": [
+     "really"
+    ],
+    "audio": [
+     "audio/e4b6333209334310.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕʌŋnjʌ<b>ŋ</b>]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2006/jeongnyeong.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "정담",
+    "pron": "정담",
+    "glosses": [
+     "truthful conversation"
+    ],
+    "audio": [
+     "audio/8faa7bb72a2acc6e.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕʌŋta<b>m</b>]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jeongdam.wav"
+    ]
+   },
+   "ㅇ": {
+    "word": "정당",
+    "pron": "정당",
+    "glosses": [
+     "party"
+    ],
+    "audio": [
+     "audio/290551a18a65fd30.mp3"
+    ],
+    "level": "intermediate",
+    "ipa": "[tɕʌŋta<b>ŋ</b>]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jeongdang.wav"
+    ]
+   },
+   "level": "advanced"
+  }
+ ]
+}

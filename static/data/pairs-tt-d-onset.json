@@ -1,0 +1,90 @@
+{
+ "drillId": "tt-d-onset",
+ "contrast": [
+  "ㄸ",
+  "ㄷ"
+ ],
+ "contrastPosition": "onset",
+ "source": "한국어기초사전 (Basic Korean Dictionary), National Institute of Korean Language — CC BY-SA 2.0 KR",
+ "pairs": [
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㄸ": {
+    "word": "딴",
+    "pron": "딴",
+    "glosses": [
+     "ttan",
+     "different; other; another"
+    ],
+    "audio": [
+     "audio/a530651ad298c221.mp3"
+    ],
+    "level": "intermediate",
+    "ipa": "[<b>t</b>an]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/digeut_2005/ttan.wav"
+    ]
+   },
+   "ㄷ": {
+    "word": "단",
+    "pron": "단",
+    "glosses": [
+     "hem",
+     "step; stair",
+     "gear"
+    ],
+    "audio": [
+     "audio/9e781af21dd6956e.mp3",
+     "audio/e0d492ef10b3a7c1.mp3",
+     "audio/318cde63783d2fe9.mp3"
+    ],
+    "level": "intermediate",
+    "ipa": "[<b>t</b>an]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/19000/24377_dan-.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/digeut_2005/dan.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/digeut_2005/dan-.wav"
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㄸ": {
+    "word": "땅",
+    "pron": "땅",
+    "glosses": [
+     "land"
+    ],
+    "audio": [
+     "audio/b469684cc98be4a8.mp3"
+    ],
+    "level": "beginner",
+    "ipa": "[<b>t</b>aŋ]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/digeut_2005/ttang.wav"
+    ]
+   },
+   "ㄷ": {
+    "word": "당",
+    "pron": "당",
+    "glosses": [
+     "sugar",
+     "political party",
+     "the present"
+    ],
+    "audio": [
+     "audio/309dd5b4a60931e8.mp3"
+    ],
+    "level": "intermediate",
+    "ipa": "[<b>t</b>aŋ]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/digeut_2005/dang.wav"
+    ]
+   },
+   "level": "intermediate"
+  }
+ ]
+}

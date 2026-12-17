@@ -1,0 +1,464 @@
+{
+ "drillId": "l-n-coda",
+ "contrast": [
+  "ㄹ",
+  "ㄴ"
+ ],
+ "contrastPosition": "coda",
+ "source": "한국어기초사전 (Basic Korean Dictionary), National Institute of Korean Language — CC BY-SA 2.0 KR",
+ "pairs": [
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㄹ": {
+    "word": "만발",
+    "pron": "만발",
+    "glosses": [
+     "full bloom"
+    ],
+    "audio": [
+     "audio/f9d3f5a65e62ba05.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[manpa<b>l</b>]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/50000/41000/50376_man-bal.wav"
+    ]
+   },
+   "ㄴ": {
+    "word": "만반",
+    "pron": "만반",
+    "glosses": [
+     "being fully ready"
+    ],
+    "audio": [
+     "audio/2057023ea3ca1f97.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[manpa<b>n</b>]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/50000/41000/50370_man-ban.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㄹ": {
+    "word": "발",
+    "pron": "발",
+    "glosses": [
+     "step",
+     "bal",
+     "strand"
+    ],
+    "audio": [
+     "audio/350b89ffcde91979.mp3",
+     "audio/0dd7a8336308279c.mp3",
+     "audio/0753f77a13691280.mp3"
+    ],
+    "level": "beginner",
+    "ipa": "[pa<b>l</b>]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bal.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/56556_bar-.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bal-.wav"
+    ]
+   },
+   "ㄴ": {
+    "word": "반",
+    "pron": "반",
+    "glosses": [
+     "half",
+     "class"
+    ],
+    "audio": [
+     "audio/52595c7ddc6ef9a5.mp3",
+     "audio/9097a166ded8a6a9.mp3"
+    ],
+    "level": "beginner",
+    "ipa": "[pa<b>n</b>]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/32000/57623_ban-.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/ban.wav"
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㄹ": {
+    "word": "발목",
+    "pron": "발목",
+    "glosses": [
+     "ankle"
+    ],
+    "audio": [
+     "audio/0c592a5453844c9a.mp3"
+    ],
+    "level": "intermediate",
+    "ipa": "[pa<b>l</b>mok]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/56817_balmok.wav"
+    ]
+   },
+   "ㄴ": {
+    "word": "반목",
+    "pron": "반목",
+    "glosses": [
+     "enmity; hostility; antagonism"
+    ],
+    "audio": [
+     "audio/8dc077fc9a1c9bdb.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[pa<b>n</b>mok]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/32000/57245_ban-mok.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㄹ": {
+    "word": "불",
+    "pron": "불",
+    "glosses": [
+     "fire",
+     "dollar"
+    ],
+    "audio": [
+     "audio/bf53111ec1055cf7.mp3"
+    ],
+    "level": "beginner",
+    "ipa": "[pu<b>l</b>]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bul.wav"
+    ]
+   },
+   "ㄴ": {
+    "word": "분",
+    "pron": "분",
+    "glosses": [
+     "person",
+     "powder",
+     "anger; wrath"
+    ],
+    "audio": [
+     "audio/044acdbf9ddfb4e1.mp3",
+     "audio/cf49a2f7ad6d6486.mp3"
+    ],
+    "level": "beginner",
+    "ipa": "[pu<b>n</b>]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bun.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/07000/59407_bun-.wav"
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㄹ": {
+    "word": "선불",
+    "pron": "선불",
+    "glosses": [
+     "advance payment; prepayment"
+    ],
+    "audio": [
+     "audio/00f2df9d4abb7c1b.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[sʌnpu<b>l</b>]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/seonbul.wav"
+    ]
+   },
+   "ㄴ": {
+    "word": "선분",
+    "pron": "선분",
+    "glosses": [
+     "line segment"
+    ],
+    "audio": [
+     "audio/5a5a8d30f401beaf.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[sʌnpu<b>n</b>]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2006/seonbun.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㄹ": {
+    "word": "성불",
+    "pron": "성불",
+    "glosses": [
+     "death"
+    ],
+    "audio": [
+     "audio/ef4bef730a6d6f53.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[sʌŋpu<b>l</b>]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/seongbul.wav"
+    ]
+   },
+   "ㄴ": {
+    "word": "성분",
+    "pron": "성분",
+    "glosses": [
+     "ingredient"
+    ],
+    "audio": [
+     "audio/76e91f1ba71f0384.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[sʌŋpu<b>n</b>]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/seongbun.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㄹ": {
+    "word": "전설",
+    "pron": "전설",
+    "glosses": [
+     "legend"
+    ],
+    "audio": [
+     "audio/95f1a5810218e026.mp3"
+    ],
+    "level": "intermediate",
+    "ipa": "[tɕʌnsʌ<b>l</b>]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jeonseol.wav"
+    ]
+   },
+   "ㄴ": {
+    "word": "전선",
+    "pron": "전선",
+    "glosses": [
+     "front",
+     "cable"
+    ],
+    "audio": [
+     "audio/21711aff829bea95.mp3",
+     "audio/cbafa9aaf6cde69c.mp3",
+     "audio/1ef1c179e3d41d3c.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕʌnsʌ<b>n</b>]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jeonseon.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/11000/74029_jeon-seon.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jeon-seon.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㄹ": {
+    "word": "전실",
+    "pron": "전실",
+    "glosses": [
+     "ex-wife"
+    ],
+    "audio": [
+     "audio/830b262b7d973ec6.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕʌnsi<b>l</b>]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jeonsil.wav"
+    ]
+   },
+   "ㄴ": {
+    "word": "전신",
+    "pron": "전신",
+    "glosses": [
+     "whole body; full body",
+     "former identity",
+     "telegraph"
+    ],
+    "audio": [
+     "audio/cb5902824e21be7f.mp3",
+     "audio/cfc41136dce21614.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕʌnsi<b>n</b>]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jeonsin.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/12000/74711_jeon-sin.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㄹ": {
+    "word": "절반",
+    "pron": "절반",
+    "glosses": [
+     "half"
+    ],
+    "audio": [
+     "audio/c057473dbfdd2433.mp3"
+    ],
+    "level": "intermediate",
+    "ipa": "[tɕʌ<b>l</b>pan]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2006/jeolban.wav"
+    ]
+   },
+   "ㄴ": {
+    "word": "전반",
+    "pron": "전반",
+    "glosses": [
+     "whole",
+     "first half"
+    ],
+    "audio": [
+     "audio/41425b63f35b2b82.mp3"
+    ],
+    "level": "intermediate",
+    "ipa": "[tɕʌ<b>n</b>pan]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/11000/92504_jeonban.wav"
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㄹ": {
+    "word": "정실",
+    "pron": "정실",
+    "glosses": [
+     "primary wife",
+     "nepotism"
+    ],
+    "audio": [
+     "audio/d4545ed777f38b96.mp3",
+     "audio/ff54bfa121a7d26a.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕʌŋsi<b>l</b>]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2006/jeong-sil.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jeongsil.wav"
+    ]
+   },
+   "ㄴ": {
+    "word": "정신",
+    "pron": "정신",
+    "glosses": [
+     "philosophy; spirit"
+    ],
+    "audio": [
+     "audio/9232eebc98f8ba28.mp3"
+    ],
+    "level": "intermediate",
+    "ipa": "[tɕʌŋsi<b>n</b>]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jeongsin.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㄹ": {
+    "word": "팔",
+    "pron": "팔",
+    "glosses": [
+     "arm",
+     "eight",
+     "eighth"
+    ],
+    "audio": [
+     "audio/7404cf15e9a28c12.mp3"
+    ],
+    "level": "beginner",
+    "ipa": "[pʰa<b>l</b>]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/pieup_2005/pal.wav"
+    ]
+   },
+   "ㄴ": {
+    "word": "판",
+    "pron": "판",
+    "glosses": [
+     "occasion; scene",
+     "round; game",
+     "block"
+    ],
+    "audio": [
+     "audio/9a31e385681f827c.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[pʰa<b>n</b>]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/pieup_2005/pan.wav"
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㄹ": {
+    "word": "풀",
+    "pron": "풀",
+    "glosses": [
+     "starch; adhesive",
+     "grass; herb; weed",
+     "spirit; heart"
+    ],
+    "audio": [
+     "audio/3deddfc20245a006.mp3"
+    ],
+    "level": "intermediate",
+    "ipa": "[pʰu<b>l</b>]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/50000/43000/83621_pul.wav"
+    ]
+   },
+   "ㄴ": {
+    "word": "푼",
+    "pron": "푼",
+    "glosses": [
+     "pun"
+    ],
+    "audio": [
+     "audio/4d8aee1847e7cc81.mp3"
+    ],
+    "level": "advanced",
+    "ipa": "[pʰu<b>n</b>]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/38000/83614_pun-.wav"
+    ]
+   },
+   "level": "advanced"
+  }
+ ]
+}
