@@ -59,7 +59,7 @@
 			try {
 				const saved = localStorage.getItem('mp-drill');
 				if (saved && saved !== drill.id) {
-					goto(`?drill=${saved}`, { replaceState: true, invalidateAll: true });
+					goto(`?drill=${saved}`, { replaceState: true, refreshAll: true });
 				}
 			} catch {
 				/* ignore */
@@ -78,11 +78,14 @@
 	function rebuildPool() {
 		pool = buildPool(pairsData, prefs);
 		deck = [];
+		cur = null;
 	}
 
-	function pairKey(p: Pair) {
-		const wa = (p[contrastA] as WordSide).word;
-		const wb = (p[contrastB] as WordSide).word;
+	function pairKey(p: Pair, contrast: [string, string] = pairsData.contrast) {
+		const [a, b] = contrast;
+		const wa = (p[a] as WordSide | undefined)?.word;
+		const wb = (p[b] as WordSide | undefined)?.word;
+		if (!wa || !wb) return '';
 		return `${wa}\0${wb}`;
 	}
 
@@ -90,7 +93,8 @@
 		if (!deck.length) deck = shuffle(pool.slice());
 		let p = deck.pop()!;
 		const prev = untrack(() => cur?.pair);
-		if (prev && pairKey(p) === pairKey(prev) && pool.length > 1) {
+		const prevKey = prev ? pairKey(prev) : '';
+		if (prevKey && pairKey(p) === prevKey && pool.length > 1) {
 			deck.unshift(p);
 			p = deck.pop()!;
 		}
@@ -177,7 +181,7 @@
 			/* ignore */
 		}
 		score = { right: 0, total: 0 };
-		goto(`?drill=${id}`, { invalidateAll: true });
+		goto(`?drill=${id}`, { refreshAll: true });
 	}
 
 	function digitCardIndex(e: KeyboardEvent): number | null {
