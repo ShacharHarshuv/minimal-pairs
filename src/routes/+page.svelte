@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { onMount } from 'svelte';
-	import type { Pair, Prefs, Round } from '#lib/pairs.ts';
+	import { onMount, untrack } from 'svelte';
+	import type { Pair, Prefs, Round, WordSide } from '#lib/pairs.ts';
 	import {
 		buildPool,
 		chanceCorrected,
@@ -8,10 +8,13 @@
 		shuffle,
 		syllableChars
 	} from '#lib/quiz.ts';
+	import { goto } from '$app/navigation';
+	import { page } from '$app/state';
 	import type { PageProps } from './$types';
 
 	let { data }: PageProps = $props();
 
+	const drill = $derived(data.drill);
 	const pairsData = $derived(data.data);
 	const [contrastA, contrastB] = $derived(pairsData.contrast);
 
@@ -52,6 +55,16 @@
 		} catch {
 			/* ignore */
 		}
+		if (!page.url.searchParams.get('drill')) {
+			try {
+				const saved = localStorage.getItem('mp-drill');
+				if (saved && saved !== drill.id) {
+					goto(`?drill=${saved}`, { replaceState: true, invalidateAll: true });
+				}
+			} catch {
+				/* ignore */
+			}
+		}
 	}
 
 	function savePrefs() {
@@ -67,10 +80,17 @@
 		deck = [];
 	}
 
+	function pairKey(p: Pair) {
+		const wa = (p[contrastA] as WordSide).word;
+		const wb = (p[contrastB] as WordSide).word;
+		return `${wa}\0${wb}`;
+	}
+
 	function drawPair(): Pair | undefined {
 		if (!deck.length) deck = shuffle(pool.slice());
 		let p = deck.pop()!;
-		if (cur && p === cur.pair && pool.length > 1) {
+		const prev = untrack(() => cur?.pair);
+		if (prev && pairKey(p) === pairKey(prev) && pool.length > 1) {
 			deck.unshift(p);
 			p = deck.pop()!;
 		}
@@ -148,8 +168,16 @@
 
 	function onPrefChange() {
 		savePrefs();
-		rebuildPool();
-		newRound();
+	}
+
+	function onDrillChange(id: string) {
+		try {
+			localStorage.setItem('mp-drill', id);
+		} catch {
+			/* ignore */
+		}
+		score = { right: 0, total: 0 };
+		goto(`?drill=${id}`, { invalidateAll: true });
 	}
 
 	function digitCardIndex(e: KeyboardEvent): number | null {
@@ -206,24 +234,27 @@
 		}
 	}
 
+	$effect(() => {
+		if (typeof window === 'undefined') return;
+		drill.id;
+		pairsData;
+		levelFilter;
+		whereFilter;
+		untrack(() => {
+			try {
+				loadError = null;
+				rebuildPool();
+				newRound();
+			} catch (e) {
+				loadError = e instanceof Error ? e.message : 'unknown error';
+				hint = `Could not load the word list (${loadError}).`;
+				cur = null;
+			}
+		});
+	});
+
 	onMount(() => {
 		readPrefs();
-		try {
-			rebuildPool();
-			const p = drawPair();
-			if (p) {
-				cur = {
-					pair: p,
-					target: Math.random() < 0.5 ? contrastA : contrastB,
-					sides: makeSides(p, pairsData.contrast),
-					answer: null
-				};
-				hint = 'Tap the speaker to hear the first word.';
-			}
-		} catch (e) {
-			loadError = e instanceof Error ? e.message : 'unknown error';
-			hint = `Could not load the word list (${loadError}).`;
-		}
 
 		const keydown = (e: KeyboardEvent) => onKeydown(e);
 		const keyup = (e: KeyboardEvent) => {
@@ -240,7 +271,7 @@
 </script>
 
 <svelte:head>
-	<title>{contrastA} or {contrastB} minimal pairs</title>
+	<title>{drill.heading} minimal pairs</title>
 	<meta
 		name="description"
 		content="Korean minimal-pair listening drill with native-speaker audio from the Basic Korean Dictionary."
@@ -261,14 +292,8 @@
 		<div class="mx-auto max-w-[860px]">
 			<div class="flex flex-wrap items-baseline justify-between gap-2 gap-x-5">
 				<h1 class="m-0 font-[family-name:var(--font-display)] text-[clamp(32px,6vw,48px)] leading-[1.05] font-extrabold">
-					{contrastA} or {contrastB}?
-					<small class="mt-1.5 block text-base font-medium opacity-80">
-						{#if pairsData.contrastPosition === 'coda'}
-							Listen for [n] vs [ŋ] (e.g. 반 / 방).
-						{:else}
-							Listen for the contrast in each pair.
-						{/if}
-					</small>
+					{drill.heading}
+					<small class="mt-1.5 block text-base font-medium opacity-80">{drill.blurb}</small>
 				</h1>
 				<div class="flex gap-[18px] text-[15px] opacity-95" aria-live="polite">
 					<div>
@@ -424,6 +449,18 @@
 			<div
 				class="mt-7 flex flex-wrap items-center gap-2.5 gap-x-6 border-t border-[var(--line)] pt-[18px] text-[15px] text-[var(--mute)]"
 			>
+				<label class="flex items-center gap-2">
+					Drill
+					<select
+						class="min-h-11 rounded-[10px] border border-[var(--line)] bg-[var(--card)] px-2.5 text-base"
+						value={drill.id}
+						onchange={(e) => onDrillChange(e.currentTarget.value)}
+					>
+						{#each data.drills as d (d.id)}
+							<option value={d.id}>{d.heading}</option>
+						{/each}
+					</select>
+				</label>
 				<label class="flex items-center gap-2">
 					Words
 					<select

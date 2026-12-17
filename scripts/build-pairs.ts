@@ -12,6 +12,7 @@ import {
   hasSpellingVariant,
 } from "./lib/hangul.js";
 import { pronIpaMarkup } from "./lib/ipa.js";
+import { drillById, drills, type DrillDefinition } from "../drills.config.ts";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const HANGUL = /^[가-힣]+$/;
@@ -211,11 +212,14 @@ async function fetchAudio(url: string, audioDir: string): Promise<boolean> {
 function parseArgs() {
   const argv = process.argv.slice(2);
   let noDownload = false;
-  let contrast: [string, string] = ["ㅂ", "ㅍ"];
-  let position: "onset" | "coda" = "onset";
+  let drillId: string | undefined;
+  let contrast: [string, string] | undefined;
+  let position: "onset" | "coda" | undefined;
   for (let i = 0; i < argv.length; i++) {
     if (argv[i] === "--no-download") noDownload = true;
-    else if (argv[i] === "--contrast" && argv[i + 1] && argv[i + 2]) {
+    else if (argv[i] === "--drill" && argv[i + 1]) {
+      drillId = argv[++i];
+    } else if (argv[i] === "--contrast" && argv[i + 1] && argv[i + 2]) {
       contrast = [argv[i + 1]!, argv[i + 2]!];
       i += 2;
     } else if (
@@ -226,30 +230,48 @@ function parseArgs() {
       i++;
     }
   }
-  return { noDownload, contrast, position };
+  return { noDownload, drillId, contrast, position };
 }
 
-async function main() {
-  const {
-    noDownload,
-    contrast: [a, b],
-    position,
-  } = parseArgs();
-  const byPron = new Map<string, { e: Entry; url: string }[]>();
-  const entries = parseEntries(path.join(ROOT, "data", "krdict"));
-  for (const e of entries) {
-    for (const [pron, url] of e.prons) {
-      const p = normPron(pron);
-      if (!p) continue;
-      const list = byPron.get(p) ?? [];
-      list.push({ e, url });
-      byPron.set(p, list);
+function resolveDrillTargets(
+  args: ReturnType<typeof parseArgs>
+): DrillDefinition[] {
+  if (args.drillId) {
+    const d = drillById(args.drillId);
+    if (!d) {
+      console.error(
+        `Unknown drill id "${args.drillId}". Options: ${drills
+          .map((x) => x.id)
+          .join(", ")}`
+      );
+      process.exit(1);
     }
+    return [d];
   }
-  console.error(
-    `${entries.length} recorded single-word entries, ${byPron.size} distinct pronunciations`
-  );
+  if (args.contrast || args.position) {
+    const contrast = args.contrast ?? ["ㅂ", "ㅍ"];
+    const position = args.position ?? "onset";
+    return [
+      {
+        id: "_cli",
+        contrast,
+        position,
+        heading: "",
+        blurb: "",
+        dataFile: `pairs-${contrast.join("-")}-${position}.json`,
+      },
+    ];
+  }
+  return [...drills];
+}
 
+async function buildOneDrill(
+  drill: DrillDefinition,
+  noDownload: boolean,
+  byPron: Map<string, { e: Entry; url: string }[]>
+) {
+  const [a, b] = drill.contrast;
+  const position = drill.position;
   type Side = {
     word: string;
     pron: string;
@@ -381,12 +403,13 @@ async function main() {
     outPairs.push(...kept);
   }
 
-  const dest = path.join(ROOT, "static", "data", "pairs.json");
+  const dest = path.join(ROOT, "static", "data", drill.dataFile);
   fs.mkdirSync(path.dirname(dest), { recursive: true });
   fs.writeFileSync(
     dest,
     JSON.stringify(
       {
+        drillId: drill.id,
         contrast: [a, b],
         contrastPosition: position,
         source:
@@ -406,9 +429,31 @@ async function main() {
   }
   const initial = outPairs.filter((p) => p.wordInitial).length;
   console.error(
-    `${outPairs.length} pairs (${initial} word-initial); by level:`,
+    `[${drill.id}] ${outPairs.length} pairs (${initial} word-initial); by level:`,
     byLevel
   );
+}
+
+async function main() {
+  const args = parseArgs();
+  const targets = resolveDrillTargets(args);
+  const byPron = new Map<string, { e: Entry; url: string }[]>();
+  const entries = parseEntries(path.join(ROOT, "data", "krdict"));
+  for (const e of entries) {
+    for (const [pron, url] of e.prons) {
+      const p = normPron(pron);
+      if (!p) continue;
+      const list = byPron.get(p) ?? [];
+      list.push({ e, url });
+      byPron.set(p, list);
+    }
+  }
+  console.error(
+    `${entries.length} recorded single-word entries, ${byPron.size} distinct pronunciations`
+  );
+  for (const drill of targets) {
+    await buildOneDrill(drill, args.noDownload, byPron);
+  }
 }
 
 main().catch((e) => {
