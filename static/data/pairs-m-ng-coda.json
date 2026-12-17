@@ -11,6 +11,4400 @@
    "position": 1,
    "wordInitial": false,
    "ㅁ": {
+    "word": "가늠",
+    "pron": "가늠",
+    "glosses": [
+     "judgment; guess"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2006/ganeum.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[kanɯ<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "가능",
+    "pron": "가능",
+    "glosses": [
+     "possibility; potentiality"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/50000/44000/15310_ga-neung.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[kanɯ<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "가늠하다",
+    "pron": "가늠하다",
+    "glosses": [
+     "guess; estimate"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/30000/21000/28115_ganeumhada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[kanɯ<b>m</b>hata]"
+   },
+   "ㅇ": {
+    "word": "가능하다",
+    "pron": "가능하다",
+    "glosses": [
+     "possible; able"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/50000/44000/62658_ga-neunghada.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[kanɯ<b>ŋ</b>hata]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "가담하다",
+    "pron": "가담하다",
+    "glosses": [
+     "participate; engage"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/gadamhada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[kata<b>m</b>hata]"
+   },
+   "ㅇ": {
+    "word": "가당하다",
+    "pron": "가당하다",
+    "glosses": [
+     "equal to"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/50000/44000/28173_ga-danghada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[kata<b>ŋ</b>hata]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "감",
+    "pron": "감",
+    "glosses": [
+     "persimmon",
+     "object; material",
+     "reception"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/30000/21000/70707_gam-.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2006/gam-.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[ka<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "강",
+    "pron": "강",
+    "glosses": [
+     "river"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/gang.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[ka<b>ŋ</b>]"
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "감당",
+    "pron": "감당",
+    "glosses": [
+     "handling"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/gamdang.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ka<b>m</b>taŋ]"
+   },
+   "ㅇ": {
+    "word": "강당",
+    "pron": "강당",
+    "glosses": [
+     "lecture hall; auditorium"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/32000/85864_gang-dang.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ka<b>ŋ</b>taŋ]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "감도",
+    "pron": "감도",
+    "glosses": [
+     "reception"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/50000/46000/17225_gam-do.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ka<b>m</b>to]"
+   },
+   "ㅇ": {
+    "word": "강도",
+    "pron": "강도",
+    "glosses": [
+     "solidity",
+     "strength",
+     "robbery"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/gangdo.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/32000/91524_gang-do.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[ka<b>ŋ</b>to]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "감독",
+    "pron": "감독",
+    "glosses": [
+     "director; coach"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/gamdok.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[ka<b>m</b>tok]"
+   },
+   "ㅇ": {
+    "word": "강독",
+    "pron": "강독",
+    "glosses": [
+     "literature lecture "
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/32000/20964_gang-dog.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ka<b>ŋ</b>tok]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "감사",
+    "pron": "감사",
+    "glosses": [
+     "gratitude; appreciation; thanks",
+     "inspection; audit",
+     "inspection; investigation"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/50000/46000/46944_gam-sa.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2006/gamsa.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[ka<b>m</b>sa]"
+   },
+   "ㅇ": {
+    "word": "강사",
+    "pron": "강사",
+    "glosses": [
+     "lecturer; instructor",
+     "instructor"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/32000/19179_gang-sa.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2006/gang-sa.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[ka<b>ŋ</b>sa]"
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "감산",
+    "pron": "감산",
+    "glosses": [
+     "production cut; reduction"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/50000/46000/14234_gam-san.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ka<b>m</b>san]"
+   },
+   "ㅇ": {
+    "word": "강산",
+    "pron": "강산",
+    "glosses": [
+     "country; land",
+     "strong acid"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/gangsan.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ka<b>ŋ</b>san]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "감성",
+    "pron": "감성",
+    "glosses": [
+     "sensitivity; sensibility"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/50000/46000/31683_gam-seong.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ka<b>m</b>sʌŋ]"
+   },
+   "ㅇ": {
+    "word": "강성",
+    "pron": "강성",
+    "glosses": [
+     "aggressive temperament"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/gangseong.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ka<b>ŋ</b>sʌŋ]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "감세",
+    "pron": "감세",
+    "glosses": [
+     "tax reduction"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/50000/46000/31698_gam-se.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ka<b>m</b>se]"
+   },
+   "ㅇ": {
+    "word": "강세",
+    "pron": "강세",
+    "glosses": [
+     "stress; emphasis; accent"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/gangse.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ka<b>ŋ</b>se]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "감수",
+    "pron": "감수",
+    "glosses": [
+     "putting up with; enduring",
+     "proofreading; editing; advising"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/gamsu.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ka<b>m</b>su]"
+   },
+   "ㅇ": {
+    "word": "강수",
+    "pron": "강수",
+    "glosses": [
+     "aggressive move"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/17000/20990_gangsu.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ka<b>ŋ</b>su]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "감시",
+    "pron": "감시",
+    "glosses": [
+     "surveillance; observation; watch"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/gamsi.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[ka<b>m</b>si]"
+   },
+   "ㅇ": {
+    "word": "강시",
+    "pron": "강시",
+    "glosses": [
+     "frozen corpse"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/32000/20571_gang-si.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ka<b>ŋ</b>si]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "감자",
+    "pron": "감자",
+    "glosses": [
+     "potato",
+     "capital reduction"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/gamja.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/50000/46000/15198_gam-ja.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[ka<b>m</b>tɕa]"
+   },
+   "ㅇ": {
+    "word": "강자",
+    "pron": "강자",
+    "glosses": [
+     "powerful person; influential person"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2006/gangja.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ka<b>ŋ</b>tɕa]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "감점",
+    "pron": "감쩜",
+    "glosses": [
+     "point deduction"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/50000/46000/15229_gam-jjeom.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[ka<b>m</b>tɕʌm]"
+   },
+   "ㅇ": {
+    "word": "강점",
+    "pron": "강쩜",
+    "glosses": [
+     "strengths"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2006/gangjjeom.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[ka<b>ŋ</b>tɕʌm]"
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "감정",
+    "pron": "감정",
+    "glosses": [
+     "emotion; feeling; sentiment",
+     "grudge; animosity",
+     "judgment; expert opinion"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/50000/46000/17312_gam-jeong.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2006/gam-jeong.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2006/gamjeong.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[ka<b>m</b>tɕʌŋ]"
+   },
+   "ㅇ": {
+    "word": "강정",
+    "pron": "강정",
+    "glosses": [
+     "gangjeong; sweet rice puffs"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2006/gangjeong.wav"
+    ],
+    "level": "none",
+    "ipa": "[ka<b>ŋ</b>tɕʌŋ]"
+   },
+   "level": "none"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "감하다",
+    "pron": "감하다",
+    "glosses": [
+     "reduce; lower"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/50000/46000/22745_gam-hada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ka<b>m</b>hata]"
+   },
+   "ㅇ": {
+    "word": "강하다",
+    "pron": "강하다",
+    "glosses": [
+     "strong; firm",
+     "resistant"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/32000/64002_ganghada.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[ka<b>ŋ</b>hata]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "감행",
+    "pron": "감행",
+    "glosses": [
+     "action taken resolutely"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/32000/20205_gam-haeng.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ka<b>m</b>hɛŋ]"
+   },
+   "ㅇ": {
+    "word": "강행",
+    "pron": "강행",
+    "glosses": [
+     "enforcement"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/50000/49000/22740_gang-haeng.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ka<b>ŋ</b>hɛŋ]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "감행되다",
+    "pron": "감행되다",
+    "glosses": [
+     "be carried out resolutely"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2006/gam-haengdoeda.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2006/gam-haengdweda.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ka<b>m</b>hɛŋtøta]"
+   },
+   "ㅇ": {
+    "word": "강행되다",
+    "pron": "강행되다",
+    "glosses": [
+     "be enforced"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/32000/22726_gang-haengdoeda.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/32000/22726_gang-haengdweda.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ka<b>ŋ</b>hɛŋtøta]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "감행하다",
+    "pron": "감행하다",
+    "glosses": [
+     "venture; go ahead with"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/32000/22782_gam-haenghada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ka<b>m</b>hɛŋhata]"
+   },
+   "ㅇ": {
+    "word": "강행하다",
+    "pron": "강행하다",
+    "glosses": [
+     "enforce"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/32000/22720_gang-haenghada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ka<b>ŋ</b>hɛŋhata]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "감호",
+    "pron": "감호",
+    "glosses": [
+     "care and custody; superintendence"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/gamho.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ka<b>m</b>ho]"
+   },
+   "ㅇ": {
+    "word": "강호",
+    "pron": "강호",
+    "glosses": [
+     "countryside; nature",
+     "powerful person; powerful group"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/gangho.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ka<b>ŋ</b>ho]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "감화",
+    "pron": "감화",
+    "glosses": [
+     "influence"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/32000/20325_gam-hwa.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ka<b>m</b>hwa]"
+   },
+   "ㅇ": {
+    "word": "강화",
+    "pron": "강화",
+    "glosses": [
+     "reinforcement; tightening; intensification"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/ganghwa.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ka<b>ŋ</b>hwa]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "감화되다",
+    "pron": "감화되다",
+    "glosses": [
+     "be influenced; be inspired"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/32000/22812_gam-hwadoeda.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/32000/22812_gam-hwadweda.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ka<b>m</b>hwatøta]"
+   },
+   "ㅇ": {
+    "word": "강화되다",
+    "pron": "강화되다",
+    "glosses": [
+     "be reinforced; be tightened; be intensified"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/ganghwadoeda.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/ganghwadweda.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ka<b>ŋ</b>hwatøta]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "감화하다",
+    "pron": "감화하다",
+    "glosses": [
+     "influence; be influenced"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/32000/22845_gam-hwahada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ka<b>m</b>hwahata]"
+   },
+   "ㅇ": {
+    "word": "강화하다",
+    "pron": "강화하다",
+    "glosses": [
+     "reinforce; tighten; intensify",
+     "make peace"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/ganghwahada.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/32000/22748_gang-hwahada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ka<b>ŋ</b>hwahata]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "강점",
+    "pron": "강점",
+    "glosses": [
+     "occupation"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/32000/21146_gang-jeom.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[kaŋtɕʌ<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "강정",
+    "pron": "강정",
+    "glosses": [
+     "gangjeong; sweet rice puffs"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2006/gangjeong.wav"
+    ],
+    "level": "none",
+    "ipa": "[kaŋtɕʌ<b>ŋ</b>]"
+   },
+   "level": "none"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "개점",
+    "pron": "개점",
+    "glosses": [
+     "opening the store for the day"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/gaejeom.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[kɛtɕʌ<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "개정",
+    "pron": "개정",
+    "glosses": [
+     "revision; amendment",
+     "reform; revision"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/33000/18571_gae-jeong.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2006/gae-jeong.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[kɛtɕʌ<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "개점하다",
+    "pron": "개점하다",
+    "glosses": [
+     "open for business"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/33000/18567_gaejeomhada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[kɛtɕʌ<b>m</b>hata]"
+   },
+   "ㅇ": {
+    "word": "개정하다",
+    "pron": "개정하다",
+    "glosses": [
+     "revise; amend",
+     "reform; revise"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/33000/18591_gae-jeonghada.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2006/gae-jeonghada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[kɛtɕʌ<b>ŋ</b>hata]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "결점",
+    "pron": "결쩜",
+    "glosses": [
+     "flaw; fault; defect; weakness; shortcomings"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/gyeoljjeom.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[kjʌltɕʌ<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "결정",
+    "pron": "결쩡",
+    "glosses": [
+     "decision",
+     "fruit; result"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2006/gyeoljjeong.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[kjʌltɕʌ<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "결함",
+    "pron": "결함",
+    "glosses": [
+     "flaw; fault; defect; deficiency"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/gyeolham.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[kjʌlha<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "결항",
+    "pron": "결항",
+    "glosses": [
+     "cancellation"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/gyeolhang.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[kjʌlha<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "겸",
+    "pron": "겸",
+    "glosses": [
+     "gyeom"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2006/gyeom.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[kjʌ<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "경",
+    "pron": "경",
+    "glosses": [
+     "Lord",
+     "ten quadrillion",
+     "ten million billion "
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/gyeong.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[kjʌ<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "겸비",
+    "pron": "겸비",
+    "glosses": [
+     "having both"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2006/gyeombi.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[kjʌ<b>m</b>pi]"
+   },
+   "ㅇ": {
+    "word": "경비",
+    "pron": "경비",
+    "glosses": [
+     "expense; expenditure; cost",
+     "guard; security"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2006/gyeongbi.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/39000/29827_gyeong-bi.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[kjʌ<b>ŋ</b>pi]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "겸비하다",
+    "pron": "겸비하다",
+    "glosses": [
+     "possess both; have both"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/37000/30414_gyeombihada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[kjʌ<b>m</b>pihata]"
+   },
+   "ㅇ": {
+    "word": "경비하다",
+    "pron": "경비하다",
+    "glosses": [
+     "defend; guard; keep watch"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/39000/30551_gyeong-bihada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[kjʌ<b>ŋ</b>pihata]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "겸사",
+    "pron": "겸사",
+    "glosses": [
+     "doing things concurrently"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/gyeomsa.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[kjʌ<b>m</b>sa]"
+   },
+   "ㅇ": {
+    "word": "경사",
+    "pron": "경사",
+    "glosses": [
+     "inclination; slant; slope",
+     "happy events",
+     "police sergeant"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/gyeongsa.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/39000/30554_gyeong-sa.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/gyeong-sa.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[kjʌ<b>ŋ</b>sa]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "겸상",
+    "pron": "겸상",
+    "glosses": [
+     "table for two or more"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/gyeomsang.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[kjʌ<b>m</b>saŋ]"
+   },
+   "ㅇ": {
+    "word": "경상",
+    "pron": "경상",
+    "glosses": [
+     "slight wound; minor injury"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/17000/30563_gyeongsang.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[kjʌ<b>ŋ</b>saŋ]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "겸직",
+    "pron": "겸직",
+    "glosses": [
+     "additional job; additional post; additional office"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/gyeomjik.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[kjʌ<b>m</b>tɕik]"
+   },
+   "ㅇ": {
+    "word": "경직",
+    "pron": "경직",
+    "glosses": [
+     "rigidity; inflexibility"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2006/gyeongjik.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[kjʌ<b>ŋ</b>tɕik]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "겸직하다",
+    "pron": "겸지카다",
+    "glosses": [
+     "hold an additional position"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2006/gyeomjikada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[kjʌ<b>m</b>tɕikʰata]"
+   },
+   "ㅇ": {
+    "word": "경직하다",
+    "pron": "경지카다",
+    "glosses": [
+     "be rigid; be formal"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2006/gyeongjikada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[kjʌ<b>ŋ</b>tɕikʰata]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "겸하다",
+    "pron": "겸하다",
+    "glosses": [
+     "serve both as"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/37000/30445_gyeomhada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[kjʌ<b>m</b>hata]"
+   },
+   "ㅇ": {
+    "word": "경하다",
+    "pron": "경하다",
+    "glosses": [
+     "trifling; light"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/38000/26066_gyeonghada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[kjʌ<b>ŋ</b>hata]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "고감도",
+    "pron": "고감도",
+    "glosses": [
+     "high sensitivity"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/gogamdo.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[koka<b>m</b>to]"
+   },
+   "ㅇ": {
+    "word": "고강도",
+    "pron": "고강도",
+    "glosses": [
+     "being high-strength; being high-intensity"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/gogangdo.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[koka<b>ŋ</b>to]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "곰",
+    "pron": "곰",
+    "glosses": [
+     "slow person; dullard; thickheaded person"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/30000/22000/27885_gom-.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[ko<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "공",
+    "pron": "공",
+    "glosses": [
+     "ball",
+     "public affairs; being public",
+     "contribution"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/30000/22000/19496_gong-.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/gong.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[ko<b>ŋ</b>]"
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "곰보",
+    "pron": "곰보",
+    "glosses": [
+     "pockmarked person"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/30000/22000/27892_gom-bo.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ko<b>m</b>po]"
+   },
+   "ㅇ": {
+    "word": "공보",
+    "pron": "공보",
+    "glosses": [
+     "official report"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2006/gongbo.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ko<b>ŋ</b>po]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "과점",
+    "pron": "과점",
+    "glosses": [
+     "oligopoly"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/38000/18306_gwa-jeom.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[kwatɕʌ<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "과정",
+    "pron": "과정",
+    "glosses": [
+     "process",
+     "scholastic course"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/38000/23965_gwa-jeong.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/gwajeong.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[kwatɕʌ<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "금지",
+    "pron": "금지",
+    "glosses": [
+     "ban"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/50000/44000/41234_geum-ji.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[kɯ<b>m</b>tɕi]"
+   },
+   "ㅇ": {
+    "word": "긍지",
+    "pron": "긍지",
+    "glosses": [
+     "pride"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/50000/45000/40144_geung-ji.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[kɯ<b>ŋ</b>tɕi]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "기품",
+    "pron": "기품",
+    "glosses": [
+     "elegance; gracefulness",
+     "dignity"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/gipum.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[kipʰu<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "기풍",
+    "pron": "기풍",
+    "glosses": [
+     "aura"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/gipung.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[kipʰu<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "남자",
+    "pron": "남자",
+    "glosses": [
+     "man"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/nieun_2005/namja.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[na<b>m</b>tɕa]"
+   },
+   "ㅇ": {
+    "word": "낭자",
+    "pron": "낭자",
+    "glosses": [
+     "old maid"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/nieun_2005/nangja.wav"
+    ],
+    "level": "none",
+    "ipa": "[na<b>ŋ</b>tɕa]"
+   },
+   "level": "none"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "노점",
+    "pron": "노점",
+    "glosses": [
+     "street vendor; street seller"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/nieun_2005/nojeom.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[notɕʌ<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "노정",
+    "pron": "노정",
+    "glosses": [
+     "journey"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/50000/50000/24225_no-jeong.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[notɕʌ<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "놈",
+    "pron": "놈",
+    "glosses": [
+     "fellow; tough guy; punk; bastard",
+     "this thing"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/30000/23000/74193_nom.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/nieun_2005/nom.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[no<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "농",
+    "pron": "농",
+    "glosses": [
+     "nong; joke",
+     "closet; chest"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/33000/24374_nong-.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/nieun_2005/nong.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[no<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "늦잠",
+    "pron": "늗짬",
+    "glosses": [
+     "oversleeping; late rising"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/nieun_2005/neutjjam.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[nɯttɕa<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "늦장",
+    "pron": "늗짱",
+    "glosses": [
+     "dawdle; linger"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/nieun_2006/neutjjang.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[nɯttɕa<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "단잠",
+    "pron": "단잠",
+    "glosses": [
+     "deep sleep; sound sleep"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/digeut_2005/danjam.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tantɕa<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "단장",
+    "pron": "단장",
+    "glosses": [
+     "decoration"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/digeut_2005/danjang.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tantɕa<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "담",
+    "pron": "담",
+    "glosses": [
+     "wall",
+     "next; consequence; future",
+     "congestion "
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/digeut_2006/dam.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/19000/83315_dam-.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/digeut_2006/dam-.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[ta<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "당",
+    "pron": "당",
+    "glosses": [
+     "sugar",
+     "political party",
+     "the present"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/digeut_2005/dang.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[ta<b>ŋ</b>]"
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "담기다",
+    "pron": "담기다",
+    "glosses": [
+     "be put into; be incorporated",
+     "be made; be pickled; be fermented"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/19000/66323_damgida.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[ta<b>m</b>kita]"
+   },
+   "ㅇ": {
+    "word": "당기다",
+    "pron": "당기다",
+    "glosses": [
+     "pull the trigger"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/digeut_2005/danggida.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[ta<b>ŋ</b>kita]"
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "담담하다",
+    "pron": "담담하다",
+    "glosses": [
+     "disinterested; indifferent; unconcerned"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/34000/44177_dam-damhada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tamta<b>m</b>hata]"
+   },
+   "ㅇ": {
+    "word": "담당하다",
+    "pron": "담당하다",
+    "glosses": [
+     "take charge of"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/34000/62337_damdanghada.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[tamta<b>ŋ</b>hata]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "담당",
+    "pron": "담당",
+    "glosses": [
+     "person in charge"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/digeut_2005/damdang.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[ta<b>m</b>taŋ]"
+   },
+   "ㅇ": {
+    "word": "당당",
+    "pron": "당당",
+    "glosses": [
+     "proudly"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/digeut_2006/dangdang.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ta<b>ŋ</b>taŋ]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "담당하다",
+    "pron": "담당하다",
+    "glosses": [
+     "take charge of"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/34000/62337_damdanghada.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[ta<b>m</b>taŋhata]"
+   },
+   "ㅇ": {
+    "word": "당당하다",
+    "pron": "당당하다",
+    "glosses": [
+     "powerful"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/34000/14007_dangdanghada.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[ta<b>ŋ</b>taŋhata]"
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "담론",
+    "pron": "담논",
+    "glosses": [
+     "discourse; discussion"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/digeut_2005/damnon.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ta<b>m</b>non]"
+   },
+   "ㅇ": {
+    "word": "당론",
+    "pron": "당논",
+    "glosses": [
+     "party opinion"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/digeut_2005/dangnon.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ta<b>ŋ</b>non]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "담장",
+    "pron": "담장",
+    "glosses": [
+     "wall"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/30000/25000/44204_damjang.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ta<b>m</b>tɕaŋ]"
+   },
+   "ㅇ": {
+    "word": "당장",
+    "pron": "당장",
+    "glosses": [
+     "right now"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/digeut_2005/dangjang.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[ta<b>ŋ</b>tɕaŋ]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "대감",
+    "pron": "대감",
+    "glosses": [
+     "His Excellency"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/35000/42141_dae-gam.wav"
+    ],
+    "level": "none",
+    "ipa": "[tɛka<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "대강",
+    "pron": "대강",
+    "glosses": [
+     "outline; summary; general features",
+     "roughly"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/35000/90412_dae-gang.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/digeut_2005/dae-gang.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[tɛka<b>ŋ</b>]"
+   },
+   "level": "none"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "도감",
+    "pron": "도감",
+    "glosses": [
+     "pictorial book; illustrated book"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/digeut_2005/dogam.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[toka<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "도강",
+    "pron": "도강",
+    "glosses": [
+     "auditing"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/digeut_2005/dogang.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[toka<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "도톰하다",
+    "pron": "도톰하다",
+    "glosses": [
+     "thick"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/19000/46663_dotomhada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[totʰo<b>m</b>hata]"
+   },
+   "ㅇ": {
+    "word": "도통하다",
+    "pron": "도통하다",
+    "glosses": [
+     "know well"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/digeut_2006/do-tonghada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[totʰo<b>ŋ</b>hata]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "동감",
+    "pron": "동감",
+    "glosses": [
+     "agreement"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/digeut_2005/donggam.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[toŋka<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "동강",
+    "pron": "동강",
+    "glosses": [
+     "piece",
+     "into pieces"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/digeut_2005/donggang.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[toŋka<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "동참",
+    "pron": "동참",
+    "glosses": [
+     "participation"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/digeut_2005/dongcham.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[toŋtɕʰa<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "동창",
+    "pron": "동창",
+    "glosses": [
+     "alumnus; classmate"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/digeut_2005/dongchang.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[toŋtɕʰa<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "땀",
+    "pron": "땀",
+    "glosses": [
+     "sweat",
+     "stitch"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/digeut_2005/ttam.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[ta<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "땅",
+    "pron": "땅",
+    "glosses": [
+     "land"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/digeut_2005/ttang.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[ta<b>ŋ</b>]"
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "땜",
+    "pron": "땜",
+    "glosses": [
+     "patching; temporary measure",
+     "because; because of"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/19000/90931_ttaem-.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/digeut_2005/ttaem.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[tɛ<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "땡",
+    "pron": "땡",
+    "glosses": [
+     "good luck; good fortune"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/digeut_2005/ttaeng.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tɛ<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "맘",
+    "pron": "맘",
+    "glosses": [
+     "will; intention"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/19000/91093_mam-.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[ma<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "망",
+    "pron": "망",
+    "glosses": [
+     "net",
+     "guard",
+     "network"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/mieum_2005/mang.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/50000/41000/91109_mang-.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[ma<b>ŋ</b>]"
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "몸매",
+    "pron": "몸매",
+    "glosses": [
+     "body figure; body shape"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/19000/15301_mommae.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[mo<b>m</b>mɛ]"
+   },
+   "ㅇ": {
+    "word": "몽매",
+    "pron": "몽매",
+    "glosses": [
+     "dreaming while asleep",
+     "ignorance"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/50000/43000/54720_mong-mae.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/50000/46000/55863_mongmae.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[mo<b>ŋ</b>mɛ]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "바람",
+    "pron": "바람",
+    "glosses": [
+     "flash",
+     "wish; desire",
+     "baram"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/85627_baram.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/baram.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[paɾa<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "바랑",
+    "pron": "바랑",
+    "glosses": [
+     "knapsack; rucksack"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/56527_ba-rang.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[paɾa<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "반점",
+    "pron": "반점",
+    "glosses": [
+     "small amount",
+     "spot"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/32000/58100_ban-jeom.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/banjeom.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[pantɕʌ<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "반정",
+    "pron": "반정",
+    "glosses": [
+     "rectifying; restoring things to a proper state "
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/32000/61469_ban-jeong.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[pantɕʌ<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "밤",
+    "pron": "밤",
+    "glosses": [
+     "night; evening",
+     "chestnut"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bam.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/57999_bam-.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[pa<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "방",
+    "pron": "방",
+    "glosses": [
+     "room",
+     "bang"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bang.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/33000/57704_bang-.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[pa<b>ŋ</b>]"
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "범하다",
+    "pron": "범하다",
+    "glosses": [
+     "violate"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/34000/58331_beom-hada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[pʌ<b>m</b>hata]"
+   },
+   "ㅇ": {
+    "word": "벙하다",
+    "pron": "벙하다",
+    "glosses": [
+     "dumbfounded; bemused; stunned\t"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/58519_beong-hada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[pʌ<b>ŋ</b>hata]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "봄",
+    "pron": "봄",
+    "glosses": [
+     "prime; heyday"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bom.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[po<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "봉",
+    "pron": "봉",
+    "glosses": [
+     "bong",
+     "pole",
+     "dupe"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bong.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/50000/47000/59943_bong-.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[po<b>ŋ</b>]"
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "부담",
+    "pron": "부담",
+    "glosses": [
+     "burden; load"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/50000/48000/25696_bu-dam.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[puta<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "부당",
+    "pron": "부당",
+    "glosses": [
+     "injustice; being unfair; being wrongful"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/budang.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[puta<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "부담하다",
+    "pron": "부담하다",
+    "glosses": [
+     "shoulder; bear"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/50000/48000/25701_bu-damhada.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[puta<b>m</b>hata]"
+   },
+   "ㅇ": {
+    "word": "부당하다",
+    "pron": "부당하다",
+    "glosses": [
+     "unjust; unfair; wrongful"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/50000/48000/60143_budanghada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[puta<b>ŋ</b>hata]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "부름",
+    "pron": "부름",
+    "glosses": [
+     "call; summons"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bureum.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[puɾɯ<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "부릉",
+    "pron": "부릉",
+    "glosses": [
+     "with a cough"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/bureung.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[puɾɯ<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "부음",
+    "pron": "부음",
+    "glosses": [
+     "obituary; news of a person's death"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/50000/48000/59704_bu-eum.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[puɯ<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "부응",
+    "pron": "부응",
+    "glosses": [
+     "satisfaction; living up to something"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/50000/48000/59705_bu-eung.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[puɯ<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "분담",
+    "pron": "분담",
+    "glosses": [
+     "share"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bundam.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[punta<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "분당",
+    "pron": "분당",
+    "glosses": [
+     "division of a political party; split party"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bundang.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[punta<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "불곰",
+    "pron": "불곰",
+    "glosses": [
+     "brown bear"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/13000/60374_bulgom.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[pulko<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "불공",
+    "pron": "불공",
+    "glosses": [
+     "Buddhist prayer"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/bulgong.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[pulko<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "사담",
+    "pron": "사담",
+    "glosses": [
+     "private talk; private conversation"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/08000/61556_sadam.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[sata<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "사당",
+    "pron": "사당",
+    "glosses": [
+     "shrine"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/sadang.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[sata<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "사람",
+    "pron": "사람",
+    "glosses": [
+     "person"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/58161_sa-ram.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[saɾa<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "사랑",
+    "pron": "사랑",
+    "glosses": [
+     "love",
+     "guest room; reception room"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/sarang.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[saɾa<b>ŋ</b>]"
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "삼",
+    "pron": "삼",
+    "glosses": [
+     "ginseng",
+     "three",
+     "third"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/08000/61980_sam.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[sa<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "상",
+    "pron": "상",
+    "glosses": [
+     "good; top",
+     "table",
+     "bereavement; death in the family"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/08000/16749_sang-.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2006/sang.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[sa<b>ŋ</b>]"
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "삼가",
+    "pron": "삼가",
+    "glosses": [
+     "respectfully; courteously; humbly"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/30000/30000/16204_samga.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[sa<b>m</b>ka]"
+   },
+   "ㅇ": {
+    "word": "상가",
+    "pron": "상가",
+    "glosses": [
+     "shopping complex; shopping mall",
+     "shopping street; shopping district",
+     "house in mourning"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/sangga.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[sa<b>ŋ</b>ka]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "삼경",
+    "pron": "삼경",
+    "glosses": [
+     "the third watch of the night"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/samgyeong.wav"
+    ],
+    "level": "none",
+    "ipa": "[sa<b>m</b>kjʌŋ]"
+   },
+   "ㅇ": {
+    "word": "상경",
+    "pron": "상경",
+    "glosses": [
+     "going to Seoul"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/08000/62122_sang-gyeong.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[sa<b>ŋ</b>kjʌŋ]"
+   },
+   "level": "none"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "삼단",
+    "pron": "삼단",
+    "glosses": [
+     "three parts; three stages; triple; being threefold"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2006/samdan.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[sa<b>m</b>tan]"
+   },
+   "ㅇ": {
+    "word": "상단",
+    "pron": "상단",
+    "glosses": [
+     "top; upper part"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/sang-dan.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[sa<b>ŋ</b>tan]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "삼대",
+    "pron": "삼대",
+    "glosses": [
+     "big three; top three",
+     "three generations"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/samdae.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[sa<b>m</b>tɛ]"
+   },
+   "ㅇ": {
+    "word": "상대",
+    "pron": "상대",
+    "glosses": [
+     "comparison"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/sangdae.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[sa<b>ŋ</b>tɛ]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "삼류",
+    "pron": "삼뉴",
+    "glosses": [
+     "being third-rate; being third-class; low grade"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/samnyu.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[sa<b>m</b>nju]"
+   },
+   "ㅇ": {
+    "word": "상류",
+    "pron": "상뉴",
+    "glosses": [
+     "elite; high society; upper class"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/08000/16470_sang-nyu.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[sa<b>ŋ</b>nju]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "삼복",
+    "pron": "삼복",
+    "glosses": [
+     "sambok"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/sambok.wav"
+    ],
+    "level": "none",
+    "ipa": "[sa<b>m</b>pok]"
+   },
+   "ㅇ": {
+    "word": "상복",
+    "pron": "상복",
+    "glosses": [
+     "mourning; mourning clothes"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/08000/61723_sangbok.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[sa<b>ŋ</b>pok]"
+   },
+   "level": "none"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "삼수",
+    "pron": "삼수",
+    "glosses": [
+     "third try; three attempts"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/samsu.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[sa<b>m</b>su]"
+   },
+   "ㅇ": {
+    "word": "상수",
+    "pron": "상수",
+    "glosses": [
+     "waterworks; water supplies"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/08000/61913_sang-su.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[sa<b>ŋ</b>su]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "삼시",
+    "pron": "삼시",
+    "glosses": [
+     "every time; all the time"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/samsi.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[sa<b>m</b>si]"
+   },
+   "ㅇ": {
+    "word": "상시",
+    "pron": "상시",
+    "glosses": [
+     "ordinary times"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/sangsi.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[sa<b>ŋ</b>si]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "삼자",
+    "pron": "삼자",
+    "glosses": [
+     "three persons"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/samja.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[sa<b>m</b>tɕa]"
+   },
+   "ㅇ": {
+    "word": "상자",
+    "pron": "상자",
+    "glosses": [
+     "box"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/sangja.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[sa<b>ŋ</b>tɕa]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "삼중",
+    "pron": "삼중",
+    "glosses": [
+     "being triple; three times"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/samjung.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[sa<b>m</b>tɕuŋ]"
+   },
+   "ㅇ": {
+    "word": "상중",
+    "pron": "상중",
+    "glosses": [
+     "period of mourning"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/08000/62640_sangjung.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[sa<b>ŋ</b>tɕuŋ]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "삼한",
+    "pron": "삼한",
+    "glosses": [
+     "Samhan"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/08000/67938_samhan.wav"
+    ],
+    "level": "none",
+    "ipa": "[sa<b>m</b>han]"
+   },
+   "ㅇ": {
+    "word": "상한",
+    "pron": "상한",
+    "glosses": [
+     "upper limit; maximum"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/sang-han.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[sa<b>ŋ</b>han]"
+   },
+   "level": "none"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "상감",
+    "pron": "상감",
+    "glosses": [
+     "your majesty; his highness"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/08000/62118_sang-gam.wav"
+    ],
+    "level": "none",
+    "ipa": "[saŋka<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "상강",
+    "pron": "상강",
+    "glosses": [
+     "sanggang"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/sanggang.wav"
+    ],
+    "level": "none",
+    "ipa": "[saŋka<b>ŋ</b>]"
+   },
+   "level": "none"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "상담",
+    "pron": "상담",
+    "glosses": [
+     "consultation; counseling"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/sangdam.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[saŋta<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "상당",
+    "pron": "상당",
+    "glosses": [
+     "worth; value; equivalence "
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/sangdang.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[saŋta<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "상담하다",
+    "pron": "상담하다",
+    "glosses": [
+     "consult; counsel"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/08000/61697_sangdamhada.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[saŋta<b>m</b>hata]"
+   },
+   "ㅇ": {
+    "word": "상당하다",
+    "pron": "상당하다",
+    "glosses": [
+     "come to; be worth",
+     "considerable; good; sizable"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/08000/29025_sangdanghada.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[saŋta<b>ŋ</b>hata]"
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "상점",
+    "pron": "상점",
+    "glosses": [
+     "store; shop"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/sangjeom.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[saŋtɕʌ<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "상정",
+    "pron": "상정",
+    "glosses": [
+     "introduction; presentation",
+     "human nature"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/08000/62615_sang-jeong.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/sangjeong.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[saŋtɕʌ<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "샘",
+    "pron": "샘",
+    "glosses": [
+     "jealousy; envy",
+     "fountain"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/62754_saem-.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/saem-.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[sɛ<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "생",
+    "pron": "생",
+    "glosses": [
+     "living"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/saeng.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[sɛ<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "샘물",
+    "pron": "샘물",
+    "glosses": [
+     "spring water"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/62751_saem-mul.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[sɛ<b>m</b>mul]"
+   },
+   "ㅇ": {
+    "word": "생물",
+    "pron": "생물",
+    "glosses": [
+     "fresh object"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/saengmul.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[sɛ<b>ŋ</b>mul]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "선잠",
+    "pron": "선잠",
+    "glosses": [
+     "light sleep; catnap"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/62711_seon-jam.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[sʌntɕa<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "선장",
+    "pron": "선장",
+    "glosses": [
+     "captain"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/seonjang.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[sʌntɕa<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "선점",
+    "pron": "선점",
+    "glosses": [
+     "preoccupancy; acquisition"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/seonjeom.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[sʌntɕʌ<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "선정",
+    "pron": "선정",
+    "glosses": [
+     "exemplary government; beneficent administration",
+     "selection; choice"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/05000/64409_seon-jeong.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/seon-jeong.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[sʌntɕʌ<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "선점하다",
+    "pron": "선점하다",
+    "glosses": [
+     "occupy in advance"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/05000/64408_seonjeomhada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[sʌntɕʌ<b>m</b>hata]"
+   },
+   "ㅇ": {
+    "word": "선정하다",
+    "pron": "선정하다",
+    "glosses": [
+     "select; choose"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/05000/44912_seon-jeonghada.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[sʌntɕʌ<b>ŋ</b>hata]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "섬",
+    "pron": "섬",
+    "glosses": [
+     "straw sack",
+     "island",
+     "seom"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/63309_seom.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/65099_seom-.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/seom.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[sʌ<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "성",
+    "pron": "성",
+    "glosses": [
+     "anger; rage",
+     "surname; family name",
+     "sex"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/63032_seong-.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/seong-.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/seong.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[sʌ<b>ŋ</b>]"
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "섬기다",
+    "pron": "섬기다",
+    "glosses": [
+     "serve; worship"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/seomgida.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[sʌ<b>m</b>kita]"
+   },
+   "ㅇ": {
+    "word": "성기다",
+    "pron": "성기다",
+    "glosses": [
+     "sparse"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/seonggida.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[sʌ<b>ŋ</b>kita]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "소품",
+    "pron": "소품",
+    "glosses": [
+     "props; stage equipment"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/05000/64066_so-pum.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[sopʰu<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "소풍",
+    "pron": "소풍",
+    "glosses": [
+     "trip; picnic; outing"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/sopung.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[sopʰu<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "수감",
+    "pron": "수감",
+    "glosses": [
+     "imprisonment; confinement"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/sugam.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[suka<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "수강",
+    "pron": "수강",
+    "glosses": [
+     "taking classes"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/sugang.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[suka<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "수감자",
+    "pron": "수감자",
+    "glosses": [
+     "prisoner; convict"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/05000/64024_sugamja.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[suka<b>m</b>tɕa]"
+   },
+   "ㅇ": {
+    "word": "수강자",
+    "pron": "수강자",
+    "glosses": [
+     "student; attendee"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/05000/64047_sugangja.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[suka<b>ŋ</b>tɕa]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "수감하다",
+    "pron": "수감하다",
+    "glosses": [
+     "confine; imprison"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/05000/64027_sugamhada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[suka<b>m</b>hata]"
+   },
+   "ㅇ": {
+    "word": "수강하다",
+    "pron": "수강하다",
+    "glosses": [
+     "take classes"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/suganghada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[suka<b>ŋ</b>hata]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "수금",
+    "pron": "수금",
+    "glosses": [
+     "collection of money"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/sugeum.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[sukɯ<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "수긍",
+    "pron": "수긍",
+    "glosses": [
+     "assent; consent"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/sugeung.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[sukɯ<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "수금하다",
+    "pron": "수금하다",
+    "glosses": [
+     "collect money"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/sugeumhada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[sukɯ<b>m</b>hata]"
+   },
+   "ㅇ": {
+    "word": "수긍하다",
+    "pron": "수긍하다",
+    "glosses": [
+     "agree"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/05000/64134_sugeunghada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[sukɯ<b>ŋ</b>hata]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "수렴",
+    "pron": "수렴",
+    "glosses": [
+     "convergence"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2006/suryeom.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[suɾjʌ<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "수령",
+    "pron": "수령",
+    "glosses": [
+     "suryeong",
+     "receipt",
+     "leader; chief"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/suryeong.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[suɾjʌ<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "수렴하다",
+    "pron": "수렴하다",
+    "glosses": [
+     "converge"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/06000/64785_suryeomhada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[suɾjʌ<b>m</b>hata]"
+   },
+   "ㅇ": {
+    "word": "수령하다",
+    "pron": "수령하다",
+    "glosses": [
+     "receive"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/06000/64790_suryeonghada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[suɾjʌ<b>ŋ</b>hata]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "수삼",
+    "pron": "수삼",
+    "glosses": [
+     "fresh ginseng",
+     "a couple of"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/susam.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/06000/65193_su-sam.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[susa<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "수상",
+    "pron": "수상",
+    "glosses": [
+     "upstream; upriver",
+     "being awarded",
+     "prime minister"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/susang.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[susa<b>ŋ</b>]"
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "수염",
+    "pron": "수염",
+    "glosses": [
+     "silk"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/suyeom.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[sujʌ<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "수영",
+    "pron": "수영",
+    "glosses": [
+     "swimming"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/suyeong.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[sujʌ<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "실점",
+    "pron": "실쩜",
+    "glosses": [
+     "loss of a point"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/siljjeom.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[siltɕʌ<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "실정",
+    "pron": "실쩡",
+    "glosses": [
+     "maladministration; misgovernment",
+     "real condition; real situation"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2006/siljjeong.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[siltɕʌ<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "쌈",
+    "pron": "쌈",
+    "glosses": [
+     "ssam",
+     "fight"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/ssam.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/66099_ssam-.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[sa<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "쌍",
+    "pron": "쌍",
+    "glosses": [
+     "pair; couple; double"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/ssang.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[sa<b>ŋ</b>]"
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "악담",
+    "pron": "악땀",
+    "glosses": [
+     "curse; malediction; criticism"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/ieung_2005/akttam.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[akta<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "악당",
+    "pron": "악땅",
+    "glosses": [
+     "wicked fellow; villain"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/ieung_2005/akttang.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[akta<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "약점",
+    "pron": "약쩜",
+    "glosses": [
+     "weakness; shortcoming"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/ieung_2005/yakjjeom.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[jaktɕʌ<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "약정",
+    "pron": "약쩡",
+    "glosses": [
+     "contract; stipulation"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/ieung_2005/yakjjeong.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[jaktɕʌ<b>ŋ</b>]"
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "양잠",
+    "pron": "양잠",
+    "glosses": [
+     "sericulture; silkworm rearing"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/50000/48000/17484_yang-jam.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[jaŋtɕa<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "양장",
+    "pron": "양장",
+    "glosses": [
+     "hard-cover bookbinding"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/ieung_2005/yangjang.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[jaŋtɕa<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "여담",
+    "pron": "여담",
+    "glosses": [
+     "digression; aside; gossip "
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/ieung_2005/yeodam.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[jʌta<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "여당",
+    "pron": "여당",
+    "glosses": [
+     "ruling party"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/30000/26000/70998_yeo-dang.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[jʌta<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "역점",
+    "pron": "역쩜",
+    "glosses": [
+     "emphasis; focus"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/ieung_2005/yeokjjeom.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[jʌktɕʌ<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "역정",
+    "pron": "역쩡",
+    "glosses": [
+     "anger; rage"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/ieung_2005/yeokjjeong.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[jʌktɕʌ<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "염",
+    "pron": "염",
+    "glosses": [
+     "yeom"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/39000/67609_yeom-.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[jʌ<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "영",
+    "pron": "영",
+    "glosses": [
+     "totally; absolutely; entirely",
+     "zero",
+     "spirit; soul"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/30000/21000/14123_yeong.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[jʌ<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "염문",
+    "pron": "염문",
+    "glosses": [
+     "scandal"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/30000/27000/21797_yeom-mun.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[jʌ<b>m</b>mun]"
+   },
+   "ㅇ": {
+    "word": "영문",
+    "pron": "영문",
+    "glosses": [
+     "reason; situation",
+     "English alphabet"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/ieung_2005/yeongmun.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[jʌ<b>ŋ</b>mun]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "염세",
+    "pron": "염세",
+    "glosses": [
+     "weariness of the world"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/30000/27000/67641_yeom-se.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[jʌ<b>m</b>se]"
+   },
+   "ㅇ": {
+    "word": "영세",
+    "pron": "영세",
+    "glosses": [
+     "being petty; being small",
+     "Catholic baptism"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/ieung_2005/yeongse.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[jʌ<b>ŋ</b>se]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "염전",
+    "pron": "염전",
+    "glosses": [
+     "saltpan; salt farm"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/ieung_2005/yeomjeon.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[jʌ<b>m</b>tɕʌn]"
+   },
+   "ㅇ": {
+    "word": "영전",
+    "pron": "영전",
+    "glosses": [
+     "promotion",
+     "being in front of the spirit of the deceased"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/ieung_2006/yeongjeon.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[jʌ<b>ŋ</b>tɕʌn]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "염주",
+    "pron": "염주",
+    "glosses": [
+     "Buddhist rosary"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/30000/27000/21841_yeom-ju.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[jʌ<b>m</b>tɕu]"
+   },
+   "ㅇ": {
+    "word": "영주",
+    "pron": "영주",
+    "glosses": [
+     "permanent residence"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/30000/27000/21982_yeong-ju.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[jʌ<b>ŋ</b>tɕu]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "온점",
+    "pron": "온점",
+    "glosses": [
+     "period"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/12000/68635_on-jeom.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ontɕʌ<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "온정",
+    "pron": "온정",
+    "glosses": [
+     "warm heart"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/30000/23000/68636_onjeong.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ontɕʌ<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "옴",
+    "pron": "옴",
+    "glosses": [
+     "scabies"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/30000/21000/68473_om-.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[o<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "옹",
+    "pron": "옹",
+    "glosses": [
+     "Mr.",
+     "ong"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/30000/23000/68500_ong.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[o<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "원삼",
+    "pron": "원삼",
+    "glosses": [
+     "wonsam"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/ieung_2005/wonsam.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[wʌnsa<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "원상",
+    "pron": "원상",
+    "glosses": [
+     "original state; original condition"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/ieung_2005/wonsang.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[wʌnsa<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "유람",
+    "pron": "유람",
+    "glosses": [
+     "sightseeing"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/ieung_2005/yuram.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[juɾa<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "유랑",
+    "pron": "유랑",
+    "glosses": [
+     "wandering"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/ieung_2005/yurang.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[juɾa<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "유람하다",
+    "pron": "유람하다",
+    "glosses": [
+     "go sightseeing; tour"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/50000/47000/70435_yuramhada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[juɾa<b>m</b>hata]"
+   },
+   "ㅇ": {
+    "word": "유랑하다",
+    "pron": "유랑하다",
+    "glosses": [
+     "vagabondize; roam"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/30000/24000/70438_yuranghada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[juɾa<b>ŋ</b>hata]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "으음",
+    "pron": "으음",
+    "glosses": [
+     "ow; ouch"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/ieung_2005/eueum.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[ɯɯ<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "으응",
+    "pron": "으응",
+    "glosses": [
+     "hm"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/ieung_2005/eueung.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[ɯɯ<b>ŋ</b>]"
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "음",
+    "pron": "음",
+    "glosses": [
+     "hm; um",
+     "sound",
+     "negative"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/ieung_2005/eum.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[ɯ<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "응",
+    "pron": "응",
+    "glosses": [
+     "hm; eh"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/ieung_2005/eung.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[ɯ<b>ŋ</b>]"
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "음모",
+    "pron": "음모",
+    "glosses": [
+     "pubic hair",
+     "conspiracy; plot"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/ieung_2005/eummo.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ɯ<b>m</b>mo]"
+   },
+   "ㅇ": {
+    "word": "응모",
+    "pron": "응모",
+    "glosses": [
+     "application"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/30000/24000/71767_eung-mo.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ɯ<b>ŋ</b>mo]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "음모하다",
+    "pron": "음모하다",
+    "glosses": [
+     "plot; scheme"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/30000/24000/71375_eummohada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ɯ<b>m</b>mohata]"
+   },
+   "ㅇ": {
+    "word": "응모하다",
+    "pron": "응모하다",
+    "glosses": [
+     "apply for; enter"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/30000/24000/71772_eung-mohada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ɯ<b>ŋ</b>mohata]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "음수",
+    "pron": "음수",
+    "glosses": [
+     "minus; negative value"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/ieung_2005/eumsu.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ɯ<b>m</b>su]"
+   },
+   "ㅇ": {
+    "word": "응수",
+    "pron": "응수",
+    "glosses": [
+     "response"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/30000/24000/71778_eung-su.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ɯ<b>ŋ</b>su]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "음하다",
+    "pron": "음하다",
+    "glosses": [
+     "insidious; black-hearted"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/30000/24000/71261_eumhada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ɯ<b>m</b>hata]"
+   },
+   "ㅇ": {
+    "word": "응하다",
+    "pron": "응하다",
+    "glosses": [
+     "respond; answer; accept"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/30000/24000/71617_eung-hada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ɯ<b>ŋ</b>hata]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "이놈",
+    "pron": "이놈",
+    "glosses": [
+     "this thing"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/ieung_2005/inom.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ino<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "이농",
+    "pron": "이농",
+    "glosses": [
+     "rural exodus; rural flight"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/40000/72029_i-nong.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ino<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "인삼",
+    "pron": "인삼",
+    "glosses": [
+     "ginseng"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/30000/25000/70762_insam.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[insa<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "인상",
+    "pron": "인상",
+    "glosses": [
+     "impression",
+     "raise; increase"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/ieung_2005/insang.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[insa<b>ŋ</b>]"
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "입담",
+    "pron": "입땀",
+    "glosses": [
+     "speaking proficiency; gift of gab"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/ieung_2005/ipttam.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ipta<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "입당",
+    "pron": "입땅",
+    "glosses": [
+     "joining a political party"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/ieung_2005/ipttang.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ipta<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "자금",
+    "pron": "자금",
+    "glosses": [
+     "fund"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jageum.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕakɯ<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "자긍",
+    "pron": "자긍",
+    "glosses": [
+     "self-esteem; pride"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jageung.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕakɯ<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "잠",
+    "pron": "잠",
+    "glosses": [
+     "sleep"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jam.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[tɕa<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "장",
+    "pron": "장",
+    "glosses": [
+     "head",
+     "chapter",
+     "market"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2006/jang-.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jang.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[tɕa<b>ŋ</b>]"
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "잠기",
+    "pron": "잠끼",
+    "glosses": [
+     "sleepiness; drowsiness"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2006/jamkki.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕa<b>m</b>ki]"
+   },
+   "ㅇ": {
+    "word": "장기",
+    "pron": "장끼",
+    "glosses": [
+     "specialty; talent"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jangkki.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕa<b>ŋ</b>ki]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "잠복",
+    "pron": "잠복",
+    "glosses": [
+     "latency"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jambok.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕa<b>m</b>pok]"
+   },
+   "ㅇ": {
+    "word": "장복",
+    "pron": "장복",
+    "glosses": [
+     "long-term administration; long-term intake"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/11000/73751_jangbok.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕa<b>ŋ</b>pok]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "잠복하다",
+    "pron": "잠보카다",
+    "glosses": [
+     "lie dormant; lie latent"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jambokada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕa<b>m</b>pokʰata]"
+   },
+   "ㅇ": {
+    "word": "장복하다",
+    "pron": "장보카다",
+    "glosses": [
+     "administer for a long period of time; eat for a long period of time"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2006/jangbokada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕa<b>ŋ</b>pokʰata]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "잠수",
+    "pron": "잠수",
+    "glosses": [
+     "submergence; submerging"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut2_2005/jamsu.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕa<b>m</b>su]"
+   },
+   "ㅇ": {
+    "word": "장수",
+    "pron": "장수",
+    "glosses": [
+     "seller; vendor",
+     "longevity",
+     "general"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jangsu.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut2_2005/jang-su.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[tɕa<b>ŋ</b>su]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "잠수하다",
+    "pron": "잠수하다",
+    "glosses": [
+     "submerge; go underwater"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut2_2005/jamsuhada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕa<b>m</b>suhata]"
+   },
+   "ㅇ": {
+    "word": "장수하다",
+    "pron": "장수하다",
+    "glosses": [
+     "enjoy longevity"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut2_2005/jangsuhada.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[tɕa<b>ŋ</b>suhata]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "잠식",
+    "pron": "잠식",
+    "glosses": [
+     "encroachment"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut2_2005/jamsik.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕa<b>m</b>sik]"
+   },
+   "ㅇ": {
+    "word": "장식",
+    "pron": "장식",
+    "glosses": [
+     "decoration"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jangsik.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[tɕa<b>ŋ</b>sik]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "잠식되다",
+    "pron": "잠식뙤다",
+    "glosses": [
+     "be encroached on; be eaten away"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut2_2005/jamsikttoeda.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut2_2005/jamsikttweda.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕa<b>m</b>siktøta]"
+   },
+   "ㅇ": {
+    "word": "장식되다",
+    "pron": "장식뙤다",
+    "glosses": [
+     "be culminated"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut2_2005/jangsikttoeda.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut2_2005/jangsikttweda.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[tɕa<b>ŋ</b>siktøta]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "잠식하다",
+    "pron": "잠시카다",
+    "glosses": [
+     "encroach; eat away"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut2_2005/jamsikada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕa<b>m</b>sikʰata]"
+   },
+   "ㅇ": {
+    "word": "장식하다",
+    "pron": "장시카다",
+    "glosses": [
+     "culminate"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jangsikada.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[tɕa<b>ŋ</b>sikʰata]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "잠정",
+    "pron": "잠정",
+    "glosses": [
+     "being provisional; being temporary; being tentative"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut2_2005/jamjeong.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕa<b>m</b>tɕʌŋ]"
+   },
+   "ㅇ": {
+    "word": "장정",
+    "pron": "장정",
+    "glosses": [
+     "soldier; serviceman"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut2_2005/jang-jeong.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕa<b>ŋ</b>tɕʌŋ]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
     "word": "전담",
     "pron": "전담",
     "glosses": [
@@ -18,13 +4412,10 @@
      "specializing; being dedicated"
     ],
     "audio": [
-     "audio/21e2a2b489596ae5.mp3"
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut2_2005/jeondam.wav"
     ],
     "level": "advanced",
-    "ipa": "[tɕʌnta<b>m</b>]",
-    "source": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut2_2005/jeondam.wav"
-    ]
+    "ipa": "[tɕʌnta<b>m</b>]"
    },
    "ㅇ": {
     "word": "전당",
@@ -33,15 +4424,47 @@
      "hall"
     ],
     "audio": [
-     "audio/58e4d4ae90ba6907.mp3"
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/11000/74318_jeon-dang.wav"
     ],
     "level": "advanced",
-    "ipa": "[tɕʌnta<b>ŋ</b>]",
-    "source": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/11000/74318_jeon-dang.wav"
-    ]
+    "ipa": "[tɕʌnta<b>ŋ</b>]"
    },
    "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "점",
+    "pron": "점",
+    "glosses": [
+     "fortune telling",
+     "thing",
+     "stone; piece"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/12000/62381_jeom.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[tɕʌ<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "정",
+    "pron": "정",
+    "glosses": [
+     "chisel",
+     "really",
+     "right"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/30000/26000/77507_jeong-.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2006/jeong-.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2006/jeong.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[tɕʌ<b>ŋ</b>]"
+   },
+   "level": "intermediate"
   },
   {
    "position": 0,
@@ -53,13 +4476,10 @@
      "viscosity"
     ],
     "audio": [
-     "audio/fc3e4a85954b8b4a.mp3"
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2006/jeomseong.wav"
     ],
     "level": "advanced",
-    "ipa": "[tɕʌ<b>m</b>sʌŋ]",
-    "source": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2006/jeomseong.wav"
-    ]
+    "ipa": "[tɕʌ<b>m</b>sʌŋ]"
    },
    "ㅇ": {
     "word": "정성",
@@ -68,13 +4488,40 @@
      "heart"
     ],
     "audio": [
-     "audio/536ef696f31ac395.mp3"
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jeongseong.wav"
     ],
     "level": "intermediate",
-    "ipa": "[tɕʌ<b>ŋ</b>sʌŋ]",
-    "source": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jeongseong.wav"
-    ]
+    "ipa": "[tɕʌ<b>ŋ</b>sʌŋ]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "점수",
+    "pron": "점수",
+    "glosses": [
+     "the number of items"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut2_2005/jeomsu.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[tɕʌ<b>m</b>su]"
+   },
+   "ㅇ": {
+    "word": "정수",
+    "pron": "정수",
+    "glosses": [
+     "water purification; purified water",
+     "essence"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jeongsu.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕʌ<b>ŋ</b>su]"
    },
    "level": "advanced"
   },
@@ -88,13 +4535,10 @@
      "store manager"
     ],
     "audio": [
-     "audio/e407354503e2b59d.mp3"
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jeom-jang.wav"
     ],
     "level": "advanced",
-    "ipa": "[tɕʌ<b>m</b>tɕaŋ]",
-    "source": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jeom-jang.wav"
-    ]
+    "ipa": "[tɕʌ<b>m</b>tɕaŋ]"
    },
    "ㅇ": {
     "word": "정장",
@@ -103,13 +4547,222 @@
      "formal wear; suit"
     ],
     "audio": [
-     "audio/e5c730ae61db1393.mp3"
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jeong-jang.wav"
     ],
     "level": "intermediate",
-    "ipa": "[tɕʌ<b>ŋ</b>tɕaŋ]",
-    "source": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jeong-jang.wav"
-    ]
+    "ipa": "[tɕʌ<b>ŋ</b>tɕaŋ]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "점지",
+    "pron": "점지",
+    "glosses": [
+     "choice; divine message"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/30000/26000/91564_jeom-ji.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕʌ<b>m</b>tɕi]"
+   },
+   "ㅇ": {
+    "word": "정지",
+    "pron": "정지",
+    "glosses": [
+     "suspension",
+     "stillness; being frozen"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jeongji.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[tɕʌ<b>ŋ</b>tɕi]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "점지하다",
+    "pron": "점지하다",
+    "glosses": [
+     "choose"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/30000/26000/91565_jeom-jihada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕʌ<b>m</b>tɕihata]"
+   },
+   "ㅇ": {
+    "word": "정지하다",
+    "pron": "정지하다",
+    "glosses": [
+     "suspend"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/12000/75920_jeongjihada.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[tɕʌ<b>ŋ</b>tɕihata]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "점차",
+    "pron": "점차",
+    "glosses": [
+     "being gradual",
+     "gradually"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/12000/70872_jeom-cha.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jeom-cha.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[tɕʌ<b>m</b>tɕʰa]"
+   },
+   "ㅇ": {
+    "word": "정차",
+    "pron": "정차",
+    "glosses": [
+     "stopping"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/12000/75612_jeongcha.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕʌ<b>ŋ</b>tɕʰa]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "점하다",
+    "pron": "점하다",
+    "glosses": [
+     "hold"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut2_2005/jeomhada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕʌ<b>m</b>hata]"
+   },
+   "ㅇ": {
+    "word": "정하다",
+    "pron": "정하다",
+    "glosses": [
+     "make up; set",
+     "fair; upright",
+     "neat"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2006/jeong-hada.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2006/jeonghada.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[tɕʌ<b>ŋ</b>hata]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "점화",
+    "pron": "점화",
+    "glosses": [
+     "lighting; turning on"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/12000/91578_jeomhwa.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕʌ<b>m</b>hwa]"
+   },
+   "ㅇ": {
+    "word": "정화",
+    "pron": "정화",
+    "glosses": [
+     "purification",
+     "essence; core; culmination"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jeonghwa.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕʌ<b>ŋ</b>hwa]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "점화되다",
+    "pron": "점화되다",
+    "glosses": [
+     "be lighted; be turned on"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut2_2005/jeomhwadoeda.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut2_2005/jeomhwadweda.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕʌ<b>m</b>hwatøta]"
+   },
+   "ㅇ": {
+    "word": "정화되다",
+    "pron": "정화되다",
+    "glosses": [
+     "be purified"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/12000/75450_jeonghwadoeda.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/12000/75450_jeonghwadweda.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕʌ<b>ŋ</b>hwatøta]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "점화하다",
+    "pron": "점화하다",
+    "glosses": [
+     "light; turn on"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/12000/91580_jeomhwahada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕʌ<b>m</b>hwahata]"
+   },
+   "ㅇ": {
+    "word": "정화하다",
+    "pron": "정화하다",
+    "glosses": [
+     "purify; cleanse"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/12000/75451_jeonghwahada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕʌ<b>ŋ</b>hwahata]"
    },
    "level": "advanced"
   },
@@ -123,13 +4776,10 @@
      "emotion"
     ],
     "audio": [
-     "audio/bacf85403b332d1b.mp3"
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jeongnyeom.wav"
     ],
     "level": "advanced",
-    "ipa": "[tɕʌŋnjʌ<b>m</b>]",
-    "source": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jeongnyeom.wav"
-    ]
+    "ipa": "[tɕʌŋnjʌ<b>m</b>]"
    },
    "ㅇ": {
     "word": "정녕",
@@ -138,13 +4788,10 @@
      "really"
     ],
     "audio": [
-     "audio/e4b6333209334310.mp3"
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2006/jeongnyeong.wav"
     ],
     "level": "advanced",
-    "ipa": "[tɕʌŋnjʌ<b>ŋ</b>]",
-    "source": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2006/jeongnyeong.wav"
-    ]
+    "ipa": "[tɕʌŋnjʌ<b>ŋ</b>]"
    },
    "level": "advanced"
   },
@@ -158,13 +4805,10 @@
      "truthful conversation"
     ],
     "audio": [
-     "audio/8faa7bb72a2acc6e.mp3"
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jeongdam.wav"
     ],
     "level": "advanced",
-    "ipa": "[tɕʌŋta<b>m</b>]",
-    "source": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jeongdam.wav"
-    ]
+    "ipa": "[tɕʌŋta<b>m</b>]"
    },
    "ㅇ": {
     "word": "정당",
@@ -173,13 +4817,1145 @@
      "party"
     ],
     "audio": [
-     "audio/290551a18a65fd30.mp3"
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jeongdang.wav"
     ],
     "level": "intermediate",
-    "ipa": "[tɕʌŋta<b>ŋ</b>]",
-    "source": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jeongdang.wav"
-    ]
+    "ipa": "[tɕʌŋta<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "좀",
+    "pron": "좀",
+    "glosses": [
+     "very; pretty"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jom.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[tɕo<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "종",
+    "pron": "종",
+    "glosses": [
+     "slave",
+     "variety; type; model",
+     "bell"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/30000/26000/76385_jong-.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jong.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕo<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "주점",
+    "pron": "주점",
+    "glosses": [
+     "bar"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut2_2005/jujeom.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕutɕʌ<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "주정",
+    "pron": "주정",
+    "glosses": [
+     "drunken frenzy"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/09000/77074_ju-jeong.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕutɕʌ<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "줌",
+    "pron": "줌",
+    "glosses": [
+     "jum"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/30000/26000/77163_jum-.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕu<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "중",
+    "pron": "중",
+    "glosses": [
+     "monk;  Buddhist monk",
+     "middle school",
+     "inside"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/30000/26000/77165_jung-.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/09000/79403_jung.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[tɕu<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "증감",
+    "pron": "증감",
+    "glosses": [
+     "fluctuation"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut2_2005/jeunggam.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[tɕɯŋka<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "증강",
+    "pron": "증강",
+    "glosses": [
+     "reinforcement; buildup"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jeunggang.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕɯŋka<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "증감되다",
+    "pron": "증감되다",
+    "glosses": [
+     "fluctuate"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2006/jeunggamdoeda.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2006/jeunggamdweda.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[tɕɯŋka<b>m</b>tøta]"
+   },
+   "ㅇ": {
+    "word": "증강되다",
+    "pron": "증강되다",
+    "glosses": [
+     "be reinforced; be built up"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/09000/77405_jeunggangdoeda.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/09000/77405_jeunggangdweda.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕɯŋka<b>ŋ</b>tøta]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "증감하다",
+    "pron": "증감하다",
+    "glosses": [
+     "increase or decrease "
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2006/jeunggamhada.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[tɕɯŋka<b>m</b>hata]"
+   },
+   "ㅇ": {
+    "word": "증강하다",
+    "pron": "증강하다",
+    "glosses": [
+     "reinforce; build up"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2006/jeungganghada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕɯŋka<b>ŋ</b>hata]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "지점",
+    "pron": "지점",
+    "glosses": [
+     "branch store",
+     "point; spot"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jijeom.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕitɕʌ<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "지정",
+    "pron": "지정",
+    "glosses": [
+     "designation"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jijeong.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[tɕitɕʌ<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "지침",
+    "pron": "지침",
+    "glosses": [
+     "guideline"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jichim.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕitɕʰi<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "지칭",
+    "pron": "지칭",
+    "glosses": [
+     "reference"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2006/jiching.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕitɕʰi<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "짐",
+    "pron": "짐",
+    "glosses": [
+     "bundle"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jim.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[tɕi<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "징",
+    "pron": "징",
+    "glosses": [
+     "cleat",
+     "jing"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut2_2005/jing.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕi<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "짬",
+    "pron": "짬",
+    "glosses": [
+     "spare time"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut2_2005/jjam.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕa<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "짱",
+    "pron": "짱",
+    "glosses": [
+     "with a crack"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut_2005/jjang.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕa<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "참",
+    "pron": "참",
+    "glosses": [
+     "truth",
+     "snack bar",
+     "cham"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/chieut_2005/cham.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/37000/71465_cham-.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[tɕʰa<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "창",
+    "pron": "창",
+    "glosses": [
+     "inner sole",
+     "chang",
+     "window"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/chieut_2005/chang.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/10000/78773_chang-.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[tɕʰa<b>ŋ</b>]"
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "참가",
+    "pron": "참가",
+    "glosses": [
+     "participation"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/chieut_2006/chamga.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[tɕʰa<b>m</b>ka]"
+   },
+   "ㅇ": {
+    "word": "창가",
+    "pron": "창가",
+    "glosses": [
+     "changga"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/10000/78774_chang-ga.wav"
+    ],
+    "level": "none",
+    "ipa": "[tɕʰa<b>ŋ</b>ka]"
+   },
+   "level": "none"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "참고",
+    "pron": "참고",
+    "glosses": [
+     "reference"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/chieut_2005/chamgo.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[tɕʰa<b>m</b>ko]"
+   },
+   "ㅇ": {
+    "word": "창고",
+    "pron": "창고",
+    "glosses": [
+     "warehouse; storage"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/chieut_2005/changgo.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[tɕʰa<b>ŋ</b>ko]"
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "참극",
+    "pron": "참극",
+    "glosses": [
+     "tragedy; disaster; atrocity"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/chieut2_2005/chamgeuk.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕʰa<b>m</b>kɯk]"
+   },
+   "ㅇ": {
+    "word": "창극",
+    "pron": "창극",
+    "glosses": [
+     "changgeuk"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/10000/78790_chang-geuk.wav"
+    ],
+    "level": "none",
+    "ipa": "[tɕʰa<b>ŋ</b>kɯk]"
+   },
+   "level": "none"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "참상",
+    "pron": "참상",
+    "glosses": [
+     "disaster; tragedy"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/chieut2_2005/chamsang.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕʰa<b>m</b>saŋ]"
+   },
+   "ㅇ": {
+    "word": "창상",
+    "pron": "창상",
+    "glosses": [
+     "cut"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/10000/82459_changsang.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕʰa<b>ŋ</b>saŋ]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "참작",
+    "pron": "참작",
+    "glosses": [
+     "consideration; deliberation"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/chieut2_2005/chamjak.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕʰa<b>m</b>tɕak]"
+   },
+   "ㅇ": {
+    "word": "창작",
+    "pron": "창작",
+    "glosses": [
+     "lie; fabrication"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/10000/24901_chang-jak.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[tɕʰa<b>ŋ</b>tɕak]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "참작되다",
+    "pron": "참작뙤다",
+    "glosses": [
+     "be considered; be deliberated"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/chieut2_2005/chamjakttoeda.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/chieut2_2005/chamjakttweda.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕʰa<b>m</b>tɕaktøta]"
+   },
+   "ㅇ": {
+    "word": "창작되다",
+    "pron": "창작뙤다",
+    "glosses": [
+     "be falsified; be fabricated"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/10000/82803_chang-jakttoeda.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/10000/82803_chang-jakttweda.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[tɕʰa<b>ŋ</b>tɕaktøta]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "참작하다",
+    "pron": "참자카다",
+    "glosses": [
+     "consider; deliberate"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/chieut2_2005/chamjakada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕʰa<b>m</b>tɕakʰata]"
+   },
+   "ㅇ": {
+    "word": "창작하다",
+    "pron": "창자카다",
+    "glosses": [
+     "lie; fabricate"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/10000/83741_chang-jakada.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[tɕʰa<b>ŋ</b>tɕakʰata]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "참조",
+    "pron": "참조",
+    "glosses": [
+     "reference"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/chieut_2005/chamjo.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[tɕʰa<b>m</b>tɕo]"
+   },
+   "ㅇ": {
+    "word": "창조",
+    "pron": "창조",
+    "glosses": [
+     "the Creation"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/10000/24902_chang-jo.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[tɕʰa<b>ŋ</b>tɕo]"
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "참조하다",
+    "pron": "참조하다",
+    "glosses": [
+     "refer to"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/chieut_2005/chamjohada.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[tɕʰa<b>m</b>tɕohata]"
+   },
+   "ㅇ": {
+    "word": "창조하다",
+    "pron": "창조하다",
+    "glosses": [
+     "create"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/10000/24906_chang-johada.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[tɕʰa<b>ŋ</b>tɕohata]"
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "첨",
+    "pron": "첨",
+    "glosses": [
+     "first; forefront"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/37000/77364_cheom-.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[tɕʰʌ<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "청",
+    "pron": "청",
+    "glosses": [
+     "favor; request"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/chieut_2005/cheong.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕʰʌ<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "출감",
+    "pron": "출감",
+    "glosses": [
+     "being released"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/chieut_2006/chulgam.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕʰulka<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "출강",
+    "pron": "출강",
+    "glosses": [
+     "teaching; lecturing"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/chieut2_2005/chulgang.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕʰulka<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "출감하다",
+    "pron": "출감하다",
+    "glosses": [
+     "be released"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/14000/78979_chulgamhada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕʰulka<b>m</b>hata]"
+   },
+   "ㅇ": {
+    "word": "출강하다",
+    "pron": "출강하다",
+    "glosses": [
+     "teach; lecture"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/chieut2_2005/chulganghada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕʰulka<b>ŋ</b>hata]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "춤",
+    "pron": "춤",
+    "glosses": [
+     "dance"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/chieut_2005/chum.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[tɕʰu<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "충",
+    "pron": "충",
+    "glosses": [
+     "loyalty; allegiance"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/04000/79100_chung.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕʰu<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "탐",
+    "pron": "탐",
+    "glosses": [
+     "covetousness; avarice; greed"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/tieut_2005/tam.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tʰa<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "탕",
+    "pron": "탕",
+    "glosses": [
+     "thick soup",
+     "bath tub",
+     "number of doing something"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/01000/82764_tang-.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/tieut_2005/tang-.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/tieut_2005/tang.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[tʰa<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "품",
+    "pron": "품",
+    "glosses": [
+     "arms; bosom",
+     "wage",
+     "attitude"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/38000/83747_pum.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[pʰu<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "풍",
+    "pron": "풍",
+    "glosses": [
+     "manners"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/pieup_2006/pung.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[pʰu<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "품성",
+    "pron": "품성",
+    "glosses": [
+     "dignity and character",
+     "nature; disposition"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/02000/88420_pum-seong.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/pieup_2005/pum-seong.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[pʰu<b>m</b>sʌŋ]"
+   },
+   "ㅇ": {
+    "word": "풍성",
+    "pron": "풍성",
+    "glosses": [
+     "abundance; plentifulness; ampleness"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/02000/84409_pungseong.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[pʰu<b>ŋ</b>sʌŋ]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "학점",
+    "pron": "학쩜",
+    "glosses": [
+     "grade; mark; GPA"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/13000/84325_hakjjeom.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[haktɕʌ<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "학정",
+    "pron": "학쩡",
+    "glosses": [
+     "tyranny; dictatorship; despotism"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/hieut_2005/hakjjeong.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[haktɕʌ<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "한밤",
+    "pron": "한밤",
+    "glosses": [
+     "midnight; middle of the night"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/18000/84903_hanbam.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[hanpa<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "한방",
+    "pron": "한방",
+    "glosses": [
+     "the entire room; the whole room"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/17000/84905_hanbang.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[hanpa<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "한참",
+    "pron": "한참",
+    "glosses": [
+     "long time; being a while"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/18000/72463_hancham.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[hantɕʰa<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "한창",
+    "pron": "한창",
+    "glosses": [
+     "peak; height; heyday; prime",
+     "at the peak; in bloom; at one's height"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/13000/89055_hanchang.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[hantɕʰa<b>ŋ</b>]"
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "함",
+    "pron": "함",
+    "glosses": [
+     "ham"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/03000/84255_ham-.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ha<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "항",
+    "pron": "항",
+    "glosses": [
+     "section; clause; paragraph"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/03000/90318_hang-.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ha<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "함구",
+    "pron": "함구",
+    "glosses": [
+     "holding one's tongue; zipping one's lips; silence"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/03000/84256_hamgu.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ha<b>m</b>ku]"
+   },
+   "ㅇ": {
+    "word": "항구",
+    "pron": "항구",
+    "glosses": [
+     "port; harbor"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/03000/85340_hang-gu.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ha<b>ŋ</b>ku]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "함성",
+    "pron": "함성",
+    "glosses": [
+     "cry; shout; roar; yell"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/03000/84284_ham-seong.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ha<b>m</b>sʌŋ]"
+   },
+   "ㅇ": {
+    "word": "항성",
+    "pron": "항성",
+    "glosses": [
+     "fixed star"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/hieut_2005/hangseong.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ha<b>ŋ</b>sʌŋ]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "해삼",
+    "pron": "해삼",
+    "glosses": [
+     "sea cucumber"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/hieut_2006/hae-sam.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[hɛsa<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "해상",
+    "pron": "해상",
+    "glosses": [
+     "being on the sea"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/hieut_2006/hae-sang.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[hɛsa<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅁ": {
+    "word": "호감",
+    "pron": "호감",
+    "glosses": [
+     "good feeling; favorable impression; feeling favorably"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/03000/86404_ho-gam.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[hoka<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "호강",
+    "pron": "호강",
+    "glosses": [
+     "living in comfort; living high; affluent living"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/hieut_2005/hogang.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[hoka<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "홈",
+    "pron": "홈",
+    "glosses": [
+     "groove; indentation; cut"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/50000/41000/87648_hom.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ho<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "홍",
+    "pron": "홍",
+    "glosses": [
+     "red; red color"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/hieut_2005/hong.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ho<b>ŋ</b>]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "흠",
+    "pron": "흠",
+    "glosses": [
+     "mmm",
+     "hm",
+     "shortcoming; weakness"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/13000/87473_heum.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/17000/87474_heum-.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[hɯ<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "흥",
+    "pron": "흥",
+    "glosses": [
+     "honk",
+     "bah; humph; pah",
+     "high spirits; fun; excitement"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/18000/87533_heung.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/17000/87534_heung-.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[hɯ<b>ŋ</b>]"
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅁ": {
+    "word": "힘",
+    "pron": "힘",
+    "glosses": [
+     "strength; force"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/hieut_2005/him.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[hi<b>m</b>]"
+   },
+   "ㅇ": {
+    "word": "힝",
+    "pron": "힝",
+    "glosses": [
+     "honk"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/13000/89928_hing.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[hi<b>ŋ</b>]"
    },
    "level": "advanced"
   }

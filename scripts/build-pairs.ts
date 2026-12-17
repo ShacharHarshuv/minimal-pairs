@@ -13,6 +13,7 @@ import {
 } from "./lib/hangul.js";
 import { pronIpaMarkup } from "./lib/ipa.js";
 import { drillById, drills, type DrillDefinition } from "../drills.config.ts";
+import { r2Configured, uploadAudioDir } from "./lib/r2-upload.js";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const HANGUL = /^[가-힣]+$/;
@@ -232,7 +233,8 @@ async function fetchAudio(url: string, audioDir: string): Promise<boolean> {
         );
       }
     }
-    if (attempt < 4) await new Promise((res) => setTimeout(res, 1000 * (attempt + 1)));
+    if (attempt < 4)
+      await new Promise((res) => setTimeout(res, 1000 * (attempt + 1)));
   }
   return false;
 }
@@ -498,6 +500,10 @@ async function main() {
   );
   for (const drill of targets) {
     await buildOneDrill(drill, args.noDownload, byPron);
+  }
+  if (!args.noDownload && r2Configured()) {
+    const lang = process.env.ASSET_LANG_PREFIX ?? "ko";
+    await uploadAudioDir(path.join(ROOT, "static", "audio"), lang);
   }
 }
 

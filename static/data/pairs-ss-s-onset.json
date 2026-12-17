@@ -6,5 +6,1164 @@
  ],
  "contrastPosition": "onset",
  "source": "한국어기초사전 (Basic Korean Dictionary), National Institute of Korean Language — CC BY-SA 2.0 KR",
- "pairs": []
+ "pairs": [
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅆ": {
+    "word": "무쌍하다",
+    "pron": "무쌍하다",
+    "glosses": [
+     "incomparable; matchless; unparalleled"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/50000/44000/55679_mussanghada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[mu<b>s</b>aŋhata]"
+   },
+   "ㅅ": {
+    "word": "무상하다",
+    "pron": "무상하다",
+    "glosses": [
+     "transient"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/17000/55624_musanghada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[mu<b>s</b>aŋhata]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅆ": {
+    "word": "바싹",
+    "pron": "바싹",
+    "glosses": [
+     "right away"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bassak.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[pa<b>s</b>ak]"
+   },
+   "ㅅ": {
+    "word": "바삭",
+    "pron": "바삭",
+    "glosses": [
+     "with a crunch"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/58044_basak.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[pa<b>s</b>ak]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅆ": {
+    "word": "생쌀",
+    "pron": "생쌀",
+    "glosses": [
+     "raw rice; uncooked rice"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/04000/63198_saengssal.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[sɛŋ<b>s</b>al]"
+   },
+   "ㅅ": {
+    "word": "생살",
+    "pron": "생살",
+    "glosses": [
+     "healthy flesh"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/04000/63386_saengsal.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[sɛŋ<b>s</b>al]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅆ": {
+    "word": "싸다",
+    "pron": "싸다",
+    "glosses": [
+     "pack",
+     "discharge",
+     "deserving"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/ssada.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[<b>s</b>ata]"
+   },
+   "ㅅ": {
+    "word": "사다",
+    "pron": "사다",
+    "glosses": [
+     "buy; treat"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/sada.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[<b>s</b>ata]"
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅆ": {
+    "word": "싸전",
+    "pron": "싸전",
+    "glosses": [
+     "ssajeon"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/11000/66063_ssajeon.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>s</b>atɕʌn]"
+   },
+   "ㅅ": {
+    "word": "사전",
+    "pron": "사전",
+    "glosses": [
+     "being prior; being beforehand; being preliminary",
+     "dictionary"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/08000/15668_sa-jeon.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/sajeon.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[<b>s</b>atɕʌn]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅆ": {
+    "word": "싸하다",
+    "pron": "싸하다",
+    "glosses": [
+     "pungent; acrid"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/66055_ssa-hada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>s</b>ahata]"
+   },
+   "ㅅ": {
+    "word": "사하다",
+    "pron": "사하다",
+    "glosses": [
+     "forgive; pardon"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/07000/61368_sa-hada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>s</b>ahata]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅆ": {
+    "word": "쌀",
+    "pron": "쌀",
+    "glosses": [
+     "rice"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/ssal.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[<b>s</b>al]"
+   },
+   "ㅅ": {
+    "word": "살",
+    "pron": "살",
+    "glosses": [
+     "meat",
+     "arrow",
+     "years old"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/sal.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[<b>s</b>al]"
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅆ": {
+    "word": "쌀집",
+    "pron": "쌀찝",
+    "glosses": [
+     "rice store"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/ssaljjip.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[<b>s</b>altɕip]"
+   },
+   "ㅅ": {
+    "word": "살집",
+    "pron": "살찝",
+    "glosses": [
+     "flesh; fat"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/saljjip.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>s</b>altɕip]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅆ": {
+    "word": "쌈",
+    "pron": "쌈",
+    "glosses": [
+     "ssam",
+     "fight"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/ssam.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/66099_ssam-.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[<b>s</b>am]"
+   },
+   "ㅅ": {
+    "word": "삼",
+    "pron": "삼",
+    "glosses": [
+     "ginseng",
+     "three",
+     "third"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/08000/61980_sam.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[<b>s</b>am]"
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅆ": {
+    "word": "쌍",
+    "pron": "쌍",
+    "glosses": [
+     "pair; couple; double"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/ssang.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[<b>s</b>aŋ]"
+   },
+   "ㅅ": {
+    "word": "상",
+    "pron": "상",
+    "glosses": [
+     "good; top",
+     "table",
+     "bereavement; death in the family"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/08000/16749_sang-.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2006/sang.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[<b>s</b>aŋ]"
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅆ": {
+    "word": "쌍수",
+    "pron": "쌍수",
+    "glosses": [
+     "both hands; open arms"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/ssangsu.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>s</b>aŋsu]"
+   },
+   "ㅅ": {
+    "word": "상수",
+    "pron": "상수",
+    "glosses": [
+     "waterworks; water supplies"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/08000/61913_sang-su.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>s</b>aŋsu]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅆ": {
+    "word": "쌍스럽다",
+    "pron": "쌍쓰럽따",
+    "glosses": [
+     "vulgar; coarse; indecent"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/ssangsseureoptta.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>s</b>aŋsɯɾʌpta]"
+   },
+   "ㅅ": {
+    "word": "상스럽다",
+    "pron": "상쓰럽따",
+    "glosses": [
+     "vulgar; coarse; indecent"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/sangsseureoptta.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>s</b>aŋsɯɾʌpta]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅆ": {
+    "word": "쌔근거리다",
+    "pron": "쌔근거리다",
+    "glosses": [
+     "breathe calmly"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2006/ssaegeungeorida.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>s</b>ɛkɯnkʌɾita]"
+   },
+   "ㅅ": {
+    "word": "새근거리다",
+    "pron": "새근거리다",
+    "glosses": [
+     "sleep with gentle gasps"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/13000/83552_saegeungeorida.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>s</b>ɛkɯnkʌɾita]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅆ": {
+    "word": "쌔근대다",
+    "pron": "쌔근대다",
+    "glosses": [
+     "breathe calmly"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2006/ssaegeundaeda.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>s</b>ɛkɯntɛta]"
+   },
+   "ㅅ": {
+    "word": "새근대다",
+    "pron": "새근대다",
+    "glosses": [
+     "sleep with gentle gasps"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/83553_saegeundaeda.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>s</b>ɛkɯntɛta]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅆ": {
+    "word": "쌩",
+    "pron": "쌩",
+    "glosses": [
+     "fast; swishingly"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2006/ssaeng.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>s</b>ɛŋ]"
+   },
+   "ㅅ": {
+    "word": "생",
+    "pron": "생",
+    "glosses": [
+     "living"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/saeng.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>s</b>ɛŋ]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅆ": {
+    "word": "쌩긋",
+    "pron": "쌩귿",
+    "glosses": [
+     "grinningly"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/ssaenggeut.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>s</b>ɛŋkɯt]"
+   },
+   "ㅅ": {
+    "word": "생긋",
+    "pron": "생귿",
+    "glosses": [
+     "with a smile"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/saenggeut.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>s</b>ɛŋkɯt]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅆ": {
+    "word": "써늘하다",
+    "pron": "써늘하다",
+    "glosses": [
+     "chilled"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/66613_sseoneulhada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>s</b>ʌnɯlhata]"
+   },
+   "ㅅ": {
+    "word": "서늘하다",
+    "pron": "서늘하다",
+    "glosses": [
+     "chilled"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/16241_seoneulhada.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[<b>s</b>ʌnɯlhata]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅆ": {
+    "word": "썩",
+    "pron": "썩",
+    "glosses": [
+     "right away; immediately"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/sseok.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[<b>s</b>ʌk]"
+   },
+   "ㅅ": {
+    "word": "석",
+    "pron": "석",
+    "glosses": [
+     "three\t",
+     "seat"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/67900_seog-.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/seok.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>s</b>ʌk]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅆ": {
+    "word": "썰다",
+    "pron": "썰다",
+    "glosses": [
+     "slice; cut"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/29774_sseor-da.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[<b>s</b>ʌlta]"
+   },
+   "ㅅ": {
+    "word": "설다",
+    "pron": "설다",
+    "glosses": [
+     "be unripe",
+     "inexperienced; unskilled"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/62575_seor-da.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/seol-da.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>s</b>ʌlta]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅆ": {
+    "word": "쏙",
+    "pron": "쏙",
+    "glosses": [
+     "exactly"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/66848_ssok.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>s</b>ok]"
+   },
+   "ㅅ": {
+    "word": "속",
+    "pron": "속",
+    "glosses": [
+     "independence"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/71278_sog-.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[<b>s</b>ok]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅆ": {
+    "word": "쐬다",
+    "pron": "쐬다",
+    "glosses": [
+     "expose oneself; air oneself",
+     "get stung"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/66397_ssoe-da.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/ssoe-da.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/66397_sswe-da.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/sswe-da.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[<b>s</b>øta]"
+   },
+   "ㅅ": {
+    "word": "쇠다",
+    "pron": "쇠다",
+    "glosses": [
+     "celebrate"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/63446_soe-da.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/soeda.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[<b>s</b>øta]"
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅆ": {
+    "word": "쑤군거리다",
+    "pron": "쑤군거리다",
+    "glosses": [
+     "talk in whispers; talk low"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2006/ssugungeorida.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>s</b>ukunkʌɾita]"
+   },
+   "ㅅ": {
+    "word": "수군거리다",
+    "pron": "수군거리다",
+    "glosses": [
+     "talk in whispers"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/64095_sugungeorida.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>s</b>ukunkʌɾita]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅆ": {
+    "word": "쑤군대다",
+    "pron": "쑤군대다",
+    "glosses": [
+     "talk in whispers; talk low"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/ssugundaeda.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>s</b>ukuntɛta]"
+   },
+   "ㅅ": {
+    "word": "수군대다",
+    "pron": "수군대다",
+    "glosses": [
+     "talk in whispers"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2006/sugundaeda.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>s</b>ukuntɛta]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅆ": {
+    "word": "쑤다",
+    "pron": "쑤다",
+    "glosses": [
+     "cook"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/66421_ssuda.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>s</b>uta]"
+   },
+   "ㅅ": {
+    "word": "수다",
+    "pron": "수다",
+    "glosses": [
+     "prattle; chatter"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/64548_su-da.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[<b>s</b>uta]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅆ": {
+    "word": "쑥덕거리다",
+    "pron": "쑥떡꺼리다",
+    "glosses": [
+     "talk in whispers; talk low"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/ssuktteokkkeorida.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>s</b>uktʌkkʌɾita]"
+   },
+   "ㅅ": {
+    "word": "숙덕거리다",
+    "pron": "숙떡꺼리다",
+    "glosses": [
+     "talk in whispers"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2006/suktteokkkeorida.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>s</b>uktʌkkʌɾita]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅆ": {
+    "word": "쑥덕대다",
+    "pron": "쑥떡때다",
+    "glosses": [
+     "talk in whispers; talk low"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2006/ssuktteokttaeda.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>s</b>uktʌktɛta]"
+   },
+   "ㅅ": {
+    "word": "숙덕대다",
+    "pron": "숙떡때다",
+    "glosses": [
+     "talk in whispers"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2006/suktteokttaeda.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>s</b>uktʌktɛta]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅆ": {
+    "word": "쑥덕이다",
+    "pron": "쑥떠기다",
+    "glosses": [
+     "talk in whispers; talk low"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2006/ssuktteogida.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>s</b>uktʌkita]"
+   },
+   "ㅅ": {
+    "word": "숙덕이다",
+    "pron": "숙떠기다",
+    "glosses": [
+     "talk in whispers"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2006/suktteogida.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>s</b>uktʌkita]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅆ": {
+    "word": "쓰러지다",
+    "pron": "쓰러지다",
+    "glosses": [
+     "go to ruin; collapse; fall"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/16492_sseureojida.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[<b>s</b>ɯɾʌtɕita]"
+   },
+   "ㅅ": {
+    "word": "스러지다",
+    "pron": "스러지다",
+    "glosses": [
+     "die"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/seureojida.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>s</b>ɯɾʌtɕita]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅆ": {
+    "word": "쓸다",
+    "pron": "쓸다",
+    "glosses": [
+     "sweep"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/sseulda.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[<b>s</b>ɯlta]"
+   },
+   "ㅅ": {
+    "word": "슬다",
+    "pron": "슬다",
+    "glosses": [
+     "form; gather"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/seulda.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>s</b>ɯlta]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅆ": {
+    "word": "씨",
+    "pron": "씨",
+    "glosses": [
+     "seed",
+     "Mr.; Ms.; Mrs."
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/ssi.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[<b>s</b>i]"
+   },
+   "ㅅ": {
+    "word": "시",
+    "pron": "시",
+    "glosses": [
+     "city hall",
+     "time of birth",
+     "poem; poetry"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/06000/57258_si-.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/06000/65108_si.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[<b>s</b>i]"
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅆ": {
+    "word": "씨름",
+    "pron": "씨름",
+    "glosses": [
+     "struggle"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/ssireum.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[<b>s</b>iɾɯm]"
+   },
+   "ㅅ": {
+    "word": "시름",
+    "pron": "시름",
+    "glosses": [
+     "anxiety; grief"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/sireum.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>s</b>iɾɯm]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅆ": {
+    "word": "씨부렁거리다",
+    "pron": "씨부렁거리다",
+    "glosses": [
+     "prattle; talk nonsense; jabber"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/30000/21000/66459_ssibureonggeorida.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>s</b>ipuɾʌŋkʌɾita]"
+   },
+   "ㅅ": {
+    "word": "시부렁거리다",
+    "pron": "시부렁거리다",
+    "glosses": [
+     "jabber"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2006/sibureonggeorida.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>s</b>ipuɾʌŋkʌɾita]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅆ": {
+    "word": "씨부렁대다",
+    "pron": "씨부렁대다",
+    "glosses": [
+     "prattle; talk nonsense; jabber"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2006/ssibureongdaeda.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>s</b>ipuɾʌŋtɛta]"
+   },
+   "ㅅ": {
+    "word": "시부렁대다",
+    "pron": "시부렁대다",
+    "glosses": [
+     "jabber"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/66599_sibureongdaeda.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>s</b>ipuɾʌŋtɛta]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅆ": {
+    "word": "씩",
+    "pron": "씩",
+    "glosses": [
+     "grinningly"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/ssik.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>s</b>ik]"
+   },
+   "ㅅ": {
+    "word": "식",
+    "pron": "식",
+    "glosses": [
+     "expression",
+     "sik"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/06000/66276_sik.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>s</b>ik]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅆ": {
+    "word": "씰룩거리다",
+    "pron": "씰룩꺼리다",
+    "glosses": [
+     "twitch; work"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/ssilrukkkeorida.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>s</b>ilɾukkʌɾita]"
+   },
+   "ㅅ": {
+    "word": "실룩거리다",
+    "pron": "실룩꺼리다",
+    "glosses": [
+     "twitch; work"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2005/silrukkkeorida.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>s</b>ilɾukkʌɾita]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅆ": {
+    "word": "씰룩대다",
+    "pron": "씰룩때다",
+    "glosses": [
+     "twitch; work"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2006/ssilrukttaeda.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>s</b>ilɾuktɛta]"
+   },
+   "ㅅ": {
+    "word": "실룩대다",
+    "pron": "실룩때다",
+    "glosses": [
+     "twitch; work"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2006/silrukttaeda.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>s</b>ilɾuktɛta]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅆ": {
+    "word": "씰룩이다",
+    "pron": "씰루기다",
+    "glosses": [
+     "twitch; work"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2006/ssilrugida.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>s</b>ilɾukita]"
+   },
+   "ㅅ": {
+    "word": "실룩이다",
+    "pron": "실루기다",
+    "glosses": [
+     "twitch; work"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2006/silrugida.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>s</b>ilɾukita]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅆ": {
+    "word": "씰룩하다",
+    "pron": "씰루카다",
+    "glosses": [
+     "twitch; work"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2006/ssilrukada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>s</b>ilɾukʰata]"
+   },
+   "ㅅ": {
+    "word": "실룩하다",
+    "pron": "실루카다",
+    "glosses": [
+     "twitch; work"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/siot_2006/silrukada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>s</b>ilɾukʰata]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅆ": {
+    "word": "으쓱하다",
+    "pron": "으쓰카다",
+    "glosses": [
+     "show off"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/ieung_2005/eusseukada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ɯ<b>s</b>ɯkʰata]"
+   },
+   "ㅅ": {
+    "word": "으슥하다",
+    "pron": "으스카다",
+    "glosses": [
+     "lonely"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/ieung_2006/euseukada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ɯ<b>s</b>ɯkʰata]"
+   },
+   "level": "advanced"
+  }
+ ]
 }

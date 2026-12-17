@@ -1,6 +1,9 @@
 node_modules
 build-pairs*.log
 static/audio/.dl-*
+# New audio goes to R2; committed mp3s are legacy until removed from git
+static/audio/*.mp3
+static/audio/*.wav
 
 data/krdict/
 data/raw_audio.json

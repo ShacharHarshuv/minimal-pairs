@@ -8,6 +8,950 @@
  "source": "한국어기초사전 (Basic Korean Dictionary), National Institute of Korean Language — CC BY-SA 2.0 KR",
  "pairs": [
   {
+   "position": 1,
+   "wordInitial": false,
+   "ㅃ": {
+    "word": "건빵",
+    "pron": "건빵",
+    "glosses": [
+     "hardtack"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/34000/23638_geonppang.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[kʌn<b>p</b>aŋ]"
+   },
+   "ㅂ": {
+    "word": "건방",
+    "pron": "건방",
+    "glosses": [
+     "arrogance; impertinence; sauciness"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/geonbang.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[kʌn<b>p</b>aŋ]"
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅃ": {
+    "word": "고삐",
+    "pron": "고삐",
+    "glosses": [
+     "bridle; reins"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/goppi.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ko<b>p</b>i]"
+   },
+   "ㅂ": {
+    "word": "고비",
+    "pron": "고비",
+    "glosses": [
+     "crisis; critical moment"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/15000/27913_gobi.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ko<b>p</b>i]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅃ": {
+    "word": "깜빡",
+    "pron": "깜빡",
+    "glosses": [
+     "forgetfully"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/kkamppak.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[kam<b>p</b>ak]"
+   },
+   "ㅂ": {
+    "word": "깜박",
+    "pron": "깜박",
+    "glosses": [
+     "forgetfully"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/kkambak.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[kam<b>p</b>ak]"
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅃ": {
+    "word": "깜빡거리다",
+    "pron": "깜빡꺼리다",
+    "glosses": [
+     "be blurred"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/kkamppakkkeorida.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[kam<b>p</b>akkʌɾita]"
+   },
+   "ㅂ": {
+    "word": "깜박거리다",
+    "pron": "깜박꺼리다",
+    "glosses": [
+     "be blurred"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/kkambakkkeorida.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[kam<b>p</b>akkʌɾita]"
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅃ": {
+    "word": "깜빡대다",
+    "pron": "깜빡때다",
+    "glosses": [
+     "be blurred"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2006/kkamppakttaeda.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[kam<b>p</b>aktɛta]"
+   },
+   "ㅂ": {
+    "word": "깜박대다",
+    "pron": "깜박때다",
+    "glosses": [
+     "be blurred"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/17000/37729_kkambakttaeda.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[kam<b>p</b>aktɛta]"
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅃ": {
+    "word": "깜빡이다",
+    "pron": "깜빠기다",
+    "glosses": [
+     "be blurred"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/kkamppagida.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[kam<b>p</b>akita]"
+   },
+   "ㅂ": {
+    "word": "깜박이다",
+    "pron": "깜바기다",
+    "glosses": [
+     "be blurred"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/kkambagida.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[kam<b>p</b>akita]"
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅃ": {
+    "word": "깜빡하다",
+    "pron": "깜빠카다",
+    "glosses": [
+     "be blurred"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/kkamppakada.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[kam<b>p</b>akʰata]"
+   },
+   "ㅂ": {
+    "word": "깜박하다",
+    "pron": "깜바카다",
+    "glosses": [
+     "be blurred"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/kkambakada.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[kam<b>p</b>akʰata]"
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅃ": {
+    "word": "꼬빡",
+    "pron": "꼬빡",
+    "glosses": [
+     "whole; full",
+     "drowsily"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/kkoppak.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ko<b>p</b>ak]"
+   },
+   "ㅂ": {
+    "word": "꼬박",
+    "pron": "꼬박",
+    "glosses": [
+     "whole; full",
+     "drowsily"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/kkobak.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ko<b>p</b>ak]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅃ": {
+    "word": "빠르다",
+    "pron": "빠르다",
+    "glosses": [
+     "too young; too early"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/ppareuda.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[<b>p</b>aɾɯta]"
+   },
+   "ㅂ": {
+    "word": "바르다",
+    "pron": "바르다",
+    "glosses": [
+     "apply; spread; put on",
+     "bone; debone",
+     "sunny"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bareuda.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[<b>p</b>aɾɯta]"
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅃ": {
+    "word": "빠삭하다",
+    "pron": "빠사카다",
+    "glosses": [],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/ppasakada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>asakʰata]"
+   },
+   "ㅂ": {
+    "word": "바삭하다",
+    "pron": "바사카다",
+    "glosses": [
+     "crispy; rustling"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/basakada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>asakʰata]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅃ": {
+    "word": "빤질거리다",
+    "pron": "빤질거리다",
+    "glosses": [
+     "linger over one's work; shirk"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/61002_ppanjilgeorida.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>antɕilkʌɾita]"
+   },
+   "ㅂ": {
+    "word": "반질거리다",
+    "pron": "반질거리다",
+    "glosses": [
+     "linger over one's work; shirk"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/13000/57655_banjilgeorida.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>antɕilkʌɾita]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅃ": {
+    "word": "빤질대다",
+    "pron": "빤질대다",
+    "glosses": [
+     "linger over one's work; shirk"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/88779_ppanjildaeda.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>antɕiltɛta]"
+   },
+   "ㅂ": {
+    "word": "반질대다",
+    "pron": "반질대다",
+    "glosses": [
+     "linger over one's work; shirk"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/banjildaeda.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>antɕiltɛta]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅃ": {
+    "word": "빤짝",
+    "pron": "빤짝",
+    "glosses": [
+     "without a wink"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/61010_ppanjjak.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>antɕak]"
+   },
+   "ㅂ": {
+    "word": "반짝",
+    "pron": "반짝",
+    "glosses": [
+     "without a wink",
+     "all of a sudden"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/banjjak.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[<b>p</b>antɕak]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅃ": {
+    "word": "빤짝거리다",
+    "pron": "빤짝꺼리다",
+    "glosses": [
+     "sparkle"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/ppanjjakkkeorida.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>antɕakkʌɾita]"
+   },
+   "ㅂ": {
+    "word": "반짝거리다",
+    "pron": "반짝꺼리다",
+    "glosses": [
+     "twinkle; glitter; shine"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/banjjakkkeorida.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[<b>p</b>antɕakkʌɾita]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅃ": {
+    "word": "빤짝대다",
+    "pron": "빤짝때다",
+    "glosses": [
+     "sparkle"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/88782_ppanjjakttaeda.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[<b>p</b>antɕaktɛta]"
+   },
+   "ㅂ": {
+    "word": "반짝대다",
+    "pron": "반짝때다",
+    "glosses": [
+     "twinkle; glitter; shine"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/banjjakttaeda.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[<b>p</b>antɕaktɛta]"
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅃ": {
+    "word": "빤짝하다",
+    "pron": "빤짜카다",
+    "glosses": [
+     "sparkle"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/88785_ppanjjakada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>antɕakʰata]"
+   },
+   "ㅂ": {
+    "word": "반짝하다",
+    "pron": "반짜카다",
+    "glosses": [
+     "twinkle; glitter; shine"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/banjjakada.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[<b>p</b>antɕakʰata]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅃ": {
+    "word": "빤하다",
+    "pron": "빤하다",
+    "glosses": [
+     "fixed; steady; intent"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/61012_ppan-hada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>anhata]"
+   },
+   "ㅂ": {
+    "word": "반하다",
+    "pron": "반하다",
+    "glosses": [
+     "be attracted; be enchanted",
+     "go against; break; violate"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/57600_ban-hada.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/ban-hada.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[<b>p</b>anhata]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅃ": {
+    "word": "빨가벗다",
+    "pron": "빨가벋따",
+    "glosses": [
+     "get naked; strip"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/ppalgabeottta.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>alkapʌtta]"
+   },
+   "ㅂ": {
+    "word": "발가벗다",
+    "pron": "발가벋따",
+    "glosses": [
+     "be stripped; be denuded"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/balgabeottta.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>alkapʌtta]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅃ": {
+    "word": "빨갛다",
+    "pron": "빨가타",
+    "glosses": [
+     "crimson"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/71070_ppar-gata.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[<b>p</b>alkatʰa]"
+   },
+   "ㅂ": {
+    "word": "발갛다",
+    "pron": "발가타",
+    "glosses": [
+     "reddish; bright-red"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/56567_bar-gata.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>alkatʰa]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅃ": {
+    "word": "빨개지다",
+    "pron": "빨개지다",
+    "glosses": [
+     "turn red; blush; redden"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/60585_ppar-gaejida.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[<b>p</b>alkɛtɕita]"
+   },
+   "ㅂ": {
+    "word": "발개지다",
+    "pron": "발개지다",
+    "glosses": [
+     "turn light red"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/13000/56570_bar-gaejida.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>alkɛtɕita]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅃ": {
+    "word": "빨리다",
+    "pron": "빨리다",
+    "glosses": [
+     "be sucked into; be absorbed",
+     "be washed",
+     "suckle; nurse"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/ppalrida.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>alɾita]"
+   },
+   "ㅂ": {
+    "word": "발리다",
+    "pron": "발리다",
+    "glosses": [
+     "remain on; be spread; be stuck to"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/balrida.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>alɾita]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅃ": {
+    "word": "빨판",
+    "pron": "빨판",
+    "glosses": [
+     "sucker"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/ppalpan.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>alpʰan]"
+   },
+   "ㅂ": {
+    "word": "발판",
+    "pron": "발판",
+    "glosses": [
+     "springboard"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/01000/57029_balpan.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>alpʰan]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅃ": {
+    "word": "빵",
+    "pron": "빵",
+    "glosses": [
+     "bread",
+     "honk"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/ppang.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[<b>p</b>aŋ]"
+   },
+   "ㅂ": {
+    "word": "방",
+    "pron": "방",
+    "glosses": [
+     "room",
+     "bang"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bang.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/33000/57704_bang-.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[<b>p</b>aŋ]"
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅃ": {
+    "word": "빵점",
+    "pron": "빵쩜",
+    "glosses": [
+     "zero point; being poor"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/12000/61251_ppangjjeom.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[<b>p</b>aŋtɕʌm]"
+   },
+   "ㅂ": {
+    "word": "방점",
+    "pron": "방쩜",
+    "glosses": [
+     "bangjeom"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bangjjeom.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>aŋtɕʌm]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅃ": {
+    "word": "빼기",
+    "pron": "빼기",
+    "glosses": [
+     "subtraction; minus"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/61514_ppae-gi.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[<b>p</b>ɛki]"
+   },
+   "ㅂ": {
+    "word": "배기",
+    "pron": "배기",
+    "glosses": [
+     "exhaust"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/34000/36018_baegi.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>ɛki]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅃ": {
+    "word": "빼다",
+    "pron": "빼다",
+    "glosses": [
+     "resemble; take after; be a spitting image of",
+     "make an affected pose; assume airs",
+     "sneak away; turn tail"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/85714_ppae-da.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/ppae-da.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[<b>p</b>ɛta]"
+   },
+   "ㅂ": {
+    "word": "배다",
+    "pron": "배다",
+    "glosses": [
+     "linger",
+     "bulge; lump"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/15904_bae-da.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/bae-da.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[<b>p</b>ɛta]"
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅃ": {
+    "word": "빼어나다",
+    "pron": "빼어나다",
+    "glosses": [
+     "outstanding; remarkable"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/61486_ppaeeonada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>ɛʌnata]"
+   },
+   "ㅂ": {
+    "word": "배어나다",
+    "pron": "배어나다",
+    "glosses": [
+     "be permeated; be imbued"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/59177_baeeonada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>ɛʌnata]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅃ": {
+    "word": "빽",
+    "pron": "빽",
+    "glosses": [
+     "with a shriek",
+     "closely; densely"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/ppaek.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>ɛk]"
+   },
+   "ㅂ": {
+    "word": "백",
+    "pron": "백",
+    "glosses": [
+     "hundred"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/34000/36019_baek.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[<b>p</b>ɛk]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅃ": {
+    "word": "뻔",
+    "pron": "뻔",
+    "glosses": [
+     "ppeon"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/ppeon.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[<b>p</b>ʌn]"
+   },
+   "ㅂ": {
+    "word": "번",
+    "pron": "번",
+    "glosses": [
+     "beon"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/beon.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[<b>p</b>ʌn]"
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅃ": {
+    "word": "뻔지르르",
+    "pron": "뻔지르르",
+    "glosses": [
+     "deceptively; slickly"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/92068_ppeonjireureu.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>ʌntɕiɾɯɾɯ]"
+   },
+   "ㅂ": {
+    "word": "번지르르",
+    "pron": "번지르르",
+    "glosses": [
+     "deceptively; slickly"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/beonjireureu.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>ʌntɕiɾɯɾɯ]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅃ": {
+    "word": "뻔지르르하다",
+    "pron": "뻔지르르하다",
+    "glosses": [
+     "deceptive; showy; slick"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/92069_ppeonjireureuhada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>ʌntɕiɾɯɾɯhata]"
+   },
+   "ㅂ": {
+    "word": "번지르르하다",
+    "pron": "번지르르하다",
+    "glosses": [
+     "deceptive; showy; slick"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/59215_beonjireureuhada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>ʌntɕiɾɯɾɯhata]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅃ": {
+    "word": "뻔질나다",
+    "pron": "뻔질라다",
+    "glosses": [
+     "frequent"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/ppeonjilrada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>ʌntɕilɾata]"
+   },
+   "ㅂ": {
+    "word": "번질나다",
+    "pron": "번질라다",
+    "glosses": [
+     "frequent"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/90183_beonjillada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>ʌntɕilɾata]"
+   },
+   "level": "advanced"
+  },
+  {
    "position": 0,
    "wordInitial": true,
    "ㅃ": {
@@ -18,15 +962,11 @@
      "ppeonhada"
     ],
     "audio": [
-     "audio/b5c39d63ae66f788.mp3",
-     "audio/e4cd9977b0252140.mp3"
-    ],
-    "level": "intermediate",
-    "ipa": "[<b>p</b>ʌnhata]",
-    "source": [
      "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/15651_ppeon-hada.wav",
      "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/66639_ppeonhada.wav"
-    ]
+    ],
+    "level": "intermediate",
+    "ipa": "[<b>p</b>ʌnhata]"
    },
    "ㅂ": {
     "word": "번하다",
@@ -35,13 +975,128 @@
      "have little worries"
     ],
     "audio": [
-     "audio/7e87d00b2b0b3267.mp3"
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/59111_beon-hada.wav"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>ʌnhata]",
-    "source": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/59111_beon-hada.wav"
-    ]
+    "ipa": "[<b>p</b>ʌnhata]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅃ": {
+    "word": "뻗다",
+    "pron": "뻗따",
+    "glosses": [
+     "croak; kick the bucket"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/ppeottta.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[<b>p</b>ʌtta]"
+   },
+   "ㅂ": {
+    "word": "벋다",
+    "pron": "벋따",
+    "glosses": [
+     "hold out; stretch out"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/beottta.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>ʌtta]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅃ": {
+    "word": "뻘겋다",
+    "pron": "뻘거타",
+    "glosses": [
+     "crimson; deep red"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/61276_ppeor-geota.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>ʌlkʌtʰa]"
+   },
+   "ㅂ": {
+    "word": "벌겋다",
+    "pron": "벌거타",
+    "glosses": [
+     "red"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/59091_beor-geota.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>ʌlkʌtʰa]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅃ": {
+    "word": "뻘게지다",
+    "pron": "뻘게지다",
+    "glosses": [
+     "redden; blush; become red"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/91215_ppeor-gejida.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>ʌlketɕita]"
+   },
+   "ㅂ": {
+    "word": "벌게지다",
+    "pron": "벌게지다",
+    "glosses": [
+     "become reddish"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/59092_beor-gejida.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>ʌlketɕita]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅃ": {
+    "word": "뻥긋하다",
+    "pron": "뻥그타다",
+    "glosses": [
+     "open one's mouth quietly"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/61958_ppeonggeutada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>ʌŋkɯtʰata]"
+   },
+   "ㅂ": {
+    "word": "벙긋하다",
+    "pron": "벙그타다",
+    "glosses": [
+     "smile; grin",
+     "smile; open silently",
+     "ajar"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/beonggeutada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>ʌŋkɯtʰata]"
    },
    "level": "advanced"
   },
@@ -55,13 +1110,10 @@
      "dumbfounded; bemused; stunned"
     ],
     "audio": [
-     "audio/d89e1d84e44dd2e7.mp3"
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/61312_ppeong-hada.wav"
     ],
     "level": "intermediate",
-    "ipa": "[<b>p</b>ʌŋhata]",
-    "source": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/61312_ppeong-hada.wav"
-    ]
+    "ipa": "[<b>p</b>ʌŋhata]"
    },
    "ㅂ": {
     "word": "벙하다",
@@ -70,13 +1122,691 @@
      "dumbfounded; bemused; stunned\t"
     ],
     "audio": [
-     "audio/cb3829ddcb7c6060.mp3"
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/58519_beong-hada.wav"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>ʌŋhata]",
-    "source": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/58519_beong-hada.wav"
-    ]
+    "ipa": "[<b>p</b>ʌŋhata]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅃ": {
+    "word": "뼈",
+    "pron": "뼈",
+    "glosses": [
+     "sarcasm"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/ppyeo.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[<b>p</b>jʌ]"
+   },
+   "ㅂ": {
+    "word": "벼",
+    "pron": "벼",
+    "glosses": [
+     "rice plant; rice"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/byeo.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[<b>p</b>jʌ]"
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅃ": {
+    "word": "뽀얗다",
+    "pron": "뽀야타",
+    "glosses": [
+     "milky"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/62007_ppo-yata.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[<b>p</b>ojatʰa]"
+   },
+   "ㅂ": {
+    "word": "보얗다",
+    "pron": "보야타",
+    "glosses": [
+     "milky"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/59416_bo-yata.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>ojatʰa]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅃ": {
+    "word": "뽕",
+    "pron": "뽕",
+    "glosses": [
+     "ppong"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup2_2005/ppong.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>oŋ]"
+   },
+   "ㅂ": {
+    "word": "봉",
+    "pron": "봉",
+    "glosses": [
+     "bong",
+     "pole",
+     "dupe"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bong.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/50000/47000/59943_bong-.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[<b>p</b>oŋ]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅃ": {
+    "word": "뿌듯하다",
+    "pron": "뿌드타다",
+    "glosses": [
+     "filled with joy; overwhelmed with pride"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/62065_ppudeutada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>utɯtʰata]"
+   },
+   "ㅂ": {
+    "word": "부듯하다",
+    "pron": "부드타다",
+    "glosses": [
+     "filled with joy; overwhelmed with pride"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/59382_budeutada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>utɯtʰata]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅃ": {
+    "word": "뿌리",
+    "pron": "뿌리",
+    "glosses": [
+     "root; origin"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/ppuri.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[<b>p</b>uɾi]"
+   },
+   "ㅂ": {
+    "word": "부리",
+    "pron": "부리",
+    "glosses": [
+     "beak; bill"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/buri.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[<b>p</b>uɾi]"
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅃ": {
+    "word": "뿌리다",
+    "pron": "뿌리다",
+    "glosses": [
+     "be the reason; be the one who causes"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/ppurida.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[<b>p</b>uɾita]"
+   },
+   "ㅂ": {
+    "word": "부리다",
+    "pron": "부리다",
+    "glosses": [
+     "unload",
+     "persist; wield"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/burida.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[<b>p</b>uɾita]"
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅃ": {
+    "word": "뿌옇다",
+    "pron": "뿌여타",
+    "glosses": [
+     "pale; pearly"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/61772_ppu-yeota.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[<b>p</b>ujʌtʰa]"
+   },
+   "ㅂ": {
+    "word": "부옇다",
+    "pron": "부여타",
+    "glosses": [
+     "pale; pearly"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/13000/59693_bu-yeota.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>ujʌtʰa]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅃ": {
+    "word": "뿐",
+    "pron": "뿐",
+    "glosses": [
+     "ppun"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/ppun.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[<b>p</b>un]"
+   },
+   "ㅂ": {
+    "word": "분",
+    "pron": "분",
+    "glosses": [
+     "person",
+     "powder",
+     "anger; wrath"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bun.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/07000/59407_bun-.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[<b>p</b>un]"
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅃ": {
+    "word": "뿔",
+    "pron": "뿔",
+    "glosses": [
+     "horn",
+     "anger; fury"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/ppul.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>ul]"
+   },
+   "ㅂ": {
+    "word": "불",
+    "pron": "불",
+    "glosses": [
+     "fire",
+     "dollar"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bul.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[<b>p</b>ul]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅃ": {
+    "word": "삐",
+    "pron": "삐",
+    "glosses": [
+     "with a harsh cry"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/18000/61783_ppi.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>i]"
+   },
+   "ㅂ": {
+    "word": "비",
+    "pron": "비",
+    "glosses": [
+     "rain",
+     "broom",
+     "proportion; ratio"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bi.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/07000/91514_bi-.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[<b>p</b>i]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅃ": {
+    "word": "삐다",
+    "pron": "삐다",
+    "glosses": [
+     "have a wrick in; sprain; wrench"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/61531_ppi-da.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[<b>p</b>ita]"
+   },
+   "ㅂ": {
+    "word": "비다",
+    "pron": "비다",
+    "glosses": [
+     "be less than; be smaller than"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/15680_bi-da.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[<b>p</b>ita]"
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅃ": {
+    "word": "삐뚤다",
+    "pron": "삐뚤다",
+    "glosses": [
+     "wrong; negative"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/61959_ppittulda.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>itulta]"
+   },
+   "ㅂ": {
+    "word": "비뚤다",
+    "pron": "비뚤다",
+    "glosses": [
+     "wrong; negative"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/60901_bittulda.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>itulta]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅃ": {
+    "word": "삐쭉",
+    "pron": "삐쭉",
+    "glosses": [
+     "protrudingly; projectingly",
+     "in a short visit; in a short appearance"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/ppijjuk.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>itɕuk]"
+   },
+   "ㅂ": {
+    "word": "비쭉",
+    "pron": "비쭉",
+    "glosses": [
+     "in a short visit; in a short appearance"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bijjuk.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>itɕuk]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅃ": {
+    "word": "삐쭉거리다",
+    "pron": "삐쭉꺼리다",
+    "glosses": [
+     "pout"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/61106_ppijjukkkeorida.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>itɕukkʌɾita]"
+   },
+   "ㅂ": {
+    "word": "비쭉거리다",
+    "pron": "비쭉꺼리다",
+    "glosses": [
+     "pout"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bijjukkkeorida.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>itɕukkʌɾita]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅃ": {
+    "word": "삐쭉대다",
+    "pron": "삐쭉때다",
+    "glosses": [
+     "pout"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/88593_ppijjukttaeda.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>itɕuktɛta]"
+   },
+   "ㅂ": {
+    "word": "비쭉대다",
+    "pron": "비쭉때다",
+    "glosses": [
+     "pout"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/bijjukttaeda.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>itɕuktɛta]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅃ": {
+    "word": "삐쭉이다",
+    "pron": "삐쭈기다",
+    "glosses": [
+     "pout"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/ppijjugida.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>itɕukita]"
+   },
+   "ㅂ": {
+    "word": "비쭉이다",
+    "pron": "비쭈기다",
+    "glosses": [
+     "pout"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/bijjugida.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>itɕukita]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅃ": {
+    "word": "삐쭉하다",
+    "pron": "삐쭈카다",
+    "glosses": [
+     "pout",
+     "sticking; protruding"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/61108_ppijjukada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>itɕukʰata]"
+   },
+   "ㅂ": {
+    "word": "비쭉하다",
+    "pron": "비쭈카다",
+    "glosses": [
+     "appear once"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/bijjukada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>itɕukʰata]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅃ": {
+    "word": "삐치다",
+    "pron": "삐치다",
+    "glosses": [
+     "become sullen; sulk"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/61109_ppi-chida.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[<b>p</b>itɕʰita]"
+   },
+   "ㅂ": {
+    "word": "비치다",
+    "pron": "비치다",
+    "glosses": [
+     "imply; hint"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/bichida.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[<b>p</b>itɕʰita]"
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ㅃ": {
+    "word": "삥",
+    "pron": "삥",
+    "glosses": [
+     "in t he manner of welling up"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/18000/61114_pping.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>iŋ]"
+   },
+   "ㅂ": {
+    "word": "빙",
+    "pron": "빙",
+    "glosses": [
+     "in the manner of welling up"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bing.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>iŋ]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅃ": {
+    "word": "이빨",
+    "pron": "이빨",
+    "glosses": [
+     "tooth; teeth"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/ieung_2005/ippal.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[i<b>p</b>al]"
+   },
+   "ㅂ": {
+    "word": "이발",
+    "pron": "이발",
+    "glosses": [
+     "haircut"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/40000/71970_i-bal.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[i<b>p</b>al]"
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅃ": {
+    "word": "제빵",
+    "pron": "제빵",
+    "glosses": [
+     "baking"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/12000/75697_je-ppang.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕe<b>p</b>aŋ]"
+   },
+   "ㅂ": {
+    "word": "제방",
+    "pron": "제방",
+    "glosses": [
+     "bank; embankment; levee"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut2_2005/jebang.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[tɕe<b>p</b>aŋ]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅃ": {
+    "word": "함빡",
+    "pron": "함빡",
+    "glosses": [
+     "to the skin; completely; thoroughly"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/hieut_2005/hamppak.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ham<b>p</b>ak]"
+   },
+   "ㅂ": {
+    "word": "함박",
+    "pron": "함박",
+    "glosses": [
+     "wide mouth"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/18000/84273_hambak.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ham<b>p</b>ak]"
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ㅃ": {
+    "word": "희뿌옇다",
+    "pron": "히뿌여타",
+    "glosses": [
+     "hazy; foggy; misty"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/hieut_2006/hippuyeota.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[hi<b>p</b>ujʌtʰa]"
+   },
+   "ㅂ": {
+    "word": "희부옇다",
+    "pron": "히부여타",
+    "glosses": [
+     "hazy; foggy; misty; thick"
+    ],
+    "audio": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/hieut_2005/hibuyeota.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[hi<b>p</b>ujʌtʰa]"
    },
    "level": "advanced"
   }

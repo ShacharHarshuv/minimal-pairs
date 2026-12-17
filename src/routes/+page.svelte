@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { onMount, untrack } from 'svelte';
+	import { audioUrl } from '#lib/audio.ts';
 	import type { Pair, Prefs, Round, WordSide } from '#lib/pairs.ts';
 	import {
 		buildPool,
@@ -111,7 +112,7 @@
 	function play(src: string, cardIdx: number | null = null) {
 		if (!audioEl) return;
 		audioEl.pause();
-		audioEl.src = src;
+		audioEl.src = audioUrl(src);
 		playingCard = cardIdx;
 		playPulsing = cardIdx === null;
 		audioEl.play().catch(() => {

@@ -12,7 +12,8 @@ npm run dev
 # open http://localhost:5173
 ```
 
-Deploy on Vercel: connect the repo; `@sveltejs/adapter-vercel` runs `npm run build`.
+Deploy on Vercel: connect the repo; `@sveltejs/adapter-vercel` runs `npm run build`.  
+Audio CDN setup (R2 + GitHub Actions): **`docs/ASSETS.md`**.
 
 Keys: `1`/`2` (or ←/→) choose, `Space` replay, `Enter` replay / next.
 
