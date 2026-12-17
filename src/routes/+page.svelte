@@ -10,11 +10,13 @@
 	} from '#lib/quiz.ts';
 	import { goto } from '$app/navigation';
 	import { page } from '$app/state';
+	import HeaderPicker from '#lib/HeaderPicker.svelte';
 	import type { PageProps } from './$types';
 
 	let { data }: PageProps = $props();
 
 	const drill = $derived(data.drill);
+	const drillOptions = $derived(data.drills.map((d) => ({ value: d.id, label: d.heading })));
 	const pairsData = $derived(data.data);
 	const [contrastA, contrastB] = $derived(pairsData.contrast);
 
@@ -206,6 +208,8 @@
 	function keyChordBlocked(e: KeyboardEvent, target: EventTarget | null) {
 		return (
 			(target instanceof HTMLSelectElement) ||
+			(target instanceof HTMLButtonElement &&
+				target.closest('[role="listbox"]') != null) ||
 			e.metaKey ||
 			e.ctrlKey ||
 			e.altKey
@@ -295,10 +299,45 @@
 	<header class="bg-[var(--stage)] px-[max(5vw,16px)] pb-9 pt-[18px] text-[var(--stage-ink)]">
 		<div class="mx-auto max-w-[860px]">
 			<div class="flex flex-wrap items-baseline justify-between gap-2 gap-x-5">
-				<h1 class="m-0 font-[family-name:var(--font-display)] text-[clamp(32px,6vw,48px)] leading-[1.05] font-extrabold">
-					{drill.heading}
-					<small class="mt-1.5 block text-base font-medium opacity-80">{drill.blurb}</small>
-				</h1>
+				<div class="min-w-0 flex-1">
+					<HeaderPicker
+						variant="title"
+						label="Drill"
+						options={drillOptions}
+						value={drill.id}
+						onchange={onDrillChange}
+					/>
+					<p class="m-0 mt-1.5 text-base font-medium opacity-80">{drill.blurb}</p>
+					<div class="m-0 mt-1 flex flex-wrap items-center gap-x-1.5 text-[14px] opacity-65">
+						<HeaderPicker
+							label="Word level"
+							options={[
+								{ value: 'all', label: 'All levels' },
+								{ value: 'easy', label: 'Beginner & intermediate' }
+							]}
+							value={levelFilter}
+							onchange={(v) => {
+								levelFilter = v as typeof levelFilter;
+								onPrefChange();
+							}}
+						/>
+						<span aria-hidden="true">·</span>
+						<HeaderPicker
+							label="Contrast position"
+							options={[
+								{ value: 'any', label: 'Anywhere in word' },
+								{ value: 'initial', label: 'Word-initial' }
+							]}
+							value={whereFilter}
+							onchange={(v) => {
+								whereFilter = v as typeof whereFilter;
+								onPrefChange();
+							}}
+						/>
+						<span aria-hidden="true">·</span>
+						<span>{pool.length} pairs</span>
+					</div>
+				</div>
 				<div class="flex gap-[18px] text-[15px] opacity-95" aria-live="polite">
 					<div>
 						<b class="block font-[family-name:var(--font-display)] text-[22px] leading-none font-extrabold"
@@ -450,66 +489,19 @@
 				</button>
 			</div>
 
-			<div
-				class="mt-7 flex flex-wrap items-center gap-2.5 gap-x-6 border-t border-[var(--line)] pt-[18px] text-[15px] text-[var(--mute)]"
-			>
-				<label class="flex items-center gap-2">
-					Drill
-					<select
-						class="min-h-11 rounded-[10px] border border-[var(--line)] bg-[var(--card)] px-2.5 text-base"
-						value={drill.id}
-						onchange={(e) => onDrillChange(e.currentTarget.value)}
-					>
-						{#each data.drills as d (d.id)}
-							<option value={d.id}>{d.heading}</option>
-						{/each}
-					</select>
-				</label>
-				<label class="flex items-center gap-2">
-					Words
-					<select
-						class="min-h-11 rounded-[10px] border border-[var(--line)] bg-[var(--card)] px-2.5 text-base"
-						bind:value={levelFilter}
-						onchange={onPrefChange}
-					>
-						<option value="all">All levels</option>
-						<option value="easy">Beginner and intermediate</option>
-					</select>
-				</label>
-				<label class="flex items-center gap-2">
-					Contrast
-					<select
-						class="min-h-11 rounded-[10px] border border-[var(--line)] bg-[var(--card)] px-2.5 text-base"
-						bind:value={whereFilter}
-						onchange={onPrefChange}
-					>
-						<option value="any">Anywhere in the word</option>
-						<option value="initial">At the start of the word</option>
-					</select>
-				</label>
-				<span>{pool.length} pairs</span>
-				<span class="ml-auto max-[520px]:hidden">
-					<kbd
-						class="rounded-[5px] border border-[var(--line)] border-b-2 px-[5px] py-0.5 font-mono text-[13px]"
-						>1</kbd
-					>
-					<kbd
-						class="rounded-[5px] border border-[var(--line)] border-b-2 px-[5px] py-0.5 font-mono text-[13px]"
-						>2</kbd
-					>
-					choose ·
-					<kbd
-						class="rounded-[5px] border border-[var(--line)] border-b-2 px-[5px] py-0.5 font-mono text-[13px]"
-						>Space</kbd
-					>
-					replay ·
-					<kbd
-						class="rounded-[5px] border border-[var(--line)] border-b-2 px-[5px] py-0.5 font-mono text-[13px]"
-						>Enter</kbd
-					>
-					replay / next
-				</span>
-			</div>
+			<p class="mt-6 max-[520px]:hidden text-center text-[13px] text-[var(--mute)]">
+				<kbd class="rounded-[5px] border border-[var(--line)] border-b-2 px-[5px] py-0.5 font-mono">1</kbd>
+				<kbd class="rounded-[5px] border border-[var(--line)] border-b-2 px-[5px] py-0.5 font-mono">2</kbd>
+				choose ·
+				<kbd class="rounded-[5px] border border-[var(--line)] border-b-2 px-[5px] py-0.5 font-mono"
+					>Space</kbd
+				>
+				replay ·
+				<kbd class="rounded-[5px] border border-[var(--line)] border-b-2 px-[5px] py-0.5 font-mono"
+					>Enter</kbd
+				>
+				replay / next
+			</p>
 		</div>
 	</main>
 
@@ -531,4 +523,5 @@
 			opacity: 0.4;
 		}
 	}
+
 </style>
