@@ -2,15 +2,36 @@
 
 App code + JSON deploy on Vercel. MP3s live on **Cloudflare R2** and stream via `PUBLIC_AUDIO_BASE`.
 
-## One-time (you)
+## One-time (you — ~10 min)
 
-1. **Cloudflare** → R2 → Create bucket (e.g. `minimal-pairs`).
-2. **Public access** → allow public reads → note the `https://pub….r2.dev` base URL (or attach a custom domain).
-3. **R2 API token** → Object Read & Write → copy Access Key ID, Secret, and Account ID.
-4. **GitHub** repo → Settings → Secrets → Actions:
-   - `R2_ACCOUNT_ID`, `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY`, `R2_BUCKET_NAME`
-5. **Vercel** project → Environment variables:
-   - `PUBLIC_AUDIO_BASE` = public bucket URL + language, e.g. `https://pub-xxxx.r2.dev/ko` (no trailing slash)
+### Cloudflare ([dash.cloudflare.com](https://dash.cloudflare.com))
+
+1. **R2** → **Create bucket** → name e.g. `minimal-pairs`.
+2. Bucket → **Settings** → **Public access** → enable **R2.dev subdomain** (or custom domain). Copy the base URL, e.g. `https://pub-xxxxxxxx.r2.dev`.
+3. **R2** → **Manage R2 API tokens** → **Create API token** (Object Read & Write, scoped to that bucket). Save **Access Key ID**, **Secret**, and your **Account ID** (right sidebar on dashboard home).
+
+### GitHub (`ShacharHarshuv/minimal-pairs` → Settings → Secrets and variables → Actions)
+
+Add repository secrets:
+
+| Name | Value |
+|------|--------|
+| `R2_ACCOUNT_ID` | Cloudflare account ID |
+| `R2_ACCESS_KEY_ID` | token access key |
+| `R2_SECRET_ACCESS_KEY` | token secret |
+| `R2_BUCKET_NAME` | `minimal-pairs` (or your bucket name) |
+
+### Vercel (project → Settings → Environment Variables)
+
+| Name | Value |
+|------|--------|
+| `PUBLIC_AUDIO_BASE` | `https://pub-xxxxxxxx.r2.dev/ko` (public URL + `/ko`, no trailing slash) |
+
+Redeploy after setting it.
+
+### Finish
+
+**Actions** → **Rebuild Korean pairs** → **Run workflow** (first full audio build; may take ~1–2 hours). When it completes, production audio comes from R2.
 
 Local dev: leave `PUBLIC_AUDIO_BASE` empty to use `static/audio/` from the dev server.
 
