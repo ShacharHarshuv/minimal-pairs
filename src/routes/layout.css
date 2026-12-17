@@ -1,0 +1,51 @@
+@import 'tailwindcss';
+
+@theme {
+	--font-sans: 'IBM Plex Sans KR', system-ui, sans-serif;
+	--font-display: 'Gothic A1', sans-serif;
+}
+
+:root {
+	color-scheme: light dark;
+	--bg: light-dark(#ffffff, #0d1120);
+	--ink: light-dark(#121624, #eef0f7);
+	--mute: light-dark(#5b6274, #a3aabd);
+	--stage: light-dark(#1b3fa6, #16307e);
+	--stage-ink: #ffffff;
+	--card: light-dark(#ffffff, #161b2e);
+	--line: light-dark(#d5d9e4, #2c3350);
+	--accent: #ff5a3c;
+	--ok: light-dark(#0f7a50, #3ccf8e);
+	--ok-bg: light-dark(#e3f6ec, #11392a);
+	--bad: light-dark(#c62e1f, #ff7b66);
+	--bad-bg: light-dark(#fde8e5, #3d1712);
+}
+
+html,
+body {
+	height: 100%;
+}
+
+body {
+	margin: 0;
+	background: var(--bg);
+	color: var(--ink);
+	font-family: var(--font-sans);
+	line-height: 1.55;
+	overflow-x: clip;
+}
+
+:focus-visible {
+	outline: 3px solid var(--accent);
+	outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	*,
+	*::before,
+	*::after {
+		animation-duration: 0.01ms !important;
+		animation-iteration-count: 1 !important;
+		transition-duration: 0.01ms !important;
+	}
+}

@@ -1,0 +1,42 @@
+import type { Pair, PairsData, Prefs, Side, WordSide } from './pairs.js';
+
+export const CHOICES = 2;
+
+export function shuffle<T>(a: T[]): T[] {
+	const copy = a.slice();
+	for (let i = copy.length - 1; i > 0; i--) {
+		const j = Math.floor(Math.random() * (i + 1));
+		[copy[i], copy[j]] = [copy[j], copy[i]];
+	}
+	return copy;
+}
+
+export function pick<T>(a: T[]): T {
+	return a[Math.floor(Math.random() * a.length)]!;
+}
+
+export function buildPool(data: PairsData, prefs: Prefs): Pair[] {
+	return data.pairs.filter(
+		(p) =>
+			(prefs.level !== 'easy' || p.level !== 'advanced') &&
+			(prefs.where !== 'initial' || p.wordInitial)
+	);
+}
+
+export function makeSides(pair: Pair, contrast: [string, string]): Side[] {
+	const [a, b] = contrast;
+	return shuffle([a, b]).map((key) => {
+		const side = pair[key] as WordSide;
+		return { key, ...side, src: pick(side.audio) };
+	});
+}
+
+export function chanceCorrected(right: number, total: number) {
+	if (!total) return null;
+	const p = right / total;
+	return Math.round((Math.max(0, Math.min(1, (p - 1 / CHOICES) / (1 - 1 / CHOICES))) * 100));
+}
+
+export function syllableChars(word: string, highlight: number) {
+	return [...word].map((ch, j) => ({ ch, highlight: j === highlight }));
+}
