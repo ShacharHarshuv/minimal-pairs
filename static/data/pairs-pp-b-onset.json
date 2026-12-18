@@ -17,10 +17,13 @@
      "hardtack"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/34000/23638_geonppang.wav"
+     "audio/fd9c1811cf1e4811.mp3"
     ],
     "level": "intermediate",
-    "ipa": "[kʌn<b>p</b>aŋ]"
+    "ipa": "[kʌn<b>p</b>aŋ]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/34000/23638_geonppang.wav"
+    ]
    },
    "ㅂ": {
     "word": "건방",
@@ -29,10 +32,13 @@
      "arrogance; impertinence; sauciness"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/geonbang.wav"
+     "audio/1d5729ade6468e89.mp3"
     ],
     "level": "intermediate",
-    "ipa": "[kʌn<b>p</b>aŋ]"
+    "ipa": "[kʌn<b>p</b>aŋ]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/geonbang.wav"
+    ]
    },
    "level": "intermediate"
   },
@@ -46,10 +52,13 @@
      "bridle; reins"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/goppi.wav"
+     "audio/4da9fd8fce388cfa.mp3"
     ],
     "level": "advanced",
-    "ipa": "[ko<b>p</b>i]"
+    "ipa": "[ko<b>p</b>i]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/goppi.wav"
+    ]
    },
    "ㅂ": {
     "word": "고비",
@@ -58,10 +67,13 @@
      "crisis; critical moment"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/15000/27913_gobi.wav"
+     "audio/f3a2b3108f58a28c.mp3"
     ],
     "level": "advanced",
-    "ipa": "[ko<b>p</b>i]"
+    "ipa": "[ko<b>p</b>i]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/15000/27913_gobi.wav"
+    ]
    },
    "level": "advanced"
   },
@@ -75,10 +87,13 @@
      "forgetfully"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/kkamppak.wav"
+     "audio/300508fd9238d7fd.mp3"
     ],
     "level": "intermediate",
-    "ipa": "[kam<b>p</b>ak]"
+    "ipa": "[kam<b>p</b>ak]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/kkamppak.wav"
+    ]
    },
    "ㅂ": {
     "word": "깜박",
@@ -87,10 +102,13 @@
      "forgetfully"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/kkambak.wav"
+     "audio/da48a9063262f501.mp3"
     ],
     "level": "intermediate",
-    "ipa": "[kam<b>p</b>ak]"
+    "ipa": "[kam<b>p</b>ak]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/kkambak.wav"
+    ]
    },
    "level": "intermediate"
   },
@@ -104,10 +122,13 @@
      "be blurred"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/kkamppakkkeorida.wav"
+     "audio/5fc99e9b397eb206.mp3"
     ],
     "level": "intermediate",
-    "ipa": "[kam<b>p</b>akkʌɾita]"
+    "ipa": "[kam<b>p</b>akkʌɾita]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/kkamppakkkeorida.wav"
+    ]
    },
    "ㅂ": {
     "word": "깜박거리다",
@@ -116,10 +137,13 @@
      "be blurred"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/kkambakkkeorida.wav"
+     "audio/551e815e2b282178.mp3"
     ],
     "level": "intermediate",
-    "ipa": "[kam<b>p</b>akkʌɾita]"
+    "ipa": "[kam<b>p</b>akkʌɾita]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/kkambakkkeorida.wav"
+    ]
    },
    "level": "intermediate"
   },
@@ -133,10 +157,13 @@
      "be blurred"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2006/kkamppakttaeda.wav"
+     "audio/66ed22616f05d667.mp3"
     ],
     "level": "intermediate",
-    "ipa": "[kam<b>p</b>aktɛta]"
+    "ipa": "[kam<b>p</b>aktɛta]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2006/kkamppakttaeda.wav"
+    ]
    },
    "ㅂ": {
     "word": "깜박대다",
@@ -145,10 +172,13 @@
      "be blurred"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/17000/37729_kkambakttaeda.wav"
+     "audio/117703f855fec112.mp3"
     ],
     "level": "intermediate",
-    "ipa": "[kam<b>p</b>aktɛta]"
+    "ipa": "[kam<b>p</b>aktɛta]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/17000/37729_kkambakttaeda.wav"
+    ]
    },
    "level": "intermediate"
   },
@@ -162,10 +192,13 @@
      "be blurred"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/kkamppagida.wav"
+     "audio/11988e25fff35f7a.mp3"
     ],
     "level": "intermediate",
-    "ipa": "[kam<b>p</b>akita]"
+    "ipa": "[kam<b>p</b>akita]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/kkamppagida.wav"
+    ]
    },
    "ㅂ": {
     "word": "깜박이다",
@@ -174,10 +207,13 @@
      "be blurred"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/kkambagida.wav"
+     "audio/64dfe1e92dfd4e48.mp3"
     ],
     "level": "intermediate",
-    "ipa": "[kam<b>p</b>akita]"
+    "ipa": "[kam<b>p</b>akita]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/kkambagida.wav"
+    ]
    },
    "level": "intermediate"
   },
@@ -191,10 +227,13 @@
      "be blurred"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/kkamppakada.wav"
+     "audio/422715ca115f69cd.mp3"
     ],
     "level": "intermediate",
-    "ipa": "[kam<b>p</b>akʰata]"
+    "ipa": "[kam<b>p</b>akʰata]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/kkamppakada.wav"
+    ]
    },
    "ㅂ": {
     "word": "깜박하다",
@@ -203,10 +242,13 @@
      "be blurred"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/kkambakada.wav"
+     "audio/907f23b42ff33382.mp3"
     ],
     "level": "intermediate",
-    "ipa": "[kam<b>p</b>akʰata]"
+    "ipa": "[kam<b>p</b>akʰata]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/kkambakada.wav"
+    ]
    },
    "level": "intermediate"
   },
@@ -221,10 +263,13 @@
      "drowsily"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/kkoppak.wav"
+     "audio/708cbc5a68203def.mp3"
     ],
     "level": "advanced",
-    "ipa": "[ko<b>p</b>ak]"
+    "ipa": "[ko<b>p</b>ak]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/kkoppak.wav"
+    ]
    },
    "ㅂ": {
     "word": "꼬박",
@@ -234,10 +279,13 @@
      "drowsily"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/kkobak.wav"
+     "audio/36d74aa86370ef0c.mp3"
     ],
     "level": "advanced",
-    "ipa": "[ko<b>p</b>ak]"
+    "ipa": "[ko<b>p</b>ak]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/giyeok_2005/kkobak.wav"
+    ]
    },
    "level": "advanced"
   },
@@ -251,10 +299,13 @@
      "too young; too early"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/ppareuda.wav"
+     "audio/4a9b2a46d2ebbf9b.mp3"
     ],
     "level": "beginner",
-    "ipa": "[<b>p</b>aɾɯta]"
+    "ipa": "[<b>p</b>aɾɯta]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/ppareuda.wav"
+    ]
    },
    "ㅂ": {
     "word": "바르다",
@@ -265,10 +316,13 @@
      "sunny"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bareuda.wav"
+     "audio/57a9f00d24ef4fcf.mp3"
     ],
     "level": "beginner",
-    "ipa": "[<b>p</b>aɾɯta]"
+    "ipa": "[<b>p</b>aɾɯta]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bareuda.wav"
+    ]
    },
    "level": "beginner"
   },
@@ -280,10 +334,13 @@
     "pron": "빠사카다",
     "glosses": [],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/ppasakada.wav"
+     "audio/a0b86894272e83f4.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>asakʰata]"
+    "ipa": "[<b>p</b>asakʰata]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/ppasakada.wav"
+    ]
    },
    "ㅂ": {
     "word": "바삭하다",
@@ -292,10 +349,13 @@
      "crispy; rustling"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/basakada.wav"
+     "audio/394297250c08318e.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>asakʰata]"
+    "ipa": "[<b>p</b>asakʰata]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/basakada.wav"
+    ]
    },
    "level": "advanced"
   },
@@ -309,10 +369,13 @@
      "linger over one's work; shirk"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/61002_ppanjilgeorida.wav"
+     "audio/374032b7459e005d.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>antɕilkʌɾita]"
+    "ipa": "[<b>p</b>antɕilkʌɾita]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/61002_ppanjilgeorida.wav"
+    ]
    },
    "ㅂ": {
     "word": "반질거리다",
@@ -321,10 +384,13 @@
      "linger over one's work; shirk"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/13000/57655_banjilgeorida.wav"
+     "audio/882786ca0e763c0f.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>antɕilkʌɾita]"
+    "ipa": "[<b>p</b>antɕilkʌɾita]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/13000/57655_banjilgeorida.wav"
+    ]
    },
    "level": "advanced"
   },
@@ -338,10 +404,13 @@
      "linger over one's work; shirk"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/88779_ppanjildaeda.wav"
+     "audio/b074bd49fc62816c.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>antɕiltɛta]"
+    "ipa": "[<b>p</b>antɕiltɛta]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/88779_ppanjildaeda.wav"
+    ]
    },
    "ㅂ": {
     "word": "반질대다",
@@ -350,10 +419,13 @@
      "linger over one's work; shirk"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/banjildaeda.wav"
+     "audio/f577cf109715db48.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>antɕiltɛta]"
+    "ipa": "[<b>p</b>antɕiltɛta]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/banjildaeda.wav"
+    ]
    },
    "level": "advanced"
   },
@@ -367,10 +439,13 @@
      "without a wink"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/61010_ppanjjak.wav"
+     "audio/91080f0e4d3ae10d.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>antɕak]"
+    "ipa": "[<b>p</b>antɕak]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/61010_ppanjjak.wav"
+    ]
    },
    "ㅂ": {
     "word": "반짝",
@@ -380,10 +455,13 @@
      "all of a sudden"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/banjjak.wav"
+     "audio/9db45d0b1a2bd0be.mp3"
     ],
     "level": "intermediate",
-    "ipa": "[<b>p</b>antɕak]"
+    "ipa": "[<b>p</b>antɕak]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/banjjak.wav"
+    ]
    },
    "level": "advanced"
   },
@@ -397,10 +475,13 @@
      "sparkle"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/ppanjjakkkeorida.wav"
+     "audio/744e41ffefcb72e4.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>antɕakkʌɾita]"
+    "ipa": "[<b>p</b>antɕakkʌɾita]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/ppanjjakkkeorida.wav"
+    ]
    },
    "ㅂ": {
     "word": "반짝거리다",
@@ -409,10 +490,13 @@
      "twinkle; glitter; shine"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/banjjakkkeorida.wav"
+     "audio/ed6b3f15bbbc17f9.mp3"
     ],
     "level": "intermediate",
-    "ipa": "[<b>p</b>antɕakkʌɾita]"
+    "ipa": "[<b>p</b>antɕakkʌɾita]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/banjjakkkeorida.wav"
+    ]
    },
    "level": "advanced"
   },
@@ -426,10 +510,13 @@
      "sparkle"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/88782_ppanjjakttaeda.wav"
+     "audio/f32533a08489e6e3.mp3"
     ],
     "level": "intermediate",
-    "ipa": "[<b>p</b>antɕaktɛta]"
+    "ipa": "[<b>p</b>antɕaktɛta]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/88782_ppanjjakttaeda.wav"
+    ]
    },
    "ㅂ": {
     "word": "반짝대다",
@@ -438,10 +525,13 @@
      "twinkle; glitter; shine"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/banjjakttaeda.wav"
+     "audio/32b250f933ac6574.mp3"
     ],
     "level": "intermediate",
-    "ipa": "[<b>p</b>antɕaktɛta]"
+    "ipa": "[<b>p</b>antɕaktɛta]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/banjjakttaeda.wav"
+    ]
    },
    "level": "intermediate"
   },
@@ -455,10 +545,13 @@
      "sparkle"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/88785_ppanjjakada.wav"
+     "audio/490cbb89c1cf2992.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>antɕakʰata]"
+    "ipa": "[<b>p</b>antɕakʰata]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/88785_ppanjjakada.wav"
+    ]
    },
    "ㅂ": {
     "word": "반짝하다",
@@ -467,10 +560,13 @@
      "twinkle; glitter; shine"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/banjjakada.wav"
+     "audio/623738c29294c415.mp3"
     ],
     "level": "intermediate",
-    "ipa": "[<b>p</b>antɕakʰata]"
+    "ipa": "[<b>p</b>antɕakʰata]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/banjjakada.wav"
+    ]
    },
    "level": "advanced"
   },
@@ -484,10 +580,13 @@
      "fixed; steady; intent"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/61012_ppan-hada.wav"
+     "audio/9c97d85d31eb8784.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>anhata]"
+    "ipa": "[<b>p</b>anhata]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/61012_ppan-hada.wav"
+    ]
    },
    "ㅂ": {
     "word": "반하다",
@@ -497,11 +596,15 @@
      "go against; break; violate"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/57600_ban-hada.wav",
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/ban-hada.wav"
+     "audio/c03f42082cc6f981.mp3",
+     "audio/8ae567161cbfd972.mp3"
     ],
     "level": "intermediate",
-    "ipa": "[<b>p</b>anhata]"
+    "ipa": "[<b>p</b>anhata]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/57600_ban-hada.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/ban-hada.wav"
+    ]
    },
    "level": "advanced"
   },
@@ -515,10 +618,13 @@
      "get naked; strip"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/ppalgabeottta.wav"
+     "audio/a1cda3cb33dfdc1e.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>alkapʌtta]"
+    "ipa": "[<b>p</b>alkapʌtta]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/ppalgabeottta.wav"
+    ]
    },
    "ㅂ": {
     "word": "발가벗다",
@@ -527,10 +633,13 @@
      "be stripped; be denuded"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/balgabeottta.wav"
+     "audio/b2137d5a12425fa5.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>alkapʌtta]"
+    "ipa": "[<b>p</b>alkapʌtta]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/balgabeottta.wav"
+    ]
    },
    "level": "advanced"
   },
@@ -544,10 +653,13 @@
      "crimson"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/71070_ppar-gata.wav"
+     "audio/b91bc04355327a74.mp3"
     ],
     "level": "beginner",
-    "ipa": "[<b>p</b>alkatʰa]"
+    "ipa": "[<b>p</b>alkatʰa]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/71070_ppar-gata.wav"
+    ]
    },
    "ㅂ": {
     "word": "발갛다",
@@ -556,10 +668,13 @@
      "reddish; bright-red"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/56567_bar-gata.wav"
+     "audio/4b343909a54d4bea.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>alkatʰa]"
+    "ipa": "[<b>p</b>alkatʰa]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/56567_bar-gata.wav"
+    ]
    },
    "level": "advanced"
   },
@@ -573,10 +688,13 @@
      "turn red; blush; redden"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/60585_ppar-gaejida.wav"
+     "audio/ac277326a4bad058.mp3"
     ],
     "level": "intermediate",
-    "ipa": "[<b>p</b>alkɛtɕita]"
+    "ipa": "[<b>p</b>alkɛtɕita]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/60585_ppar-gaejida.wav"
+    ]
    },
    "ㅂ": {
     "word": "발개지다",
@@ -585,10 +703,13 @@
      "turn light red"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/13000/56570_bar-gaejida.wav"
+     "audio/f0ec19d5841ad4e5.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>alkɛtɕita]"
+    "ipa": "[<b>p</b>alkɛtɕita]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/13000/56570_bar-gaejida.wav"
+    ]
    },
    "level": "advanced"
   },
@@ -604,10 +725,13 @@
      "suckle; nurse"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/ppalrida.wav"
+     "audio/81398d43c5e047eb.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>alɾita]"
+    "ipa": "[<b>p</b>alɾita]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/ppalrida.wav"
+    ]
    },
    "ㅂ": {
     "word": "발리다",
@@ -616,10 +740,13 @@
      "remain on; be spread; be stuck to"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/balrida.wav"
+     "audio/340eb2e510e42da4.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>alɾita]"
+    "ipa": "[<b>p</b>alɾita]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/balrida.wav"
+    ]
    },
    "level": "advanced"
   },
@@ -633,10 +760,13 @@
      "sucker"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/ppalpan.wav"
+     "audio/1a34c625915256a2.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>alpʰan]"
+    "ipa": "[<b>p</b>alpʰan]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/ppalpan.wav"
+    ]
    },
    "ㅂ": {
     "word": "발판",
@@ -645,10 +775,13 @@
      "springboard"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/01000/57029_balpan.wav"
+     "audio/ad4f4068d40ef99e.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>alpʰan]"
+    "ipa": "[<b>p</b>alpʰan]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/01000/57029_balpan.wav"
+    ]
    },
    "level": "advanced"
   },
@@ -663,10 +796,13 @@
      "honk"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/ppang.wav"
+     "audio/9033f8a7b4f970a8.mp3"
     ],
     "level": "beginner",
-    "ipa": "[<b>p</b>aŋ]"
+    "ipa": "[<b>p</b>aŋ]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/ppang.wav"
+    ]
    },
    "ㅂ": {
     "word": "방",
@@ -676,11 +812,15 @@
      "bang"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bang.wav",
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/33000/57704_bang-.wav"
+     "audio/50282eb024608ffb.mp3",
+     "audio/d09c3a0c5f29c059.mp3"
     ],
     "level": "beginner",
-    "ipa": "[<b>p</b>aŋ]"
+    "ipa": "[<b>p</b>aŋ]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bang.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/33000/57704_bang-.wav"
+    ]
    },
    "level": "beginner"
   },
@@ -694,10 +834,13 @@
      "zero point; being poor"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/12000/61251_ppangjjeom.wav"
+     "audio/60dad5eeeacf751a.mp3"
     ],
     "level": "intermediate",
-    "ipa": "[<b>p</b>aŋtɕʌm]"
+    "ipa": "[<b>p</b>aŋtɕʌm]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/12000/61251_ppangjjeom.wav"
+    ]
    },
    "ㅂ": {
     "word": "방점",
@@ -706,10 +849,13 @@
      "bangjeom"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bangjjeom.wav"
+     "audio/c551185a2f3f8a24.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>aŋtɕʌm]"
+    "ipa": "[<b>p</b>aŋtɕʌm]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bangjjeom.wav"
+    ]
    },
    "level": "advanced"
   },
@@ -723,10 +869,13 @@
      "subtraction; minus"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/61514_ppae-gi.wav"
+     "audio/5a2e203123297317.mp3"
     ],
     "level": "intermediate",
-    "ipa": "[<b>p</b>ɛki]"
+    "ipa": "[<b>p</b>ɛki]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/61514_ppae-gi.wav"
+    ]
    },
    "ㅂ": {
     "word": "배기",
@@ -735,10 +884,13 @@
      "exhaust"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/34000/36018_baegi.wav"
+     "audio/ef53740553ccb6c5.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>ɛki]"
+    "ipa": "[<b>p</b>ɛki]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/34000/36018_baegi.wav"
+    ]
    },
    "level": "advanced"
   },
@@ -754,11 +906,15 @@
      "sneak away; turn tail"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/85714_ppae-da.wav",
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/ppae-da.wav"
+     "audio/191075391c945cbc.mp3",
+     "audio/a7de6aa2a58b3b0c.mp3"
     ],
     "level": "beginner",
-    "ipa": "[<b>p</b>ɛta]"
+    "ipa": "[<b>p</b>ɛta]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/85714_ppae-da.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/ppae-da.wav"
+    ]
    },
    "ㅂ": {
     "word": "배다",
@@ -768,11 +924,15 @@
      "bulge; lump"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/15904_bae-da.wav",
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/bae-da.wav"
+     "audio/ec791bdea0b4e4e0.mp3",
+     "audio/e495f36d0f4706a1.mp3"
     ],
     "level": "intermediate",
-    "ipa": "[<b>p</b>ɛta]"
+    "ipa": "[<b>p</b>ɛta]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/15904_bae-da.wav",
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/bae-da.wav"
+    ]
    },
    "level": "intermediate"
   },
@@ -786,10 +946,13 @@
      "outstanding; remarkable"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/61486_ppaeeonada.wav"
+     "audio/a1da4e4369987eca.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>ɛʌnata]"
+    "ipa": "[<b>p</b>ɛʌnata]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/61486_ppaeeonada.wav"
+    ]
    },
    "ㅂ": {
     "word": "배어나다",
@@ -798,10 +961,13 @@
      "be permeated; be imbued"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/59177_baeeonada.wav"
+     "audio/d6b7fcdb1ff2c94e.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>ɛʌnata]"
+    "ipa": "[<b>p</b>ɛʌnata]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/59177_baeeonada.wav"
+    ]
    },
    "level": "advanced"
   },
@@ -816,10 +982,13 @@
      "closely; densely"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/ppaek.wav"
+     "audio/adcdb6bc848d96bf.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>ɛk]"
+    "ipa": "[<b>p</b>ɛk]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/ppaek.wav"
+    ]
    },
    "ㅂ": {
     "word": "백",
@@ -828,10 +997,13 @@
      "hundred"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/34000/36019_baek.wav"
+     "audio/0828adc2b35dc44a.mp3"
     ],
     "level": "beginner",
-    "ipa": "[<b>p</b>ɛk]"
+    "ipa": "[<b>p</b>ɛk]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/34000/36019_baek.wav"
+    ]
    },
    "level": "advanced"
   },
@@ -845,10 +1017,13 @@
      "ppeon"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/ppeon.wav"
+     "audio/20460b215d011d27.mp3"
     ],
     "level": "intermediate",
-    "ipa": "[<b>p</b>ʌn]"
+    "ipa": "[<b>p</b>ʌn]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/ppeon.wav"
+    ]
    },
    "ㅂ": {
     "word": "번",
@@ -857,10 +1032,13 @@
      "beon"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/beon.wav"
+     "audio/5a636d1a32d05bb4.mp3"
     ],
     "level": "beginner",
-    "ipa": "[<b>p</b>ʌn]"
+    "ipa": "[<b>p</b>ʌn]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/beon.wav"
+    ]
    },
    "level": "intermediate"
   },
@@ -874,10 +1052,13 @@
      "deceptively; slickly"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/92068_ppeonjireureu.wav"
+     "audio/708044558532c11c.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>ʌntɕiɾɯɾɯ]"
+    "ipa": "[<b>p</b>ʌntɕiɾɯɾɯ]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/92068_ppeonjireureu.wav"
+    ]
    },
    "ㅂ": {
     "word": "번지르르",
@@ -886,10 +1067,13 @@
      "deceptively; slickly"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/beonjireureu.wav"
+     "audio/0c268f547cc390e2.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>ʌntɕiɾɯɾɯ]"
+    "ipa": "[<b>p</b>ʌntɕiɾɯɾɯ]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/beonjireureu.wav"
+    ]
    },
    "level": "advanced"
   },
@@ -903,10 +1087,13 @@
      "deceptive; showy; slick"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/92069_ppeonjireureuhada.wav"
+     "audio/c6bc0c823c009524.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>ʌntɕiɾɯɾɯhata]"
+    "ipa": "[<b>p</b>ʌntɕiɾɯɾɯhata]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/92069_ppeonjireureuhada.wav"
+    ]
    },
    "ㅂ": {
     "word": "번지르르하다",
@@ -915,10 +1102,13 @@
      "deceptive; showy; slick"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/59215_beonjireureuhada.wav"
+     "audio/cd9be6187a65b95e.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>ʌntɕiɾɯɾɯhata]"
+    "ipa": "[<b>p</b>ʌntɕiɾɯɾɯhata]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/59215_beonjireureuhada.wav"
+    ]
    },
    "level": "advanced"
   },
@@ -932,10 +1122,13 @@
      "frequent"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/ppeonjilrada.wav"
+     "audio/b78203a22d9a7842.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>ʌntɕilɾata]"
+    "ipa": "[<b>p</b>ʌntɕilɾata]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/ppeonjilrada.wav"
+    ]
    },
    "ㅂ": {
     "word": "번질나다",
@@ -944,10 +1137,13 @@
      "frequent"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/90183_beonjillada.wav"
+     "audio/c0315f4d8e125872.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>ʌntɕilɾata]"
+    "ipa": "[<b>p</b>ʌntɕilɾata]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/90183_beonjillada.wav"
+    ]
    },
    "level": "advanced"
   },
@@ -962,11 +1158,15 @@
      "ppeonhada"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/15651_ppeon-hada.wav",
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/66639_ppeonhada.wav"
+     "audio/b5c39d63ae66f788.mp3",
+     "audio/e4cd9977b0252140.mp3"
     ],
     "level": "intermediate",
-    "ipa": "[<b>p</b>ʌnhata]"
+    "ipa": "[<b>p</b>ʌnhata]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/15651_ppeon-hada.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/66639_ppeonhada.wav"
+    ]
    },
    "ㅂ": {
     "word": "번하다",
@@ -975,10 +1175,13 @@
      "have little worries"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/59111_beon-hada.wav"
+     "audio/7e87d00b2b0b3267.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>ʌnhata]"
+    "ipa": "[<b>p</b>ʌnhata]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/59111_beon-hada.wav"
+    ]
    },
    "level": "advanced"
   },
@@ -992,10 +1195,13 @@
      "croak; kick the bucket"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/ppeottta.wav"
+     "audio/bd97675026217edf.mp3"
     ],
     "level": "intermediate",
-    "ipa": "[<b>p</b>ʌtta]"
+    "ipa": "[<b>p</b>ʌtta]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/ppeottta.wav"
+    ]
    },
    "ㅂ": {
     "word": "벋다",
@@ -1004,10 +1210,13 @@
      "hold out; stretch out"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/beottta.wav"
+     "audio/30c91aac9bfc89e0.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>ʌtta]"
+    "ipa": "[<b>p</b>ʌtta]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/beottta.wav"
+    ]
    },
    "level": "advanced"
   },
@@ -1021,10 +1230,13 @@
      "crimson; deep red"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/61276_ppeor-geota.wav"
+     "audio/3a599cb8c6c7d1cf.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>ʌlkʌtʰa]"
+    "ipa": "[<b>p</b>ʌlkʌtʰa]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/61276_ppeor-geota.wav"
+    ]
    },
    "ㅂ": {
     "word": "벌겋다",
@@ -1033,10 +1245,13 @@
      "red"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/59091_beor-geota.wav"
+     "audio/e38199563caf19fb.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>ʌlkʌtʰa]"
+    "ipa": "[<b>p</b>ʌlkʌtʰa]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/59091_beor-geota.wav"
+    ]
    },
    "level": "advanced"
   },
@@ -1050,10 +1265,13 @@
      "redden; blush; become red"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/91215_ppeor-gejida.wav"
+     "audio/590a79710f745e66.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>ʌlketɕita]"
+    "ipa": "[<b>p</b>ʌlketɕita]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/91215_ppeor-gejida.wav"
+    ]
    },
    "ㅂ": {
     "word": "벌게지다",
@@ -1062,10 +1280,13 @@
      "become reddish"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/59092_beor-gejida.wav"
+     "audio/4e11d5e6961d46de.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>ʌlketɕita]"
+    "ipa": "[<b>p</b>ʌlketɕita]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/59092_beor-gejida.wav"
+    ]
    },
    "level": "advanced"
   },
@@ -1079,10 +1300,13 @@
      "open one's mouth quietly"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/61958_ppeonggeutada.wav"
+     "audio/cf53a9769b938b56.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>ʌŋkɯtʰata]"
+    "ipa": "[<b>p</b>ʌŋkɯtʰata]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/61958_ppeonggeutada.wav"
+    ]
    },
    "ㅂ": {
     "word": "벙긋하다",
@@ -1093,10 +1317,13 @@
      "ajar"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/beonggeutada.wav"
+     "audio/bd03ad3eca760fe3.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>ʌŋkɯtʰata]"
+    "ipa": "[<b>p</b>ʌŋkɯtʰata]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/beonggeutada.wav"
+    ]
    },
    "level": "advanced"
   },
@@ -1110,10 +1337,13 @@
      "dumbfounded; bemused; stunned"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/61312_ppeong-hada.wav"
+     "audio/d89e1d84e44dd2e7.mp3"
     ],
     "level": "intermediate",
-    "ipa": "[<b>p</b>ʌŋhata]"
+    "ipa": "[<b>p</b>ʌŋhata]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/61312_ppeong-hada.wav"
+    ]
    },
    "ㅂ": {
     "word": "벙하다",
@@ -1122,10 +1352,13 @@
      "dumbfounded; bemused; stunned\t"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/58519_beong-hada.wav"
+     "audio/cb3829ddcb7c6060.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>ʌŋhata]"
+    "ipa": "[<b>p</b>ʌŋhata]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/58519_beong-hada.wav"
+    ]
    },
    "level": "advanced"
   },
@@ -1139,10 +1372,13 @@
      "sarcasm"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/ppyeo.wav"
+     "audio/147a1d9610d0e4f5.mp3"
     ],
     "level": "intermediate",
-    "ipa": "[<b>p</b>jʌ]"
+    "ipa": "[<b>p</b>jʌ]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/ppyeo.wav"
+    ]
    },
    "ㅂ": {
     "word": "벼",
@@ -1151,10 +1387,13 @@
      "rice plant; rice"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/byeo.wav"
+     "audio/aaf736f4642565d2.mp3"
     ],
     "level": "intermediate",
-    "ipa": "[<b>p</b>jʌ]"
+    "ipa": "[<b>p</b>jʌ]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/byeo.wav"
+    ]
    },
    "level": "intermediate"
   },
@@ -1168,10 +1407,13 @@
      "milky"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/62007_ppo-yata.wav"
+     "audio/37e4ad16701b1e93.mp3"
     ],
     "level": "intermediate",
-    "ipa": "[<b>p</b>ojatʰa]"
+    "ipa": "[<b>p</b>ojatʰa]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/62007_ppo-yata.wav"
+    ]
    },
    "ㅂ": {
     "word": "보얗다",
@@ -1180,10 +1422,13 @@
      "milky"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/59416_bo-yata.wav"
+     "audio/7a186cc0de38a9eb.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>ojatʰa]"
+    "ipa": "[<b>p</b>ojatʰa]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/59416_bo-yata.wav"
+    ]
    },
    "level": "advanced"
   },
@@ -1197,10 +1442,13 @@
      "ppong"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup2_2005/ppong.wav"
+     "audio/84a9a0f8c7f1012d.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>oŋ]"
+    "ipa": "[<b>p</b>oŋ]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup2_2005/ppong.wav"
+    ]
    },
    "ㅂ": {
     "word": "봉",
@@ -1211,11 +1459,15 @@
      "dupe"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bong.wav",
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/50000/47000/59943_bong-.wav"
+     "audio/570fb96d725739c5.mp3",
+     "audio/5e18c7e113e59318.mp3"
     ],
     "level": "intermediate",
-    "ipa": "[<b>p</b>oŋ]"
+    "ipa": "[<b>p</b>oŋ]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bong.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/50000/47000/59943_bong-.wav"
+    ]
    },
    "level": "advanced"
   },
@@ -1229,10 +1481,13 @@
      "filled with joy; overwhelmed with pride"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/62065_ppudeutada.wav"
+     "audio/6de33fe6155eae38.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>utɯtʰata]"
+    "ipa": "[<b>p</b>utɯtʰata]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/62065_ppudeutada.wav"
+    ]
    },
    "ㅂ": {
     "word": "부듯하다",
@@ -1241,10 +1496,13 @@
      "filled with joy; overwhelmed with pride"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/59382_budeutada.wav"
+     "audio/d3972eb10f565701.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>utɯtʰata]"
+    "ipa": "[<b>p</b>utɯtʰata]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/59382_budeutada.wav"
+    ]
    },
    "level": "advanced"
   },
@@ -1258,10 +1516,13 @@
      "root; origin"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/ppuri.wav"
+     "audio/d5c7f0ea7f7421ab.mp3"
     ],
     "level": "intermediate",
-    "ipa": "[<b>p</b>uɾi]"
+    "ipa": "[<b>p</b>uɾi]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/ppuri.wav"
+    ]
    },
    "ㅂ": {
     "word": "부리",
@@ -1270,10 +1531,13 @@
      "beak; bill"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/buri.wav"
+     "audio/d958187c9cc08354.mp3"
     ],
     "level": "intermediate",
-    "ipa": "[<b>p</b>uɾi]"
+    "ipa": "[<b>p</b>uɾi]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/buri.wav"
+    ]
    },
    "level": "intermediate"
   },
@@ -1287,10 +1551,13 @@
      "be the reason; be the one who causes"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/ppurida.wav"
+     "audio/fa9a33b098c9d79c.mp3"
     ],
     "level": "intermediate",
-    "ipa": "[<b>p</b>uɾita]"
+    "ipa": "[<b>p</b>uɾita]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/ppurida.wav"
+    ]
    },
    "ㅂ": {
     "word": "부리다",
@@ -1300,10 +1567,13 @@
      "persist; wield"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/burida.wav"
+     "audio/d269daef201023ab.mp3"
     ],
     "level": "intermediate",
-    "ipa": "[<b>p</b>uɾita]"
+    "ipa": "[<b>p</b>uɾita]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/burida.wav"
+    ]
    },
    "level": "intermediate"
   },
@@ -1317,10 +1587,13 @@
      "pale; pearly"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/61772_ppu-yeota.wav"
+     "audio/09bdf71908ecbdb2.mp3"
     ],
     "level": "intermediate",
-    "ipa": "[<b>p</b>ujʌtʰa]"
+    "ipa": "[<b>p</b>ujʌtʰa]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/61772_ppu-yeota.wav"
+    ]
    },
    "ㅂ": {
     "word": "부옇다",
@@ -1329,10 +1602,13 @@
      "pale; pearly"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/13000/59693_bu-yeota.wav"
+     "audio/40d323b75f4f3c0a.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>ujʌtʰa]"
+    "ipa": "[<b>p</b>ujʌtʰa]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/13000/59693_bu-yeota.wav"
+    ]
    },
    "level": "advanced"
   },
@@ -1346,10 +1622,13 @@
      "ppun"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/ppun.wav"
+     "audio/8ad5c3f1fd4d4351.mp3"
     ],
     "level": "intermediate",
-    "ipa": "[<b>p</b>un]"
+    "ipa": "[<b>p</b>un]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/ppun.wav"
+    ]
    },
    "ㅂ": {
     "word": "분",
@@ -1360,11 +1639,15 @@
      "anger; wrath"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bun.wav",
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/07000/59407_bun-.wav"
+     "audio/044acdbf9ddfb4e1.mp3",
+     "audio/cf49a2f7ad6d6486.mp3"
     ],
     "level": "beginner",
-    "ipa": "[<b>p</b>un]"
+    "ipa": "[<b>p</b>un]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bun.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/07000/59407_bun-.wav"
+    ]
    },
    "level": "intermediate"
   },
@@ -1379,10 +1662,13 @@
      "anger; fury"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/ppul.wav"
+     "audio/9878e877d0fe29ec.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>ul]"
+    "ipa": "[<b>p</b>ul]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/ppul.wav"
+    ]
    },
    "ㅂ": {
     "word": "불",
@@ -1392,10 +1678,13 @@
      "dollar"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bul.wav"
+     "audio/bf53111ec1055cf7.mp3"
     ],
     "level": "beginner",
-    "ipa": "[<b>p</b>ul]"
+    "ipa": "[<b>p</b>ul]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bul.wav"
+    ]
    },
    "level": "advanced"
   },
@@ -1409,10 +1698,13 @@
      "with a harsh cry"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/18000/61783_ppi.wav"
+     "audio/7302cca3e62d2d09.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>i]"
+    "ipa": "[<b>p</b>i]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/18000/61783_ppi.wav"
+    ]
    },
    "ㅂ": {
     "word": "비",
@@ -1423,11 +1715,15 @@
      "proportion; ratio"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bi.wav",
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/07000/91514_bi-.wav"
+     "audio/c25f0c0a2c83ebf6.mp3",
+     "audio/f0c7b50f4af377ed.mp3"
     ],
     "level": "beginner",
-    "ipa": "[<b>p</b>i]"
+    "ipa": "[<b>p</b>i]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bi.wav",
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/10000/07000/91514_bi-.wav"
+    ]
    },
    "level": "advanced"
   },
@@ -1441,10 +1737,13 @@
      "have a wrick in; sprain; wrench"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/61531_ppi-da.wav"
+     "audio/14b6ebb03d825a31.mp3"
     ],
     "level": "intermediate",
-    "ipa": "[<b>p</b>ita]"
+    "ipa": "[<b>p</b>ita]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/61531_ppi-da.wav"
+    ]
    },
    "ㅂ": {
     "word": "비다",
@@ -1453,10 +1752,13 @@
      "be less than; be smaller than"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/15680_bi-da.wav"
+     "audio/12fcca700dfa6974.mp3"
     ],
     "level": "beginner",
-    "ipa": "[<b>p</b>ita]"
+    "ipa": "[<b>p</b>ita]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/15680_bi-da.wav"
+    ]
    },
    "level": "intermediate"
   },
@@ -1470,10 +1772,13 @@
      "wrong; negative"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/61959_ppittulda.wav"
+     "audio/c9f54f587f5e928e.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>itulta]"
+    "ipa": "[<b>p</b>itulta]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/61959_ppittulda.wav"
+    ]
    },
    "ㅂ": {
     "word": "비뚤다",
@@ -1482,10 +1787,13 @@
      "wrong; negative"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/60901_bittulda.wav"
+     "audio/84f969a3b14bbbc9.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>itulta]"
+    "ipa": "[<b>p</b>itulta]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/60901_bittulda.wav"
+    ]
    },
    "level": "advanced"
   },
@@ -1500,10 +1808,13 @@
      "in a short visit; in a short appearance"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/ppijjuk.wav"
+     "audio/7cc82d2ed42695b0.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>itɕuk]"
+    "ipa": "[<b>p</b>itɕuk]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/ppijjuk.wav"
+    ]
    },
    "ㅂ": {
     "word": "비쭉",
@@ -1512,10 +1823,13 @@
      "in a short visit; in a short appearance"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bijjuk.wav"
+     "audio/3b63eb35d72c1d81.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>itɕuk]"
+    "ipa": "[<b>p</b>itɕuk]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bijjuk.wav"
+    ]
    },
    "level": "advanced"
   },
@@ -1529,10 +1843,13 @@
      "pout"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/61106_ppijjukkkeorida.wav"
+     "audio/8b44c9703a159158.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>itɕukkʌɾita]"
+    "ipa": "[<b>p</b>itɕukkʌɾita]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/61106_ppijjukkkeorida.wav"
+    ]
    },
    "ㅂ": {
     "word": "비쭉거리다",
@@ -1541,10 +1858,13 @@
      "pout"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bijjukkkeorida.wav"
+     "audio/73d6d5f7355a602b.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>itɕukkʌɾita]"
+    "ipa": "[<b>p</b>itɕukkʌɾita]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bijjukkkeorida.wav"
+    ]
    },
    "level": "advanced"
   },
@@ -1558,10 +1878,13 @@
      "pout"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/88593_ppijjukttaeda.wav"
+     "audio/3ef323700d9f4941.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>itɕuktɛta]"
+    "ipa": "[<b>p</b>itɕuktɛta]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/88593_ppijjukttaeda.wav"
+    ]
    },
    "ㅂ": {
     "word": "비쭉대다",
@@ -1570,10 +1893,13 @@
      "pout"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/bijjukttaeda.wav"
+     "audio/462aa95169fcaaa1.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>itɕuktɛta]"
+    "ipa": "[<b>p</b>itɕuktɛta]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/bijjukttaeda.wav"
+    ]
    },
    "level": "advanced"
   },
@@ -1587,10 +1913,13 @@
      "pout"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/ppijjugida.wav"
+     "audio/68dce3733a7091dc.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>itɕukita]"
+    "ipa": "[<b>p</b>itɕukita]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/ppijjugida.wav"
+    ]
    },
    "ㅂ": {
     "word": "비쭉이다",
@@ -1599,10 +1928,13 @@
      "pout"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/bijjugida.wav"
+     "audio/3ff2418e5a54ca82.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>itɕukita]"
+    "ipa": "[<b>p</b>itɕukita]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/bijjugida.wav"
+    ]
    },
    "level": "advanced"
   },
@@ -1617,10 +1949,13 @@
      "sticking; protruding"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/61108_ppijjukada.wav"
+     "audio/6bb94f700d0f74e7.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>itɕukʰata]"
+    "ipa": "[<b>p</b>itɕukʰata]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/61108_ppijjukada.wav"
+    ]
    },
    "ㅂ": {
     "word": "비쭉하다",
@@ -1629,10 +1964,13 @@
      "appear once"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/bijjukada.wav"
+     "audio/b34face15947107a.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>itɕukʰata]"
+    "ipa": "[<b>p</b>itɕukʰata]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/bijjukada.wav"
+    ]
    },
    "level": "advanced"
   },
@@ -1646,10 +1984,13 @@
      "become sullen; sulk"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/61109_ppi-chida.wav"
+     "audio/07302de4a674acb0.mp3"
     ],
     "level": "intermediate",
-    "ipa": "[<b>p</b>itɕʰita]"
+    "ipa": "[<b>p</b>itɕʰita]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/20000/61109_ppi-chida.wav"
+    ]
    },
    "ㅂ": {
     "word": "비치다",
@@ -1658,10 +1999,13 @@
      "imply; hint"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/bichida.wav"
+     "audio/695910327832d14d.mp3"
     ],
     "level": "intermediate",
-    "ipa": "[<b>p</b>itɕʰita]"
+    "ipa": "[<b>p</b>itɕʰita]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2006/bichida.wav"
+    ]
    },
    "level": "intermediate"
   },
@@ -1675,10 +2019,13 @@
      "in t he manner of welling up"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/18000/61114_pping.wav"
+     "audio/0dd5904fee9d1864.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>iŋ]"
+    "ipa": "[<b>p</b>iŋ]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/18000/61114_pping.wav"
+    ]
    },
    "ㅂ": {
     "word": "빙",
@@ -1687,10 +2034,13 @@
      "in the manner of welling up"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bing.wav"
+     "audio/8c13eff371095de1.mp3"
     ],
     "level": "advanced",
-    "ipa": "[<b>p</b>iŋ]"
+    "ipa": "[<b>p</b>iŋ]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/bieup_2005/bing.wav"
+    ]
    },
    "level": "advanced"
   },
@@ -1704,10 +2054,13 @@
      "tooth; teeth"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/ieung_2005/ippal.wav"
+     "audio/a8df04f6aa063aa6.mp3"
     ],
     "level": "intermediate",
-    "ipa": "[i<b>p</b>al]"
+    "ipa": "[i<b>p</b>al]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/ieung_2005/ippal.wav"
+    ]
    },
    "ㅂ": {
     "word": "이발",
@@ -1716,10 +2069,13 @@
      "haircut"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/40000/71970_i-bal.wav"
+     "audio/7b2b52581d76bb3d.mp3"
     ],
     "level": "intermediate",
-    "ipa": "[i<b>p</b>al]"
+    "ipa": "[i<b>p</b>al]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/40000/40000/71970_i-bal.wav"
+    ]
    },
    "level": "intermediate"
   },
@@ -1733,10 +2089,13 @@
      "baking"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/12000/75697_je-ppang.wav"
+     "audio/e18bdeb7fddc3e73.mp3"
     ],
     "level": "advanced",
-    "ipa": "[tɕe<b>p</b>aŋ]"
+    "ipa": "[tɕe<b>p</b>aŋ]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/12000/75697_je-ppang.wav"
+    ]
    },
    "ㅂ": {
     "word": "제방",
@@ -1745,10 +2104,13 @@
      "bank; embankment; levee"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut2_2005/jebang.wav"
+     "audio/80f8217431198a33.mp3"
     ],
     "level": "advanced",
-    "ipa": "[tɕe<b>p</b>aŋ]"
+    "ipa": "[tɕe<b>p</b>aŋ]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/jieut2_2005/jebang.wav"
+    ]
    },
    "level": "advanced"
   },
@@ -1762,10 +2124,13 @@
      "to the skin; completely; thoroughly"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/hieut_2005/hamppak.wav"
+     "audio/cf2781c11de6732f.mp3"
     ],
     "level": "advanced",
-    "ipa": "[ham<b>p</b>ak]"
+    "ipa": "[ham<b>p</b>ak]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/hieut_2005/hamppak.wav"
+    ]
    },
    "ㅂ": {
     "word": "함박",
@@ -1774,10 +2139,13 @@
      "wide mouth"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/18000/84273_hambak.wav"
+     "audio/3d4f2bdf4dc0f14e.mp3"
     ],
     "level": "advanced",
-    "ipa": "[ham<b>p</b>ak]"
+    "ipa": "[ham<b>p</b>ak]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/naver/2016/20000/18000/84273_hambak.wav"
+    ]
    },
    "level": "advanced"
   },
@@ -1791,10 +2159,13 @@
      "hazy; foggy; misty"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/hieut_2006/hippuyeota.wav"
+     "audio/cf7f560b08620520.mp3"
     ],
     "level": "advanced",
-    "ipa": "[hi<b>p</b>ujʌtʰa]"
+    "ipa": "[hi<b>p</b>ujʌtʰa]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/hieut_2006/hippuyeota.wav"
+    ]
    },
    "ㅂ": {
     "word": "희부옇다",
@@ -1803,10 +2174,13 @@
      "hazy; foggy; misty; thick"
     ],
     "audio": [
-     "https://dicmedia.korean.go.kr/multimedia/sound_file/hieut_2005/hibuyeota.wav"
+     "audio/c794c7a575fffa59.mp3"
     ],
     "level": "advanced",
-    "ipa": "[hi<b>p</b>ujʌtʰa]"
+    "ipa": "[hi<b>p</b>ujʌtʰa]",
+    "source": [
+     "https://dicmedia.korean.go.kr/multimedia/sound_file/hieut_2005/hibuyeota.wav"
+    ]
    },
    "level": "advanced"
   }
