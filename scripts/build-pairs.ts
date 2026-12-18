@@ -13,7 +13,11 @@ import {
 } from "./lib/hangul.js";
 import { pronIpaMarkup } from "./lib/ipa.js";
 import { drillById, drills, type DrillDefinition } from "../drills.config.ts";
-import { r2Configured, uploadAudioDir } from "./lib/r2-upload.js";
+import {
+  r2Configured,
+  tryDownloadR2Audio,
+  uploadAudioDir,
+} from "./lib/r2-upload.js";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const HANGUL = /^[가-힣]+$/;
@@ -193,6 +197,8 @@ function localName(url: string) {
 async function fetchAudio(url: string, audioDir: string): Promise<boolean> {
   const dest = path.join(audioDir, localName(url));
   if (fs.existsSync(dest) && fs.statSync(dest).size > 0) return true;
+  const lang = process.env.ASSET_LANG_PREFIX ?? "ko";
+  if (await tryDownloadR2Audio(localName(url), dest, lang)) return true;
   const raw = path.join(audioDir, `.dl-${audioHash(url)}`);
   for (let attempt = 0; attempt < 5; attempt++) {
     fs.rmSync(raw, { force: true });

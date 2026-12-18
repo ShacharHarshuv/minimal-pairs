@@ -14,17 +14,17 @@ App code + JSON deploy on Vercel. MP3s live on **Cloudflare R2** and stream via 
 
 Add repository secrets:
 
-| Name | Value |
-|------|--------|
-| `R2_ACCOUNT_ID` | Cloudflare account ID |
-| `R2_ACCESS_KEY_ID` | token access key |
-| `R2_SECRET_ACCESS_KEY` | token secret |
-| `R2_BUCKET_NAME` | `minimal-pairs` (or your bucket name) |
+| Name                   | Value                                 |
+| ---------------------- | ------------------------------------- |
+| `R2_ACCOUNT_ID`        | Cloudflare account ID                 |
+| `R2_ACCESS_KEY_ID`     | token access key                      |
+| `R2_SECRET_ACCESS_KEY` | token secret                          |
+| `R2_BUCKET_NAME`       | `minimal-pairs` (or your bucket name) |
 
 ### Vercel (project → Settings → Environment Variables)
 
-| Name | Value |
-|------|--------|
+| Name                | Value                                                                    |
+| ------------------- | ------------------------------------------------------------------------ |
 | `PUBLIC_AUDIO_BASE` | `https://pub-xxxxxxxx.r2.dev/ko` (public URL + `/ko`, no trailing slash) |
 
 Redeploy after setting it.
@@ -42,7 +42,9 @@ Local dev: leave `PUBLIC_AUDIO_BASE` empty to use `static/audio/` from the dev s
 - manual dispatch
 - push to `drills.config.ts` or `scripts/build-pairs.ts`
 
-It caches the dictionary XML, runs `npm run build:pairs` (download + upload to R2), and commits updated `static/data/*.json` if changed.
+It caches the dictionary XML and `static/audio` MP3s, runs `npm run build:pairs` (download + upload to R2), and commits updated `static/data/*.json` if changed.
+
+`build:pairs` skips a clip when the MP3 already exists locally, on R2 (pulls down to the runner), or after a cache restore — only missing files are fetched from the dictionary.
 
 Requires `ffmpeg` on the runner (installed in the workflow).
 
@@ -54,3 +56,32 @@ npm run upload:audio         # upload static/audio only
 ```
 
 Objects are stored as `{ASSET_LANG_PREFIX}/audio/{hash}.mp3` (default `ko/audio/…`).
+
+## Free tier policy
+
+**Rule:** R2 for this repo must **never** exceed [Cloudflare R2 free tier](https://developers.cloudflare.com/r2/pricing/) allowances. No paid overage is acceptable for this project. Cloudflare does **not** offer a hard spending cap on R2—only alerts—so **we self-enforce** in docs, CI, and code.
+
+| Allowance (per month)  | Limit      | This app (order of magnitude)                           |
+| ---------------------- | ---------- | ------------------------------------------------------- |
+| Storage                | 10 GB      | ~2k unique clips, **~20 MB** (2025 baseline)            |
+| Class A (PUT, LIST, …) | 1 million  | Initial upload ~2k PUTs; rebuilds skip existing objects |
+| Class B (GET, HEAD, …) | 10 million | HEAD per file on rebuild + one GET per user play        |
+
+**Headroom:** Keep total bucket storage **under 9 GB**. Korean drill audio should stay far below that; if estimates approach **1 GB**, stop and reassess before merging.
+
+### Required for humans and coding agents
+
+Before proposing or implementing anything that increases R2 storage, upload churn, or public GETs (new languages, new media types, Opus/parallel formats on R2, removing skip-on-HEAD, extra buckets, caching strategies that refetch all clips, etc.):
+
+1. Estimate impact on the three rows above.
+2. If any allowance could be exceeded, **do not proceed** until the user explicitly accepts leaving the free tier.
+
+Operational habits:
+
+- One bucket (`minimal-pairs`), token scoped to that bucket only.
+- Upload path keeps **HEAD then skip** for existing keys—do not bulk re-PUT without reason.
+- Set a **$1 budget alert** in Cloudflare Billing → Billable Usage (notification only).
+
+### Code enforcement
+
+`scripts/lib/r2-upload.ts` refuses upload when local `static/audio` MP3 total size exceeds the configured ceiling (default 9 GB). Do not raise that ceiling without a documented user decision to pay for R2.

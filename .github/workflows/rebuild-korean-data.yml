@@ -41,6 +41,14 @@ jobs:
             test -s "$f" || curl -sfLo "$f" "https://raw.githubusercontent.com/spellcheck-ko/korean-dict-nikl/master/krdict/$i.xml"
           done
 
+      - name: Cache MP3 audio
+        uses: actions/cache@v4
+        with:
+          path: static/audio
+          key: audio-ko-${{ hashFiles('drills.config.ts', 'scripts/build-pairs.ts') }}
+          restore-keys: |
+            audio-ko-
+
       - name: Build pairs and upload audio
         env:
           R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
@@ -56,4 +64,5 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add static/data/pairs-*.json
           git diff --staged --quiet || git commit -m "chore: refresh Korean pair data"
+          git pull --rebase origin main
           git push

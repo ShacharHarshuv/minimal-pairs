@@ -1,0 +1,18 @@
+---
+description: R2 audio CDN must stay within Cloudflare free tier — required for humans and agents
+alwaysApply: true
+---
+
+# R2 free tier (non-negotiable)
+
+Production MP3s use **one** Cloudflare R2 bucket for this app only. **Never incur paid R2 usage.** Full policy: `docs/ASSETS.md` → “Free tier policy”.
+
+Before any change that touches R2, uploads, audio build volume, `PUBLIC_AUDIO_BASE`, workflows, or new languages/assets on R2:
+
+1. Estimate storage (unique `*.mp3` bytes) and monthly Class A (writes/lists) / Class B (reads/HEAD/GET).
+2. Confirm totals stay **below** free tier with headroom (see doc).
+3. If a request would exceed free tier, **stop and ask the user** — do not implement “temporarily” or “we can optimize later.”
+
+**Do not** without explicit user approval: extra R2 buckets for this project, duplicate full audio per language, disable upload skip-on-HEAD, bulk re-upload loops, non-audio objects on the bucket, or features that multiply GET volume (e.g. hotlinking all clips on page load).
+
+Upload scripts enforce a storage ceiling; do not raise it without user sign-off tied to a paid-tier decision.
