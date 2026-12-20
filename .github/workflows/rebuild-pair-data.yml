@@ -1,19 +1,32 @@
-name: Rebuild Korean pairs
+name: Rebuild pair data
 
 on:
   workflow_dispatch:
   push:
     paths:
-      - drills.config.ts
+      - languages/**
       - scripts/build-pairs.ts
+      - scripts/sources/**
       - scripts/lib/**
-      - .github/workflows/rebuild-korean-data.yml
+      - .github/workflows/rebuild-pair-data.yml
 
 jobs:
   build:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+    strategy:
+      # One at a time: each language commits its data.
+      max-parallel: 1
+      fail-fast: false
+      matrix:
+        include:
+          - lang: ko
+            source: data/krdict
+            audio: static/audio/*.mp3
+          - lang: de
+            source: data/wiktionary-de
+            audio: static/audio/de
     steps:
       - uses: actions/checkout@v4
 
@@ -27,27 +40,20 @@ jobs:
 
       - run: npm ci
 
-      - name: Cache krdict XML
+      # build:pairs downloads whatever is missing here.
+      - name: Cache dictionary source
         uses: actions/cache@v4
         with:
-          path: data/krdict
-          key: krdict-${{ hashFiles('drills.config.ts') }}
-
-      - name: Download krdict (if missing)
-        run: |
-          mkdir -p data/krdict
-          for i in 001 002 003 004 005 006 007 008 009 010 011; do
-            f="data/krdict/$i.xml"
-            test -s "$f" || curl -sfLo "$f" "https://raw.githubusercontent.com/spellcheck-ko/korean-dict-nikl/master/krdict/$i.xml"
-          done
+          path: ${{ matrix.source }}
+          key: source-${{ matrix.lang }}-${{ hashFiles('scripts/sources/**') }}
 
       - name: Cache MP3 audio
         uses: actions/cache@v4
         with:
-          path: static/audio
-          key: audio-ko-${{ hashFiles('drills.config.ts', 'scripts/build-pairs.ts') }}
+          path: ${{ matrix.audio }}
+          key: audio-${{ matrix.lang }}-${{ hashFiles('languages/**', 'scripts/sources/**') }}
           restore-keys: |
-            audio-ko-
+            audio-${{ matrix.lang }}-
 
       - name: Build pairs and upload audio
         env:
@@ -55,14 +61,13 @@ jobs:
           R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
           R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
           R2_BUCKET_NAME: ${{ secrets.R2_BUCKET_NAME }}
-          ASSET_LANG_PREFIX: ko
-        run: npm run build:pairs
+        run: npm run build:pairs -- --lang ${{ matrix.lang }}
 
       - name: Commit data JSON
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add static/data/pairs-*.json
-          git diff --staged --quiet || git commit -m "chore: refresh Korean pair data"
+          git add static/data
+          git diff --staged --quiet || git commit -m "chore: refresh ${{ matrix.lang }} pair data"
           git pull --rebase origin main
           git push

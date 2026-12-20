@@ -1,14 +1,19 @@
 <script lang="ts">
 	import { onMount, untrack } from 'svelte';
-	import { audioUrl } from '#lib/audio.ts';
+	import { drillById, languageById, languages } from '../../languages/index.ts';
+	import { audioUrls } from '#lib/audio.ts';
+	import { flagUrl } from '#lib/flags.ts';
 	import type { Pair, Prefs, Round, WordSide } from '#lib/pairs.ts';
+	import { fitText } from '#lib/fit-text.ts';
 	import {
 		buildPool,
 		chanceCorrected,
 		makeSides,
 		shuffle,
+		speakersOf,
 		syllableChars
 	} from '#lib/quiz.ts';
+	import { readStored, writeStored } from '#lib/storage.ts';
 	import { goto } from '$app/navigation';
 	import { page } from '$app/state';
 	import HeaderPicker from '#lib/HeaderPicker.svelte';
@@ -16,9 +21,16 @@
 
 	let { data }: PageProps = $props();
 
+	const language = $derived(data.language);
 	const drill = $derived(data.drill);
-	const drillOptions = $derived(data.drills.map((d) => ({ value: d.id, label: d.heading })));
+	const languageOptions = languages.map((l) => ({
+		value: l.id,
+		label: l.name === l.nativeName ? l.name : `${l.name} · ${l.nativeName}`,
+		icon: flagUrl(l.id)
+	}));
+	const drillOptions = $derived(language.drills.map((d) => ({ value: d.id, label: d.heading })));
 	const pairsData = $derived(data.data);
+	const speakers = $derived(speakersOf(pairsData));
 	const [contrastA, contrastB] = $derived(pairsData.contrast);
 
 	let levelFilter = $state<'all' | 'easy'>('all');
@@ -50,36 +62,38 @@
 
 	function readPrefs() {
 		try {
-			const raw = localStorage.getItem('mp-prefs');
-			if (!raw) return;
-			const p = JSON.parse(raw) as Prefs;
+			const p = JSON.parse(readStored('mp-prefs') ?? '{}') as Prefs;
 			if (p.level) levelFilter = p.level;
 			if (p.where) whereFilter = p.where;
 		} catch {
 			/* ignore */
 		}
-		if (!page.url.searchParams.get('drill')) {
-			try {
-				const saved = localStorage.getItem('mp-drill');
-				if (saved && saved !== drill.id) {
-					goto(`?drill=${saved}`, { replaceState: true, refreshAll: true });
-				}
-			} catch {
-				/* ignore */
-			}
-		}
+		const params = page.url.searchParams;
+		if (params.has('drill')) return;
+		const lang = languageById(params.get('lang') ?? readStored('mp-lang')) ?? language;
+		const saved = savedDrill(lang.id);
+		if (saved !== drill.id) select(lang.id, saved, true);
+	}
+
+	/** Last drill used in a language, or its first one. */
+	function savedDrill(langId: string) {
+		const lang = languageById(langId)!;
+		// Before there were languages, the (Korean) drill was stored as mp-drill.
+		const id =
+			readStored(`mp-drill:${langId}`) ?? (langId === 'ko' ? readStored('mp-drill') : null);
+		return drillById(id, lang)?.drill.id ?? lang.drills[0]!.id;
+	}
+
+	function select(langId: string, drillId: string, replaceState = false) {
+		goto(`?lang=${langId}&drill=${drillId}`, { replaceState, refreshAll: true });
 	}
 
 	function savePrefs() {
-		try {
-			localStorage.setItem('mp-prefs', JSON.stringify({ level: levelFilter, where: whereFilter }));
-		} catch {
-			/* ignore */
-		}
+		writeStored('mp-prefs', JSON.stringify({ level: levelFilter, where: whereFilter }));
 	}
 
 	function rebuildPool() {
-		pool = buildPool(pairsData, prefs);
+		pool = buildPool(pairsData, prefs, language.filters);
 		deck = [];
 		cur = null;
 	}
@@ -109,16 +123,30 @@
 		playingCard = null;
 	}
 
-	function play(src: string, cardIdx: number | null = null) {
+	let playId = 0;
+
+	async function play(src: string, cardIdx: number | null = null) {
 		if (!audioEl) return;
+		const id = ++playId;
 		audioEl.pause();
-		audioEl.src = audioUrl(src);
-		playingCard = cardIdx;
-		playPulsing = cardIdx === null;
-		audioEl.play().catch(() => {
-			hint = 'Tap the speaker to listen.';
-			stopped();
-		});
+		for (const url of audioUrls(src, language)) {
+			audioEl.src = url;
+			playingCard = cardIdx;
+			playPulsing = cardIdx === null;
+			try {
+				await audioEl.play();
+				return;
+			} catch (e) {
+				if (id !== playId) return; // another clip took over
+				stopped();
+				// Autoplay is blocked until the first tap; another URL won't help.
+				if (e instanceof DOMException && e.name === 'NotAllowedError') {
+					hint = 'Tap the speaker to listen.';
+					return;
+				}
+			}
+		}
+		hint = 'This recording could not be loaded.';
 	}
 
 	function targetSide() {
@@ -178,13 +206,16 @@
 	}
 
 	function onDrillChange(id: string) {
-		try {
-			localStorage.setItem('mp-drill', id);
-		} catch {
-			/* ignore */
-		}
+		writeStored('mp-lang', language.id);
+		writeStored(`mp-drill:${language.id}`, id);
 		score = { right: 0, total: 0 };
-		goto(`?drill=${id}`, { refreshAll: true });
+		select(language.id, id);
+	}
+
+	function onLanguageChange(id: string) {
+		writeStored('mp-lang', id);
+		score = { right: 0, total: 0 };
+		select(id, savedDrill(id));
 	}
 
 	function digitCardIndex(e: KeyboardEvent): number | null {
@@ -280,11 +311,8 @@
 </script>
 
 <svelte:head>
-	<title>{drill.heading} minimal pairs</title>
-	<meta
-		name="description"
-		content="Korean minimal-pair listening drill with native-speaker audio from the Basic Korean Dictionary."
-	/>
+	<title>{drill.heading} {language.name} minimal pairs</title>
+	<meta name="description" content={language.description} />
 </svelte:head>
 
 <!-- svelte-ignore a11y_media_has_caption -->
@@ -300,42 +328,55 @@
 	<header class="bg-[var(--stage)] px-[max(5vw,16px)] pb-9 pt-[18px] text-[var(--stage-ink)]">
 		<div class="mx-auto max-w-[860px]">
 			<div class="flex flex-wrap items-baseline justify-between gap-2 gap-x-5">
-				<div class="min-w-0 flex-1">
-					<HeaderPicker
-						variant="title"
-						label="Drill"
-						options={drillOptions}
-						value={drill.id}
-						onchange={onDrillChange}
-					/>
+				<div class="min-w-0 flex-1 basis-[280px]">
+					<div class="flex items-center gap-1.5">
+						<HeaderPicker
+							variant="icon"
+							label="Language"
+							options={languageOptions}
+							value={language.id}
+							onchange={onLanguageChange}
+						/>
+						<HeaderPicker
+							variant="title"
+							label="Drill"
+							options={drillOptions}
+							value={drill.id}
+							onchange={onDrillChange}
+						/>
+					</div>
 					<p class="m-0 mt-1.5 text-base font-medium opacity-80">{drill.blurb}</p>
 					<div class="m-0 mt-1 flex flex-wrap items-center gap-x-2 text-[14px] text-[var(--stage-ink)]">
-						<HeaderPicker
-							label="Word level"
-							options={[
-								{ value: 'all', label: 'All levels' },
-								{ value: 'easy', label: 'Beginner & intermediate' }
-							]}
-							value={levelFilter}
-							onchange={(v) => {
-								levelFilter = v as typeof levelFilter;
-								onPrefChange();
-							}}
-						/>
-						<span class="opacity-75" aria-hidden="true">·</span>
-						<HeaderPicker
-							label="Contrast position"
-							options={[
-								{ value: 'any', label: 'Anywhere in word' },
-								{ value: 'initial', label: 'Word-initial' }
-							]}
-							value={whereFilter}
-							onchange={(v) => {
-								whereFilter = v as typeof whereFilter;
-								onPrefChange();
-							}}
-						/>
-						<span class="opacity-75" aria-hidden="true">·</span>
+						{#if language.filters.includes('level')}
+							<HeaderPicker
+								label="Word level"
+								options={[
+									{ value: 'all', label: 'All levels' },
+									{ value: 'easy', label: 'Beginner & intermediate' }
+								]}
+								value={levelFilter}
+								onchange={(v) => {
+									levelFilter = v as typeof levelFilter;
+									onPrefChange();
+								}}
+							/>
+							<span class="opacity-75" aria-hidden="true">·</span>
+						{/if}
+						{#if language.filters.includes('position')}
+							<HeaderPicker
+								label="Contrast position"
+								options={[
+									{ value: 'any', label: 'Anywhere in word' },
+									{ value: 'initial', label: 'Word-initial' }
+								]}
+								value={whereFilter}
+								onchange={(v) => {
+									whereFilter = v as typeof whereFilter;
+									onPrefChange();
+								}}
+							/>
+							<span class="opacity-75" aria-hidden="true">·</span>
+						{/if}
 						<span class="font-medium opacity-80">{pool.length} pairs</span>
 					</div>
 				</div>
@@ -398,7 +439,7 @@
 							!done ? '' : side.key === cur.target ? 'ok' : i === cur.answer ? 'bad' : ''}
 						<button
 							type="button"
-							class="relative flex min-h-[170px] cursor-pointer flex-col items-center justify-center gap-1.5 rounded-[18px] border-[3px] border-[var(--line)] bg-[var(--card)] px-3 pt-[22px] pb-[18px] text-center transition-[border-color,transform] hover:border-[var(--stage)] active:scale-[0.98] max-[520px]:min-h-[140px] {cls ===
+							class="@container relative flex min-h-[170px] cursor-pointer flex-col items-center justify-center gap-1.5 rounded-[18px] border-[3px] border-[var(--line)] bg-[var(--card)] px-3 pt-[22px] pb-[18px] text-center transition-[border-color,transform] hover:border-[var(--stage)] active:scale-[0.98] max-[520px]:min-h-[140px] {cls ===
 							'ok'
 								? 'border-[var(--ok)] bg-[var(--ok-bg)]'
 								: ''} {cls === 'bad' ? 'border-[var(--bad)] bg-[var(--bad-bg)]' : ''} {playingCard ===
@@ -410,15 +451,17 @@
 						>
 							<span class="absolute top-2.5 left-3.5 text-[13px] text-[var(--mute)]">{i + 1}</span>
 							<span
-								class="font-[family-name:var(--font-display)] text-[clamp(40px,9vw,68px)] leading-[1.1] font-extrabold tracking-wide"
-								lang="ko"
+								class="font-[family-name:var(--font-display)] leading-[1.1] font-extrabold tracking-wide"
+								style:font-size={fitText('clamp(40px, 9vw, 68px)', side.word)}
+								lang={language.id}
 							>
 								{#each syllableChars(side.word, cur.pair.position) as { ch, highlight }, j (j)}
 									{#if highlight}<em class="not-italic text-[var(--accent)]">{ch}</em>{:else}{ch}{/if}
 								{/each}
 							</span>
 							<span
-								class="font-semibold tracking-wide text-[var(--mute)] text-[clamp(22px,5vw,32px)] leading-snug [&_b]:font-extrabold [&_b]:text-[var(--accent)]"
+								class="font-semibold tracking-wide text-[var(--mute)] leading-snug [&_b]:font-extrabold [&_b]:text-[var(--accent)]"
+								style:font-size={fitText('clamp(22px, 5vw, 32px)', side.ipa ?? side.pron)}
 							>
 								{@html side.ipa ?? `[${side.pron}]`}
 							</span>
@@ -443,6 +486,20 @@
 						</button>
 					{/each}
 				</div>
+				{#if done && cur.sides.some((s) => s.credit)}
+					<p class="m-0 mt-2.5 text-center text-[13px] text-[var(--mute)]">
+						Recordings:
+						{#each cur.sides as side, i (side.key)}
+							{#if side.credit}{i ? ' · ' : ''}<a class="text-inherit" href={side.credit.href}
+									>{side.word}</a
+								>
+								by {side.credit.author},
+								{#if side.credit.licenseHref}<a class="text-inherit" href={side.credit.licenseHref}
+										>{side.credit.license}</a
+									>{:else}{side.credit.license}{/if}{/if}
+						{/each}
+					</p>
+				{/if}
 			{/if}
 
 			<div
@@ -508,11 +565,21 @@
 
 	<footer class="px-[max(5vw,16px)] py-3.5 pb-5 text-[13px] text-[var(--mute)]">
 		<div class="mx-auto max-w-[860px]">
-			Words, pronunciations and native-speaker recordings:
-			<a class="text-inherit" href="https://krdict.korean.go.kr/">한국어기초사전 (Basic Korean Dictionary)</a
-			>, National Institute of Korean Language, licensed
-			<a class="text-inherit" href="https://creativecommons.org/licenses/by-sa/2.0/kr/">CC BY-SA 2.0 KR</a
-			>.
+			{#each language.attributions as a (a.what)}
+				<p class="m-0">
+					{a.what}: <a class="text-inherit" href={a.href}>{a.name}</a>, licensed
+					<a class="text-inherit" href={a.licenseHref}>{a.license}</a>.
+				</p>
+			{/each}
+			{#if speakers.length}
+				<p class="m-0">
+					Native-speaker recordings, converted to MP3, from Wikimedia Commons. Speakers:
+					{#each speakers as name, i (name)}{i ? ', ' : ''}<a
+							class="text-inherit"
+							href="https://commons.wikimedia.org/wiki/User:{encodeURIComponent(name)}">{name}</a
+						>{/each}. Each clip's license is shown after you answer.
+				</p>
+			{/if}
 		</div>
 	</footer>
 </div>

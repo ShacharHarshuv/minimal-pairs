@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { tick } from 'svelte';
 
-	export type PickerOption = { value: string; label: string };
+	export type PickerOption = { value: string; label: string; icon?: string };
 
 	let {
 		options,
@@ -13,7 +13,8 @@
 		options: PickerOption[];
 		value: string;
 		label: string;
-		variant?: 'title' | 'meta';
+		/** 'icon' shows only the option's icon in the header; the menu has icon and label. */
+		variant?: 'title' | 'meta' | 'icon';
 		onchange?: (value: string) => void;
 	} = $props();
 
@@ -22,19 +23,22 @@
 	let trigger = $state<HTMLButtonElement | null>(null);
 	let menuMinWidth = $state(0);
 
-	const current = $derived(options.find((o) => o.value === value)?.label ?? value);
+	const current = $derived(options.find((o) => o.value === value));
 
 	const triggerClass = $derived(
 		variant === 'title'
 			? 'header-ghost header-ghost--title m-0 flex w-fit max-w-full items-center gap-2 py-0.5 pr-1 pl-0 text-left font-[family-name:var(--font-display)] text-[clamp(32px,6vw,48px)] leading-[1.05] font-extrabold text-[var(--stage-ink)]'
-			: 'header-ghost header-ghost--meta inline-flex items-center gap-1 px-1.5 py-1 text-[14px] font-semibold leading-none text-[var(--stage-ink)]'
+			: variant === 'icon'
+				? 'header-ghost header-ghost--meta inline-flex items-center gap-1.5 px-1.5 py-2 text-[var(--stage-ink)]'
+				: 'header-ghost header-ghost--meta inline-flex items-center gap-1 px-1.5 py-1 text-[14px] font-semibold leading-none text-[var(--stage-ink)]'
 	);
 
 	async function openMenu() {
 		if (trigger) menuMinWidth = trigger.offsetWidth;
 		open = true;
 		await tick();
-		root?.querySelector<HTMLElement>('[data-picker-option]')?.focus();
+		const selected = root?.querySelector<HTMLElement>('[data-picker-option][aria-selected="true"]');
+		(selected ?? root?.querySelector<HTMLElement>('[data-picker-option]'))?.focus();
 	}
 
 	function close() {
@@ -98,11 +102,15 @@
 		class="{triggerClass} cursor-pointer rounded-lg border border-transparent bg-transparent"
 		aria-haspopup="listbox"
 		aria-expanded={open}
-		aria-label={label}
+		aria-label={variant === 'icon' ? `${label}: ${current?.label ?? value}` : label}
 		onclick={toggle}
 		onkeydown={onTriggerKey}
 	>
-		<span class="min-w-0 truncate">{current}</span>
+		{#if variant === 'icon' && current?.icon}
+			<img src={current.icon} alt="" class="flag h-[clamp(22px,4vw,30px)] w-auto max-w-none" />
+		{:else}
+			<span class="min-w-0 truncate">{current?.label ?? value}</span>
+		{/if}
 		<svg
 			class="header-chevron shrink-0 transition-opacity duration-150 {variant === 'title'
 				? 'size-[0.45em] min-w-3 opacity-0'
@@ -136,14 +144,17 @@
 						role="option"
 						data-picker-option
 						aria-selected={o.value === value}
-						class="picker-option block w-full cursor-pointer rounded-lg border-0 px-3 py-2 text-left transition-colors {variant ===
+						class="picker-option flex w-full items-center gap-2.5 whitespace-nowrap cursor-pointer rounded-lg border-0 px-3 py-2 text-left transition-colors {variant ===
 						'title'
 							? 'font-[family-name:var(--font-display)] text-lg font-extrabold'
-							: 'text-[14px] font-medium'} {o.value === value
+							: variant === 'icon'
+								? 'text-base font-medium'
+								: 'text-[14px] font-medium'} {o.value === value
 							? 'bg-[color-mix(in_srgb,var(--stage)_14%,var(--picker-surface))] font-extrabold'
 							: 'bg-transparent font-medium hover:bg-[color-mix(in_srgb,var(--stage)_10%,var(--picker-surface))]'}"
 						onclick={() => pick(o.value)}
 					>
+						{#if o.icon}<img src={o.icon} alt="" class="flag h-[18px] w-auto max-w-none" />{/if}
 						{o.label}
 					</button>
 				</li>
@@ -179,6 +190,13 @@
 	.header-ghost--meta:focus-visible .header-chevron,
 	.header-ghost--meta[aria-expanded='true'] .header-chevron {
 		opacity: 1;
+	}
+
+	/* White flag areas would melt into the menu without an edge. */
+	.flag {
+		aspect-ratio: 4 / 3;
+		border-radius: 3px;
+		box-shadow: 0 0 0 1px rgb(0 0 0 / 0.18);
 	}
 
 	.picker-menu {

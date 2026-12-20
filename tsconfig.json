@@ -3,5 +3,5 @@
 	"compilerOptions": {
 		"strict": true
 	},
-	"include": ["src", "drills.config.ts", "vite.config.ts"]
+	"include": ["src", "languages", "vite.config.ts"]
 }

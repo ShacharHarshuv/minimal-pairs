@@ -25,24 +25,26 @@ Add repository secrets:
 
 | Name                | Value                                                                    |
 | ------------------- | ------------------------------------------------------------------------ |
-| `PUBLIC_AUDIO_BASE` | `https://pub-xxxxxxxx.r2.dev/ko` (public URL + `/ko`, no trailing slash) |
+| `PUBLIC_AUDIO_BASE` | `https://pub-xxxxxxxx.r2.dev` (public URL, no trailing slash; an old value ending in `/ko` still works) |
 
 Redeploy after setting it.
 
 ### Finish
 
-**Actions** → **Rebuild Korean pairs** → **Run workflow** (first full audio build; may take ~1–2 hours). When it completes, production audio comes from R2.
+**Actions** → **Rebuild pair data** → **Run workflow** (first full audio build; may take ~1–2 hours). When it completes, production audio comes from R2.
 
-Local dev: leave `PUBLIC_AUDIO_BASE` empty to use `static/audio/` from the dev server.
+Local dev: leave `PUBLIC_AUDIO_BASE` empty to use `static/audio/` from the dev server. If it is set, the dev server still falls back to `static/audio/` for clips that are not on R2 yet.
+
+A new language has no audio in production until this workflow has uploaded it.
 
 ## Automated
 
-**Actions → Rebuild Korean pairs** runs on:
+**Actions → Rebuild pair data** runs once per language, on:
 
 - manual dispatch
-- push to `drills.config.ts` or `scripts/build-pairs.ts`
+- push to `languages/`, `scripts/build-pairs.ts`, `scripts/sources/` or `scripts/lib/`
 
-It caches the dictionary XML and `static/audio` MP3s, runs `npm run build:pairs` (download + upload to R2), and commits updated `static/data/*.json` if changed.
+It caches the dictionary source and the MP3s, runs `npm run build:pairs` (download + upload to R2), and commits updated `static/data/*.json` if changed.
 
 `build:pairs` skips a clip when the MP3 already exists locally, on R2 (pulls down to the runner), or after a cache restore — only missing files are fetched from the dictionary.
 
@@ -52,10 +54,10 @@ Requires `ffmpeg` on the runner (installed in the workflow).
 
 ```sh
 npm run build:pairs          # download → static/audio, JSON; uploads if R2_* env set
-npm run upload:audio         # upload static/audio only
+npm run upload:audio         # upload static/audio only; -- --lang de for one language
 ```
 
-Objects are stored as `{ASSET_LANG_PREFIX}/audio/{hash}.mp3` (default `ko/audio/…`).
+Objects are stored as `{language}/audio/{hash}.mp3` (e.g. `ko/audio/…`, `de/audio/…`).
 
 ## Free tier policy
 
@@ -67,7 +69,7 @@ Objects are stored as `{ASSET_LANG_PREFIX}/audio/{hash}.mp3` (default `ko/audio/
 | Class A (PUT, LIST, …) | 1 million  | Initial upload ~2k PUTs; rebuilds skip existing objects |
 | Class B (GET, HEAD, …) | 10 million | HEAD per file on rebuild + one GET per user play        |
 
-**Headroom:** Keep total bucket storage **under 9 GB**. Korean drill audio should stay far below that; if estimates approach **1 GB**, stop and reassess before merging.
+**Headroom:** Keep total bucket storage **under 9 GB**. All drill audio should stay far below that (German u/ü adds ~120 clips, ~1.5 MB); if estimates approach **1 GB**, stop and reassess before merging.
 
 ### Required for humans and coding agents
 

@@ -5,7 +5,8 @@ export const variables = defineEnvVars({
     public: true,
     // Inlined at build time; empty falls back to same-origin /audio/*.
     static: true,
-    schema: (value) => (value ?? "").trim().replace(/\/+$/, ""),
-    description: "Public audio CDN base URL (R2), no trailing slash.",
+    schema: (value) => (value ?? "").trim().replace(/\/+$/, "").replace(/\/ko$/, ""),
+    description:
+      "Public audio CDN base URL (R2). Clips are at {base}/{language}/audio/…; a trailing /ko from the Korean-only days is ignored.",
   },
 });

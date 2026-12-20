@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import { fileURLToPath } from "node:url";
 import {
   GetObjectCommand,
   HeadObjectCommand,
@@ -11,6 +12,10 @@ import { pipeline } from "node:stream/promises";
 
 /** Stay under R2 10 GB free tier; see docs/ASSETS.md */
 const MAX_UPLOAD_BYTES = 9 * 1024 ** 3;
+const AUDIO_ROOT = path.resolve(
+  path.dirname(fileURLToPath(import.meta.url)),
+  "../../static/audio"
+);
 
 export function r2Configured() {
   return Boolean(
@@ -45,10 +50,11 @@ export async function uploadAudioDir(audioDir: string, langPrefix: string) {
   const prefix = normalizeLangPrefix(langPrefix);
   const s3 = client();
   const files = fs.readdirSync(audioDir).filter((f) => f.endsWith(".mp3"));
-  let totalBytes = 0;
-  for (const file of files) {
-    totalBytes += fs.statSync(path.join(audioDir, file)).size;
-  }
+  // The cap is for the whole bucket, so count every language's clips.
+  const totalBytes = fs
+    .readdirSync(AUDIO_ROOT, { recursive: true, encoding: "utf-8" })
+    .filter((f) => f.endsWith(".mp3"))
+    .reduce((sum, f) => sum + fs.statSync(path.join(AUDIO_ROOT, f)).size, 0);
   if (totalBytes > MAX_UPLOAD_BYTES) {
     throw new Error(
       `r2: ${(totalBytes / 1024 ** 3).toFixed(
