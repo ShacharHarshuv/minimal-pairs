@@ -3,6 +3,7 @@ const N_JUNG = 21;
 const N_JONG = 28;
 
 export const CHO = 'ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ'.split('');
+export const JUNG = 'ㅏㅐㅑㅒㅓㅔㅕㅖㅗㅘㅙㅚㅛㅜㅝㅞㅟㅠㅡㅢㅣ'.split('');
 export const JONG = ' ㄱㄲㄳㄴㄵㄶㄷㄹㄺㄻㄼㄽㄾㄿㅀㅁㅂㅄㅅㅆㅇㅈㅊㅋㅌㅍㅎ'.split('');
 
 export function decompose(syl: string) {
@@ -34,15 +35,25 @@ export function* codaSwaps(word: string, a: string, b: string) {
 	}
 }
 
+export function* vowelSwaps(word: string, a: string, b: string) {
+	const ia = JUNG.indexOf(a);
+	const ib = JUNG.indexOf(b);
+	for (let i = 0; i < word.length; i++) {
+		const s = word[i]!;
+		const [cho, jung, jong] = decompose(s);
+		if (jung === ia) yield [i, word.slice(0, i) + compose(cho, ib, jong) + word.slice(i + 1)] as const;
+	}
+}
+
 export function hasSpellingVariant(
 	word: string,
 	syllable: number,
 	other: string,
 	a: string,
 	b: string,
-	position: 'onset' | 'coda'
+	position: 'onset' | 'coda' | 'vowel'
 ) {
-	const swaps = position === 'onset' ? onsetSwaps : codaSwaps;
+	const swaps = position === 'onset' ? onsetSwaps : position === 'coda' ? codaSwaps : vowelSwaps;
 	for (const [i, w] of swaps(word, a, b)) {
 		if (i === syllable && w === other) return true;
 	}

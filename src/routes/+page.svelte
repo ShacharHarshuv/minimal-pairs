@@ -28,7 +28,9 @@
 		label: l.name === l.nativeName ? l.name : `${l.name} · ${l.nativeName}`,
 		icon: flagUrl(l.id)
 	}));
-	const drillOptions = $derived(language.drills.map((d) => ({ value: d.id, label: d.heading })));
+	const drillOptions = $derived(
+		language.drills.map((d) => ({ value: d.id, label: d.heading, detail: d.example }))
+	);
 	const pairsData = $derived(data.data);
 	const speakers = $derived(speakersOf(pairsData));
 	const [contrastA, contrastB] = $derived(pairsData.contrast);
@@ -455,7 +457,7 @@
 								style:font-size={fitText('clamp(40px, 9vw, 68px)', side.word)}
 								lang={language.id}
 							>
-								{#each syllableChars(side.word, cur.pair.position) as { ch, highlight }, j (j)}
+								{#each syllableChars(side.word, side.highlight ?? [cur.pair.position, cur.pair.position + 1]) as { ch, highlight }, j (j)}
 									{#if highlight}<em class="not-italic text-[var(--accent)]">{ch}</em>{:else}{ch}{/if}
 								{/each}
 							</span>

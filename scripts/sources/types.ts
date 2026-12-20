@@ -22,10 +22,12 @@ export type SourceSide = {
   level: Level;
   /** IPA with the contrasting sound in <b>. Rendered as HTML, so never pass raw source text. */
   ipa: string;
+  /** Letters that spell the sound, as [start, end], if not just the one at `position`. */
+  highlight?: [number, number];
 };
 
 export type SourcePair = {
-  /** Index of the contrasting character in both words. */
+  /** Index where the contrasting sound is written (see `highlight`). */
   position: number;
   wordInitial: boolean;
   /** Same order as drill.contrast. */

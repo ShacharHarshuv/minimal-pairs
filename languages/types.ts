@@ -1,11 +1,19 @@
-/** One drill = one sound contrast the learner has to tell apart. */
+/**
+ * One drill = exactly two sounds to tell apart. Sounds, not letters: German "u" and "ü" each stand
+ * for two sounds, so "u vs ü" would be four sounds, i.e. two drills ([uː]/[yː] and [ʊ]/[ʏ]).
+ */
 export type Drill = {
 	/** URL query ?drill=… and localStorage. Unique across all languages. */
 	id: string;
-	/** Labels of the two sounds; also the keys of each side in the data file. */
+	/**
+	 * The two sounds; also the keys of each side in the data file. Use IPA, unless the script
+	 * itself has one sign per sound (Korean jamo).
+	 */
 	contrast: [string, string];
-	/** Title and picker label. */
+	/** Title and picker label. Must make clear which two sounds are meant. */
 	heading: string;
+	/** Example words shown next to the heading in the picker, for headings in IPA. */
+	example?: string;
 	blurb: string;
 	/** Path under static/data/, written by `npm run build:pairs` (do not edit by hand). */
 	dataFile: string;

@@ -4,7 +4,7 @@
  *   npm run build:pairs                        all languages
  *   npm run build:pairs -- --lang de
  *   npm run build:pairs -- --drill b-p-onset
- *   npm run build:pairs -- --contrast ㄱ ㅋ [--position coda]   one-off Korean file
+ *   npm run build:pairs -- --contrast ㄱ ㅋ [--position coda|vowel]   one-off Korean file
  *   … --no-download                            JSON only, with remote audio URLs
  */
 import fs from "node:fs";
@@ -54,7 +54,7 @@ function parseArgs() {
       i += 2;
     } else if (
       a === "--position" &&
-      (argv[i + 1] === "onset" || argv[i + 1] === "coda")
+      (argv[i + 1] === "onset" || argv[i + 1] === "coda" || argv[i + 1] === "vowel")
     )
       args.position = argv[++i] as KoreanDrill["position"];
     else fail(`Unknown or incomplete argument: ${a}`);

@@ -39,8 +39,8 @@ export function chanceCorrected(right: number, total: number) {
 	return Math.round((Math.max(0, Math.min(1, (p - 1 / CHOICES) / (1 - 1 / CHOICES))) * 100));
 }
 
-export function syllableChars(word: string, highlight: number) {
-	return [...word].map((ch, j) => ({ ch, highlight: j === highlight }));
+export function syllableChars(word: string, [start, end]: [number, number]) {
+	return [...word].map((ch, j) => ({ ch, highlight: j >= start && j < end }));
 }
 
 /** Everyone whose recordings appear in a drill. */

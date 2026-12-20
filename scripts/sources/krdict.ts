@@ -6,6 +6,7 @@ import { ensureFile } from "../lib/download.ts";
 import {
   CHO,
   JONG,
+  JUNG,
   compose,
   decompose,
   hasSpellingVariant,
@@ -128,10 +129,11 @@ function* contrastVariants(
   pron: string,
   a: string,
   b: string,
-  position: "onset" | "coda"
+  position: "onset" | "coda" | "vowel"
 ) {
-  const ia = position === "onset" ? CHO.indexOf(a) : JONG.indexOf(a);
-  const ib = position === "onset" ? CHO.indexOf(b) : JONG.indexOf(b);
+  const table = position === "onset" ? CHO : position === "coda" ? JONG : JUNG;
+  const ia = table.indexOf(a);
+  const ib = table.indexOf(b);
   for (let i = 0; i < pron.length; i++) {
     const s = pron[i]!;
     const [cho, jung, jong] = decompose(s);
@@ -139,6 +141,11 @@ function* contrastVariants(
       yield [
         i,
         pron.slice(0, i) + compose(ib, jung, jong) + pron.slice(i + 1),
+      ] as const;
+    } else if (position === "vowel" && jung === ia) {
+      yield [
+        i,
+        pron.slice(0, i) + compose(cho, ib, jong) + pron.slice(i + 1),
       ] as const;
     } else if (position === "coda" && jong === ia) {
       yield [

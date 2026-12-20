@@ -1,10 +1,12 @@
 import type { Drill, Language } from './types.ts';
 
+/** `contrast` holds the two sounds in IPA, as Wiktionary writes them. */
 export type GermanDrill = Drill & {
-	/** IPA sounds that differ, as [first, second]. A pair must differ in exactly one of these. */
-	phonemes: [string, string][];
-	/** Matching spelling difference, lower case. Keeps out homophones and loanword oddities. */
-	graphemes: [string, string][];
+	/**
+	 * How each sound can be spelled, lower case, longest first. Only used to color the right
+	 * letters, and to skip words with an unexpected spelling (mostly loanwords).
+	 */
+	spellings: [string[], string[]];
 };
 
 export const de = {
@@ -33,16 +35,16 @@ export const de = {
 	],
 	drills: [
 		{
-			id: 'de-u-ue',
-			contrast: ['u', 'ü'],
-			phonemes: [
-				['uː', 'yː'],
-				['ʊ', 'ʏ']
+			id: 'de-long-u-ue',
+			contrast: ['uː', 'yː'],
+			spellings: [
+				['uh', 'ou', 'oo', 'u'],
+				['üh', 'ü', 'y']
 			],
-			graphemes: [['u', 'ü']],
-			heading: 'u or ü?',
-			blurb: 'Listen for back [uː, ʊ] vs front [yː, ʏ] (e.g. Bruder / Brüder).',
-			dataFile: 'de/pairs-u-ue.json'
+			heading: '[uː] or [yː]?',
+			example: 'Bruder / Brüder',
+			blurb: 'Long u vs long ü (e.g. Bruder / Brüder).',
+			dataFile: 'de/pairs-long-u-ue.json'
 		}
 	]
 } satisfies Language<GermanDrill>;

@@ -1,4 +1,4 @@
-import { CHO, JONG, decompose } from './hangul.js';
+import { CHO, JONG, JUNG, decompose } from './hangul.js';
 
 const ONSET = ['k', 'k', 'n', 't', 't', 'ɾ', 'm', 'p', 'p', 's', 's', '', 'tɕ', 'tɕ', 'tɕʰ', 'kʰ', 'tʰ', 'pʰ', 'h'];
 const VOWEL = [
@@ -27,16 +27,17 @@ function syllableIpa(ch: string, long: boolean) {
 	return [ONSET[cho]!, VOWEL[jung]! + (long ? 'ː' : ''), CODA[jong]!] as const;
 }
 
-export function pronIpaMarkup(pron: string, syllableIdx: number, position: 'onset' | 'coda', jamo: string) {
+export function pronIpaMarkup(pron: string, syllableIdx: number, position: 'onset' | 'coda' | 'vowel', jamo: string) {
 	const parts: string[] = [];
 	for (const [i, [ch, long]] of [...iterSyllables(pron)].entries()) {
 		const [o, v, c] = syllableIpa(ch, long);
-		const [cho, , jong] = decompose(ch);
+		const [cho, jung, jong] = decompose(ch);
 		const boldOnset = position === 'onset' && i === syllableIdx && CHO[cho] === jamo;
 		const boldCoda = position === 'coda' && i === syllableIdx && JONG[jong]!.trim() === jamo;
+		const boldVowel = position === 'vowel' && i === syllableIdx && JUNG[jung] === jamo;
 		let seg = '';
 		if (o) seg += boldOnset ? `<b>${o}</b>` : o;
-		seg += v;
+		seg += boldVowel ? `<b>${v}</b>` : v;
 		if (c) seg += boldCoda ? `<b>${c}</b>` : c;
 		parts.push(seg);
 	}

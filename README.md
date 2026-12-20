@@ -1,7 +1,7 @@
 # Minimal pairs
 
 A listening drill. You hear a word recorded by a native speaker and pick which of two written words
-you heard. Each drill contrasts two sounds (e.g. Korean syllable-final ㄴ vs ㅇ, German u vs ü).
+you heard. Each drill contrasts two sounds (e.g. Korean syllable-final ㄴ vs ㅇ, German [uː] vs [yː]).
 Wrong answers play the word you picked so you can compare both before moving on.
 
 Languages: **Korean** and **German**. The flag in the header switches between them.
@@ -18,7 +18,7 @@ Deploy on Vercel: connect the repo; `@sveltejs/adapter-vercel` runs `npm run bui
 Audio CDN setup (R2 + GitHub Actions): **`docs/ASSETS.md`**.
 
 Keys: `1`/`2` (or ←/→) choose, `Space` replay, `Enter` replay / next.  
-Links: `?lang=de&drill=de-u-ue`. A drill id alone is enough.
+Links: `?lang=de&drill=de-long-u-ue`. A drill id alone is enough.
 
 ## Data
 
@@ -57,11 +57,13 @@ npm run build:pairs -- --contrast ㄱ ㅋ   # one-off Korean file, not in the co
 
 Add an entry to `drills` in `languages/<id>.ts`, then build it with `--drill <id>`.
 
-- **Korean:** two jamo and `position` (`onset` or `coda`).
-- **German:** `phonemes` (IPA sounds that differ) and `graphemes` (the matching spelling change).
-  For example, long o vs ö: `phonemes: [['oː', 'øː']]`, `graphemes: [['o', 'ö']]`.
+- **Korean:** two jamo and `position` (`onset`, `coda` or `vowel`).
+- **German:** `contrast` is two sounds in IPA, and `spellings` says how each can be written. Short
+  u vs ü is `contrast: ['ʊ', 'ʏ']`, `spellings: [['u'], ['ü', 'y']]`.
 
-The two spellings may differ in length (`ie` / `i`), but only the first letter is highlighted then.
+**A drill tests exactly two sounds, not two letters.** Korean spelling maps to sounds consistently, so
+jamo work as labels. Elsewhere one letter often covers several sounds (German u is [uː] or [ʊ]), so
+those are separate drills, matched by pronunciation and titled in IPA with example words.
 
 ## Add a language
 

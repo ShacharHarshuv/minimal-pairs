@@ -13,6 +13,8 @@ export type WordSide = {
   audio: string[];
   level: string;
   ipa?: string;
+  /** Letters to color, as [start, end]; default is the one at the pair's position. */
+  highlight?: [number, number];
   source?: string[];
   /** Same order as `audio`. */
   credits?: ClipCredit[];

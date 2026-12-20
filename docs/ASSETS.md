@@ -69,7 +69,7 @@ Objects are stored as `{language}/audio/{hash}.mp3` (e.g. `ko/audio/…`, `de/au
 | Class A (PUT, LIST, …) | 1 million  | Initial upload ~2k PUTs; rebuilds skip existing objects |
 | Class B (GET, HEAD, …) | 10 million | HEAD per file on rebuild + one GET per user play        |
 
-**Headroom:** Keep total bucket storage **under 9 GB**. All drill audio should stay far below that (German u/ü adds ~120 clips, ~1.5 MB); if estimates approach **1 GB**, stop and reassess before merging.
+**Headroom:** Keep total bucket storage **under 9 GB**. All drill audio should stay far below that (a German drill adds well under 100 clips, ~1 MB); if estimates approach **1 GB**, stop and reassess before merging.
 
 ### Required for humans and coding agents
 

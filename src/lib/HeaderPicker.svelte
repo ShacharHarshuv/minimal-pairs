@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { tick } from 'svelte';
 
-	export type PickerOption = { value: string; label: string; icon?: string };
+	export type PickerOption = { value: string; label: string; icon?: string; detail?: string };
 
 	let {
 		options,
@@ -156,6 +156,7 @@
 					>
 						{#if o.icon}<img src={o.icon} alt="" class="flag h-[18px] w-auto max-w-none" />{/if}
 						{o.label}
+						{#if o.detail}<span class="font-sans text-[14px] font-medium opacity-70">{o.detail}</span>{/if}
 					</button>
 				</li>
 			{/each}

@@ -37,12 +37,17 @@ const SKIP_SENSE_TAGS = ["misspelling", "obsolete", "archaic"];
 const GLOSS_OVERRIDES: Record<string, string> = {
   Butt: "flounder",
   Bütt: "carnival speaker's lectern",
+  cool: "cool, great",
   Drucker: "printer",
   fahren: "to drive, to go",
+  Glut: "embers, glow",
+  kühl: "cool, chilly",
   Kür: "free program (figure skating), free choice",
   Mücke: "mosquito",
+  müd: "tired",
   Pütz: "bucket (on a ship)",
   Stück: "piece",
+  Tour: "tour, trip",
   Tüte: "bag",
   werden: "to become",
 };
@@ -88,6 +93,8 @@ type Entry = {
 };
 
 let byLowerWord = new Map<string, Entry[]>();
+/** Normalized pronunciation → everything pronounced that way. */
+let byIpa = new Map<string, Entry[]>();
 let rank = new Map<string, number>();
 
 function isRegional(s: { tags?: string[]; audio?: string }) {
@@ -134,25 +141,37 @@ function markIpa(ipa: string, sound: string, nth: number) {
   return `[${ipa.slice(0, at)}<b>${sound}</b>${ipa.slice(at + sound.length)}]`;
 }
 
-/** Finds a transcription of each word such that the two differ only in the contrasting sound. */
-function matchIpa(as: Entry[], bs: Entry[], phonemes: [string, string][]) {
-  for (const a of as.flatMap((e) => e.ipas)) {
-    const na = normIpa(a);
-    for (const b of bs.flatMap((e) => e.ipas)) {
-      const nb = normIpa(b);
-      for (const [pa, pb] of phonemes) {
-        let nth = 0;
-        for (const [at, swapped] of swaps(na, pa, pb)) {
-          if (swapped === nb) {
-            const nthB = nb.slice(0, at).split(pb).length - 1;
-            return { a: markIpa(a, pa, nth), b: markIpa(b, pb, nthB), na, nb };
-          }
-          nth++;
-        }
-      }
+/** Sounds before the main stress. 0 if unmarked, as in one-syllable words. */
+function stressAt(ipa: string) {
+  return normIpa(ipa.slice(0, Math.max(0, ipa.indexOf("ˈ")))).length;
+}
+
+/**
+ * Letters that spell the contrasting sound in each word, as [start, end]. They lie where the two
+ * spellings differ; null if none of the expected spellings is there.
+ */
+function locateSpelling(
+  a: string,
+  b: string,
+  spellings: [string[], string[]]
+): [[number, number], [number, number]] | null {
+  const [la, lb] = [a.toLowerCase(), b.toLowerCase()];
+  const shorter = Math.min(la.length, lb.length);
+  let start = 0;
+  while (start < shorter && la[start] === lb[start]) start++;
+  let tail = 0;
+  while (tail < shorter - start && la.at(-1 - tail) === lb.at(-1 - tail)) tail++;
+  const find = (w: string, options: string[]): [number, number] | null => {
+    const part = w.slice(start, w.length - tail);
+    for (const o of options) {
+      const i = part.indexOf(o);
+      if (i >= 0) return [start + i, start + i + o.length];
     }
-  }
-  return null;
+    return null;
+  };
+  const ra = find(la, spellings[0]);
+  const rb = find(lb, spellings[1]);
+  return ra && rb && [ra, rb];
 }
 
 /** Dictionary glosses are long; keep the first couple of synonyms. */
@@ -218,8 +237,8 @@ export const wiktionaryDe: PairSource<GermanDrill> = {
   credit:
     "Wiktionary via kaikki.org — CC BY-SA 4.0; recordings from Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
 
-  // Wikimedia answers anything faster with 429 and then a ten-minute cooldown.
-  download: { concurrency: 1, delayMs: 10_000 },
+  // Wikimedia allows about ten files per ten minutes, then answers 429 for ten minutes.
+  download: { concurrency: 1, delayMs: 60_000 },
 
   async load(dataDir) {
     const dir = path.join(dataDir, "wiktionary-de");
@@ -235,6 +254,7 @@ export const wiktionaryDe: PairSource<GermanDrill> = {
         .map((line, i) => [line.split(" ")[0]!, i + 1])
     );
     byLowerWord = new Map();
+    byIpa = new Map();
     let recorded = 0;
     const lines = createInterface({
       input: fs.createReadStream(dict).pipe(createGunzip()),
@@ -247,60 +267,80 @@ export const wiktionaryDe: PairSource<GermanDrill> = {
       const list = byLowerWord.get(key);
       if (list) list.push(entry);
       else byLowerWord.set(key, [entry]);
+      for (const ipa of new Set(entry.ipas.map(normIpa))) {
+        const same = byIpa.get(ipa);
+        if (same) same.push(entry);
+        else byIpa.set(ipa, [entry]);
+      }
     }
     console.error(`${byLowerWord.size} words, ${recorded} recorded entries`);
   },
 
-  async findPairs({ phonemes, graphemes }) {
-    type Candidate = {
-      position: number;
-      sides: [SourceSide, SourceSide];
+  async findPairs({ contrast: [soundA, soundB], spellings }) {
+    type Candidate = SourcePair & {
       files: [Entry["audio"], Entry["audio"]];
+      sameCase: boolean;
     };
     // Keyed by lower-cased spelling: gute/Güte and Gute/Güte sound the same.
-    const candidates = new Map<string, Candidate & { sameCase: boolean }>();
+    const candidates = new Map<string, Candidate>();
 
-    for (const [lowerA, entriesA] of byLowerWord) {
-      for (const [ga, gb] of graphemes) {
-        for (const [position, lowerB] of swaps(lowerA, ga, gb)) {
-          const entriesB = byLowerWord.get(lowerB);
-          if (!entriesB) continue;
-          // Neither word in use: rare inflections like "zugigstem" only add noise.
-          if (!rank.has(lowerA) && !rank.has(lowerB)) continue;
-          for (const [wordA, as] of groupByWord(entriesA)) {
-            for (const [wordB, bs] of groupByWord(entriesB)) {
-              const ipa = matchIpa(as, bs, phonemes);
-              if (!ipa) continue;
-              // Only entries pronounced this way: spelling alone can cover two words.
-              const said = (es: Entry[], norm: string) =>
-                es.filter((e) => e.ipas.some((i) => normIpa(i) === norm));
-              const ea = said(as, ipa.na);
-              const eb = said(bs, ipa.nb);
-              if (isVariantOf(ea, wordB) || isVariantOf(eb, wordA)) continue;
-              const audioA = ea.flatMap((e) => e.audio);
-              const audioB = eb.flatMap((e) => e.audio);
-              if (!audioA.length || !audioB.length) continue;
+    for (const [ipaA, entriesA] of byIpa) {
+      let nth = -1;
+      for (const [at, ipaB] of swaps(ipaA, soundA, soundB)) {
+        nth++;
+        const entriesB = byIpa.get(ipaB);
+        if (!entriesB) continue;
+        for (const [wordA, ea] of groupByWord(entriesA)) {
+          for (const [wordB, eb] of groupByWord(entriesB)) {
+            const [lowerA, lowerB] = [wordA.toLowerCase(), wordB.toLowerCase()];
+            // Neither word in use: rare inflections like "zugigstem" only add noise.
+            if (!rank.has(lowerA) && !rank.has(lowerB)) continue;
+            if (isVariantOf(ea, wordB) || isVariantOf(eb, wordA)) continue;
+            // With several pronunciations, the recording might have another vowel.
+            const always = (es: Entry[], sound: string) =>
+              es.every((e) => e.ipas.every((i) => i.includes(sound)));
+            if (!always(ea, soundA) || !always(eb, soundB)) continue;
 
-              const key = `${lowerA}\0${lowerB}`;
-              const isUpper = (w: string) => w[0] !== w[0]!.toLowerCase();
-              const sameCase = isUpper(wordA) === isUpper(wordB);
-              const known = candidates.get(key);
-              if (known && (known.sameCase || !sameCase)) continue;
-              const side = (word: string, es: Entry[], ipa: string) => ({
-                word,
-                pron: word,
-                glosses: glossesOf(word, es),
-                clips: [],
-                level: levelOf(word),
-                ipa,
-              });
-              candidates.set(key, {
-                position,
-                sides: [side(wordA, ea, ipa.a), side(wordB, eb, ipa.b)],
-                files: [audioA, audioB],
-                sameCase,
-              });
-            }
+            const rawOf = (es: Entry[], norm: string) =>
+              es.flatMap((e) => e.ipas).find((i) => normIpa(i) === norm)!;
+            const [rawA, rawB] = [rawOf(ea, ipaA), rawOf(eb, ipaB)];
+            if (stressAt(rawA) !== stressAt(rawB)) continue;
+            const letters = locateSpelling(wordA, wordB, spellings);
+            if (!letters) continue;
+            const audioA = ea.flatMap((e) => e.audio);
+            const audioB = eb.flatMap((e) => e.audio);
+            if (!audioA.length || !audioB.length) continue;
+
+            const key = `${lowerA}\0${lowerB}`;
+            const isUpper = (w: string) => w[0] !== w[0]!.toLowerCase();
+            const sameCase = isUpper(wordA) === isUpper(wordB);
+            const known = candidates.get(key);
+            if (known && (known.sameCase || !sameCase)) continue;
+            const side = (
+              word: string,
+              es: Entry[],
+              ipa: string,
+              highlight: [number, number]
+            ): SourceSide => ({
+              word,
+              pron: word,
+              glosses: glossesOf(word, es),
+              clips: [],
+              level: levelOf(word),
+              ipa,
+              highlight,
+            });
+            const nthB = ipaB.slice(0, at).split(soundB).length - 1;
+            candidates.set(key, {
+              position: letters[0][0],
+              wordInitial: at === 0,
+              sides: [
+                side(wordA, ea, markIpa(rawA, soundA, nth), letters[0]),
+                side(wordB, eb, markIpa(rawB, soundB, nthB), letters[1]),
+              ],
+              files: [audioA, audioB],
+              sameCase,
+            });
           }
         }
       }
@@ -321,9 +361,9 @@ export const wiktionaryDe: PairSource<GermanDrill> = {
     };
 
     return found
-      .map(({ position, sides: [a, b], files }): SourcePair => ({
+      .map(({ position, wordInitial, sides: [a, b], files }): SourcePair => ({
         position,
-        wordInitial: position === 0,
+        wordInitial,
         sides: [
           { ...a, clips: clips(files[0]) },
           { ...b, clips: clips(files[1]) },

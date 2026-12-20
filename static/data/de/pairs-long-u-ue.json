@@ -1,0 +1,1357 @@
+{
+ "drillId": "de-long-u-ue",
+ "contrast": [
+  "uː",
+  "yː"
+ ],
+ "source": "Wiktionary via kaikki.org — CC BY-SA 4.0; recordings from Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 4,
+   "wordInitial": false,
+   "uː": {
+    "word": "abspulen",
+    "pron": "abspulen",
+    "glosses": [
+     "to unwind, to unspool"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/9d/De-abspulen.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈapˌʃp<b>uː</b>lən]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-abspulen.ogg"
+     }
+    ]
+   },
+   "yː": {
+    "word": "abspülen",
+    "pron": "abspülen",
+    "glosses": [
+     "to wash off, to rinse"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f2/De-absp%C3%BClen.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈapˌʃp<b>yː</b>lən]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-absp%C3%BClen.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 4,
+   "wordInitial": false,
+   "uː": {
+    "word": "aufwuchsen",
+    "pron": "aufwuchsen",
+    "glosses": [
+     "past tense of aufwachsen (to grow up)"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/64/De-aufwuchsen.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈaʊ̯fˌv<b>uː</b>ksn̩]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-aufwuchsen.ogg"
+     }
+    ]
+   },
+   "yː": {
+    "word": "aufwüchsen",
+    "pron": "aufwüchsen",
+    "glosses": [
+     "subjunctive II of aufwachsen (to grow up)"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/ef/De-aufw%C3%BCchsen.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈaʊ̯fˌv<b>yː</b>ksn̩]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-aufw%C3%BCchsen.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "uː": {
+    "word": "Bruder",
+    "pron": "Bruder",
+    "glosses": [
+     "brother"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/98/De-Bruder2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "[ˈbr<b>uː</b>dɐ]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Bruder2.ogg"
+     }
+    ]
+   },
+   "yː": {
+    "word": "Brüder",
+    "pron": "Brüder",
+    "glosses": [
+     "plural of Bruder (brother)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/98/De-Br%C3%BCder2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "[ˈbʁ<b>yː</b>dɐ]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Br%C3%BCder2.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "uː": {
+    "word": "Buhne",
+    "pron": "Buhne",
+    "glosses": [
+     "groyne, breakwater"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/bf/De-Buhne.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈb<b>uː</b>nə]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Buhne.ogg"
+     }
+    ]
+   },
+   "yː": {
+    "word": "Bühne",
+    "pron": "Bühne",
+    "glosses": [
+     "stage"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d0/De-B%C3%BChne.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "[ˈb<b>yː</b>nə]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-B%C3%BChne.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "uː": {
+    "word": "cool",
+    "pron": "cool",
+    "glosses": [
+     "cool"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5d/De-cool.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "[k<b>uː</b>l]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-cool.ogg"
+     }
+    ]
+   },
+   "yː": {
+    "word": "kühl",
+    "pron": "kühl",
+    "glosses": [
+     "cool"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7a/De-k%C3%BChl2.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "[k<b>yː</b>l]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-k%C3%BChl2.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "uː": {
+    "word": "Double",
+    "pron": "Double",
+    "glosses": [
+     "stand-in, double"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e2/De-Double.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈd<b>uː</b>bəl]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Double.ogg"
+     }
+    ]
+   },
+   "yː": {
+    "word": "Dübel",
+    "pron": "Dübel",
+    "glosses": [
+     "dowel"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d3/De-D%C3%BCbel.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈd<b>yː</b>bəl]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-D%C3%BCbel.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "uː": {
+    "word": "Fuhre",
+    "pron": "Fuhre",
+    "glosses": [
+     "cartload"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b7/De-Fuhre.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈf<b>uː</b>ʁə]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Fuhre.ogg"
+     }
+    ]
+   },
+   "yː": {
+    "word": "führe",
+    "pron": "führe",
+    "glosses": [
+     "form of führen (to lead)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/ab/De-f%C3%BChre.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "[ˈf<b>yː</b>ʁə]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-f%C3%BChre.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "uː": {
+    "word": "fuhrt",
+    "pron": "fuhrt",
+    "glosses": [
+     "past tense of fahren (to drive, to go)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/44/De-fuhrt.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "[f<b>uː</b>rt]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-fuhrt.ogg"
+     }
+    ]
+   },
+   "yː": {
+    "word": "führt",
+    "pron": "führt",
+    "glosses": [
+     "form of führen (to lead)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/dc/De-f%C3%BChrt.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "[f<b>yː</b>rt]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-f%C3%BChrt.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "uː": {
+    "word": "Glut",
+    "pron": "Glut",
+    "glosses": [
+     "great heat from something that glows"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/23/De-Glut.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "[ɡl<b>uː</b>t]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Glut.ogg"
+     }
+    ]
+   },
+   "yː": {
+    "word": "glüht",
+    "pron": "glüht",
+    "glosses": [
+     "form of glühen (to glow)"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/84/De-gl%C3%BCht.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "[ɡl<b>yː</b>t]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-gl%C3%BCht.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "uː": {
+    "word": "Gruß",
+    "pron": "Gruß",
+    "glosses": [
+     "greeting"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/58/De-Gru%C3%9F2.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "[ɡʁ<b>uː</b>s]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Gru%C3%9F2.ogg"
+     }
+    ]
+   },
+   "yː": {
+    "word": "grüß",
+    "pron": "grüß",
+    "glosses": [
+     "imperative of grüßen (to greet)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c6/De-gr%C3%BC%C3%9F.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "[ɡʁ<b>yː</b>s]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-gr%C3%BC%C3%9F.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "uː": {
+    "word": "gute",
+    "pron": "gute",
+    "glosses": [
+     "form of gut (good)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/16/De-gute.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "[ˈɡ<b>uː</b>tə]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-gute.ogg"
+     }
+    ]
+   },
+   "yː": {
+    "word": "Güte",
+    "pron": "Güte",
+    "glosses": [
+     "kindness, clemency"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a2/De-G%C3%BCte.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "[ˈɡ<b>yː</b>tə]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-G%C3%BCte.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "uː": {
+    "word": "Guter",
+    "pron": "Guter",
+    "glosses": [
+     "nominalization of gut"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/0d/De-Guter.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "[ˈɡ<b>uː</b>tɐ]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Guter.ogg"
+     }
+    ]
+   },
+   "yː": {
+    "word": "Güter",
+    "pron": "Güter",
+    "glosses": [
+     "plural of Gut (property, possession)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8d/De-G%C3%BCter.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈɡ<b>yː</b>tɐ]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-G%C3%BCter.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 6,
+   "wordInitial": false,
+   "uː": {
+    "word": "Halbbruder",
+    "pron": "Halbbruder",
+    "glosses": [
+     "half brother"
+    ],
+    "highlight": [
+     6,
+     7
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/92/De-Halbbruder.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈhalpˌbʁ<b>uː</b>dɐ]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Halbbruder.ogg"
+     }
+    ]
+   },
+   "yː": {
+    "word": "Halbbrüder",
+    "pron": "Halbbrüder",
+    "glosses": [
+     "plural of Halbbruder (half brother)"
+    ],
+    "highlight": [
+     6,
+     7
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5c/De-Halbbr%C3%BCder.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈhalpˌbʁ<b>yː</b>dɐ]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Halbbr%C3%BCder.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "uː": {
+    "word": "Kuhle",
+    "pron": "Kuhle",
+    "glosses": [
+     "hollow"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8d/De-Kuhle.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈk<b>uː</b>lə]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Kuhle.ogg"
+     }
+    ]
+   },
+   "yː": {
+    "word": "Kühle",
+    "pron": "Kühle",
+    "glosses": [
+     "coolness"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/72/De-K%C3%BChle.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈk<b>yː</b>lə]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-K%C3%BChle.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "uː": {
+    "word": "Kur",
+    "pron": "Kur",
+    "glosses": [
+     "treatment at a health resort",
+     "the gathering which elected the emperor of the Holy Roman Empire"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b4/De-Kur.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "[k<b>uː</b>ɐ̯]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Kur.ogg"
+     }
+    ]
+   },
+   "yː": {
+    "word": "Kür",
+    "pron": "Kür",
+    "glosses": [
+     "free program (figure skating), free choice"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5f/De-K%C3%BCr.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "[k<b>yː</b>ɐ̯]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-K%C3%BCr.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "uː": {
+    "word": "muhen",
+    "pron": "muhen",
+    "glosses": [
+     "to moo"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/52/De-muhen.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈm<b>uː</b>ən]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-muhen.ogg"
+     }
+    ]
+   },
+   "yː": {
+    "word": "mühen",
+    "pron": "mühen",
+    "glosses": [
+     "to labor, toil"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c2/De-m%C3%BChen.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈm<b>yː</b>ən]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-m%C3%BChen.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "uː": {
+    "word": "Mut",
+    "pron": "Mut",
+    "glosses": [
+     "courage"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5d/De-Mut2.oga"
+    ],
+    "level": "beginner",
+    "ipa": "[m<b>uː</b>t]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Mut2.oga"
+     }
+    ]
+   },
+   "yː": {
+    "word": "müd",
+    "pron": "müd",
+    "glosses": [
+     "alternative form of müde"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/84/De-m%C3%BCd.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "[m<b>yː</b>t]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-m%C3%BCd.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 4,
+   "wordInitial": false,
+   "uː": {
+    "word": "schwul",
+    "pron": "schwul",
+    "glosses": [
+     "gay"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f3/De-schwul.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "[ʃv<b>uː</b>l]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-schwul.ogg"
+     }
+    ]
+   },
+   "yː": {
+    "word": "schwül",
+    "pron": "schwül",
+    "glosses": [
+     "sultry, close"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/2c/De-schw%C3%BCl.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "[ʃv<b>yː</b>l]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-schw%C3%BCl.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "uː": {
+    "word": "Spule",
+    "pron": "Spule",
+    "glosses": [
+     "spool"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a4/De-Spule2.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈʃp<b>uː</b>lə]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Spule2.ogg"
+     }
+    ]
+   },
+   "yː": {
+    "word": "Spüle",
+    "pron": "Spüle",
+    "glosses": [
+     "sink, especially kitchen sink"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f6/De-Sp%C3%BCle.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈʃp<b>yː</b>lə]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Sp%C3%BCle.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "uː": {
+    "word": "spulen",
+    "pron": "spulen",
+    "glosses": [
+     "to spool"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/cf/De-spulen.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈʃp<b>uː</b>lən]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-spulen.ogg"
+     }
+    ]
+   },
+   "yː": {
+    "word": "spülen",
+    "pron": "spülen",
+    "glosses": [
+     "to rinse or wash"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d1/De-sp%C3%BClen2.ogg",
+     "https://upload.wikimedia.org/wikipedia/commons/6/61/De-sp%C3%BClen.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈʃp<b>yː</b>lən]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-sp%C3%BClen2.ogg"
+     },
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-sp%C3%BClen.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "uː": {
+    "word": "Sud",
+    "pron": "Sud",
+    "glosses": [
+     "broth, stock"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/73/De-Sud.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "[z<b>uː</b>t]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Sud.ogg"
+     }
+    ]
+   },
+   "yː": {
+    "word": "Süd",
+    "pron": "Süd",
+    "glosses": [
+     "the south"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/30/De-S%C3%BCd2.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "[z<b>yː</b>t]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-S%C3%BCd2.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "uː": {
+    "word": "Tour",
+    "pron": "Tour",
+    "glosses": [
+     "a trip, particularly when travel takes up a significant portion of the time"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c6/De-Tour.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "[t<b>uː</b>r]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Tour.ogg"
+     }
+    ]
+   },
+   "yː": {
+    "word": "Tür",
+    "pron": "Tür",
+    "glosses": [
+     "door"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/24/De-T%C3%BCr.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "[t<b>yː</b>r]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-T%C3%BCr.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "uː": {
+    "word": "Tute",
+    "pron": "Tute",
+    "glosses": [
+     "horn, bugle"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7e/De-Tute.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈt<b>uː</b>tə]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Tute.ogg"
+     }
+    ]
+   },
+   "yː": {
+    "word": "Tüte",
+    "pron": "Tüte",
+    "glosses": [
+     "bag"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/fe/De-T%C3%BCte.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "[ˈt<b>yː</b>.tə]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-T%C3%BCte.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 8,
+   "wordInitial": false,
+   "uː": {
+    "word": "Waffenbruder",
+    "pron": "Waffenbruder",
+    "glosses": [
+     "brother-in-arms"
+    ],
+    "highlight": [
+     8,
+     9
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e8/De-Waffenbruder.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈvafɱ̩ˌbʁ<b>uː</b>dɐ]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Waffenbruder.ogg"
+     }
+    ]
+   },
+   "yː": {
+    "word": "Waffenbrüder",
+    "pron": "Waffenbrüder",
+    "glosses": [
+     "plural of Waffenbruder (brother-in-arms)"
+    ],
+    "highlight": [
+     8,
+     9
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/09/De-Waffenbr%C3%BCder.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈvafɱ̩ˌbʁ<b>yː</b>dɐ]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Waffenbr%C3%BCder.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "uː": {
+    "word": "zugig",
+    "pron": "zugig",
+    "glosses": [
+     "drafty"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/14/De-zugig.ogg",
+     "https://upload.wikimedia.org/wikipedia/commons/c/c7/De-zugig2.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈt͡s<b>uː</b>ɡɪç]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-zugig.ogg"
+     },
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-zugig2.ogg"
+     }
+    ]
+   },
+   "yː": {
+    "word": "zügig",
+    "pron": "zügig",
+    "glosses": [
+     "quick, swift"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b0/De-z%C3%BCgig2.ogg",
+     "https://upload.wikimedia.org/wikipedia/commons/4/42/De-z%C3%BCgig3.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈt͡s<b>yː</b>ɡɪç]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-z%C3%BCgig2.ogg"
+     },
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-z%C3%BCgig3.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  }
+ ]
+}
