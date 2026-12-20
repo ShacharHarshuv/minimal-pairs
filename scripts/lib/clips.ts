@@ -7,7 +7,7 @@ import { tryDownloadR2Audio } from "./r2-upload.js";
 
 const AUDIO_EXT = ".mp3";
 
-function toMp3(src: string, dest: string, filter?: string) {
+function toMp3(src: string, dest: string) {
   const r = spawnSync(
     "ffmpeg",
     [
@@ -18,7 +18,6 @@ function toMp3(src: string, dest: string, filter?: string) {
       "error",
       "-i",
       src,
-      ...(filter ? ["-af", filter] : []),
       "-ac",
       "1",
       "-ar",
@@ -50,7 +49,7 @@ export async function fetchAudio(
   url: string,
   audioDir: string,
   lang: string,
-  { audioFilter, delayMs = 0 }: { audioFilter?: string; delayMs?: number } = {}
+  { delayMs = 0 }: { delayMs?: number } = {}
 ): Promise<boolean> {
   const dest = path.join(audioDir, localName(url));
   if (fs.existsSync(dest) && fs.statSync(dest).size > 0) return true;
@@ -79,7 +78,7 @@ export async function fetchAudio(
     );
     if (r.status === 0 && fs.existsSync(raw) && fs.statSync(raw).size > 0) {
       try {
-        toMp3(raw, dest, audioFilter);
+        toMp3(raw, dest);
         fs.unlinkSync(raw);
         return true;
       } catch (e) {

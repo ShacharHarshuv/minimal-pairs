@@ -45,8 +45,6 @@ export type PairSource<D extends Drill = Drill> = {
   download?: {
     concurrency?: number;
     delayMs?: number;
-    /** ffmpeg -af filter applied when converting to MP3. */
-    audioFilter?: string;
   };
 };
 
