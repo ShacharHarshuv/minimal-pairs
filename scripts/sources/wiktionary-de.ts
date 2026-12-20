@@ -19,8 +19,9 @@ const FREQUENCY_URL =
   "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/de/de_50k.txt";
 
 /**
- * Commons uploaders who record themselves and state on their files that they are native speakers
- * from Germany. Anyone can upload to Commons, so check a speaker before adding them here.
+ * Commons uploaders who record themselves and state on their user page that they are native
+ * speakers from Germany. Anyone can upload to Commons, so check a speaker before adding them here.
+ * Order is preference: a pair uses the first speaker who recorded both of its words.
  */
 const SPEAKERS = new Set(["Jeuwre", "Jakob.scholbach"]);
 /** Regional recordings (De-at-…, De-ch-…) are not the standard accent of Germany. */
@@ -350,28 +351,37 @@ export const wiktionaryDe: PairSource<GermanDrill> = {
     const commons = await commonsFiles(
       found.flatMap((c) => c.files.flat().map((f) => f.file))
     );
-    const clips = (files: Entry["audio"]): Clip[] => {
-      const out = new Map<string, Clip>();
+    const clipsBySpeaker = (files: Entry["audio"]) => {
+      const out = new Map<string, Map<string, Clip>>();
       for (const { file, url } of files) {
         const info = commons.get(file);
-        if (info && SPEAKERS.has(info.uploader))
-          out.set(url, { url, credit: info.credit });
+        if (!info || !SPEAKERS.has(info.uploader)) continue;
+        const speaker = info.uploader;
+        const clips = out.get(speaker) ?? new Map<string, Clip>();
+        clips.set(url, { url, credit: info.credit, speaker });
+        out.set(speaker, clips);
       }
-      return [...out.values()];
+      return out;
     };
 
     return found
-      .map(({ position, wordInitial, sides: [a, b], files }): SourcePair => ({
-        position,
-        wordInitial,
-        sides: [
-          { ...a, clips: clips(files[0]) },
-          { ...b, clips: clips(files[1]) },
-        ],
-      }))
-      .filter((p) => p.sides.every((s) => s.clips.length))
-      .sort((x, y) =>
-        x.sides[0].word.localeCompare(y.sides[0].word, "de")
-      );
+      .flatMap(({ position, wordInitial, sides: [a, b], files }): SourcePair[] => {
+        const [byA, byB] = [clipsBySpeaker(files[0]), clipsBySpeaker(files[1])];
+        // Both words must come from one voice, or the pair differs by more than the contrast.
+        // SPEAKERS is in order of preference.
+        const speaker = [...SPEAKERS].find((s) => byA.has(s) && byB.has(s));
+        if (!speaker) return [];
+        return [
+          {
+            position,
+            wordInitial,
+            sides: [
+              { ...a, clips: [...byA.get(speaker)!.values()] },
+              { ...b, clips: [...byB.get(speaker)!.values()] },
+            ],
+          },
+        ];
+      })
+      .sort((x, y) => x.sides[0].word.localeCompare(y.sides[0].word, "de"));
   },
 };

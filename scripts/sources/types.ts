@@ -8,7 +8,12 @@ export type ClipCredit = {
   href: string;
 };
 
-export type Clip = { url: string; credit?: ClipCredit };
+export type Clip = {
+  url: string;
+  credit?: ClipCredit;
+  /** Who recorded it, when the source says. Both sides of a pair must use the same speaker. */
+  speaker?: string;
+};
 
 export const LEVELS = ["beginner", "intermediate", "advanced", "none"] as const;
 export type Level = (typeof LEVELS)[number];

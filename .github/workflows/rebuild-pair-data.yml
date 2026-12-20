@@ -63,6 +63,14 @@ jobs:
           R2_BUCKET_NAME: ${{ secrets.R2_BUCKET_NAME }}
         run: npm run build:pairs -- --lang ${{ matrix.lang }}
 
+      - name: Verify every clip is on R2
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET_NAME: ${{ secrets.R2_BUCKET_NAME }}
+        run: npm run verify:audio -- --lang ${{ matrix.lang }}
+
       - name: Commit data JSON
         run: |
           git config user.name "github-actions[bot]"

@@ -16,6 +16,7 @@
     "check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
     "build:pairs": "tsx scripts/build-pairs.ts",
     "upload:audio": "tsx scripts/upload-audio.ts",
+    "verify:audio": "tsx --env-file-if-exists=.env scripts/verify-audio.ts",
     "harvest:commons": "tsx scripts/harvest-commons.ts",
     "find:pairs": "tsx scripts/find-pairs.ts"
   },

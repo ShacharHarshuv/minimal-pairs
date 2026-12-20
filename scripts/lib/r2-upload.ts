@@ -4,6 +4,7 @@ import { fileURLToPath } from "node:url";
 import {
   GetObjectCommand,
   HeadObjectCommand,
+  ListObjectsV2Command,
   PutObjectCommand,
   S3Client,
 } from "@aws-sdk/client-s3";
@@ -115,4 +116,25 @@ export async function tryDownloadR2Audio(
     createWriteStream(destPath)
   );
   return fs.existsSync(destPath) && fs.statSync(destPath).size > 0;
+}
+
+/** File names (e.g. "ab12.mp3") of every non-empty clip on the bucket for a language. */
+export async function listR2Clips(lang: string): Promise<string[]> {
+  const prefix = `${normalizeLangPrefix(lang)}/audio/`;
+  const s3 = client();
+  const names: string[] = [];
+  let token: string | undefined;
+  do {
+    const res = await s3.send(
+      new ListObjectsV2Command({
+        Bucket: process.env.R2_BUCKET_NAME!,
+        Prefix: prefix,
+        ContinuationToken: token,
+      })
+    );
+    for (const o of res.Contents ?? [])
+      if (o.Key && (o.Size ?? 0) > 0) names.push(o.Key.slice(prefix.length));
+    token = res.NextContinuationToken;
+  } while (token);
+  return names;
 }

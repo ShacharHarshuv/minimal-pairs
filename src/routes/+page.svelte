@@ -127,8 +127,9 @@
 
 	let playId = 0;
 
-	async function play(src: string, cardIdx: number | null = null) {
-		if (!audioEl) return;
+	/** Resolves false only when no URL for the clip could be loaded. */
+	async function play(src: string, cardIdx: number | null = null): Promise<boolean> {
+		if (!audioEl) return true;
 		const id = ++playId;
 		audioEl.pause();
 		for (const url of audioUrls(src, language)) {
@@ -137,18 +138,26 @@
 			playPulsing = cardIdx === null;
 			try {
 				await audioEl.play();
-				return;
+				return true;
 			} catch (e) {
-				if (id !== playId) return; // another clip took over
+				if (id !== playId) return true; // another clip took over
 				stopped();
 				// Autoplay is blocked until the first tap; another URL won't help.
 				if (e instanceof DOMException && e.name === 'NotAllowedError') {
 					hint = 'Tap the speaker to listen.';
-					return;
+					return true;
 				}
 			}
 		}
 		hint = 'This recording could not be loaded.';
+		return false;
+	}
+
+	/** A pair whose recording won't load is taken out for this session and another is drawn. */
+	function dropBroken(p: Pair) {
+		pool = pool.filter((x) => x !== p);
+		deck = deck.filter((x) => x !== p);
+		newRound();
 	}
 
 	function targetSide() {
@@ -184,7 +193,11 @@
 		};
 		setBanner(null);
 		hint = 'Which word did you hear?';
-		playTarget();
+		const t = targetSide();
+		if (t)
+			play(t.src).then((ok) => {
+				if (!ok && cur?.pair === p && cur.answer == null) dropBroken(p);
+			});
 	}
 
 	function choose(i: number) {
