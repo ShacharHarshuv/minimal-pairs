@@ -39,14 +39,16 @@ function parseArgs() {
   const argv = process.argv.slice(2);
   const args: {
     noDownload: boolean;
+    dry: boolean;
     lang?: string;
     drillId?: string;
     contrast?: [string, string];
     position?: KoreanDrill["position"];
-  } = { noDownload: false };
+  } = { noDownload: false, dry: false };
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
     if (a === "--no-download") args.noDownload = true;
+    else if (a === "--dry") args.dry = true;
     else if (a === "--lang" && argv[i + 1]) args.lang = argv[++i];
     else if (a === "--drill" && argv[i + 1]) args.drillId = argv[++i];
     else if (a === "--contrast" && argv[i + 1] && argv[i + 2]) {
@@ -128,9 +130,20 @@ async function buildDrill(
   drill: Drill,
   language: Language,
   source: PairSource,
-  noDownload: boolean
+  noDownload: boolean,
+  dry: boolean
 ) {
   const found = await source.findPairs(drill);
+  if (dry) {
+    console.error(`[${drill.id}] ${found.length} pairs`);
+    for (const p of found.slice(0, 40)) {
+      const [a, b] = p.sides;
+      console.error(
+        `  ${a.word} ${a.ipa.replace(/<\/?b>/g, "")} / ${b.word} ${b.ipa.replace(/<\/?b>/g, "")}  [${a.level}] ${a.clips[0]?.speaker}`
+      );
+    }
+    return;
+  }
   const available = noDownload
     ? null
     : await downloadClips(found, language, source);
@@ -198,8 +211,8 @@ async function main() {
     const source = sources[language.id as LanguageId];
     await source.load(path.join(ROOT, "data"));
     for (const drill of drills)
-      await buildDrill(drill, language, source, args.noDownload);
-    if (!args.noDownload && r2Configured())
+      await buildDrill(drill, language, source, args.noDownload, args.dry);
+    if (!args.noDownload && !args.dry && r2Configured())
       await uploadAudioDir(
         path.join(ROOT, "static", language.audioDir),
         language.id

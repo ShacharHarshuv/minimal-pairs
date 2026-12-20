@@ -7,12 +7,14 @@
  * See README → "Add a language".
  */
 import { de } from './de.ts';
+import { en } from './en.ts';
+import { es } from './es.ts';
 import { ko } from './ko.ts';
 import type { Drill, Language } from './types.ts';
 
-export type { Attribution, Drill, Language, PairFilter } from './types.ts';
+export type { Attribution, Drill, IpaDrill, Language, PairFilter } from './types.ts';
 
-export const registry = { ko, de };
+export const registry = { ko, en, es, de };
 
 export type LanguageId = keyof typeof registry;
 

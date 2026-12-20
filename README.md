@@ -1,10 +1,10 @@
 # Minimal pairs
 
 A listening drill. You hear a word recorded by a native speaker and pick which of two written words
-you heard. Each drill contrasts two sounds (e.g. Korean syllable-final ㄴ vs ㅇ, German [uː] vs [yː]).
+you heard. Each drill contrasts two sounds (e.g. Korean syllable-final ㄴ vs ㅇ, German [uː] vs [yː], English [i] vs [ɪ]).
 Wrong answers play the word you picked so you can compare both before moving on.
 
-Languages: **Korean** and **German**. The flag in the header switches between them.
+Languages: **Korean**, **American English**, **Latin American Spanish** and **German**. The flag in the header switches between them.
 
 ## Run
 
@@ -28,28 +28,48 @@ Links: `?lang=de&drill=de-long-u-ue`. A drill id alone is enough.
 | German   | Words, IPA, English glosses                                  | English Wiktionary, extracted by [kaikki.org](https://kaikki.org/dictionary/German/)                                                                          | CC BY-SA 4.0                         |
 | German   | Native-speaker audio                                         | Wikimedia Commons, credited per clip in the data file and in the app                                                                                          | CC0, public domain, CC BY, CC BY-SA  |
 | German   | Word levels (by frequency rank)                              | [FrequencyWords](https://github.com/hermitdave/FrequencyWords)                                                                                                | CC BY-SA 4.0                         |
+| English  | Pronunciations (General American IPA)                        | [CMU Pronouncing Dictionary](https://github.com/cmusphinx/cmudict), ARPAbet converted to IPA by rule                                                           | BSD 2-Clause                         |
+| English  | Definitions, word levels                                     | English Wiktionary (kaikki.org); [FrequencyWords](https://github.com/hermitdave/FrequencyWords)                                                               | CC BY-SA 4.0                         |
+| English  | Native-speaker audio                                         | Wikimedia Commons: Lingua Libre and Wiktionary recordings by American speakers, credited per clip                                                              | CC0, CC BY, CC BY-SA                 |
+| Spanish  | Words, IPA (Latin American variant), definitions, word levels | English Wiktionary (kaikki.org); [FrequencyWords](https://github.com/hermitdave/FrequencyWords)                                                               | CC BY-SA 4.0                         |
+| Spanish  | Native-speaker audio                                         | Wikimedia Commons: Lingua Libre recordings by speakers from Colombia, Peru, Costa Rica and Mexico, credited per clip                                          | CC0, CC BY, CC BY-SA                 |
 
-Anyone can upload to Commons, so German clips are only used when the uploader is on the `SPEAKERS`
-list in `scripts/sources/wiktionary-de.ts` (people who state they are native speakers from Germany)
-and the file is not marked as Austrian, Swiss or otherwise regional.
+Anyone can upload to Commons, so a clip is only used when its speaker is on the `SPEAKERS` list of
+the language's source (`scripts/sources/wiktionary-de.ts`, `cmudict-en.ts`, `wiktionary-es.ts`).
+Each entry says how the speaker was checked: a Lingua Libre profile with "native" language level and
+a place of residence in the right region, or a user page that says so. German also drops Austrian,
+Swiss and Bavarian files. **A pair is only built if both words were recorded by the same speaker**, and
+the voices of a drill take turns, so no drill is one person only.
+
+IPA comes from a dictionary, not from the audio. It shows the careful citation form: English from
+CMUdict (General American, converted by fixed rules, stress mark placed by rule), Spanish and German
+from Wiktionary (Spanish: the variant without θ, ʎ, ʃ, ʒ, i.e. Latin American seseo and yeísmo).
 
 ## Layout
 
 | Path                   | What                                                                  |
 | ---------------------- | --------------------------------------------------------------------- |
 | `languages/`           | Registry: one file per language with its drills, filters and credits  |
-| `scripts/sources/`     | One `PairSource` per language: finds pairs and their recordings       |
+| `scripts/sources/`     | One `PairSource` per language: finds pairs and their recordings; `pairing.ts` is shared |
 | `scripts/build-pairs.ts` | Runs the sources, converts audio, writes `static/data/`             |
 | `src/`                 | The app. Knows nothing about a specific language except its flag      |
 
 ## Rebuild
 
-Needs `ffmpeg`. Dictionary downloads (Korean ~400 MB, German ~100 MB) happen once, into `data/`.
+Needs `ffmpeg`. Dictionary downloads (Korean ~400 MB, German ~100 MB, Spanish ~100 MB, English ~500 MB)
+happen once, into `data/`, and so do Commons listings (`data/commons/`; delete it to refresh them).
+
+**Downloading clips is slow on purpose.** Wikimedia answers "429, retry after 10 minutes" to
+anonymous clients that fetch quickly. The downloader waits as told and spaces its requests wider
+after each 429, so a language's first build can take hours. Finished clips stay in `static/audio/`
+(and R2), so a build that was stopped carries on where it was. A drill's data file is only
+written once all its clips are there.
 
 ```sh
 npm run build:pairs                      # everything
 npm run build:pairs -- --lang de
 npm run build:pairs -- --drill b-p-onset
+npm run build:pairs -- --lang en --dry     # list the pairs it would build, download nothing
 npm run build:pairs -- --contrast ㄱ ㅋ   # one-off Korean file, not in the config
 ```
 
@@ -58,8 +78,11 @@ npm run build:pairs -- --contrast ㄱ ㅋ   # one-off Korean file, not in the co
 Add an entry to `drills` in `languages/<id>.ts`, then build it with `--drill <id>`.
 
 - **Korean:** two jamo and `position` (`onset`, `coda` or `vowel`).
-- **German:** `contrast` is two sounds in IPA, and `spellings` says how each can be written. Short
-  u vs ü is `contrast: ['ʊ', 'ʏ']`, `spellings: [['u'], ['ü', 'y']]`.
+- **English, Spanish, German:** a line in `ipaDrills(...)` in `languages/<id>.ts`: id, the two sounds in
+  IPA exactly as the source writes them (see `tokenize` / `ARPA` in the source file), example words.
+  `spellings` (optional) says how each sound can be written; without it the letters that differ
+  between the two words are colored. Pairs are the 25 easiest (most frequent) words with a common
+  speaker; a drill with no pairs gets no data file and should be removed again.
 
 **A drill tests exactly two sounds, not two letters.** Korean spelling maps to sounds consistently, so
 jamo work as labels. Elsewhere one letter often covers several sounds (German u is [uː] or [ʊ]), so
@@ -72,7 +95,7 @@ those are separate drills, matched by pronunciation and titled in IPA with examp
 3. `src/lib/flags.ts`: import its flag.
 4. `scripts/sources/`: implement `PairSource` and add it to `sources`. Use freely licensed
    recordings of real native speakers with the standard accent. For languages with good Wiktionary
-   coverage, `wiktionary-de.ts` is the one to start from.
+   coverage, `wiktionary-es.ts` is the one to start from; `pairing.ts` does the matching.
 5. `.github/workflows/rebuild-pair-data.yml`: add it to the matrix.
 
 `npm run check` fails until step 3 is done. Estimate the R2 impact first (`docs/ASSETS.md`).

@@ -19,6 +19,21 @@ export type Drill = {
 	dataFile: string;
 };
 
+/** A drill for a language whose sounds are written in IPA (everything but Korean). */
+export type IpaDrill = Drill & {
+	/**
+	 * How each sound can be spelled, lower case, longest first. Only used to color the right
+	 * letters and to skip words with an unexpected spelling (mostly loanwords). Leave it out where
+	 * spelling is not a reliable guide: the letters where the two words differ are shown instead.
+	 */
+	spellings?: [string[], string[]];
+	/**
+	 * Only count the sound where a vowel follows it. English [l] vs [ɹ] is a drill about light /
+	 * right; in bell / bear the [ɹ] is part of the vowel.
+	 */
+	prevocalic?: boolean;
+};
+
 /** Pair filters a language supports. Filters left out are hidden and not applied. */
 export type PairFilter = 'level' | 'position';
 

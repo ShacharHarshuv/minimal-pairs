@@ -32,3 +32,9 @@ Thumbs.db
 # Vite
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
+
+# More dictionary sources and cached Commons lookups
+data/wiktionary-en/
+data/wiktionary-es/
+data/cmudict/
+data/commons/

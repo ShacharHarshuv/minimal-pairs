@@ -13,6 +13,9 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+    # Wikimedia throttles downloads, so a first build of a language takes hours. Clips already
+    # fetched are cached and uploaded, so a re-run carries on where this one stopped.
+    timeout-minutes: 360
     permissions:
       contents: write
     strategy:
@@ -24,8 +27,21 @@ jobs:
           - lang: ko
             source: data/krdict
             audio: static/audio/*.mp3
+          - lang: en
+            source: |
+              data/wiktionary-en
+              data/cmudict
+              data/commons
+            audio: static/audio/en
+          - lang: es
+            source: |
+              data/wiktionary-es
+              data/commons
+            audio: static/audio/es
           - lang: de
-            source: data/wiktionary-de
+            source: |
+              data/wiktionary-de
+              data/commons
             audio: static/audio/de
     steps:
       - uses: actions/checkout@v4
@@ -61,6 +77,8 @@ jobs:
           R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
           R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
           R2_BUCKET_NAME: ${{ secrets.R2_BUCKET_NAME }}
+          # Optional: a contact for Wikimedia's robot policy; without it downloads are throttled hard.
+          WIKIMEDIA_CONTACT: ${{ secrets.WIKIMEDIA_CONTACT }}
         run: npm run build:pairs -- --lang ${{ matrix.lang }}
 
       - name: Verify every clip is on R2

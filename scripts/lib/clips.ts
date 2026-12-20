@@ -42,7 +42,17 @@ export function localName(url: string) {
 }
 
 const sleep = (ms: number) => new Promise((res) => setTimeout(res, ms));
-const MAX_RETRY_AFTER_S = 900;
+/** Longest wait we accept when a host says "slow down". */
+const MAX_RETRY_AFTER_S = 1800;
+const MAX_THROTTLED = 60;
+const MAX_PACE_MS = 60_000;
+
+/**
+ * Wikimedia answers "429, retry after 10 minutes" to clients that download too fast. Each time
+ * that happens we also leave more time between requests; it eases off again after a good run.
+ */
+let pace: number | null = null;
+let goodRun = 0;
 
 /** Makes sure a clip is in audioDir as MP3: local file, then R2, then the original source. */
 export async function fetchAudio(
@@ -54,10 +64,12 @@ export async function fetchAudio(
   const dest = path.join(audioDir, localName(url));
   if (fs.existsSync(dest) && fs.statSync(dest).size > 0) return true;
   if (await tryDownloadR2Audio(localName(url), dest, lang)) return true;
+  pace ??= delayMs;
   const raw = path.join(audioDir, `.dl-${audioHash(url)}`);
-  for (let attempt = 0; attempt < 5; attempt++) {
+  let throttled = 0;
+  for (let attempt = 0; attempt < 5; ) {
     fs.rmSync(raw, { force: true });
-    if (delayMs) await sleep(delayMs);
+    if (pace) await sleep(pace);
     const r = spawnSync(
       "curl",
       [
@@ -76,36 +88,44 @@ export async function fetchAudio(
       ],
       { stdio: "pipe" }
     );
+    const [status, retryAfter] = r.stdout.toString().split(" ");
+    if (status === "429") {
+      if (++throttled > MAX_THROTTLED) {
+        console.error("throttled too often, giving up on", url);
+        return false;
+      }
+      const wait = Math.max(60, Number(retryAfter) || 0) + 5;
+      if (wait > MAX_RETRY_AFTER_S)
+        throw new Error(`rate limited for ${wait}s by ${new URL(url).host}`);
+      pace = Math.min(MAX_PACE_MS, Math.max((pace ?? 0) * 2, 8_000));
+      goodRun = 0;
+      console.error(`rate limited, waiting ${wait}s (then one request per ${pace / 1000}s)`);
+      await sleep(1000 * wait);
+      continue;
+    }
+    attempt++;
     if (r.status === 0 && fs.existsSync(raw) && fs.statSync(raw).size > 0) {
       try {
         toMp3(raw, dest);
         fs.unlinkSync(raw);
+        if (++goodRun >= 10 && pace && pace > delayMs) {
+          pace = Math.max(delayMs, Math.round(pace * 0.75));
+          goodRun = 0;
+        }
         return true;
       } catch (e) {
         fs.rmSync(raw, { force: true });
         fs.rmSync(dest, { force: true });
-        if (attempt === 4) console.error("transcode failed", url, e);
+        if (attempt === 5) console.error("transcode failed", url, e);
       }
     } else {
       fs.rmSync(raw, { force: true });
       fs.rmSync(dest, { force: true });
-      if (attempt === 4) {
-        console.error(
-          "download failed",
-          url,
-          r.stderr?.toString().trim() || r.status
-        );
+      if (attempt === 5) {
+        console.error("download failed", url, r.stderr?.toString().trim() || r.status);
       }
     }
-    if (attempt < 4) {
-      const [status, retryAfter] = r.stdout.toString().split(" ");
-      const wait =
-        status === "429" ? Math.max(60, Number(retryAfter) || 0) : attempt + 1;
-      if (wait > MAX_RETRY_AFTER_S)
-        throw new Error(`rate limited for ${wait}s by ${new URL(url).host}`);
-      if (status === "429") console.error(`rate limited, waiting ${wait}s`);
-      await sleep(1000 * wait);
-    }
+    if (attempt < 5) await sleep(1000 * attempt);
   }
   return false;
 }
