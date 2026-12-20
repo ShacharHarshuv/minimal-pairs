@@ -1,0 +1,1407 @@
+{
+ "drillId": "en-e-ae",
+ "contrast": [
+  "ɛ",
+  "æ"
+ ],
+ "source": "IPA from CMUdict (Carnegie Mellon University, BSD licence), converted to IPA by rule; definitions from Wiktionary via kaikki.org — CC BY-SA 4.0; recordings from Wikimedia Commons (Lingua Libre and Wiktionary contributors), credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɛ": {
+    "word": "bed",
+    "pron": "bed",
+    "glosses": [
+     "A piece of furniture, usually flat and soft",
+     "To go to bed"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/fc/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-bed.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/b<b>ɛ</b>d/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-bed.wav"
+     }
+    ]
+   },
+   "æ": {
+    "word": "bad",
+    "pron": "bad",
+    "glosses": [
+     "Of low quality.",
+     "Not covered by funds on account.",
+     "Bold, daring"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/16/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-bad.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/b<b>æ</b>d/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-bad.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɛ": {
+    "word": "beg",
+    "pron": "beg",
+    "glosses": [
+     "To request the help of someone, often in the form of money.",
+     "The act of begging",
+     "Alternative form of bey."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/82/En-us-beg.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/b<b>ɛ</b>ɡ/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-beg.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "bag",
+    "pron": "bag",
+    "glosses": [
+     "A soft container made out of cloth, paper",
+     "To put into a bag."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e1/En-us-bag.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/b<b>æ</b>ɡ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-bag.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɛ": {
+    "word": "bet",
+    "pron": "bet",
+    "glosses": [
+     "A wager, an agreement between two parties that a stake will be paid by the loser to the winner.",
+     "To stake or pledge upon the outcome of an event",
+     "Expression of general agreement or acceptance."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/98/En-us-bet.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/b<b>ɛ</b>t/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-bet.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "bat",
+    "pron": "bat",
+    "glosses": [
+     "Any flying mammal of the order Chiroptera, usually small and nocturnal",
+     "A club, made of wood like a baseball bat or otherwise",
+     "To hit with a bat or as if with a bat."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/bb/En-us-bat.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/b<b>æ</b>t/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-bat.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": false,
+   "ɛ": {
+    "word": "dead",
+    "pron": "dead",
+    "glosses": [
+     "No longer living",
+     "Exactly.",
+     "Time when coldness, darkness"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/58/En-us-dead.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/d<b>ɛ</b>d/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-dead.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "dad",
+    "pron": "dad",
+    "glosses": [
+     "A father, a male parent.",
+     "To be a father to",
+     "A lump or piece."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/56/En-us-dad.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/d<b>æ</b>d/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-dad.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɛ": {
+    "word": "den",
+    "pron": "den",
+    "glosses": [
+     "A small cavern or hollow place in the side of a hill, or among rocks",
+     "To ensconce or hide oneself in a den.",
+     "Abbreviation of denier."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/09/En-us-den.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/d<b>ɛ</b>n/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-den.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "dan",
+    "pron": "dan",
+    "glosses": [
+     "A small truck or sledge used in coal mines.",
+     "A rank of black belt in martial arts.",
+     "Synonym of picul"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/37/En-us-dan.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/d<b>æ</b>n/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-dan.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɛ": {
+    "word": "dense",
+    "pron": "dense",
+    "glosses": [
+     "Having relatively high density.",
+     "A thicket."
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/de/En-us-dense.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/d<b>ɛ</b>ns/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-dense.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "dance",
+    "pron": "dance",
+    "glosses": [
+     "A sequence of rhythmic steps or movements usually performed to music, for pleasure or as a form of social interaction.",
+     "To move with rhythmic steps or movements, especially in time to music.",
+     "A normally horizontal stripe called a fess that has been modified to zig-zag across the center of a coat of arms from dexter to sinister."
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a6/En-us-dance.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/d<b>æ</b>ns/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-dance.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ɛ": {
+    "word": "ex",
+    "pron": "ex",
+    "glosses": [
+     "The name of the Latin script letter X/x.",
+     "To delete",
+     "A former partner or spouse"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e4/En-us-ex.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>ɛ</b>ks/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-ex.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "axe",
+    "pron": "axe",
+    "glosses": [
+     "A tool for felling trees or chopping wood etc. consisting of a heavy head flattened to a blade on one side, and a handle attached to it.",
+     "To fell or chop with an axe.",
+     "To furnish with an axle."
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b4/En-us-axe.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>æ</b>ks/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-axe.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "ɛ": {
+    "word": "flesh",
+    "pron": "flesh",
+    "glosses": [
+     "The soft tissue of the body, especially muscle and fat.",
+     "To reward with flesh of the animal killed, to excite it for further hunting"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/72/En-us-flesh.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/fl<b>ɛ</b>ʃ/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-flesh.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "flash",
+    "pron": "flash",
+    "glosses": [
+     "To cause to shine briefly or intermittently.",
+     "A sudden, short",
+     "Expensive-looking and demanding attention"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/be/En-us-flash.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/fl<b>æ</b>ʃ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-flash.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": false,
+   "ɛ": {
+    "word": "gem",
+    "pron": "gem",
+    "glosses": [
+     "A precious stone, usually of substantial monetary value or prized for its beauty or shine.",
+     "To adorn with, or as if with"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/93/En-us-gem.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/dʒ<b>ɛ</b>m/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-gem.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "jam",
+    "pron": "jam",
+    "glosses": [
+     "A difficult situation.",
+     "To get something stuck, often in a confined space.",
+     "Alternative form of jamb."
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/dc/En-us-jam.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/dʒ<b>æ</b>m/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-jam.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": false,
+   "ɛ": {
+    "word": "head",
+    "pron": "head",
+    "glosses": [
+     "The part of the body of an animal or human which contains the brain, mouth",
+     "Of, relating to",
+     "To be in command of."
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5c/En-us-head.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/h<b>ɛ</b>d/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-head.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "had",
+    "pron": "had",
+    "glosses": [
+     "past participle of have (To possess, own.)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/68/En-us-had.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/h<b>æ</b>d/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-had.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": false,
+   "ɛ": {
+    "word": "kettle",
+    "pron": "kettle",
+    "glosses": [
+     "A vessel for boiling a liquid or cooking food, usually metal and equipped with a lid.",
+     "To contain demonstrators in a confined area.",
+     "Alternative form of kiddle."
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b8/En-us-kettle.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈk<b>ɛ</b>təl/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-kettle.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "cattle",
+    "pron": "cattle",
+    "glosses": [
+     "Domesticated animals of the species Bos taurus, and other hoofed mammals of the genus Bos.",
+     "Ellipsis of cattle truck."
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/0e/En-us-cattle.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈk<b>æ</b>təl/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-cattle.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɛ": {
+    "word": "led",
+    "pron": "led",
+    "glosses": [
+     "Under somebody's control or leadership.",
+     "past participle of lead"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/54/En-us-led.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/l<b>ɛ</b>d/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-led.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "lad",
+    "pron": "lad",
+    "glosses": [
+     "A boy or young man."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/9a/En-us-lad.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/l<b>æ</b>d/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-lad.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɛ": {
+    "word": "lend",
+    "pron": "lend",
+    "glosses": [
+     "To allow to be used by someone temporarily, on condition that it or its equivalent will be returned."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/99/En-us-lend.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/l<b>ɛ</b>nd/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-lend.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "land",
+    "pron": "land",
+    "glosses": [
+     "The part of Earth which is not covered by oceans or other bodies of water.",
+     "To descend to a surface, especially from the air.",
+     "lant"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/39/En-us-land.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/l<b>æ</b>nd/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-land.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɛ": {
+    "word": "med",
+    "pron": "med",
+    "glosses": [
+     "Clipping of medical.",
+     "A medication, especially a prescribed psychoactive medication.",
+     "Clipping of medicate."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/84/En-us-med.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/m<b>ɛ</b>d/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-med.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "mad",
+    "pron": "mad",
+    "glosses": [
+     "Insane",
+     "To madden, to anger"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b6/En-us-mad.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/m<b>æ</b>d/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-mad.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɛ": {
+    "word": "men",
+    "pron": "men",
+    "glosses": [
+     "plural of man (An adult male human.)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7c/En-us-men.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/m<b>ɛ</b>n/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-men.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "man",
+    "pron": "man",
+    "glosses": [
+     "An adult male human.",
+     "Used to place emphasis upon something or someone",
+     "Used to refer to oneself or one's group"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/45/En-us-man.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/m<b>æ</b>n/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-man.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɛ": {
+    "word": "mess",
+    "pron": "mess",
+    "glosses": [
+     "A thing or group of things in a disagreeable, disorganised",
+     "To make soiled by defecating.",
+     "A number of persons who eat together, and for whom food is prepared in common"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/33/En-us-mess.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/m<b>ɛ</b>s/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-mess.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "mass",
+    "pron": "mass",
+    "glosses": [
+     "A quantity of matter cohering so as to make one body, or an aggregation of particles or things which collectively make one body or quantity",
+     "To form or collect into a mass",
+     "Involving a mass of things"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/9d/En-us-mass.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/m<b>æ</b>s/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-mass.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɛ": {
+    "word": "met",
+    "pron": "met",
+    "glosses": [
+     "past participle of meet (To come face to face with by accident)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f9/En-us-met.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/m<b>ɛ</b>t/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-met.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "mat",
+    "pron": "mat",
+    "glosses": [
+     "A flat piece of coarse material used for wiping one’s feet, or as a decorative or protective floor covering.",
+     "To cover, protect or decorate with mats.",
+     "Clipping of material."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8b/En-us-mat.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/m<b>æ</b>t/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-mat.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɛ": {
+    "word": "pen",
+    "pron": "pen",
+    "glosses": [
+     "An enclosure used to contain domesticated animals, especially sheep or cattle.",
+     "To enclose in a pen.",
+     "A tool, originally made from a feather but now usually a small tubular instrument"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/86/En-us-pen.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/p<b>ɛ</b>n/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-pen.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "pan",
+    "pron": "pan",
+    "glosses": [
+     "A wide, flat receptacle used around the house",
+     "To wash in a pan.",
+     "To turn horizontally."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/cf/En-us-pan.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/p<b>æ</b>n/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-pan.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɛ": {
+    "word": "ren",
+    "pron": "ren",
+    "glosses": [
+     "A kidney.",
+     "One’s name, as part of the soul in ancient Egyptian mythology.",
+     "A non-binary parent."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/9d/En-us-ren.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ɹ<b>ɛ</b>n/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-ren.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "ran",
+    "pron": "ran",
+    "glosses": [
+     "Yarns coiled on a spun-yarn winch.",
+     "past tense of run (To move forward quickly upon two feet by alternately making a short jump off either foot.)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c1/En-us-ran.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ɹ<b>æ</b>n/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-ran.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɛ": {
+    "word": "said",
+    "pron": "said",
+    "glosses": [
+     "Mentioned earlier",
+     "past participle of say (To pronounce.)"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/dc/En-us-said.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/s<b>ɛ</b>d/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-said.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "sad",
+    "pron": "sad",
+    "glosses": [
+     "Feeling sorrow",
+     "Expressing contempt, ridicule or disgust",
+     "Alternative form of saad."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/51/En-us-sad.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/s<b>æ</b>d/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-sad.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɛ": {
+    "word": "send",
+    "pron": "send",
+    "glosses": [
+     "To make something go from one place to another.",
+     "An operation in which data is transmitted."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/03/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-send.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/s<b>ɛ</b>nd/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-send.wav"
+     }
+    ]
+   },
+   "æ": {
+    "word": "sand",
+    "pron": "sand",
+    "glosses": [
+     "Rock that is ground more finely than gravel, but is not as fine as silt",
+     "Of a light beige colour, like that of typical sand.",
+     "To abrade the surface of with sand or sandpaper in order to smooth or clean it."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/6c/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-sand.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/s<b>æ</b>nd/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-sand.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɛ": {
+    "word": "set",
+    "pron": "set",
+    "glosses": [
+     "To put down, to rest.",
+     "A punch for setting nails in wood.",
+     "Fixed in position."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/50/En-us-set.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/s<b>ɛ</b>t/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-set.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "sat",
+    "pron": "sat",
+    "glosses": [
+     "Abbreviation of satisfactory.",
+     "Abbreviation of satellite.",
+     "past participle of sit (To be in a position in which the upper body is upright and supported by the buttocks.)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d6/En-us-sat.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/s<b>æ</b>t/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-sat.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "ɛ": {
+    "word": "shell",
+    "pron": "shell",
+    "glosses": [
+     "The calcareous or chitinous external covering of mollusks, crustaceans",
+     "To remove the outer covering or shell of something."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/73/En-us-shell.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ʃ<b>ɛ</b>l/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-shell.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "shall",
+    "pron": "shall",
+    "glosses": [
+     "Used before a verb to indicate the simple future tense in the first person singular or plural."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b1/En-us-shall.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ʃ<b>æ</b>l/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-shall.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɛ": {
+    "word": "vest",
+    "pron": "vest",
+    "glosses": [
+     "A sleeveless garment that buttons down the front, worn over a shirt",
+     "To clothe with, or as with"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/18/En-us-vest.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/v<b>ɛ</b>st/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-vest.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "vast",
+    "pron": "vast",
+    "glosses": [
+     "Very large or wide."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e8/En-us-vast.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/v<b>æ</b>st/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-vast.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": false,
+   "ɛ": {
+    "word": "wreck",
+    "pron": "wreck",
+    "glosses": [
+     "Something or someone that has been ruined.",
+     "To destroy violently"
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/ad/En-us-wreck.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ɹ<b>ɛ</b>k/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-wreck.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "rack",
+    "pron": "rack",
+    "glosses": [
+     "A series of one or more shelves, stacked one above the other.",
+     "To place in or hang on a rack.",
+     "To drive"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/ad/En-us-rack.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ɹ<b>æ</b>k/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-rack.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  }
+ ]
+}

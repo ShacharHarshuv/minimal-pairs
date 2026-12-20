@@ -1,0 +1,1400 @@
+{
+ "drillId": "en-m-n",
+ "contrast": [
+  "m",
+  "n"
+ ],
+ "source": "IPA from CMUdict (Carnegie Mellon University, BSD licence), converted to IPA by rule; definitions from Wiktionary via kaikki.org — CC BY-SA 4.0; recordings from Wikimedia Commons (Lingua Libre and Wiktionary contributors), credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 1,
+   "wordInitial": false,
+   "m": {
+    "word": "dumb",
+    "pron": "dumb",
+    "glosses": [
+     "Pointless, foolish",
+     "To make stupid.",
+     "Very, extremely."
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/89/LL-Q1860_%28eng%29-Wodencafe-dumb.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/dʌ<b>m</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-dumb.wav"
+     }
+    ]
+   },
+   "n": {
+    "word": "done",
+    "pron": "done",
+    "glosses": [
+     "Having completed or finished an activity.",
+     "Expresses that a task has been completed.",
+     "Clipping of methadone."
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/ab/LL-Q1860_%28eng%29-Wodencafe-done.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/dʌ<b>n</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-done.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "m": {
+    "word": "game",
+    "pron": "game",
+    "glosses": [
+     "A playful activity that may be unstructured",
+     "Willing and able to participate.",
+     "To gamble."
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/62/En-us-game.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ɡeɪ<b>m</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-game.ogg"
+     }
+    ]
+   },
+   "n": {
+    "word": "gain",
+    "pron": "gain",
+    "glosses": [
+     "To acquire possession of.",
+     "The act of gaining",
+     "A square or bevelled notch cut out of a girder, binding joist"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5a/En-us-gain.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ɡeɪ<b>n</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-gain.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "m": {
+    "word": "gum",
+    "pron": "gum",
+    "glosses": [
+     "The flesh around the teeth.",
+     "To chew, especially of a toothless person or animal.",
+     "A viscous water-soluble carbohydrate exudate of certain plants that hardens when it becomes dry, or such a substance as a component of a plant exudate."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c8/En-us-gum.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ɡʌ<b>m</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-gum.ogg"
+     }
+    ]
+   },
+   "n": {
+    "word": "gun",
+    "pron": "gun",
+    "glosses": [
+     "A device for shooting projectiles or ditto, functioning through stored energy",
+     "To shoot with a gun."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/3b/En-us-gun.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ɡʌ<b>n</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-gun.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "m": {
+    "word": "ma",
+    "pron": "ma",
+    "glosses": [
+     "Abbreviation of milli-arcsecond.",
+     "mother, mama",
+     "May."
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a4/LL-Q1860_%28eng%29-Wodencafe-ma.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>m</b>ɑ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-ma.wav"
+     }
+    ]
+   },
+   "n": {
+    "word": "nah",
+    "pron": "nah",
+    "glosses": [
+     "No.",
+     "here!."
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5f/LL-Q1860_%28eng%29-Wodencafe-nah.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>n</b>ɑ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-nah.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "m": {
+    "word": "mail",
+    "pron": "mail",
+    "glosses": [
+     "A bag containing letters to be delivered by post.",
+     "To send through the mail.",
+     "Armour consisting of metal rings linked together."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/06/En-us-mail.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>m</b>eɪl/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-mail.ogg"
+     }
+    ]
+   },
+   "n": {
+    "word": "nail",
+    "pron": "nail",
+    "glosses": [
+     "The horny plate or appendage at the ends of the digits of various animals, including most reptiles",
+     "To fix to another object using a nail."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5b/En-us-nail.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>n</b>eɪl/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-nail.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "m": {
+    "word": "male",
+    "pron": "male",
+    "glosses": [
+     "Belonging to the sex which typically produces sperm, or to the gender which is typically associated with it.",
+     "A human member of the masculine sex or gender."
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f9/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-male.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>m</b>eɪl/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-male.wav"
+     }
+    ]
+   },
+   "n": {
+    "word": "nail",
+    "pron": "nail",
+    "glosses": [
+     "The horny plate or appendage at the ends of the digits of various animals, including most reptiles",
+     "To fix to another object using a nail."
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b9/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-nail.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>n</b>eɪl/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-nail.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "m": {
+    "word": "me",
+    "pron": "me",
+    "glosses": [
+     "As the object of a verb.",
+     "The self or personality of the speaker, especially their authentic self.",
+     "The solfeggio syllable used to indicate the flat of the third note of a major scale."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/10/LL-Q1860_%28eng%29-Wodencafe-me.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>m</b>i/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-me.wav"
+     }
+    ]
+   },
+   "n": {
+    "word": "knee",
+    "pron": "knee",
+    "glosses": [
+     "In humans, the joint or the region of the joint in the middle part of the leg between the thigh and the shank.",
+     "To poke or strike with the knee."
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/38/LL-Q1860_%28eng%29-Wodencafe-knee.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>n</b>i/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-knee.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "m": {
+    "word": "merely",
+    "pron": "merely",
+    "glosses": [
+     "Without any other reason etc."
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/dc/En-us-merely.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>m</b>ɪɹli/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-merely.ogg"
+     }
+    ]
+   },
+   "n": {
+    "word": "nearly",
+    "pron": "nearly",
+    "glosses": [
+     "In close approximation"
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/18/En-us-nearly.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈ<b>n</b>ɪɹli/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-nearly.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "m": {
+    "word": "met",
+    "pron": "met",
+    "glosses": [
+     "past participle of meet (To come face to face with by accident)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f9/En-us-met.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>m</b>ɛt/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-met.ogg"
+     }
+    ]
+   },
+   "n": {
+    "word": "net",
+    "pron": "net",
+    "glosses": [
+     "A mesh of string, cord or rope.",
+     "To catch by means of a net.",
+     "Free from extraneous substances"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/28/En-us-net.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>n</b>ɛt/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-net.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "m": {
+    "word": "mi",
+    "pron": "mi",
+    "glosses": [
+     "A syllable used in sol-fa to represent the third note of a major scale.",
+     "Alternative form of mi.."
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d6/En-us-mi.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>m</b>i/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-mi.ogg"
+     }
+    ]
+   },
+   "n": {
+    "word": "knee",
+    "pron": "knee",
+    "glosses": [
+     "In humans, the joint or the region of the joint in the middle part of the leg between the thigh and the shank.",
+     "To poke or strike with the knee."
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/9e/En-us-knee.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>n</b>i/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-knee.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "m": {
+    "word": "might",
+    "pron": "might",
+    "glosses": [
+     "Power, strength",
+     "past tense of may (To have permission to, be allowed. Used in granting permission and in questions to make polite requests.)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/75/LL-Q1860_%28eng%29-Wodencafe-might.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>m</b>aɪt/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-might.wav"
+     }
+    ]
+   },
+   "n": {
+    "word": "night",
+    "pron": "night",
+    "glosses": [
+     "The time when the Sun is below the horizon when the sky is dark.",
+     "Ellipsis of good night.",
+     "To spend a night, to overnight."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e4/LL-Q1860_%28eng%29-Wodencafe-night.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>n</b>aɪt/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-night.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "m": {
+    "word": "might",
+    "pron": "might",
+    "glosses": [
+     "Power, strength",
+     "past tense of may (To have permission to, be allowed. Used in granting permission and in questions to make polite requests.)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b5/En-us-might.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>m</b>aɪt/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-might.ogg"
+     }
+    ]
+   },
+   "n": {
+    "word": "knight",
+    "pron": "knight",
+    "glosses": [
+     "A young servant or follower",
+     "To confer knighthood upon."
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/65/En-us-knight.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>n</b>aɪt/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-knight.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "m": {
+    "word": "mine",
+    "pron": "mine",
+    "glosses": [
+     "Used predicatively.",
+     "An excavation from which ore or solid minerals are taken, especially one consisting of underground tunnels.",
+     "To remove from the ground."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7a/LL-Q1860_%28eng%29-Wodencafe-mine.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>m</b>aɪn/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-mine.wav"
+     }
+    ]
+   },
+   "n": {
+    "word": "nine",
+    "pron": "nine",
+    "glosses": [
+     "A numerical value equal to 9",
+     "The digit or figure 9."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e3/LL-Q1860_%28eng%29-Wodencafe-nine.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>n</b>aɪn/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-nine.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "m": {
+    "word": "moon",
+    "pron": "moon",
+    "glosses": [
+     "Any natural satellite of a planet.",
+     "To display one's buttocks to, typically as a jest"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/75/En-us-moon.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>m</b>un/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-moon.ogg"
+     }
+    ]
+   },
+   "n": {
+    "word": "noon",
+    "pron": "noon",
+    "glosses": [
+     "The time of day when the Sun seems to reach its highest point in the sky",
+     "To relax or sleep around midday.",
+     "The letter ن in the Arabic script."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/24/En-us-noon.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>n</b>un/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-noon.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "m": {
+    "word": "more",
+    "pron": "more",
+    "glosses": [
+     "To a greater degree or extent.",
+     "A greater number or quantity.",
+     "To root up."
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f2/LL-Q1860_%28eng%29-Wodencafe-more.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>m</b>ɔɹ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-more.wav"
+     }
+    ]
+   },
+   "n": {
+    "word": "nor",
+    "pron": "nor",
+    "glosses": [
+     "And... not.",
+     "Alternative form of NOR."
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b1/LL-Q1860_%28eng%29-Wodencafe-nor.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>n</b>ɔɹ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-nor.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "m": {
+    "word": "ram",
+    "pron": "ram",
+    "glosses": [
+     "A male sheep, typically uncastrated.",
+     "To collide with, usually with the intention of damaging it or disabling its function.",
+     "Rancid"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/bd/En-us-ram.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ɹæ<b>m</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-ram.ogg"
+     }
+    ]
+   },
+   "n": {
+    "word": "ran",
+    "pron": "ran",
+    "glosses": [
+     "Yarns coiled on a spun-yarn winch.",
+     "past tense of run (To move forward quickly upon two feet by alternately making a short jump off either foot.)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c1/En-us-ran.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ɹæ<b>n</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-ran.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "m": {
+    "word": "sam",
+    "pron": "sam",
+    "glosses": [
+     "Half-heated.",
+     "Federal narcotics agent."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/ec/LL-Q1860_%28eng%29-Wodencafe-sam.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/sæ<b>m</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-sam.wav"
+     }
+    ]
+   },
+   "n": {
+    "word": "san",
+    "pron": "san",
+    "glosses": [
+     "An Ancient Greek letter representing /s/, originally used in some dialects instead of sigma."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/1a/LL-Q1860_%28eng%29-Wodencafe-san.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/sæ<b>n</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-san.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "m": {
+    "word": "seem",
+    "pron": "seem",
+    "glosses": [
+     "To appear"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b2/LL-Q1860_%28eng%29-Wodencafe-seem.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/si<b>m</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-seem.wav"
+     }
+    ]
+   },
+   "n": {
+    "word": "seen",
+    "pron": "seen",
+    "glosses": [
+     "Indicates comprehension on the part of the speaker.",
+     "The letter س in the Arabic script.",
+     "past participle of see (To perceive or detect someone or something with the eyes, or as if by sight.)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/04/LL-Q1860_%28eng%29-Wodencafe-seen.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/si<b>n</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-seen.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "m": {
+    "word": "seem",
+    "pron": "seem",
+    "glosses": [
+     "To appear"
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b2/LL-Q1860_%28eng%29-Wodencafe-seem.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/si<b>m</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-seem.wav"
+     }
+    ]
+   },
+   "n": {
+    "word": "scene",
+    "pron": "scene",
+    "glosses": [
+     "The location of an event that attracts attention.",
+     "To exhibit as a scene",
+     "A notice to actors that their performance has ended."
+    ],
+    "highlight": [
+     1,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/1e/LL-Q1860_%28eng%29-Wodencafe-scene.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/si<b>n</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-scene.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "m": {
+    "word": "seems",
+    "pron": "seems",
+    "glosses": [
+     "he/she/it form of seem (To appear)"
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/15/En-us-seems.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/si<b>m</b>z/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-seems.ogg"
+     }
+    ]
+   },
+   "n": {
+    "word": "scenes",
+    "pron": "scenes",
+    "glosses": [
+     "plural of scene (The location of an event that attracts attention.)",
+     "he/she/it form of scene (The location of an event that attracts attention.)"
+    ],
+    "highlight": [
+     1,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b9/En-us-scenes.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/si<b>n</b>z/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-scenes.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "m": {
+    "word": "some",
+    "pron": "some",
+    "glosses": [
+     "A certain number.",
+     "A nonzero, unspecified proportion of",
+     "Of a measurement"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e7/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-some.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/sʌ<b>m</b>/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-some.wav"
+     }
+    ]
+   },
+   "n": {
+    "word": "son",
+    "pron": "son",
+    "glosses": [
+     "One's male offspring.",
+     "To produce a son.",
+     "Son cubano, a genre of music and dance blending Spanish and African elements that originated in Cuba during the late 19th century."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d1/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-son.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/sʌ<b>n</b>/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-son.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "m": {
+    "word": "some",
+    "pron": "some",
+    "glosses": [
+     "A certain number.",
+     "A nonzero, unspecified proportion of",
+     "Of a measurement"
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e7/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-some.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/sʌ<b>m</b>/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-some.wav"
+     }
+    ]
+   },
+   "n": {
+    "word": "sun",
+    "pron": "sun",
+    "glosses": [
+     "A star, especially when seen as the centre of any single solar system.",
+     "To expose to the heat and radiation of the sun.",
+     "A traditional Japanese unit of length, approximately 30.3 millimetres."
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/36/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-sun.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/sʌ<b>n</b>/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-sun.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "m": {
+    "word": "term",
+    "pron": "term",
+    "glosses": [
+     "That which limits the extent of anything",
+     "To phrase a certain way",
+     "Born or delivered at term."
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/65/En-us-term.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/tɝ<b>m</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-term.ogg"
+     }
+    ]
+   },
+   "n": {
+    "word": "turn",
+    "pron": "turn",
+    "glosses": [
+     "To move about an axis through itself.",
+     "A change of direction or orientation."
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/79/En-us-turn.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/tɝ<b>n</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-turn.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "m": {
+    "word": "terms",
+    "pron": "terms",
+    "glosses": [
+     "plural of term (That which limits the extent of anything)",
+     "he/she/it form of term (That which limits the extent of anything)"
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c3/LL-Q1860_%28eng%29-Wodencafe-terms.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/tɝ<b>m</b>z/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-terms.wav"
+     }
+    ]
+   },
+   "n": {
+    "word": "turns",
+    "pron": "turns",
+    "glosses": [
+     "he/she/it form of turn (To move about an axis through itself.)",
+     "plural of turn (To move about an axis through itself.)"
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/1d/LL-Q1860_%28eng%29-Wodencafe-turns.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/tɝ<b>n</b>z/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-turns.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "m": {
+    "word": "warm",
+    "pron": "warm",
+    "glosses": [
+     "Of a somewhat high temperature, often but not always connoting that the high temperature is pleasant rather than uncomfortable.",
+     "To make or keep warm.",
+     "The act of warming, or the state of being warmed"
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/36/En-us-warm.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/wɔɹ<b>m</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-warm.ogg"
+     }
+    ]
+   },
+   "n": {
+    "word": "worn",
+    "pron": "worn",
+    "glosses": [
+     "Damaged and shabby as a result of much use.",
+     "past participle of wear (To carry or have equipped on or about one's body, as an item of clothing)"
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c9/En-us-worn.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/wɔɹ<b>n</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-worn.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  }
+ ]
+}

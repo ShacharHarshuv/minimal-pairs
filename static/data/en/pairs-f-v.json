@@ -1,0 +1,1225 @@
+{
+ "drillId": "en-f-v",
+ "contrast": [
+  "f",
+  "v"
+ ],
+ "source": "IPA from CMUdict (Carnegie Mellon University, BSD licence), converted to IPA by rule; definitions from Wiktionary via kaikki.org — CC BY-SA 4.0; recordings from Wikimedia Commons (Lingua Libre and Wiktionary contributors), credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 5,
+   "wordInitial": false,
+   "f": {
+    "word": "belief",
+    "pron": "belief",
+    "glosses": [
+     "Mental acceptance of a claim as true."
+    ],
+    "highlight": [
+     5,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/30/En-us-belief.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/bɪˈli<b>f</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-belief.ogg"
+     }
+    ]
+   },
+   "v": {
+    "word": "believe",
+    "pron": "believe",
+    "glosses": [
+     "To accept as true, particularly without absolute certainty."
+    ],
+    "highlight": [
+     5,
+     7
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/99/En-us-believe.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/bɪˈli<b>v</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-believe.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "f": {
+    "word": "fail",
+    "pron": "fail",
+    "glosses": [
+     "To be unsuccessful.",
+     "A failure, especially of a financial transaction.",
+     "Unsuccessful"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/1b/En-us-fail.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>f</b>eɪl/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-fail.ogg"
+     }
+    ]
+   },
+   "v": {
+    "word": "veil",
+    "pron": "veil",
+    "glosses": [
+     "Something hung up or spread out to hide or protect the face, or hide an object from view",
+     "To dress in, or decorate with"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/62/En-us-veil.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>v</b>eɪl/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-veil.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "f": {
+    "word": "fail",
+    "pron": "fail",
+    "glosses": [
+     "To be unsuccessful.",
+     "A failure, especially of a financial transaction.",
+     "Unsuccessful"
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/1b/En-us-fail.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>f</b>eɪl/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-fail.ogg"
+     }
+    ]
+   },
+   "v": {
+    "word": "vale",
+    "pron": "vale",
+    "glosses": [
+     "Farewell."
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b8/En-us-vale.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>v</b>eɪl/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-vale.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "f": {
+    "word": "fairy",
+    "pron": "fairy",
+    "glosses": [
+     "A mythical being of human form with magical powers, known in many sizes and descriptions",
+     "Like a fairy"
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/fa/En-us-fairy.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>f</b>ɛɹi/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-fairy.ogg"
+     }
+    ]
+   },
+   "v": {
+    "word": "very",
+    "pron": "very",
+    "glosses": [
+     "To a great extent or degree.",
+     "True, real"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/88/En-us-very.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈ<b>v</b>ɛɹi/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "Public domain",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-very.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "f": {
+    "word": "fairy",
+    "pron": "fairy",
+    "glosses": [
+     "A mythical being of human form with magical powers, known in many sizes and descriptions",
+     "Like a fairy"
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/fa/En-us-fairy.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>f</b>ɛɹi/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-fairy.ogg"
+     }
+    ]
+   },
+   "v": {
+    "word": "vary",
+    "pron": "vary",
+    "glosses": [
+     "To change with time or a similar parameter."
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/51/En-us-vary.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈ<b>v</b>ɛɹi/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-vary.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "f": {
+    "word": "fan",
+    "pron": "fan",
+    "glosses": [
+     "A hand-held device consisting of concertinaed material, or slats of material",
+     "To blow air on by means of a fan or otherwise.",
+     "A person who is fond of something or someone, especially an admirer of a performer or aficionado of a sport."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/06/LL-Q1860_%28eng%29-Wodencafe-fan.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>f</b>æn/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-fan.wav"
+     }
+    ]
+   },
+   "v": {
+    "word": "van",
+    "pron": "van",
+    "glosses": [
+     "A covered motor vehicle used to carry goods or persons, usually roughly cuboid in shape",
+     "To transport in a van or similar vehicle.",
+     "Clipping of vanguard."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/92/LL-Q1860_%28eng%29-Wodencafe-van.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>v</b>æn/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-van.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "f": {
+    "word": "fast",
+    "pron": "fast",
+    "glosses": [
+     "Firm against attack",
+     "A train that calls at only some stations it passes between its origin and destination, typically just the principal stations.",
+     "Ellipsis of stand fast, a warning not to pass between the arrow and the target."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e5/En-us-fast.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>f</b>æst/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-fast.ogg"
+     }
+    ]
+   },
+   "v": {
+    "word": "vast",
+    "pron": "vast",
+    "glosses": [
+     "Very large or wide."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e8/En-us-vast.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>v</b>æst/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-vast.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "f": {
+    "word": "fault",
+    "pron": "fault",
+    "glosses": [
+     "Culpability",
+     "To criticize, blame or find fault with something or someone."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/19/LL-Q1860_%28eng%29-Wodencafe-fault.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>f</b>ɔlt/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-fault.wav"
+     }
+    ]
+   },
+   "v": {
+    "word": "vault",
+    "pron": "vault",
+    "glosses": [
+     "An arched masonry structure supporting and forming a ceiling, whether freestanding or forming part of a larger building.",
+     "To build as, or cover with a vault.",
+     "To jump or leap over with a hand and/or foot on the item for support."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c3/LL-Q1860_%28eng%29-Wodencafe-vault.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>v</b>ɔlt/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-vault.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "f": {
+    "word": "feel",
+    "pron": "feel",
+    "glosses": [
+     "To become aware of through the skin",
+     "A perception experienced mainly or solely through the sense of touch."
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/6d/En-us-feel.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>f</b>il/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-feel.ogg"
+     }
+    ]
+   },
+   "v": {
+    "word": "veal",
+    "pron": "veal",
+    "glosses": [
+     "The flesh of a calf used for food.",
+     "To raise a calf for meat production."
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c8/En-us-veal.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>v</b>il/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-veal.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "f": {
+    "word": "ferry",
+    "pron": "ferry",
+    "glosses": [
+     "To carry",
+     "A boat or ship used to transport people, smaller vehicles and goods from one port to another"
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f2/En-us-ferry.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>f</b>ɛɹi/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-ferry.ogg"
+     }
+    ]
+   },
+   "v": {
+    "word": "very",
+    "pron": "very",
+    "glosses": [
+     "To a great extent or degree.",
+     "True, real"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/88/En-us-very.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈ<b>v</b>ɛɹi/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "Public domain",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-very.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "f": {
+    "word": "ferry",
+    "pron": "ferry",
+    "glosses": [
+     "To carry",
+     "A boat or ship used to transport people, smaller vehicles and goods from one port to another"
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f2/En-us-ferry.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>f</b>ɛɹi/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-ferry.ogg"
+     }
+    ]
+   },
+   "v": {
+    "word": "vary",
+    "pron": "vary",
+    "glosses": [
+     "To change with time or a similar parameter."
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/51/En-us-vary.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈ<b>v</b>ɛɹi/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-vary.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "f": {
+    "word": "few",
+    "pron": "few",
+    "glosses": [
+     "An indefinite, but usually small",
+     "Few people, few things."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/58/LL-Q1860_%28eng%29-Wodencafe-few.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>f</b>ju/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-few.wav"
+     }
+    ]
+   },
+   "v": {
+    "word": "view",
+    "pron": "view",
+    "glosses": [
+     "The act of seeing or looking at something.",
+     "To look at."
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b7/LL-Q1860_%28eng%29-Wodencafe-view.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>v</b>ju/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-view.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "f": {
+    "word": "file",
+    "pron": "file",
+    "glosses": [
+     "A collection of papers collated and archived together.",
+     "To commit to some office.",
+     "A column of people one behind another, whether \"single file\" or in a grid pattern."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b7/LL-Q1860_%28eng%29-Wodencafe-file.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>f</b>aɪl/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-file.wav"
+     }
+    ]
+   },
+   "v": {
+    "word": "vile",
+    "pron": "vile",
+    "glosses": [
+     "Morally low",
+     "That which is vile"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a2/LL-Q1860_%28eng%29-Wodencafe-vile.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>v</b>aɪl/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-vile.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "f": {
+    "word": "fine",
+    "pron": "fine",
+    "glosses": [
+     "Of superior quality.",
+     "Well, nicely",
+     "Expression of reluctant agreement."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7e/En-us-fine.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>f</b>aɪn/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-fine.ogg"
+     }
+    ]
+   },
+   "v": {
+    "word": "vine",
+    "pron": "vine",
+    "glosses": [
+     "Any plant whose stem requires support and which climbs by tendrils or twining."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/4a/En-us-vine.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>v</b>aɪn/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-vine.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 4,
+   "wordInitial": false,
+   "f": {
+    "word": "grief",
+    "pron": "grief",
+    "glosses": [
+     "Suffering, hardship.",
+     "To deliberately harass and annoy or cause grief to other players of a game in order to interfere with their enjoyment of it"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/57/En-us-grief.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ɡɹi<b>f</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-grief.ogg"
+     }
+    ]
+   },
+   "v": {
+    "word": "grieve",
+    "pron": "grieve",
+    "glosses": [
+     "To cause sorrow or distress to.",
+     "A manager or steward, e.g. of a farm."
+    ],
+    "highlight": [
+     4,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/33/En-us-grieve.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ɡɹi<b>v</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-grieve.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "f": {
+    "word": "half",
+    "pron": "half",
+    "glosses": [
+     "One of two usually roughly equal parts into which anything may be divided, or considered as divided.",
+     "Consisting of a half.",
+     "In two equal parts or to an equal degree."
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/db/LL-Q1860_%28eng%29-Wodencafe-half.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/hæ<b>f</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-half.wav"
+     }
+    ]
+   },
+   "v": {
+    "word": "have",
+    "pron": "have",
+    "glosses": [
+     "To possess, own.",
+     "A wealthy or privileged person.",
+     "A fraud or deception"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/43/LL-Q1860_%28eng%29-Wodencafe-have.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/hæ<b>v</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-have.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "f": {
+    "word": "leaf",
+    "pron": "leaf",
+    "glosses": [
+     "The usually green and flat organ that represents the most prominent feature of most vegetative plants.",
+     "To produce leaves"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d0/LL-Q1860_%28eng%29-Wodencafe-leaf.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/li<b>f</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-leaf.wav"
+     }
+    ]
+   },
+   "v": {
+    "word": "leave",
+    "pron": "leave",
+    "glosses": [
+     "To cause or allow to remain as available",
+     "The action of the batsman not attempting to play at the ball.",
+     "Permission to be absent"
+    ],
+    "highlight": [
+     3,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7a/LL-Q1860_%28eng%29-Wodencafe-leave.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/li<b>v</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-leave.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "f": {
+    "word": "proof",
+    "pron": "proof",
+    "glosses": [
+     "An effort, process",
+     "Used in proving or testing.",
+     "To proofread."
+    ],
+    "highlight": [
+     3,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/35/LL-Q1860_%28eng%29-Wodencafe-proof.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/pɹu<b>f</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-proof.wav"
+     }
+    ]
+   },
+   "v": {
+    "word": "prove",
+    "pron": "prove",
+    "glosses": [
+     "To demonstrate that something is true or viable",
+     "The process of dough proofing.",
+     "past tense of proove"
+    ],
+    "highlight": [
+     3,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/0e/LL-Q1860_%28eng%29-Wodencafe-prove.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/pɹu<b>v</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-prove.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "f": {
+    "word": "rifle",
+    "pron": "rifle",
+    "glosses": [
+     "A firearm fired from the shoulder",
+     "To quickly search through many items."
+    ],
+    "highlight": [
+     2,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/83/En-us-rifle.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈɹaɪ<b>f</b>əl/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-rifle.ogg"
+     }
+    ]
+   },
+   "v": {
+    "word": "rival",
+    "pron": "rival",
+    "glosses": [
+     "A competitor with the same goal as another, or striving to attain the same thing. Defeating a rival may be a primary or necessary goal of a competitor.",
+     "Having the same pretensions or claims",
+     "To oppose or compete with."
+    ],
+    "highlight": [
+     2,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c6/En-us-rival.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈɹaɪ<b>v</b>əl/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-rival.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "f": {
+    "word": "safe",
+    "pron": "safe",
+    "glosses": [
+     "Not in danger",
+     "A box, usually made of metal",
+     "To make something safe."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d6/LL-Q1860_%28eng%29-Wodencafe-safe.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/seɪ<b>f</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-safe.wav"
+     }
+    ]
+   },
+   "v": {
+    "word": "save",
+    "pron": "save",
+    "glosses": [
+     "To help to survive, or rescue from harm.",
+     "An instance of preventing harm or difficulty.",
+     "Except"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a4/LL-Q1860_%28eng%29-Wodencafe-save.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/seɪ<b>v</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-save.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 4,
+   "wordInitial": false,
+   "f": {
+    "word": "strife",
+    "pron": "strife",
+    "glosses": [
+     "Striving"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e2/En-us-strife.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/stɹaɪ<b>f</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-strife.ogg"
+     }
+    ]
+   },
+   "v": {
+    "word": "strive",
+    "pron": "strive",
+    "glosses": [
+     "To try to achieve a result"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e0/En-us-strive.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/stɹaɪ<b>v</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-strive.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "f": {
+    "word": "surf",
+    "pron": "surf",
+    "glosses": [
+     "Waves that break on an ocean shoreline.",
+     "To ride a wave on a surfboard"
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/6a/LL-Q1860_%28eng%29-Wodencafe-surf.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/sɝ<b>f</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-surf.wav"
+     }
+    ]
+   },
+   "v": {
+    "word": "serve",
+    "pron": "serve",
+    "glosses": [
+     "To be a formal servant for",
+     "An act of putting the ball or shuttlecock in play in various games."
+    ],
+    "highlight": [
+     1,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/3f/LL-Q1860_%28eng%29-Wodencafe-serve.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/sɝ<b>v</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-serve.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  }
+ ]
+}

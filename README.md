@@ -59,11 +59,12 @@ from Wiktionary (Spanish: the variant without θ, ʎ, ʃ, ʒ, i.e. Latin America
 Needs `ffmpeg`. Dictionary downloads (Korean ~400 MB, German ~100 MB, Spanish ~100 MB, English ~500 MB)
 happen once, into `data/`, and so do Commons listings (`data/commons/`; delete it to refresh them).
 
-**Downloading clips is slow on purpose.** Wikimedia answers "429, retry after 10 minutes" to
-anonymous clients that fetch quickly. The downloader waits as told and spaces its requests wider
-after each 429, so a language's first build can take hours. Finished clips stay in `static/audio/`
-(and R2), so a build that was stopped carries on where it was. A drill's data file is only
-written once all its clips are there.
+**Wikimedia clips (English, Spanish, German) are streamed, not downloaded.** Build them with
+`--no-download`: the data files point at upload.wikimedia.org and browsers play them from there.
+Wikimedia answers "429, retry after 10 minutes" to scripts that fetch more than a few files, so
+downloading and converting is impractical. Without `--no-download` the downloader waits as told
+and spaces its requests wider after each 429; set `WIKIMEDIA_CONTACT` (see `.env.example`) to
+identify yourself, as their robot policy asks. Not tested yet: Safari/iOS playback of Ogg clips.
 
 ```sh
 npm run build:pairs                      # everything

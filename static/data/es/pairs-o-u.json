@@ -1,0 +1,388 @@
+{
+ "drillId": "es-o-u",
+ "contrast": [
+  "o",
+  "u"
+ ],
+ "source": "Wiktionary via kaikki.org — CC BY-SA 4.0 (IPA is the Latin American, seseo variant); recordings from Lingua Libre on Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 1,
+   "wordInitial": false,
+   "o": {
+    "word": "bosón",
+    "pron": "bosón",
+    "glosses": [
+     "boson"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/02/LL-Q1321_%28spa%29-Marreromarco-bos%C3%B3n.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/b<b>o</b>ˈson/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-bos%C3%B3n.wav"
+     }
+    ]
+   },
+   "u": {
+    "word": "buzón",
+    "pron": "buzón",
+    "glosses": [
+     "mailbox, letterbox"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/db/LL-Q1321_%28spa%29-Marreromarco-buz%C3%B3n.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/b<b>u</b>ˈson/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-buz%C3%B3n.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 6,
+   "wordInitial": false,
+   "o": {
+    "word": "escritora",
+    "pron": "escritora",
+    "glosses": [
+     "feminine of escritor (writer)"
+    ],
+    "highlight": [
+     6,
+     7
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8d/LL-Q1321_%28spa%29-Marreromarco-escritora.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/eskɾiˈt<b>o</b>ɾa/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-escritora.wav"
+     }
+    ]
+   },
+   "u": {
+    "word": "escritura",
+    "pron": "escritura",
+    "glosses": [
+     "document, deed",
+     "he/she form of escriturar (to legally register)"
+    ],
+    "highlight": [
+     6,
+     7
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8a/LL-Q1321_%28spa%29-Marreromarco-escritura.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/eskɾiˈt<b>u</b>ɾa/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-escritura.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "o": {
+    "word": "moda",
+    "pron": "moda",
+    "glosses": [
+     "fashion"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/4d/LL-Q1321_%28spa%29-Marreromarco-moda.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈm<b>o</b>da/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-moda.wav"
+     }
+    ]
+   },
+   "u": {
+    "word": "muda",
+    "pron": "muda",
+    "glosses": [
+     "a change",
+     "feminine of mudo (mute, dumb)",
+     "he/she form of mudar (to move, relocate)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7d/LL-Q1321_%28spa%29-Marreromarco-muda.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈm<b>u</b>da/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-muda.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "o": {
+    "word": "osado",
+    "pron": "osado",
+    "glosses": [
+     "daring, bold",
+     "participle of osar (to dare)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/77/LL-Q1321_%28spa%29-Marreromarco-osado.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>o</b>ˈsado/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-osado.wav"
+     }
+    ]
+   },
+   "u": {
+    "word": "usado",
+    "pron": "usado",
+    "glosses": [
+     "used",
+     "participle of usar (to use)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5b/LL-Q1321_%28spa%29-Marreromarco-usado.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>u</b>ˈsado/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-usado.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "o": {
+    "word": "romano",
+    "pron": "romano",
+    "glosses": [
+     "Roman"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d2/LL-Q1321_%28spa%29-Marreromarco-romano.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/r<b>o</b>ˈmano/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-romano.wav"
+     }
+    ]
+   },
+   "u": {
+    "word": "rumano",
+    "pron": "rumano",
+    "glosses": [
+     "Romanian",
+     "a Romanian person"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/69/LL-Q1321_%28spa%29-Marreromarco-rumano.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/r<b>u</b>ˈmano/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-rumano.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "o": {
+    "word": "rombo",
+    "pron": "rombo",
+    "glosses": [
+     "rhombus"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d3/LL-Q1321_%28spa%29-Marreromarco-rombo.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈr<b>o</b>mbo/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-rombo.wav"
+     }
+    ]
+   },
+   "u": {
+    "word": "rumbo",
+    "pron": "rumbo",
+    "glosses": [
+     "course"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/61/LL-Q1321_%28spa%29-Marreromarco-rumbo.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈr<b>u</b>mbo/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-rumbo.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "o": {
+    "word": "rota",
+    "pron": "rota",
+    "glosses": [
+     "feminine of roto (broken)",
+     "he/she form of rotar (to spin, rotate)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7b/LL-Q1321_%28spa%29-Marreromarco-rota.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈr<b>o</b>ta/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-rota.wav"
+     }
+    ]
+   },
+   "u": {
+    "word": "ruta",
+    "pron": "ruta",
+    "glosses": [
+     "highway"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/61/LL-Q1321_%28spa%29-Marreromarco-ruta.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈr<b>u</b>ta/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-ruta.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  }
+ ]
+}

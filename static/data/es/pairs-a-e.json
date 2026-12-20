@@ -1,0 +1,1372 @@
+{
+ "drillId": "es-a-e",
+ "contrast": [
+  "a",
+  "e"
+ ],
+ "source": "Wiktionary via kaikki.org — CC BY-SA 4.0 (IPA is the Latin American, seseo variant); recordings from Lingua Libre on Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 7,
+   "wordInitial": false,
+   "a": {
+    "word": "abandonan",
+    "pron": "abandonan",
+    "glosses": [
+     "plural of abandonar (to abandon, to leave)"
+    ],
+    "highlight": [
+     7,
+     8
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/9f/LL-Q1321_%28spa%29-Marreromarco-abandonan.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/abanˈdon<b>a</b>n/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-abandonan.wav"
+     }
+    ]
+   },
+   "e": {
+    "word": "abandonen",
+    "pron": "abandonen",
+    "glosses": [
+     "plural of abandonar (to abandon, to leave)"
+    ],
+    "highlight": [
+     7,
+     8
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a6/LL-Q1321_%28spa%29-Marreromarco-abandonen.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/abanˈdon<b>e</b>n/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-abandonen.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "a": {
+    "word": "abra",
+    "pron": "abra",
+    "glosses": [
+     "small bay, inlet",
+     "yo form of abrir (to open, open up)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/65/LL-Q1321_%28spa%29-Marreromarco-abra.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈabɾ<b>a</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-abra.wav"
+     }
+    ]
+   },
+   "e": {
+    "word": "abre",
+    "pron": "abre",
+    "glosses": [
+     "he/she form of abrir (to open, open up)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/1d/LL-Q1321_%28spa%29-Marreromarco-abre.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈabɾ<b>e</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-abre.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "a": {
+    "word": "afecto",
+    "pron": "afecto",
+    "glosses": [
+     "prone",
+     "fondness, affection",
+     "yo form of afectar (to affect, to have an effect on)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/56/LL-Q1321_%28spa%29-Marreromarco-afecto.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>a</b>ˈfeɡto/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-afecto.wav"
+     }
+    ]
+   },
+   "e": {
+    "word": "efecto",
+    "pron": "efecto",
+    "glosses": [
+     "effect"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/31/LL-Q1321_%28spa%29-Marreromarco-efecto.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>e</b>ˈfeɡto/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-efecto.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "a": {
+    "word": "ata",
+    "pron": "ata",
+    "glosses": [
+     "he/she form of atar (to tie, tie up)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/54/LL-Q1321_%28spa%29-Marreromarco-ata.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈat<b>a</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-ata.wav"
+     }
+    ]
+   },
+   "e": {
+    "word": "ate",
+    "pron": "ate",
+    "glosses": [
+     "a kind of Mexican jelly candy made by cooking fruit pulp, usually from guava",
+     "yo form of atar (to tie, tie up)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a7/LL-Q1321_%28spa%29-Marreromarco-ate.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈat<b>e</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-ate.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 6,
+   "wordInitial": false,
+   "a": {
+    "word": "cacahuate",
+    "pron": "cacahuate",
+    "glosses": [
+     "alternative form of cacahuete"
+    ],
+    "highlight": [
+     6,
+     7
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/18/LL-Q1321_%28spa%29-Marreromarco-cacahuate.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/kakaˈw<b>a</b>te/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-cacahuate.wav"
+     }
+    ]
+   },
+   "e": {
+    "word": "cacahuete",
+    "pron": "cacahuete",
+    "glosses": [
+     "peanut"
+    ],
+    "highlight": [
+     6,
+     7
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/3f/LL-Q1321_%28spa%29-Marreromarco-cacahuete.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/kakaˈw<b>e</b>te/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-cacahuete.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 4,
+   "wordInitial": false,
+   "a": {
+    "word": "canta",
+    "pron": "canta",
+    "glosses": [
+     "song",
+     "he/she form of cantar (to sing)"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/1c/LL-Q1321_%28spa%29-Marreromarco-canta.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈkant<b>a</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-canta.wav"
+     }
+    ]
+   },
+   "e": {
+    "word": "cante",
+    "pron": "cante",
+    "glosses": [
+     "song",
+     "yo form of cantar (to sing)"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/6c/LL-Q1321_%28spa%29-Marreromarco-cante.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈkant<b>e</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-cante.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 4,
+   "wordInitial": false,
+   "a": {
+    "word": "cantamos",
+    "pron": "cantamos",
+    "glosses": [
+     "plural of cantar (to sing)"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8b/LL-Q1321_%28spa%29-Marreromarco-cantamos.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/kanˈt<b>a</b>mos/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-cantamos.wav"
+     }
+    ]
+   },
+   "e": {
+    "word": "cantemos",
+    "pron": "cantemos",
+    "glosses": [
+     "plural of cantar (to sing)"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/16/LL-Q1321_%28spa%29-Marreromarco-cantemos.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/kanˈt<b>e</b>mos/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-cantemos.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 4,
+   "wordInitial": false,
+   "a": {
+    "word": "cantan",
+    "pron": "cantan",
+    "glosses": [
+     "plural of cantar (to sing)"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/60/LL-Q1321_%28spa%29-Marreromarco-cantan.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈkant<b>a</b>n/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-cantan.wav"
+     }
+    ]
+   },
+   "e": {
+    "word": "canten",
+    "pron": "canten",
+    "glosses": [
+     "plural of cantar (to sing)"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/ca/LL-Q1321_%28spa%29-Marreromarco-canten.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈkant<b>e</b>n/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-canten.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 4,
+   "wordInitial": false,
+   "a": {
+    "word": "cantara",
+    "pron": "cantara",
+    "glosses": [
+     "yo form of cantar (to sing)"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7c/LL-Q1321_%28spa%29-Marreromarco-cantara.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/kanˈt<b>a</b>ɾa/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-cantara.wav"
+     }
+    ]
+   },
+   "e": {
+    "word": "cantera",
+    "pron": "cantera",
+    "glosses": [
+     "quarry"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/99/LL-Q1321_%28spa%29-Marreromarco-cantera.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/kanˈt<b>e</b>ɾa/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-cantera.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 6,
+   "wordInitial": false,
+   "a": {
+    "word": "cantará",
+    "pron": "cantará",
+    "glosses": [
+     "he/she form of cantar (to sing)"
+    ],
+    "highlight": [
+     6,
+     7
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/34/LL-Q1321_%28spa%29-Marreromarco-cantar%C3%A1.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/kantaˈɾ<b>a</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-cantar%C3%A1.wav"
+     }
+    ]
+   },
+   "e": {
+    "word": "cantaré",
+    "pron": "cantaré",
+    "glosses": [
+     "yo form of cantar (to sing)"
+    ],
+    "highlight": [
+     6,
+     7
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8f/LL-Q1321_%28spa%29-Marreromarco-cantar%C3%A9.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/kantaˈɾ<b>e</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-cantar%C3%A9.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 4,
+   "wordInitial": false,
+   "a": {
+    "word": "cantas",
+    "pron": "cantas",
+    "glosses": [
+     "feminine plural of canta (song)",
+     "tú form of cantar (to sing)"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/83/LL-Q1321_%28spa%29-Marreromarco-cantas.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈkant<b>a</b>s/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-cantas.wav"
+     }
+    ]
+   },
+   "e": {
+    "word": "cantes",
+    "pron": "cantes",
+    "glosses": [
+     "plural of cante (song)",
+     "tú form of cantar (to sing)"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/0c/LL-Q1321_%28spa%29-Marreromarco-cantes.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈkant<b>e</b>s/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-cantes.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 4,
+   "wordInitial": false,
+   "a": {
+    "word": "corta",
+    "pron": "corta",
+    "glosses": [
+     "cutting",
+     "feminine of corto (short)",
+     "he/she form of cortar (to cut)"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/84/LL-Q1321_%28spa%29-Marreromarco-corta.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈkoɾt<b>a</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-corta.wav"
+     }
+    ]
+   },
+   "e": {
+    "word": "corte",
+    "pron": "corte",
+    "glosses": [
+     "cut",
+     "court",
+     "yo form of cortar (to cut)"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e2/LL-Q1321_%28spa%29-Marreromarco-corte.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈkoɾt<b>e</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-corte.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "a": {
+    "word": "dan",
+    "pron": "dan",
+    "glosses": [
+     "dan",
+     "plural of dar (to give, to give out)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/50/LL-Q1321_%28spa%29-Marreromarco-dan.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈd<b>a</b>n/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-dan.wav"
+     }
+    ]
+   },
+   "e": {
+    "word": "den",
+    "pron": "den",
+    "glosses": [
+     "plural of dar (to give, to give out)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7e/LL-Q1321_%28spa%29-Marreromarco-den.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈd<b>e</b>n/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-den.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "a": {
+    "word": "das",
+    "pron": "das",
+    "glosses": [
+     "tú form of dar (to give, to give out)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/80/LL-Q1321_%28spa%29-Marreromarco-das.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈd<b>a</b>s/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-das.wav"
+     }
+    ]
+   },
+   "e": {
+    "word": "des",
+    "pron": "des",
+    "glosses": [
+     "feminine plural of de (The name of the Latin script letter D/d.)",
+     "tú form of dar (to give, to give out)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d4/LL-Q1321_%28spa%29-Marreromarco-des.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈd<b>e</b>s/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-des.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "a": {
+    "word": "eras",
+    "pron": "eras",
+    "glosses": [
+     "feminine plural of era (era, age)",
+     "tú form of ser (to be)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/12/LL-Q1321_%28spa%29-Marreromarco-eras.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈeɾ<b>a</b>s/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-eras.wav"
+     }
+    ]
+   },
+   "e": {
+    "word": "eres",
+    "pron": "eres",
+    "glosses": [
+     "tú form of ser (to be)",
+     "feminine plural of ere (The name of the Latin script letter R/r.)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/23/LL-Q1321_%28spa%29-Marreromarco-eres.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈeɾ<b>e</b>s/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-eres.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 6,
+   "wordInitial": false,
+   "a": {
+    "word": "especia",
+    "pron": "especia",
+    "glosses": [
+     "spice",
+     "he/she form of especiar (to spice, to season)"
+    ],
+    "highlight": [
+     6,
+     7
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e1/LL-Q1321_%28spa%29-Marreromarco-especia.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/esˈpesj<b>a</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-especia.wav"
+     }
+    ]
+   },
+   "e": {
+    "word": "especie",
+    "pron": "especie",
+    "glosses": [
+     "species",
+     "yo form of especiar (to spice, to season)"
+    ],
+    "highlight": [
+     6,
+     7
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/60/LL-Q1321_%28spa%29-Marreromarco-especie.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/esˈpesj<b>e</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-especie.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 4,
+   "wordInitial": false,
+   "a": {
+    "word": "grava",
+    "pron": "grava",
+    "glosses": [
+     "gravel",
+     "he/she form of gravar (to tax)"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/52/LL-Q1321_%28spa%29-Marreromarco-grava.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈɡɾab<b>a</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-grava.wav"
+     }
+    ]
+   },
+   "e": {
+    "word": "grave",
+    "pron": "grave",
+    "glosses": [
+     "serious, grave",
+     "yo form of gravar (to tax)"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7b/LL-Q1321_%28spa%29-Marreromarco-grave.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈɡɾab<b>e</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-grave.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "a": {
+    "word": "lama",
+    "pron": "lama",
+    "glosses": [
+     "slime, mud",
+     "lama",
+     "yo form of lamer (to lick)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7d/LL-Q1321_%28spa%29-Marreromarco-lama.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈl<b>a</b>ma/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-lama.wav"
+     }
+    ]
+   },
+   "e": {
+    "word": "lema",
+    "pron": "lema",
+    "glosses": [
+     "motto"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/34/LL-Q1321_%28spa%29-Marreromarco-lema.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈl<b>e</b>ma/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-lema.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "a": {
+    "word": "llana",
+    "pron": "llana",
+    "glosses": [
+     "trowel",
+     "feminine of llano (even, flat)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a8/LL-Q1321_%28spa%29-Emanuelps27-llana.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈʝ<b>a</b>na/",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-llana.wav"
+     }
+    ]
+   },
+   "e": {
+    "word": "llena",
+    "pron": "llena",
+    "glosses": [
+     "feminine of lleno (full)",
+     "he/she form of llenar (to fill something up)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/ab/LL-Q1321_%28spa%29-Emanuelps27-llena.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈʝ<b>e</b>na/",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-llena.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "a": {
+    "word": "mira",
+    "pron": "mira",
+    "glosses": [
+     "target",
+     "look!",
+     "he/she form of mirar (to look at)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/6d/LL-Q1321_%28spa%29-Marreromarco-mira.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈmiɾ<b>a</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-mira.wav"
+     }
+    ]
+   },
+   "e": {
+    "word": "mire",
+    "pron": "mire",
+    "glosses": [
+     "yo form of mirar (to look at)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/59/LL-Q1321_%28spa%29-Marreromarco-mire.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈmiɾ<b>e</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-mire.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "a": {
+    "word": "molar",
+    "pron": "molar",
+    "glosses": [
+     "molar",
+     "to rule, rock"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/51/LL-Q1321_%28spa%29-Marreromarco-molar.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/moˈl<b>a</b>ɾ/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-molar.wav"
+     }
+    ]
+   },
+   "e": {
+    "word": "moler",
+    "pron": "moler",
+    "glosses": [
+     "to grind, mill"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/70/LL-Q1321_%28spa%29-Marreromarco-moler.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/moˈl<b>e</b>ɾ/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-moler.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "a": {
+    "word": "para",
+    "pron": "para",
+    "glosses": [
+     "for, to",
+     "he/she form of parar (to stop, halt)",
+     "yo form of parir (to think up)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/26/LL-Q1321_%28spa%29-Txtdgtl-para.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈp<b>a</b>ɾa/",
+    "credits": [
+     {
+      "author": "Txtdgtl",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Txtdgtl-para.wav"
+     }
+    ]
+   },
+   "e": {
+    "word": "pera",
+    "pron": "pera",
+    "glosses": [
+     "pear"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/60/LL-Q1321_%28spa%29-Txtdgtl-pera.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈp<b>e</b>ɾa/",
+    "credits": [
+     {
+      "author": "Txtdgtl",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Txtdgtl-pera.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "a": {
+    "word": "pasa",
+    "pron": "pasa",
+    "glosses": [
+     "raisin",
+     "feminine of paso (step, footstep)",
+     "he/she form of pasar (to pass, to hand)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/03/LL-Q1321_%28spa%29-Marreromarco-pasa.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈp<b>a</b>sa/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-pasa.wav"
+     }
+    ]
+   },
+   "e": {
+    "word": "pesa",
+    "pron": "pesa",
+    "glosses": [
+     "weight",
+     "he/she form of pesar (to weigh)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/6b/LL-Q1321_%28spa%29-Marreromarco-pesa.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈp<b>e</b>sa/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-pesa.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "a": {
+    "word": "va",
+    "pron": "va",
+    "glosses": [
+     "okay",
+     "he/she form of ir (to go)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5e/LL-Q1321_%28spa%29-Marreromarco-va.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈb<b>a</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-va.wav"
+     }
+    ]
+   },
+   "e": {
+    "word": "ve",
+    "pron": "ve",
+    "glosses": [
+     "The name of the Latin script letter V/v.",
+     "he/she form of ver (to see, to spot)",
+     "tú form of ir (to go)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/1a/LL-Q1321_%28spa%29-Marreromarco-ve.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈb<b>e</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-ve.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": false,
+   "a": {
+    "word": "va",
+    "pron": "va",
+    "glosses": [
+     "okay",
+     "he/she form of ir (to go)"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5e/LL-Q1321_%28spa%29-Marreromarco-va.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈb<b>a</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-va.wav"
+     }
+    ]
+   },
+   "e": {
+    "word": "be",
+    "pron": "be",
+    "glosses": [
+     "The name of the Latin script letter B/b.",
+     "baa"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c9/LL-Q1321_%28spa%29-Marreromarco-be.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈb<b>e</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-be.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  }
+ ]
+}

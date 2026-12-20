@@ -1,0 +1,386 @@
+{
+ "drillId": "es-t-d",
+ "contrast": [
+  "t",
+  "d"
+ ],
+ "source": "Wiktionary via kaikki.org — CC BY-SA 4.0 (IPA is the Latin American, seseo variant); recordings from Lingua Libre on Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 0,
+   "wordInitial": false,
+   "t": {
+    "word": "ata",
+    "pron": "ata",
+    "glosses": [
+     "he/she form of atar (to tie, tie up)"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/54/LL-Q1321_%28spa%29-Marreromarco-ata.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈa<b>t</b>a/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-ata.wav"
+     }
+    ]
+   },
+   "d": {
+    "word": "hada",
+    "pron": "hada",
+    "glosses": [
+     "fairy"
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/29/LL-Q1321_%28spa%29-Marreromarco-hada.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈa<b>d</b>a/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-hada.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "t": {
+    "word": "cetro",
+    "pron": "cetro",
+    "glosses": [
+     "scepter"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/02/LL-Q1321_%28spa%29-Marreromarco-cetro.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈse<b>t</b>ɾo/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-cetro.wav"
+     }
+    ]
+   },
+   "d": {
+    "word": "cedro",
+    "pron": "cedro",
+    "glosses": [
+     "cedar"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/73/LL-Q1321_%28spa%29-Marreromarco-cedro.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈse<b>d</b>ɾo/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-cedro.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "t": {
+    "word": "manto",
+    "pron": "manto",
+    "glosses": [
+     "shroud, cloak"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a2/LL-Q1321_%28spa%29-Marreromarco-manto.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈman<b>t</b>o/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-manto.wav"
+     }
+    ]
+   },
+   "d": {
+    "word": "mando",
+    "pron": "mando",
+    "glosses": [
+     "command",
+     "yo form of mandar (to send)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/83/LL-Q1321_%28spa%29-Marreromarco-mando.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈman<b>d</b>o/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-mando.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "t": {
+    "word": "soltar",
+    "pron": "soltar",
+    "glosses": [
+     "to release"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/30/LL-Q1321_%28spa%29-Marreromarco-soltar.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/solˈ<b>t</b>aɾ/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-soltar.wav"
+     }
+    ]
+   },
+   "d": {
+    "word": "soldar",
+    "pron": "soldar",
+    "glosses": [
+     "to weld"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c6/LL-Q1321_%28spa%29-Marreromarco-soldar.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/solˈ<b>d</b>aɾ/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-soldar.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "t": {
+    "word": "tan",
+    "pron": "tan",
+    "glosses": [
+     "so, as",
+     "such, such a"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b2/LL-Q1321_%28spa%29-Marreromarco-tan.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈ<b>t</b>an/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-tan.wav"
+     }
+    ]
+   },
+   "d": {
+    "word": "dan",
+    "pron": "dan",
+    "glosses": [
+     "dan",
+     "plural of dar (to give, to give out)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/50/LL-Q1321_%28spa%29-Marreromarco-dan.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈ<b>d</b>an/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-dan.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "t": {
+    "word": "ti",
+    "pron": "ti",
+    "glosses": [
+     "form of tú (you)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/85/LL-Q1321_%28spa%29-Marreromarco-ti.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈ<b>t</b>i/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-ti.wav"
+     }
+    ]
+   },
+   "d": {
+    "word": "di",
+    "pron": "di",
+    "glosses": [
+     "Used as a friendly particle.",
+     "yo form of dar (to give, to give out)",
+     "tú form of decir (to say, to tell)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/30/LL-Q1321_%28spa%29-Marreromarco-di.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈ<b>d</b>i/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-di.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "t": {
+    "word": "tragar",
+    "pron": "tragar",
+    "glosses": [
+     "to swallow"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/18/LL-Q1321_%28spa%29-Marreromarco-tragar.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>t</b>ɾaˈɡaɾ/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-tragar.wav"
+     }
+    ]
+   },
+   "d": {
+    "word": "dragar",
+    "pron": "dragar",
+    "glosses": [
+     "to dredge"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7b/LL-Q1321_%28spa%29-Marreromarco-dragar.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>d</b>ɾaˈɡaɾ/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-dragar.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  }
+ ]
+}

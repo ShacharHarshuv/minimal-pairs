@@ -1,0 +1,1410 @@
+{
+ "drillId": "en-uh-ah",
+ "contrast": [
+  "ʌ",
+  "ɑ"
+ ],
+ "source": "IPA from CMUdict (Carnegie Mellon University, BSD licence), converted to IPA by rule; definitions from Wiktionary via kaikki.org — CC BY-SA 4.0; recordings from Wikimedia Commons (Lingua Libre and Wiktionary contributors), credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ʌ": {
+    "word": "buddy",
+    "pron": "buddy",
+    "glosses": [
+     "A friend or casual acquaintance.",
+     "A person far removed from the conversation.",
+     "To assign a buddy, or partner"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b8/En-us-buddy.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈb<b>ʌ</b>di/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "Public domain",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-buddy.ogg"
+     }
+    ]
+   },
+   "ɑ": {
+    "word": "body",
+    "pron": "body",
+    "glosses": [
+     "The physical structure of a human or animal seen as one single organism.",
+     "To give body or shape to something."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/81/En-us-body.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈb<b>ɑ</b>di/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-body.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "ʌ": {
+    "word": "colour",
+    "pron": "colour",
+    "glosses": [
+     "Commonwealth and Ireland standard spelling of color."
+    ],
+    "highlight": [
+     3,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c6/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-colour.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈk<b>ʌ</b>lɚ/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-colour.wav"
+     }
+    ]
+   },
+   "ɑ": {
+    "word": "collar",
+    "pron": "collar",
+    "glosses": [
+     "The part of an upper garment that fits around the neck and throat, especially if sewn from a separate piece of fabric.",
+     "To grab or seize by the collar or neck."
+    ],
+    "highlight": [
+     3,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c8/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-collar.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈk<b>ɑ</b>lɚ/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-collar.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ʌ": {
+    "word": "cub",
+    "pron": "cub",
+    "glosses": [
+     "The young of certain animals, chiefly large carnivorous mammals",
+     "To give birth to cubs.",
+     "Acronym of cashed-up bogan."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/ac/En-us-cub.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/k<b>ʌ</b>b/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-cub.ogg"
+     }
+    ]
+   },
+   "ɑ": {
+    "word": "cob",
+    "pron": "cob",
+    "glosses": [
+     "A corncob.",
+     "To construct using mud blocks or to seal a wall using mud or an artificial equivalent.",
+     "To beat with a flat instrument"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/6b/En-us-cob.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/k<b>ɑ</b>b/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-cob.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ʌ": {
+    "word": "cut",
+    "pron": "cut",
+    "glosses": [
+     "To perform an incision on, for example with a knife.",
+     "Having been cut.",
+     "The act of cutting."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/53/En-us-cut.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/k<b>ʌ</b>t/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-cut.ogg"
+     }
+    ]
+   },
+   "ɑ": {
+    "word": "cot",
+    "pron": "cot",
+    "glosses": [
+     "A simple bed, especially one for portable or temporary purposes.",
+     "A pen, coop",
+     "A small, crudely-formed boat."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/78/En-us-cot.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/k<b>ɑ</b>t/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-cot.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ʌ": {
+    "word": "duck",
+    "pron": "duck",
+    "glosses": [
+     "To quickly lower, often in order to prevent it from being struck by something.",
+     "A cave passage containing water with low, or no",
+     "Any of certain aquatic birds of the family Anatidae, having a flat bill and webbed feet"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5b/En-us-duck.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/d<b>ʌ</b>k/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-duck.ogg"
+     }
+    ]
+   },
+   "ɑ": {
+    "word": "dock",
+    "pron": "dock",
+    "glosses": [
+     "Any of the genus Rumex of coarse weedy plants with small green flowers related to buckwheat, especially bitter dock",
+     "The fleshy root of an animal's tail",
+     "To clip or cut off a section of an animal's tail"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/fd/En-us-dock.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/d<b>ɑ</b>k/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-dock.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ʌ": {
+    "word": "dull",
+    "pron": "dull",
+    "glosses": [
+     "Lacking the ability to cut easily",
+     "To render dull"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/4d/En-us-dull.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/d<b>ʌ</b>l/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-dull.ogg"
+     }
+    ]
+   },
+   "ɑ": {
+    "word": "doll",
+    "pron": "doll",
+    "glosses": [
+     "A small figure resembling a human being that is used as a toy.",
+     "Synonym of doll up.",
+     "A temporary barrier used in horse racing."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b8/En-us-doll.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/d<b>ɑ</b>l/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-doll.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ʌ": {
+    "word": "huh",
+    "pron": "huh",
+    "glosses": [
+     "Used to express doubt or confusion."
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/89/En-us-huh.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/h<b>ʌ</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-huh.ogg"
+     }
+    ]
+   },
+   "ɑ": {
+    "word": "ha",
+    "pron": "ha",
+    "glosses": [
+     "A representation of laughter.",
+     "Said when making a vigorous attack.",
+     "The sum of bodily parts"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/97/En-us-ha.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/h<b>ɑ</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-ha.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ʌ": {
+    "word": "hut",
+    "pron": "hut",
+    "glosses": [
+     "A small, simple one-storey dwelling or shelter",
+     "Called by the quarterback to prepare the team for a play."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/16/En-us-hut.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/h<b>ʌ</b>t/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-hut.ogg"
+     }
+    ]
+   },
+   "ɑ": {
+    "word": "hot",
+    "pron": "hot",
+    "glosses": [
+     "Having or giving off a high temperature.",
+     "Hotly",
+     "To heat"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/28/En-us-hot.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/h<b>ɑ</b>t/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-hot.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ʌ": {
+    "word": "luck",
+    "pron": "luck",
+    "glosses": [
+     "Something that happens to someone by chance, a chance occurrence.",
+     "To find something through good fortune"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8d/En-us-luck.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/l<b>ʌ</b>k/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-luck.ogg"
+     }
+    ]
+   },
+   "ɑ": {
+    "word": "lock",
+    "pron": "lock",
+    "glosses": [
+     "Something used for fastening, which can only be opened with a key or combination.",
+     "To become fastened in place.",
+     "A tuft or length of hair, wool"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/73/En-us-lock.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/l<b>ɑ</b>k/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-lock.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ʌ": {
+    "word": "mum",
+    "pron": "mum",
+    "glosses": [
+     "mother",
+     "A chrysanthemum.",
+     "Secret."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/51/En-us-mum.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/m<b>ʌ</b>m/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-mum.ogg"
+     }
+    ]
+   },
+   "ɑ": {
+    "word": "mom",
+    "pron": "mom",
+    "glosses": [
+     "Mother.",
+     "To care for in a motherly way."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/81/En-us-mom.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/m<b>ɑ</b>m/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-mom.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "ʌ": {
+    "word": "none",
+    "pron": "none",
+    "glosses": [
+     "Not any of a given number or group.",
+     "Not any",
+     "To no extent, in no way."
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/32/En-us-none.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/n<b>ʌ</b>n/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-none.ogg"
+     }
+    ]
+   },
+   "ɑ": {
+    "word": "non",
+    "pron": "non",
+    "glosses": [
+     "A non-Muslim citizen."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/4c/En-us-non.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/n<b>ɑ</b>n/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-non.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ʌ": {
+    "word": "nut",
+    "pron": "nut",
+    "glosses": [
+     "Any of various hard-shelled seeds or hard, dry fruits from various families of plants.",
+     "To gather nuts.",
+     "Alternative form of nuth."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/4c/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-nut.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/n<b>ʌ</b>t/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-nut.wav"
+     }
+    ]
+   },
+   "ɑ": {
+    "word": "not",
+    "pron": "not",
+    "glosses": [
+     "Negates the meaning of the modified verb.",
+     "And not.",
+     "Used to indicate that the previous phrase was meant sarcastically or ironically."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/28/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-not.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/n<b>ɑ</b>t/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-not.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": false,
+   "ʌ": {
+    "word": "nut",
+    "pron": "nut",
+    "glosses": [
+     "Any of various hard-shelled seeds or hard, dry fruits from various families of plants.",
+     "To gather nuts.",
+     "Alternative form of nuth."
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/4c/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-nut.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/n<b>ʌ</b>t/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-nut.wav"
+     }
+    ]
+   },
+   "ɑ": {
+    "word": "knot",
+    "pron": "knot",
+    "glosses": [
+     "A looping of a piece of string or of any other long, flexible material that cannot be untangled without passing one or both ends of the material through its loops.",
+     "To form into a knot",
+     "One of a variety of shore birds"
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/df/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-knot.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/n<b>ɑ</b>t/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-knot.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": false,
+   "ʌ": {
+    "word": "nuts",
+    "pron": "nuts",
+    "glosses": [
+     "The testicles.",
+     "Insane, mad.",
+     "Indicates annoyance, anger"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/28/En-us-nuts.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/n<b>ʌ</b>ts/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-nuts.ogg"
+     }
+    ]
+   },
+   "ɑ": {
+    "word": "knots",
+    "pron": "knots",
+    "glosses": [
+     "plural of knot (A looping of a piece of string or of any other long, flexible material that cannot be untangled without passing one or both ends of the material through its loops.)",
+     "he/she/it form of knot (A looping of a piece of string or of any other long, flexible material that cannot be untangled without passing one or both ends of the material through its loops.)"
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f8/En-us-knots.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/n<b>ɑ</b>ts/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-knots.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ʌ": {
+    "word": "pup",
+    "pron": "pup",
+    "glosses": [
+     "A young dog, wolf",
+     "To give birth to pups."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/57/En-us-pup.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/p<b>ʌ</b>p/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-pup.ogg"
+     }
+    ]
+   },
+   "ɑ": {
+    "word": "pop",
+    "pron": "pop",
+    "glosses": [
+     "A loud, sharp sound",
+     "To make a pop, or sharp",
+     "One's father or sometimes one's grandfather."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/30/En-us-pop.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/p<b>ɑ</b>p/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-pop.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ʌ": {
+    "word": "puppy",
+    "pron": "puppy",
+    "glosses": [
+     "A young dog, especially before sexual maturity.",
+     "To bring forth whelps or give birth to pups."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a2/En-us-puppy.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈp<b>ʌ</b>pi/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-puppy.ogg"
+     }
+    ]
+   },
+   "ɑ": {
+    "word": "poppy",
+    "pron": "poppy",
+    "glosses": [
+     "Any plant of the genus Papaver or the family Papaveraceae, with crumpled",
+     "Of a bright red colour tinted with orange, like that of the common poppy flower.",
+     "Having a popping or bursting sound."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/78/En-us-poppy.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈp<b>ɑ</b>pi/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-poppy.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ʌ": {
+    "word": "rub",
+    "pron": "rub",
+    "glosses": [
+     "An act of rubbing.",
+     "To move while maintaining contact with another object over some area, with pressure and friction."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/73/En-us-rub.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ɹ<b>ʌ</b>b/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-rub.ogg"
+     }
+    ]
+   },
+   "ɑ": {
+    "word": "rob",
+    "pron": "rob",
+    "glosses": [
+     "To steal from, especially using force or violence.",
+     "A syrup made of evaporating fruit juice over a fire, usually mixed with sugar or honey"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8f/En-us-rob.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ɹ<b>ɑ</b>b/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-rob.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ʌ": {
+    "word": "rubbed",
+    "pron": "rubbed",
+    "glosses": [
+     "Having had a substance applied through rubbing.",
+     "past participle of rub (An act of rubbing.)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/90/En-us-rubbed.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ɹ<b>ʌ</b>bd/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-rubbed.ogg"
+     }
+    ]
+   },
+   "ɑ": {
+    "word": "robbed",
+    "pron": "robbed",
+    "glosses": [
+     "past participle of rob (To steal from, especially using force or violence.)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b7/En-us-robbed.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ɹ<b>ɑ</b>bd/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-robbed.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "ʌ": {
+    "word": "shut",
+    "pron": "shut",
+    "glosses": [
+     "To remove or block an opening, gap or passage through.",
+     "Physically sealed, obstructed",
+     "The act or time of shutting"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/2e/En-us-shut.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ʃ<b>ʌ</b>t/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-shut.ogg"
+     }
+    ]
+   },
+   "ɑ": {
+    "word": "shot",
+    "pron": "shot",
+    "glosses": [
+     "Tired, weary.",
+     "The result of launching a projectile or bullet.",
+     "To load with shot."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b8/En-us-shot.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ʃ<b>ɑ</b>t/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-shot.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "ʌ": {
+    "word": "stuck",
+    "pron": "stuck",
+    "glosses": [
+     "Unable to move.",
+     "past participle of stick (A small, thin branch from a tree or bush)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/12/En-us-stuck.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/st<b>ʌ</b>k/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-stuck.ogg"
+     }
+    ]
+   },
+   "ɑ": {
+    "word": "stock",
+    "pron": "stock",
+    "glosses": [
+     "A store or supply.",
+     "To have on hand for sale.",
+     "Of a type normally available for purchase/in stock."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/28/En-us-stock.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/st<b>ɑ</b>k/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-stock.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ʌ": {
+    "word": "sub",
+    "pron": "sub",
+    "glosses": [
+     "Abbreviation of submarine.",
+     "To substitute for.",
+     "Under."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/82/En-us-sub.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/s<b>ʌ</b>b/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-sub.ogg"
+     }
+    ]
+   },
+   "ɑ": {
+    "word": "sob",
+    "pron": "sob",
+    "glosses": [
+     "A cry with a short, sudden expulsion of breath.",
+     "To weep with convulsive gasps.",
+     "An exclamation of usually mild displeasure."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f5/En-us-sob.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/s<b>ɑ</b>b/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-sob.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ʌ": {
+    "word": "suck",
+    "pron": "suck",
+    "glosses": [
+     "An instance of drawing something into one's lungs by inhaling or into one's mouth by suction.",
+     "To use the mouth and lips to pull in."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7f/En-us-suck.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/s<b>ʌ</b>k/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-suck.ogg"
+     }
+    ]
+   },
+   "ɑ": {
+    "word": "sock",
+    "pron": "sock",
+    "glosses": [
+     "A knitted or woven covering for the foot.",
+     "The sound of a punch or powerful blow.",
+     "To hit or strike violently"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/ab/En-us-sock.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/s<b>ɑ</b>k/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-sock.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ʌ": {
+    "word": "uh",
+    "pron": "uh",
+    "glosses": [
+     "Expression of thought, confusion",
+     "An occurrence of the interjection \"uh\".",
+     "Pronunciation spelling of a"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/83/En-us-uh.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ʌ</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-uh.ogg"
+     }
+    ]
+   },
+   "ɑ": {
+    "word": "ah",
+    "pron": "ah",
+    "glosses": [
+     "An expression of relief, relaxation",
+     "An instance of the interjection ah.",
+     "To give a cry of \"ah\"."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c6/En-us-ah.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ɑ</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-ah.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ʌ": {
+    "word": "wonder",
+    "pron": "wonder",
+    "glosses": [
+     "A sense of awe, astonishment and curiosity",
+     "To be affected with surprise or admiration"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b8/En-us-wonder.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈw<b>ʌ</b>ndɚ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-wonder.ogg"
+     }
+    ]
+   },
+   "ɑ": {
+    "word": "wander",
+    "pron": "wander",
+    "glosses": [
+     "To move without purpose or specified destination",
+     "An act or instance of wandering."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f2/En-us-wander.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈw<b>ɑ</b>ndɚ/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-wander.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ʌ": {
+    "word": "wondering",
+    "pron": "wondering",
+    "glosses": [
+     "The mental activity by which one wonders",
+     "Full of questioning and consideration.",
+     "-ing form of wonder (A sense of awe, astonishment and curiosity)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/57/En-us-wondering.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈw<b>ʌ</b>ndɚɪŋ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-wondering.ogg"
+     }
+    ]
+   },
+   "ɑ": {
+    "word": "wandering",
+    "pron": "wandering",
+    "glosses": [
+     "Which wanders",
+     "Travelling without preset route",
+     "-ing form of wander (To move without purpose or specified destination)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/20/En-us-wandering.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈw<b>ɑ</b>ndɚɪŋ/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-wandering.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  }
+ ]
+}

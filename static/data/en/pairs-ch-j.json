@@ -1,0 +1,287 @@
+{
+ "drillId": "en-ch-j",
+ "contrast": [
+  "tʃ",
+  "dʒ"
+ ],
+ "source": "IPA from CMUdict (Carnegie Mellon University, BSD licence), converted to IPA by rule; definitions from Wiktionary via kaikki.org — CC BY-SA 4.0; recordings from Wikimedia Commons (Lingua Libre and Wiktionary contributors), credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 0,
+   "wordInitial": true,
+   "tʃ": {
+    "word": "cheap",
+    "pron": "cheap",
+    "glosses": [
+     "Low or reduced in price."
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/fc/LL-Q1860_%28eng%29-Wodencafe-cheap.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>tʃ</b>ip/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-cheap.wav"
+     }
+    ]
+   },
+   "dʒ": {
+    "word": "jeep",
+    "pron": "jeep",
+    "glosses": [
+     "Pertaining to utility or general purpose.",
+     "A small, blocky",
+     "To travel by jeep."
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e1/LL-Q1860_%28eng%29-Wodencafe-jeep.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>dʒ</b>ip/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-jeep.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "tʃ": {
+    "word": "chest",
+    "pron": "chest",
+    "glosses": [
+     "A box, now usually a large strong box with a secure convex lid.",
+     "To hit with one's chest",
+     "Debate"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d8/En-us-chest.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>tʃ</b>ɛst/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-chest.ogg"
+     }
+    ]
+   },
+   "dʒ": {
+    "word": "jest",
+    "pron": "jest",
+    "glosses": [
+     "To tell a joke",
+     "Pronunciation spelling of just."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/34/En-us-jest.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>dʒ</b>ɛst/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-jest.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "tʃ": {
+    "word": "chew",
+    "pron": "chew",
+    "glosses": [
+     "To crush with the teeth by repeated closing and opening of the jaws",
+     "The act of chewing"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f1/En-us-chew.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>tʃ</b>u/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-chew.ogg"
+     }
+    ]
+   },
+   "dʒ": {
+    "word": "jew",
+    "pron": "jew",
+    "glosses": [
+     "The jewfish.",
+     "Pronunciation spelling of d' you, representing colloquial English."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/63/En-us-jew.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>dʒ</b>u/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-jew.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "tʃ": {
+    "word": "perch",
+    "pron": "perch",
+    "glosses": [
+     "Any of the three species of spiny-finned freshwater fish in the genus Perca.",
+     "A rod, staff",
+     "To rest on a perch"
+    ],
+    "highlight": [
+     1,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/59/En-us-perch.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/pɝ<b>tʃ</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-perch.ogg"
+     }
+    ]
+   },
+   "dʒ": {
+    "word": "purge",
+    "pron": "purge",
+    "glosses": [
+     "To clean thoroughly",
+     "An act or instance of purging."
+    ],
+    "highlight": [
+     1,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/49/En-us-purge.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/pɝ<b>dʒ</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-purge.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "tʃ": {
+    "word": "rich",
+    "pron": "rich",
+    "glosses": [
+     "Wealthy",
+     "The rich people of a society or the world collectively, the rich class of a society."
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/45/En-us-rich.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ɹɪ<b>tʃ</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-rich.ogg"
+     }
+    ]
+   },
+   "dʒ": {
+    "word": "ridge",
+    "pron": "ridge",
+    "glosses": [
+     "The back of any animal",
+     "To form into a ridge."
+    ],
+    "highlight": [
+     2,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/09/En-us-ridge.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ɹɪ<b>dʒ</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-ridge.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  }
+ ]
+}

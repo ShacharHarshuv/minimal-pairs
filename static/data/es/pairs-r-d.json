@@ -1,0 +1,227 @@
+{
+ "drillId": "es-r-d",
+ "contrast": [
+  "ɾ",
+  "d"
+ ],
+ "source": "Wiktionary via kaikki.org — CC BY-SA 4.0 (IPA is the Latin American, seseo variant); recordings from Lingua Libre on Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 0,
+   "wordInitial": false,
+   "ɾ": {
+    "word": "ara",
+    "pron": "ara",
+    "glosses": [
+     "altar",
+     "ara",
+     "he/she form of arar (to plough, plow)"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8b/LL-Q1321_%28spa%29-Marreromarco-ara.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈa<b>ɾ</b>a/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-ara.wav"
+     }
+    ]
+   },
+   "d": {
+    "word": "hada",
+    "pron": "hada",
+    "glosses": [
+     "fairy"
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/29/LL-Q1321_%28spa%29-Marreromarco-hada.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈa<b>d</b>a/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-hada.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": false,
+   "ɾ": {
+    "word": "aro",
+    "pron": "aro",
+    "glosses": [
+     "hoop",
+     "arum lily",
+     "yeah, suuure"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/cd/LL-Q1321_%28spa%29-Marreromarco-aro.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈa<b>ɾ</b>o/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-aro.wav"
+     }
+    ]
+   },
+   "d": {
+    "word": "hado",
+    "pron": "hado",
+    "glosses": [
+     "fate, destiny"
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7b/LL-Q1321_%28spa%29-Marreromarco-hado.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈa<b>d</b>o/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-hado.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 9,
+   "wordInitial": false,
+   "ɾ": {
+    "word": "dificultar",
+    "pron": "dificultar",
+    "glosses": [
+     "to make difficult, to hamper"
+    ],
+    "highlight": [
+     9,
+     10
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/ad/LL-Q1321_%28spa%29-Marreromarco-dificultar.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/difikulˈta<b>ɾ</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-dificultar.wav"
+     }
+    ]
+   },
+   "d": {
+    "word": "dificultad",
+    "pron": "dificultad",
+    "glosses": [
+     "difficulty, trouble",
+     "plural of dificultar (to make difficult, to hamper)"
+    ],
+    "highlight": [
+     9,
+     10
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/cb/LL-Q1321_%28spa%29-Marreromarco-dificultad.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/difikulˈta<b>d</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-dificultad.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "ɾ": {
+    "word": "peral",
+    "pron": "peral",
+    "glosses": [
+     "pear tree"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/3f/LL-Q1321_%28spa%29-Marreromarco-peral.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/peˈ<b>ɾ</b>al/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-peral.wav"
+     }
+    ]
+   },
+   "d": {
+    "word": "pedal",
+    "pron": "pedal",
+    "glosses": [
+     "pedal"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b8/LL-Q1321_%28spa%29-Marreromarco-pedal.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/peˈ<b>d</b>al/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-pedal.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  }
+ ]
+}

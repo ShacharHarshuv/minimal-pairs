@@ -1,0 +1,1403 @@
+{
+ "drillId": "en-ei-e",
+ "contrast": [
+  "eɪ",
+  "ɛ"
+ ],
+ "source": "IPA from CMUdict (Carnegie Mellon University, BSD licence), converted to IPA by rule; definitions from Wiktionary via kaikki.org — CC BY-SA 4.0; recordings from Wikimedia Commons (Lingua Libre and Wiktionary contributors), credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 0,
+   "wordInitial": true,
+   "eɪ": {
+    "word": "age",
+    "pron": "age",
+    "glosses": [
+     "The amount of time that some being has been alive, or that some thing has been in existence",
+     "To grow aged"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b0/En-us-age.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>eɪ</b>dʒ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-age.ogg"
+     }
+    ]
+   },
+   "ɛ": {
+    "word": "edge",
+    "pron": "edge",
+    "glosses": [
+     "The boundary line of a surface.",
+     "To move an object slowly and carefully in a particular direction."
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/25/En-us-edge.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ɛ</b>dʒ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-edge.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "eɪ": {
+    "word": "aim",
+    "pron": "aim",
+    "glosses": [
+     "The pointing of a weapon, as a gun",
+     "To point or direct a missile, or a weapon which propels as missile",
+     "Initialism of America Online AIM"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d3/En-us-aim.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>eɪ</b>m/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-aim.ogg"
+     }
+    ]
+   },
+   "ɛ": {
+    "word": "em",
+    "pron": "em",
+    "glosses": [
+     "The name of the Latin script letter M/m.",
+     "Alternative form of 'em.",
+     "a form of hesitant speech, or an expression of uncertainty"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/72/En-us-em.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ɛ</b>m/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-em.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "eɪ": {
+    "word": "bailey",
+    "pron": "bailey",
+    "glosses": [
+     "The outer wall of a feudal castle."
+    ],
+    "highlight": [
+     1,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/59/En-us-bailey.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈb<b>eɪ</b>li/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-bailey.ogg"
+     }
+    ]
+   },
+   "ɛ": {
+    "word": "belly",
+    "pron": "belly",
+    "glosses": [
+     "The abdomen.",
+     "To position one’s belly"
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/69/En-us-belly.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈb<b>ɛ</b>li/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-belly.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "eɪ": {
+    "word": "bait",
+    "pron": "bait",
+    "glosses": [
+     "Any substance, especially food",
+     "To attract with bait",
+     "To set dogs on to bite or worry"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/9e/En-us-bait.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/b<b>eɪ</b>t/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-bait.ogg"
+     }
+    ]
+   },
+   "ɛ": {
+    "word": "bet",
+    "pron": "bet",
+    "glosses": [
+     "A wager, an agreement between two parties that a stake will be paid by the loser to the winner.",
+     "To stake or pledge upon the outcome of an event",
+     "Expression of general agreement or acceptance."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/98/En-us-bet.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/b<b>ɛ</b>t/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-bet.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "eɪ": {
+    "word": "based",
+    "pron": "based",
+    "glosses": [
+     "Founded on",
+     "Being derived from.",
+     "Not caring what others think about one's personality, style"
+    ],
+    "highlight": [
+     1,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/80/En-us-based.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/b<b>eɪ</b>st/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-based.ogg"
+     }
+    ]
+   },
+   "ɛ": {
+    "word": "best",
+    "pron": "best",
+    "glosses": [
+     "The supreme effort one can make, or has made.",
+     "To surpass in skill or achievement.",
+     "Had best."
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/3a/En-us-best.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/b<b>ɛ</b>st/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-best.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "eɪ": {
+    "word": "date",
+    "pron": "date",
+    "glosses": [
+     "The fruit of the date palm, Phoenix dactylifera",
+     "The addition to a writing, inscription",
+     "To note the time or place of writing or executing"
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/4a/En-us-date.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/d<b>eɪ</b>t/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-date.ogg"
+     }
+    ]
+   },
+   "ɛ": {
+    "word": "debt",
+    "pron": "debt",
+    "glosses": [
+     "An action, state of mind"
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c1/En-us-debt.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/d<b>ɛ</b>t/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-debt.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "eɪ": {
+    "word": "fail",
+    "pron": "fail",
+    "glosses": [
+     "To be unsuccessful.",
+     "A failure, especially of a financial transaction.",
+     "Unsuccessful"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/1b/En-us-fail.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/f<b>eɪ</b>l/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-fail.ogg"
+     }
+    ]
+   },
+   "ɛ": {
+    "word": "fell",
+    "pron": "fell",
+    "glosses": [
+     "To make something fall, especially a tree.",
+     "A cutting-down of timber.",
+     "A covering of hair, wool"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/47/En-us-fell.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/f<b>ɛ</b>l/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-fell.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "eɪ": {
+    "word": "hail",
+    "pron": "hail",
+    "glosses": [
+     "Balls or pieces of ice falling as precipitation, often in connection with a thunderstorm.",
+     "To have hailstones fall from the sky.",
+     "To greet"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/33/En-us-hail.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/h<b>eɪ</b>l/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-hail.ogg"
+     }
+    ]
+   },
+   "ɛ": {
+    "word": "hell",
+    "pron": "hell",
+    "glosses": [
+     "A place or situation of great suffering in life."
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c3/En-us-hell.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/h<b>ɛ</b>l/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-hell.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": false,
+   "eɪ": {
+    "word": "haven",
+    "pron": "haven",
+    "glosses": [
+     "A safe place.",
+     "To put into, or provide with a haven."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b8/En-us-haven.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈh<b>eɪ</b>vən/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-haven.ogg"
+     }
+    ]
+   },
+   "ɛ": {
+    "word": "heaven",
+    "pron": "heaven",
+    "glosses": [
+     "The abode of God and of the angels and saints in His presence."
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8c/En-us-heaven.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈh<b>ɛ</b>vən/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-heaven.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "eɪ": {
+    "word": "hey",
+    "pron": "hey",
+    "glosses": [
+     "An exclamation to get attention.",
+     "To greet with a \"hey\"",
+     "A choreographic figure in which three or more dancers weave between one another, passing by left and right shoulder alternately."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/6f/En-us-hey.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/h<b>eɪ</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "Public domain",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-hey.ogg"
+     }
+    ]
+   },
+   "ɛ": {
+    "word": "heh",
+    "pron": "heh",
+    "glosses": [
+     "The fifth letter of many Semitic alphabets.",
+     "Weak amusement, sometimes signaling boredom or slight embarrassment.",
+     "Alternative form of eh."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/27/En-us-heh.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/h<b>ɛ</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "Public domain",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-heh.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "eɪ": {
+    "word": "laid",
+    "pron": "laid",
+    "glosses": [
+     "Marked with parallel lines, as if ribbed",
+     "past participle of lay (To place down in a position of rest, or in a horizontal position.)"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b9/En-us-laid.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/l<b>eɪ</b>d/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-laid.ogg"
+     }
+    ]
+   },
+   "ɛ": {
+    "word": "led",
+    "pron": "led",
+    "glosses": [
+     "Under somebody's control or leadership.",
+     "past participle of lead"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/54/En-us-led.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/l<b>ɛ</b>d/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-led.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "eɪ": {
+    "word": "late",
+    "pron": "late",
+    "glosses": [
+     "Near the end of a period of time.",
+     "A shift that takes place late in the day or at night.",
+     "After a deadline has passed, past a designated time."
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b2/En-us-late.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/l<b>eɪ</b>t/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-late.ogg"
+     }
+    ]
+   },
+   "ɛ": {
+    "word": "let",
+    "pron": "let",
+    "glosses": [
+     "To allow to, not to prevent.",
+     "The allowing of possession of a property etc. in exchange for rent.",
+     "The hindrance caused by the net during serve, only if the ball falls legally."
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/21/En-us-let.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/l<b>ɛ</b>t/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-let.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "eɪ": {
+    "word": "later",
+    "pron": "later",
+    "glosses": [
+     "See you later",
+     "comparative of late (Near the end of a period of time.)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a0/En-us-later.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈl<b>eɪ</b>tɚ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-later.ogg"
+     }
+    ]
+   },
+   "ɛ": {
+    "word": "letter",
+    "pron": "letter",
+    "glosses": [
+     "A symbol in an alphabet.",
+     "To print, inscribe",
+     "One who lets, or lets out."
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a4/En-us-letter.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈl<b>ɛ</b>tɚ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-letter.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "eɪ": {
+    "word": "main",
+    "pron": "main",
+    "glosses": [
+     "Of chief or leading importance",
+     "Ellipsis of mainline directly into a vein”).",
+     "That which is chief or principal"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/50/En-us-main.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/m<b>eɪ</b>n/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-main.ogg"
+     }
+    ]
+   },
+   "ɛ": {
+    "word": "men",
+    "pron": "men",
+    "glosses": [
+     "plural of man (An adult male human.)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7c/En-us-men.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/m<b>ɛ</b>n/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-men.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "eɪ": {
+    "word": "mate",
+    "pron": "mate",
+    "glosses": [
+     "A fellow, comrade",
+     "To match, fit together without space between.",
+     "Clipping of checkmate."
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b9/En-us-mate.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/m<b>eɪ</b>t/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-mate.ogg"
+     }
+    ]
+   },
+   "ɛ": {
+    "word": "met",
+    "pron": "met",
+    "glosses": [
+     "past participle of meet (To come face to face with by accident)"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f9/En-us-met.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/m<b>ɛ</b>t/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-met.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "eɪ": {
+    "word": "pain",
+    "pron": "pain",
+    "glosses": [
+     "An ache or bodily suffering, or an instance of this",
+     "To hurt"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/93/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-pain.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/p<b>eɪ</b>n/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-pain.wav"
+     }
+    ]
+   },
+   "ɛ": {
+    "word": "pen",
+    "pron": "pen",
+    "glosses": [
+     "An enclosure used to contain domesticated animals, especially sheep or cattle.",
+     "To enclose in a pen.",
+     "A tool, originally made from a feather but now usually a small tubular instrument"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c2/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-pen.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/p<b>ɛ</b>n/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-pen.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "eɪ": {
+    "word": "raid",
+    "pron": "raid",
+    "glosses": [
+     "A quick hostile or predatory incursion or invasion in a battle.",
+     "To engage in a raid against."
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/84/En-us-raid.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ɹ<b>eɪ</b>d/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-raid.ogg"
+     }
+    ]
+   },
+   "ɛ": {
+    "word": "red",
+    "pron": "red",
+    "glosses": [
+     "The color of the setting sun, blood",
+     "Of a red hue.",
+     "Used to indicate that the speaker wishes current sexual activity to stop immediately."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c9/En-us-red.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ɹ<b>ɛ</b>d/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-red.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "eɪ": {
+    "word": "sail",
+    "pron": "sail",
+    "glosses": [
+     "A piece of fabric attached to a boat and arranged such that it causes the wind to drive the boat along. The sail may be attached to the boat via a combination of mast, spars and ropes.",
+     "To be impelled or driven forward by the action of wind upon sails, as a ship on water"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/46/En-us-sail.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/s<b>eɪ</b>l/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-sail.ogg"
+     }
+    ]
+   },
+   "ɛ": {
+    "word": "sell",
+    "pron": "sell",
+    "glosses": [
+     "To transfer goods or provide services in exchange for money.",
+     "An act of selling"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c4/En-us-sell.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/s<b>ɛ</b>l/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-sell.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "eɪ": {
+    "word": "saint",
+    "pron": "saint",
+    "glosses": [
+     "A deceased person whom a church or another religious group has officially recognised as especially holy or godly",
+     "Synonym of canonize"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d7/En-us-saint.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/s<b>eɪ</b>nt/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-saint.ogg"
+     }
+    ]
+   },
+   "ɛ": {
+    "word": "sent",
+    "pron": "sent",
+    "glosses": [
+     "A subdivision of currency, equal to one hundredth of an Estonian kroon.",
+     "past participle of send (To make something go from one place to another.)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/ed/En-us-sent.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/s<b>ɛ</b>nt/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-sent.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "eɪ": {
+    "word": "sale",
+    "pron": "sale",
+    "glosses": [
+     "An exchange of goods or services for currency or credit."
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5b/En-us-sale.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/s<b>eɪ</b>l/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-sale.ogg"
+     }
+    ]
+   },
+   "ɛ": {
+    "word": "sell",
+    "pron": "sell",
+    "glosses": [
+     "To transfer goods or provide services in exchange for money.",
+     "An act of selling"
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c4/En-us-sell.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/s<b>ɛ</b>l/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-sell.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "eɪ": {
+    "word": "tail",
+    "pron": "tail",
+    "glosses": [
+     "The caudal appendage of an animal that is attached to their posterior and near the anus or cloaca.",
+     "To hold by the end",
+     "Limited"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/88/En-us-tail.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/t<b>eɪ</b>l/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-tail.ogg"
+     }
+    ]
+   },
+   "ɛ": {
+    "word": "tell",
+    "pron": "tell",
+    "glosses": [
+     "To determine the number, amount",
+     "A reflexive, often habitual behavior",
+     "A hill or mound, originally and especially in the Middle East"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a9/En-us-tell.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/t<b>ɛ</b>l/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-tell.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "eɪ": {
+    "word": "taste",
+    "pron": "taste",
+    "glosses": [
+     "One of the sensations produced by the tongue in response to certain chemicals",
+     "To sample the flavor of something orally."
+    ],
+    "highlight": [
+     1,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/59/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-taste.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/t<b>eɪ</b>st/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-taste.wav"
+     }
+    ]
+   },
+   "ɛ": {
+    "word": "test",
+    "pron": "test",
+    "glosses": [
+     "A challenge, trial.",
+     "To challenge, to put a strain on.",
+     "Clipping of testosterone."
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/4c/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-test.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/t<b>ɛ</b>st/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-test.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "eɪ": {
+    "word": "wait",
+    "pron": "wait",
+    "glosses": [
+     "To delay movement or action until some event or time",
+     "A delay.",
+     "Tells the other speaker to stop talking, typing etc. for a moment"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c6/En-us-wait.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/w<b>eɪ</b>t/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-wait.ogg"
+     }
+    ]
+   },
+   "ɛ": {
+    "word": "wet",
+    "pron": "wet",
+    "glosses": [
+     "Made up of liquid or moisture, usually water.",
+     "Liquid or moisture.",
+     "To cover or impregnate with liquid."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/04/En-us-wet.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/w<b>ɛ</b>t/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-wet.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "eɪ": {
+    "word": "waste",
+    "pron": "waste",
+    "glosses": [
+     "Excess of material, useless by-products",
+     "Barren",
+     "To devastate"
+    ],
+    "highlight": [
+     1,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/74/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-waste.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/w<b>eɪ</b>st/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-waste.wav"
+     }
+    ]
+   },
+   "ɛ": {
+    "word": "west",
+    "pron": "west",
+    "glosses": [
+     "The direction opposite to that of the earth's rotation, specifically 270°.",
+     "Situated or lying in or toward the west",
+     "Towards the west"
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f8/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-west.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/w<b>ɛ</b>st/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-west.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "eɪ": {
+    "word": "weight",
+    "pron": "weight",
+    "glosses": [
+     "The downwards force an object experiences due to gravity.",
+     "To add weight to something"
+    ],
+    "highlight": [
+     1,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/76/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-weight.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/w<b>eɪ</b>t/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-weight.wav"
+     }
+    ]
+   },
+   "ɛ": {
+    "word": "wet",
+    "pron": "wet",
+    "glosses": [
+     "Made up of liquid or moisture, usually water.",
+     "Liquid or moisture.",
+     "To cover or impregnate with liquid."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8c/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-wet.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/w<b>ɛ</b>t/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-wet.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  }
+ ]
+}

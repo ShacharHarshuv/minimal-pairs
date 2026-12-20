@@ -1,0 +1,287 @@
+{
+ "drillId": "en-w-v",
+ "contrast": [
+  "w",
+  "v"
+ ],
+ "source": "IPA from CMUdict (Carnegie Mellon University, BSD licence), converted to IPA by rule; definitions from Wiktionary via kaikki.org — CC BY-SA 4.0; recordings from Wikimedia Commons (Lingua Libre and Wiktionary contributors), credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 0,
+   "wordInitial": true,
+   "w": {
+    "word": "wail",
+    "pron": "wail",
+    "glosses": [
+     "To cry out, as in sorrow or anguish.",
+     "A prolonged cry, usually high-pitched"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c7/En-us-wail.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>w</b>eɪl/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-wail.ogg"
+     }
+    ]
+   },
+   "v": {
+    "word": "veil",
+    "pron": "veil",
+    "glosses": [
+     "Something hung up or spread out to hide or protect the face, or hide an object from view",
+     "To dress in, or decorate with"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/62/En-us-veil.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>v</b>eɪl/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-veil.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "w": {
+    "word": "wail",
+    "pron": "wail",
+    "glosses": [
+     "To cry out, as in sorrow or anguish.",
+     "A prolonged cry, usually high-pitched"
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c7/En-us-wail.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>w</b>eɪl/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-wail.ogg"
+     }
+    ]
+   },
+   "v": {
+    "word": "vale",
+    "pron": "vale",
+    "glosses": [
+     "Farewell."
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b8/En-us-vale.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>v</b>eɪl/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-vale.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "w": {
+    "word": "west",
+    "pron": "west",
+    "glosses": [
+     "The direction opposite to that of the earth's rotation, specifically 270°.",
+     "Situated or lying in or toward the west",
+     "Towards the west"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/61/En-us-west.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>w</b>ɛst/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-west.ogg"
+     }
+    ]
+   },
+   "v": {
+    "word": "vest",
+    "pron": "vest",
+    "glosses": [
+     "A sleeveless garment that buttons down the front, worn over a shirt",
+     "To clothe with, or as with"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/18/En-us-vest.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>v</b>ɛst/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-vest.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "w": {
+    "word": "wine",
+    "pron": "wine",
+    "glosses": [
+     "An alcoholic beverage made by fermenting grape juice, with an ABV ranging from 5.5–16%.",
+     "To entertain with wine.",
+     "To perform a Jamaican dance, such as the Dutty Wine."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/21/En-us-wine.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>w</b>aɪn/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-wine.ogg"
+     }
+    ]
+   },
+   "v": {
+    "word": "vine",
+    "pron": "vine",
+    "glosses": [
+     "Any plant whose stem requires support and which climbs by tendrils or twining."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/4a/En-us-vine.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>v</b>aɪn/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-vine.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "w": {
+    "word": "worse",
+    "pron": "worse",
+    "glosses": [
+     "That which is worse",
+     "comparative of bad (Of low quality.)",
+     "comparative of badly (In a bad manner.)"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/83/En-us-worse.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>w</b>ɝs/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-worse.ogg"
+     }
+    ]
+   },
+   "v": {
+    "word": "verse",
+    "pron": "verse",
+    "glosses": [
+     "A poetic form with regular meter and a fixed rhyme scheme.",
+     "To tell in verse, or poetry.",
+     "To oppose, to compete against."
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a9/En-us-verse.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>v</b>ɝs/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-verse.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  }
+ ]
+}

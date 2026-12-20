@@ -1,0 +1,1404 @@
+{
+ "drillId": "en-i-ih",
+ "contrast": [
+  "i",
+  "ɪ"
+ ],
+ "source": "IPA from CMUdict (Carnegie Mellon University, BSD licence), converted to IPA by rule; definitions from Wiktionary via kaikki.org — CC BY-SA 4.0; recordings from Wikimedia Commons (Lingua Libre and Wiktionary contributors), credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 1,
+   "wordInitial": false,
+   "i": {
+    "word": "beat",
+    "pron": "beat",
+    "glosses": [
+     "A stroke",
+     "To hit",
+     "simple past tense of beat"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/11/En-us-beat.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/b<b>i</b>t/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-beat.ogg"
+     }
+    ]
+   },
+   "ɪ": {
+    "word": "bit",
+    "pron": "bit",
+    "glosses": [
+     "A small amount of something.",
+     "To put a bridle upon",
+     "Having been bitten."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/de/En-us-bit.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/b<b>ɪ</b>t/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-bit.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "i": {
+    "word": "cheek",
+    "pron": "cheek",
+    "glosses": [
+     "The soft skin on each side of the face, below the eyes",
+     "To be impudent towards."
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c5/En-us-cheek.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/tʃ<b>i</b>k/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-cheek.ogg"
+     }
+    ]
+   },
+   "ɪ": {
+    "word": "chick",
+    "pron": "chick",
+    "glosses": [
+     "A young bird.",
+     "To compress the lips and then separate them quickly, resulting in a percussive noise.",
+     "A screen or blind made of finely slit bamboo and twine, hung in doorways or windows."
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5f/En-us-chick.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/tʃ<b>ɪ</b>k/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-chick.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "i": {
+    "word": "ease",
+    "pron": "ease",
+    "glosses": [
+     "Lack of difficulty",
+     "To free from pain, worry"
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/79/En-us-ease.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>i</b>z/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-ease.ogg"
+     }
+    ]
+   },
+   "ɪ": {
+    "word": "is",
+    "pron": "is",
+    "glosses": [
+     "Alternative spelling of us.",
+     "he/she/it form of be (Used with past participles of verbs to form the passive voice.)"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5d/En-us-is.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ɪ</b>z/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-is.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "i": {
+    "word": "eat",
+    "pron": "eat",
+    "glosses": [
+     "To consume by putting it into the mouth and swallowing it.",
+     "Something to be eaten"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/4a/En-us-eat.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>i</b>t/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-eat.ogg"
+     }
+    ]
+   },
+   "ɪ": {
+    "word": "it",
+    "pron": "it",
+    "glosses": [
+     "The third-person singular neuter personal pronoun used to refer to an inanimate object, abstract entity",
+     "One who is neither a he nor a she",
+     "Most fashionable, popular"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/06/En-us-it.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ɪ</b>t/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-it.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "i": {
+    "word": "feast",
+    "pron": "feast",
+    "glosses": [
+     "A holiday, festival",
+     "To partake in a feast, or large meal."
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/96/En-us-feast.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/f<b>i</b>st/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-feast.ogg"
+     }
+    ]
+   },
+   "ɪ": {
+    "word": "fist",
+    "pron": "fist",
+    "glosses": [
+     "A hand with the fingers clenched or curled inward.",
+     "To strike with the fist.",
+     "To break wind."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/2e/En-us-fist.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/f<b>ɪ</b>st/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "Public domain",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-fist.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "i": {
+    "word": "feel",
+    "pron": "feel",
+    "glosses": [
+     "To become aware of through the skin",
+     "A perception experienced mainly or solely through the sense of touch."
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/6d/En-us-feel.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/f<b>i</b>l/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-feel.ogg"
+     }
+    ]
+   },
+   "ɪ": {
+    "word": "fill",
+    "pron": "fill",
+    "glosses": [
+     "To add contents to so that it is full.",
+     "A sufficient or more than sufficient amount.",
+     "One of the thills or shafts of a carriage."
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/ad/En-us-fill.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/f<b>ɪ</b>l/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-fill.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "i": {
+    "word": "feeling",
+    "pron": "feeling",
+    "glosses": [
+     "Emotionally sensitive.",
+     "Sensation, particularly through the skin.",
+     "-ing form of feel (To become aware of through the skin)"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/af/En-us-feeling.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈf<b>i</b>lɪŋ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-feeling.ogg"
+     }
+    ]
+   },
+   "ɪ": {
+    "word": "filling",
+    "pron": "filling",
+    "glosses": [
+     "Of food, that satisfies the appetite by filling the stomach.",
+     "Anything that is used to fill something.",
+     "-ing form of fill (To add contents to so that it is full.)"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/95/En-us-filling.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈf<b>ɪ</b>lɪŋ/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-filling.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "i": {
+    "word": "feet",
+    "pron": "feet",
+    "glosses": [
+     "plural of foot (A biological structure found in many animals that is used for locomotion and that is frequently a separate organ at the terminal part of the leg.)"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b5/En-us-feet.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/f<b>i</b>t/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-feet.ogg"
+     }
+    ]
+   },
+   "ɪ": {
+    "word": "fit",
+    "pron": "fit",
+    "glosses": [
+     "Suitable",
+     "To be suitable for.",
+     "The degree to which something fits."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d9/En-us-fit.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/f<b>ɪ</b>t/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "Public domain",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-fit.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "i": {
+    "word": "field",
+    "pron": "field",
+    "glosses": [
+     "A land area free of woodland, cities",
+     "To intercept or catch and play it."
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/74/En-us-field.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/f<b>i</b>ld/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-field.ogg"
+     }
+    ]
+   },
+   "ɪ": {
+    "word": "filled",
+    "pron": "filled",
+    "glosses": [
+     "Made full.",
+     "past participle of fill (To add contents to so that it is full.)"
+    ],
+    "highlight": [
+     2,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/01/En-us-filled.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/f<b>ɪ</b>ld/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-filled.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "i": {
+    "word": "heal",
+    "pron": "heal",
+    "glosses": [
+     "To make better from a disease, wound",
+     "A spell or ability that restores hit points or removes a status ailment."
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d9/En-us-heal.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/h<b>i</b>l/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-heal.ogg"
+     }
+    ]
+   },
+   "ɪ": {
+    "word": "hill",
+    "pron": "hill",
+    "glosses": [
+     "An elevated landmass smaller than a mountain.",
+     "To form into a heap or mound."
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/cb/En-us-hill.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/h<b>ɪ</b>l/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-hill.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "i": {
+    "word": "heel",
+    "pron": "heel",
+    "glosses": [
+     "The rear part of the foot, where it joins the leg.",
+     "To follow at somebody's heels",
+     "To incline to one side"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/39/En-us-heel.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/h<b>i</b>l/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-heel.ogg"
+     }
+    ]
+   },
+   "ɪ": {
+    "word": "hill",
+    "pron": "hill",
+    "glosses": [
+     "An elevated landmass smaller than a mountain.",
+     "To form into a heap or mound."
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/cb/En-us-hill.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/h<b>ɪ</b>l/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-hill.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "i": {
+    "word": "heels",
+    "pron": "heels",
+    "glosses": [
+     "High-heeled shoes.",
+     "plural of heel (The rear part of the foot, where it joins the leg.)"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e5/En-us-heels.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/h<b>i</b>lz/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-heels.ogg"
+     }
+    ]
+   },
+   "ɪ": {
+    "word": "hills",
+    "pron": "hills",
+    "glosses": [
+     "plural of hill (An elevated landmass smaller than a mountain.)",
+     "he/she/it form of hill (An elevated landmass smaller than a mountain.)"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b9/En-us-hills.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/h<b>ɪ</b>lz/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-hills.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "i": {
+    "word": "leak",
+    "pron": "leak",
+    "glosses": [
+     "A crack, crevice",
+     "To allow fluid or gas to pass through an opening that should be sealed."
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/61/En-us-leak.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/l<b>i</b>k/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "Public domain",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-leak.ogg"
+     }
+    ]
+   },
+   "ɪ": {
+    "word": "lick",
+    "pron": "lick",
+    "glosses": [
+     "To stroke with the tongue.",
+     "The act of licking",
+     "An instance or opportunity to earn money fast, usually by illegal means"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/1d/En-us-lick.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/l<b>ɪ</b>k/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-lick.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "i": {
+    "word": "leap",
+    "pron": "leap",
+    "glosses": [
+     "To jump.",
+     "The act of leaping or jumping.",
+     "Intercalary, bissextile."
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/07/En-us-leap.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/l<b>i</b>p/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-leap.ogg"
+     }
+    ]
+   },
+   "ɪ": {
+    "word": "lip",
+    "pron": "lip",
+    "glosses": [
+     "Either of the two fleshy protrusions around the opening of the mouth.",
+     "To touch or grasp with the lips"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/47/En-us-lip.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/l<b>ɪ</b>p/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-lip.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "i": {
+    "word": "least",
+    "pron": "least",
+    "glosses": [
+     "Chiefly used with abstract nouns",
+     "Smallest in amount or extent.",
+     "In a degree below all others"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/04/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-least.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/l<b>i</b>st/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-least.wav"
+     }
+    ]
+   },
+   "ɪ": {
+    "word": "list",
+    "pron": "list",
+    "glosses": [
+     "A strip of fabric, especially from the edge of a piece of cloth.",
+     "To create or recite a list.",
+     "A tilt to a building."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/ad/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-list.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/l<b>ɪ</b>st/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-list.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "i": {
+    "word": "leaving",
+    "pron": "leaving",
+    "glosses": [
+     "-ing form of leave (To cause or allow to remain as available)"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/31/En-us-leaving.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈl<b>i</b>vɪŋ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-leaving.ogg"
+     }
+    ]
+   },
+   "ɪ": {
+    "word": "living",
+    "pron": "living",
+    "glosses": [
+     "Having life",
+     "The state of being alive.",
+     "-ing form of live"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/43/En-us-living.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈl<b>ɪ</b>vɪŋ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-living.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "i": {
+    "word": "meal",
+    "pron": "meal",
+    "glosses": [
+     "Food that is prepared and eaten, usually at a specific time",
+     "The ground-up edible part of various grains, used as a basis of food or feed",
+     "A part"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/36/En-us-meal.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/m<b>i</b>l/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-meal.ogg"
+     }
+    ]
+   },
+   "ɪ": {
+    "word": "mill",
+    "pron": "mill",
+    "glosses": [
+     "A grinding apparatus for substances such as grains, seeds",
+     "To grind or otherwise process in a mill or other machine.",
+     "One thousandth of a US dollar, one-hundredth of a dime or one-tenth of a cent."
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/bb/En-us-mill.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/m<b>ɪ</b>l/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-mill.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "i": {
+    "word": "reach",
+    "pron": "reach",
+    "glosses": [
+     "To extend, stretch",
+     "The act of stretching or extending",
+     "Alternative form of riichi."
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/82/En-us-reach.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ɹ<b>i</b>tʃ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-reach.ogg"
+     }
+    ]
+   },
+   "ɪ": {
+    "word": "rich",
+    "pron": "rich",
+    "glosses": [
+     "Wealthy",
+     "The rich people of a society or the world collectively, the rich class of a society."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/45/En-us-rich.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ɹ<b>ɪ</b>tʃ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-rich.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "i": {
+    "word": "reed",
+    "pron": "reed",
+    "glosses": [
+     "Any of various types of tall stiff perennial grass-like plants growing together in groups near water.",
+     "To thatch.",
+     "past participle of ree"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5c/En-us-reed.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ɹ<b>i</b>d/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-reed.ogg"
+     }
+    ]
+   },
+   "ɪ": {
+    "word": "rid",
+    "pron": "rid",
+    "glosses": [
+     "Followed by of"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/53/En-us-rid.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ɹ<b>ɪ</b>d/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-rid.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "i": {
+    "word": "scenes",
+    "pron": "scenes",
+    "glosses": [
+     "plural of scene (The location of an event that attracts attention.)",
+     "he/she/it form of scene (The location of an event that attracts attention.)"
+    ],
+    "highlight": [
+     1,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b9/En-us-scenes.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/s<b>i</b>nz/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-scenes.ogg"
+     }
+    ]
+   },
+   "ɪ": {
+    "word": "sins",
+    "pron": "sins",
+    "glosses": [
+     "plural of sin (A violation of divine will or religious law.)",
+     "he/she/it form of sin (A violation of divine will or religious law.)"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f0/En-us-sins.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/s<b>ɪ</b>nz/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-sins.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "i": {
+    "word": "seat",
+    "pron": "seat",
+    "glosses": [
+     "A place in which to sit.",
+     "To put an object into a place where it will rest"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/21/En-us-seat.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/s<b>i</b>t/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-seat.ogg"
+     }
+    ]
+   },
+   "ɪ": {
+    "word": "sit",
+    "pron": "sit",
+    "glosses": [
+     "To be in a position in which the upper body is upright and supported by the buttocks.",
+     "An act of sitting.",
+     "Clipping of situation."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/40/En-us-sit.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/s<b>ɪ</b>t/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-sit.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "i": {
+    "word": "seek",
+    "pron": "seek",
+    "glosses": [
+     "To try to find",
+     "The operation of navigating through a stream."
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/6f/En-us-seek.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/s<b>i</b>k/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-seek.ogg"
+     }
+    ]
+   },
+   "ɪ": {
+    "word": "sick",
+    "pron": "sick",
+    "glosses": [
+     "In poor health",
+     "Vomit.",
+     "To vomit."
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/28/En-us-sick.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/s<b>ɪ</b>k/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-sick.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "i": {
+    "word": "sheep",
+    "pron": "sheep",
+    "glosses": [
+     "A woolly ruminant of the genus Ovis.",
+     "plural of shoop"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/05/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-sheep.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ʃ<b>i</b>p/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-sheep.wav"
+     }
+    ]
+   },
+   "ɪ": {
+    "word": "ship",
+    "pron": "ship",
+    "glosses": [
+     "A water-borne vessel generally larger than a boat.",
+     "To send by water-borne transport.",
+     "A romantic pairing of two or more characters or real people, especially one imagined by fans."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/fb/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-ship.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ʃ<b>ɪ</b>p/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-ship.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "i": {
+    "word": "sleep",
+    "pron": "sleep",
+    "glosses": [
+     "To rest in a state of reduced consciousness.",
+     "The state of reduced consciousness during which a human or animal rests in a daily rhythm."
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/82/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-sleep.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/sl<b>i</b>p/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-sleep.wav"
+     }
+    ]
+   },
+   "ɪ": {
+    "word": "slip",
+    "pron": "slip",
+    "glosses": [
+     "To lose one’s traction on a slippery surface",
+     "An act or instance of slipping.",
+     "A twig or shoot"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/05/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-slip.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/sl<b>ɪ</b>p/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-slip.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "i": {
+    "word": "steel",
+    "pron": "steel",
+    "glosses": [
+     "An artificial metal produced from iron, harder and more elastic than elemental iron",
+     "Made of steel.",
+     "To edge, cover"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/08/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-steel.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/st<b>i</b>l/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-steel.wav"
+     }
+    ]
+   },
+   "ɪ": {
+    "word": "still",
+    "pron": "still",
+    "glosses": [
+     "Not moving",
+     "Without motion.",
+     "A period of calm or silence."
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/97/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-still.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/st<b>ɪ</b>l/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-still.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  }
+ ]
+}

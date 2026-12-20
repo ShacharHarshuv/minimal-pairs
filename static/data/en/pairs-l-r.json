@@ -1,0 +1,1406 @@
+{
+ "drillId": "en-l-r",
+ "contrast": [
+  "l",
+  "ɹ"
+ ],
+ "source": "IPA from CMUdict (Carnegie Mellon University, BSD licence), converted to IPA by rule; definitions from Wiktionary via kaikki.org — CC BY-SA 4.0; recordings from Wikimedia Commons (Lingua Libre and Wiktionary contributors), credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 1,
+   "wordInitial": false,
+   "l": {
+    "word": "belly",
+    "pron": "belly",
+    "glosses": [
+     "The abdomen.",
+     "To position one’s belly"
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/69/En-us-belly.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈbɛ<b>l</b>i/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-belly.ogg"
+     }
+    ]
+   },
+   "ɹ": {
+    "word": "bury",
+    "pron": "bury",
+    "glosses": [
+     "To kill or murder.",
+     "A borough"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/4a/En-us-bury.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈbɛ<b>ɹ</b>i/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-bury.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "l": {
+    "word": "blow",
+    "pron": "blow",
+    "glosses": [
+     "To produce an air current.",
+     "A strong wind.",
+     "Used to express displeasure or frustration."
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/6c/LL-Q1860_%28eng%29-Wodencafe-blow.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/b<b>l</b>oʊ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-blow.wav"
+     }
+    ]
+   },
+   "ɹ": {
+    "word": "bro",
+    "pron": "bro",
+    "glosses": [
+     "Brother."
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/20/LL-Q1860_%28eng%29-Wodencafe-bro.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/b<b>ɹ</b>oʊ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-bro.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "l": {
+    "word": "climb",
+    "pron": "climb",
+    "glosses": [
+     "To traverse a slope or contour, either upwards or downwards.",
+     "An act of climbing."
+    ],
+    "highlight": [
+     1,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/ea/En-us-climb.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/k<b>l</b>aɪm/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-climb.ogg"
+     }
+    ]
+   },
+   "ɹ": {
+    "word": "crime",
+    "pron": "crime",
+    "glosses": [
+     "A specific act committed in violation of the law, especially criminal law.",
+     "To subject to disciplinary punishment."
+    ],
+    "highlight": [
+     1,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/32/En-us-crime.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/k<b>ɹ</b>aɪm/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-crime.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "l": {
+    "word": "cloud",
+    "pron": "cloud",
+    "glosses": [
+     "A visible mass of water droplets suspended in the air.",
+     "To become foggy or gloomy, or obscured from sight."
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/ec/LL-Q1860_%28eng%29-Wodencafe-cloud.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/k<b>l</b>aʊd/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-cloud.wav"
+     }
+    ]
+   },
+   "ɹ": {
+    "word": "crowd",
+    "pron": "crowd",
+    "glosses": [
+     "To press forward",
+     "A group of people congregated or collected into a close body without order."
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/49/LL-Q1860_%28eng%29-Wodencafe-crowd.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/k<b>ɹ</b>aʊd/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-crowd.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "l": {
+    "word": "flesh",
+    "pron": "flesh",
+    "glosses": [
+     "The soft tissue of the body, especially muscle and fat.",
+     "To reward with flesh of the animal killed, to excite it for further hunting"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/72/En-us-flesh.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/f<b>l</b>ɛʃ/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-flesh.ogg"
+     }
+    ]
+   },
+   "ɹ": {
+    "word": "fresh",
+    "pron": "fresh",
+    "glosses": [
+     "Newly produced or obtained",
+     "Recently",
+     "A rush of water, along a river or onto the land"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/33/En-us-fresh.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/f<b>ɹ</b>ɛʃ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-fresh.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "l": {
+    "word": "glass",
+    "pron": "glass",
+    "glosses": [
+     "An amorphous solid, often transparent substance",
+     "To fit with glass"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/15/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-glass.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ɡ<b>l</b>æs/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-glass.wav"
+     }
+    ]
+   },
+   "ɹ": {
+    "word": "grass",
+    "pron": "grass",
+    "glosses": [
+     "Any plant of the family Poaceae, characterized by leaves that arise from nodes in the stem and leaf bases that wrap around the stem",
+     "To lay out on the grass"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/4a/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-grass.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ɡ<b>ɹ</b>æs/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-grass.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "l": {
+    "word": "la",
+    "pron": "la",
+    "glosses": [
+     "A syllable used in solfège to represent the sixth note of a major scale.",
+     "Represents the sound of music or singing.",
+     "Prefixed to the name of a woman, with ironic effect."
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/13/En-us-la.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>l</b>ɑ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-la.ogg"
+     }
+    ]
+   },
+   "ɹ": {
+    "word": "raw",
+    "pron": "raw",
+    "glosses": [
+     "Not cooked.",
+     "Without a condom.",
+     "An unprocessed sugar"
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5a/En-us-raw.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>ɹ</b>ɑ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "Public domain",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-raw.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "l": {
+    "word": "lamb",
+    "pron": "lamb",
+    "glosses": [
+     "A young sheep",
+     "Of a sheep, to give birth."
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c0/En-us-lamb.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>l</b>æm/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-lamb.ogg"
+     }
+    ]
+   },
+   "ɹ": {
+    "word": "ram",
+    "pron": "ram",
+    "glosses": [
+     "A male sheep, typically uncastrated.",
+     "To collide with, usually with the intention of damaging it or disabling its function.",
+     "Rancid"
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/bd/En-us-ram.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>ɹ</b>æm/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-ram.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "l": {
+    "word": "lane",
+    "pron": "lane",
+    "glosses": [
+     "A road, street"
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/02/En-us-lane.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>l</b>eɪn/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-lane.ogg"
+     }
+    ]
+   },
+   "ɹ": {
+    "word": "rain",
+    "pron": "rain",
+    "glosses": [
+     "Condensed water falling from a cloud.",
+     "To have rain fall from the sky."
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/95/En-us-rain.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ɹ</b>eɪn/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-rain.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "l": {
+    "word": "late",
+    "pron": "late",
+    "glosses": [
+     "Near the end of a period of time.",
+     "A shift that takes place late in the day or at night.",
+     "After a deadline has passed, past a designated time."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b2/En-us-late.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>l</b>eɪt/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-late.ogg"
+     }
+    ]
+   },
+   "ɹ": {
+    "word": "rate",
+    "pron": "rate",
+    "glosses": [
+     "The proportional relationship between one amount, value etc. and another.",
+     "To assign or be assigned a particular rank or level."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/cf/En-us-rate.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ɹ</b>eɪt/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-rate.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "l": {
+    "word": "lay",
+    "pron": "lay",
+    "glosses": [
+     "To place down in a position of rest, or in a horizontal position.",
+     "Arrangement or relationship",
+     "A lake."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8a/LL-Q1860_%28eng%29-Wodencafe-lay.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>l</b>eɪ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-lay.wav"
+     }
+    ]
+   },
+   "ɹ": {
+    "word": "ray",
+    "pron": "ray",
+    "glosses": [
+     "A beam of light or radiation.",
+     "To emit something as if in rays.",
+     "Any of the superorder Batoidea of marine fish with flat bodies, large wing-like fins"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/eb/LL-Q1860_%28eng%29-Wodencafe-ray.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ɹ</b>eɪ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-ray.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "l": {
+    "word": "led",
+    "pron": "led",
+    "glosses": [
+     "Under somebody's control or leadership.",
+     "past participle of lead"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7b/LL-Q1860_%28eng%29-Wodencafe-led.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>l</b>ɛd/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-led.wav"
+     }
+    ]
+   },
+   "ɹ": {
+    "word": "red",
+    "pron": "red",
+    "glosses": [
+     "The color of the setting sun, blood",
+     "Of a red hue.",
+     "Used to indicate that the speaker wishes current sexual activity to stop immediately."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/86/LL-Q1860_%28eng%29-Wodencafe-red.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ɹ</b>ɛd/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-red.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "l": {
+    "word": "lied",
+    "pron": "lied",
+    "glosses": [
+     "An art song, usually sung solo in German and accompanied on the piano.",
+     "past participle of lie (To rest in a horizontal position on a surface.)"
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/6f/LL-Q1860_%28eng%29-Wodencafe-lied.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>l</b>aɪd/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-lied.wav"
+     }
+    ]
+   },
+   "ɹ": {
+    "word": "ride",
+    "pron": "ride",
+    "glosses": [
+     "To transport oneself by sitting on and directing a horse, later also a bicycle etc.",
+     "An instance of riding."
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/41/LL-Q1860_%28eng%29-Wodencafe-ride.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ɹ</b>aɪd/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-ride.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "l": {
+    "word": "lies",
+    "pron": "lies",
+    "glosses": [
+     "Great, wonderful",
+     "plural of lie (To rest in a horizontal position on a surface.)",
+     "he/she/it form of lie (To rest in a horizontal position on a surface.)"
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/26/En-us-lies.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>l</b>aɪz/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-lies.ogg"
+     }
+    ]
+   },
+   "ɹ": {
+    "word": "rise",
+    "pron": "rise",
+    "glosses": [
+     "To move upwards.",
+     "The process of or an action or instance of moving upwards or becoming greater.",
+     "Alternative form of rice."
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/de/En-us-rise.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ɹ</b>aɪz/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-rise.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "l": {
+    "word": "light",
+    "pron": "light",
+    "glosses": [
+     "Electromagnetic radiation in the wavelength range visible to the human eye",
+     "To start.",
+     "Having light"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/19/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-light.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>l</b>aɪt/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-light.wav"
+     }
+    ]
+   },
+   "ɹ": {
+    "word": "right",
+    "pron": "right",
+    "glosses": [
+     "Designating the side of the body which is positioned to the east if one is facing north, the side on which the heart is not located in most humans. This arrow points to the reader's right",
+     "On the right side.",
+     "Yes, that is correct"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/cd/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-right.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ɹ</b>aɪt/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-right.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "l": {
+    "word": "lighter",
+    "pron": "lighter",
+    "glosses": [
+     "A person who lights a thing.",
+     "A boat, usually a flat-bottomed barge",
+     "To load or unload, or transfer"
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b1/En-us-lighter.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>l</b>aɪtɚ/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-lighter.ogg"
+     }
+    ]
+   },
+   "ɹ": {
+    "word": "writer",
+    "pron": "writer",
+    "glosses": [
+     "A person who writes, or produces literary work"
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/75/En-us-writer.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>ɹ</b>aɪtɚ/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-writer.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "l": {
+    "word": "lights",
+    "pron": "lights",
+    "glosses": [
+     "The lungs, now chiefly of an animal.",
+     "plural of light (Electromagnetic radiation in the wavelength range visible to the human eye)",
+     "he/she/it form of light (Electromagnetic radiation in the wavelength range visible to the human eye)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e5/LL-Q1860_%28eng%29-Wodencafe-lights.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>l</b>aɪts/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-lights.wav"
+     }
+    ]
+   },
+   "ɹ": {
+    "word": "rights",
+    "pron": "rights",
+    "glosses": [
+     "plural of right (Designating the side of the body which is positioned to the east if one is facing north, the side on which the heart is not located in most humans. This arrow points to the reader's right)",
+     "he/she/it form of right (Designating the side of the body which is positioned to the east if one is facing north, the side on which the heart is not located in most humans. This arrow points to the reader's right)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/db/LL-Q1860_%28eng%29-Wodencafe-rights.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ɹ</b>aɪts/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-rights.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "l": {
+    "word": "lip",
+    "pron": "lip",
+    "glosses": [
+     "Either of the two fleshy protrusions around the opening of the mouth.",
+     "To touch or grasp with the lips"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/47/En-us-lip.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>l</b>ɪp/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-lip.ogg"
+     }
+    ]
+   },
+   "ɹ": {
+    "word": "rip",
+    "pron": "rip",
+    "glosses": [
+     "To divide or separate the parts of, by cutting or tearing",
+     "A tear.",
+     "A handful of unthreshed grain."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d8/En-us-rip.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>ɹ</b>ɪp/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-rip.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "l": {
+    "word": "liver",
+    "pron": "liver",
+    "glosses": [
+     "A large organ in the body that stores and metabolizes nutrients, destroys toxins and produces bile. It is responsible for thousands of biochemical reactions.",
+     "Of the colour of liver.",
+     "comparative of live"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/76/LL-Q1860_%28eng%29-Wodencafe-liver.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>l</b>ɪvɚ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-liver.wav"
+     }
+    ]
+   },
+   "ɹ": {
+    "word": "river",
+    "pron": "river",
+    "glosses": [
+     "A large and often winding stream which drains a land mass, carrying water down from higher areas to a lower point",
+     "To improve one’s hand to beat another player on the final card in a poker game.",
+     "One who rives or splits."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b1/LL-Q1860_%28eng%29-Wodencafe-river.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈ<b>ɹ</b>ɪvɚ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-river.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "l": {
+    "word": "lo",
+    "pron": "lo",
+    "glosses": [
+     "look, see",
+     "Informal spelling of low.",
+     "Clipping of hello."
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/2d/En-us-lo.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>l</b>oʊ/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-lo.ogg"
+     }
+    ]
+   },
+   "ɹ": {
+    "word": "row",
+    "pron": "row",
+    "glosses": [
+     "A line of objects, often regularly spaced",
+     "To propel over water using oars.",
+     "An act or instance of rowing."
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/4b/En-us-row.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ɹ</b>oʊ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-row.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "l": {
+    "word": "lock",
+    "pron": "lock",
+    "glosses": [
+     "Something used for fastening, which can only be opened with a key or combination.",
+     "To become fastened in place.",
+     "A tuft or length of hair, wool"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/51/LL-Q1860_%28eng%29-Wodencafe-lock.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>l</b>ɑk/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-lock.wav"
+     }
+    ]
+   },
+   "ɹ": {
+    "word": "rock",
+    "pron": "rock",
+    "glosses": [
+     "The naturally occurring aggregate of solid mineral matter that constitutes a significant part of the earth's crust.",
+     "To pelt with rocks",
+     "To move gently back and forth."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/38/LL-Q1860_%28eng%29-Wodencafe-rock.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ɹ</b>ɑk/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-rock.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "l": {
+    "word": "long",
+    "pron": "long",
+    "glosses": [
+     "Having much distance in space from one end to the other.",
+     "A long vowel.",
+     "To take a long position in."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7c/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-long.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>l</b>ɔŋ/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-long.wav"
+     }
+    ]
+   },
+   "ɹ": {
+    "word": "wrong",
+    "pron": "wrong",
+    "glosses": [
+     "Incorrect or untrue.",
+     "In a way that isn't right",
+     "Something that is immoral or not good."
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/45/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-wrong.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ɹ</b>ɔŋ/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-wrong.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "l": {
+    "word": "low",
+    "pron": "low",
+    "glosses": [
+     "Situated close to, or even below",
+     "A low point or position, literally or figuratively.",
+     "Close to the ground."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c0/En-us-low.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>l</b>oʊ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-low.ogg"
+     }
+    ]
+   },
+   "ɹ": {
+    "word": "row",
+    "pron": "row",
+    "glosses": [
+     "A line of objects, often regularly spaced",
+     "To propel over water using oars.",
+     "An act or instance of rowing."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/4b/En-us-row.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ɹ</b>oʊ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-row.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "l": {
+    "word": "miller",
+    "pron": "miller",
+    "glosses": [
+     "A person who owns or operates a mill, especially a flourmill."
+    ],
+    "highlight": [
+     2,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a1/En-us-miller.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈmɪ<b>l</b>ɚ/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-miller.ogg"
+     }
+    ]
+   },
+   "ɹ": {
+    "word": "mirror",
+    "pron": "mirror",
+    "glosses": [
+     "A smooth surface, usually made of glass with reflective material painted on the underside",
+     "To reflect, as in a mirror."
+    ],
+    "highlight": [
+     2,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f4/En-us-mirror.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈmɪ<b>ɹ</b>ɚ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-mirror.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "l": {
+    "word": "play",
+    "pron": "play",
+    "glosses": [
+     "To act in a manner such that one has fun",
+     "Activity for amusement only, especially among the young."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/0b/LL-Q1860_%28eng%29-Wodencafe-play.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/p<b>l</b>eɪ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-play.wav"
+     }
+    ]
+   },
+   "ɹ": {
+    "word": "pray",
+    "pron": "pray",
+    "glosses": [
+     "To direct words, thoughts",
+     "Alternative form of pray tell."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/98/LL-Q1860_%28eng%29-Wodencafe-pray.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/p<b>ɹ</b>eɪ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-pray.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  }
+ ]
+}

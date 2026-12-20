@@ -79,7 +79,8 @@ jobs:
           R2_BUCKET_NAME: ${{ secrets.R2_BUCKET_NAME }}
           # Optional: a contact for Wikimedia's robot policy; without it downloads are throttled hard.
           WIKIMEDIA_CONTACT: ${{ secrets.WIKIMEDIA_CONTACT }}
-        run: npm run build:pairs -- --lang ${{ matrix.lang }}
+        # Wikimedia clips are streamed from Commons, not downloaded (see README).
+        run: npm run build:pairs -- --lang ${{ matrix.lang }} ${{ matrix.lang != 'ko' && '--no-download' || '' }}
 
       - name: Verify every clip is on R2
         env:

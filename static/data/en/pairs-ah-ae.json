@@ -1,0 +1,1411 @@
+{
+ "drillId": "en-ah-ae",
+ "contrast": [
+  "ɑ",
+  "æ"
+ ],
+ "source": "IPA from CMUdict (Carnegie Mellon University, BSD licence), converted to IPA by rule; definitions from Wiktionary via kaikki.org — CC BY-SA 4.0; recordings from Wikimedia Commons (Lingua Libre and Wiktionary contributors), credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 2,
+   "wordInitial": false,
+   "ɑ": {
+    "word": "adopt",
+    "pron": "adopt",
+    "glosses": [
+     "To take voluntarily to be in the place of, or as",
+     "Clipping of adoptable."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/94/En-us-adopt.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/əˈd<b>ɑ</b>pt/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-adopt.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "adapt",
+    "pron": "adapt",
+    "glosses": [
+     "To make suitable",
+     "Adapted"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/1f/En-us-adapt.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/əˈd<b>æ</b>pt/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-adapt.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "ɑ": {
+    "word": "adopted",
+    "pron": "adopted",
+    "glosses": [
+     "Having been received into a relationship through adoption",
+     "past participle of adopt (To take voluntarily to be in the place of, or as)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/4b/En-us-adopted.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/əˈd<b>ɑ</b>ptɪd/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-adopted.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "adapted",
+    "pron": "adapted",
+    "glosses": [
+     "Having been subject to an alteration or change to fit a different circumstance or medium.",
+     "past participle of adapt (To make suitable)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b3/En-us-adapted.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/əˈd<b>æ</b>ptɪd/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-adapted.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɑ": {
+    "word": "bond",
+    "pron": "bond",
+    "glosses": [
+     "A document constituting evidence of a long-term debt, by which the bond issuer is obliged to pay interest when due",
+     "To connect, secure or tie with a bond",
+     "A peasant"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/00/En-us-bond.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/b<b>ɑ</b>nd/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-bond.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "band",
+    "pron": "band",
+    "glosses": [
+     "A strip of material wrapped around things to hold them together.",
+     "To fasten with a band.",
+     "A group of musicians who perform together as an ensemble"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/63/En-us-band.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/b<b>æ</b>nd/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-band.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɑ": {
+    "word": "bonds",
+    "pron": "bonds",
+    "glosses": [
+     "imprisonment, captivity",
+     "plural of bond (A document constituting evidence of a long-term debt, by which the bond issuer is obliged to pay interest when due)",
+     "he/she/it form of bond (A document constituting evidence of a long-term debt, by which the bond issuer is obliged to pay interest when due)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/72/En-us-bonds.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/b<b>ɑ</b>ndz/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-bonds.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "bands",
+    "pron": "bands",
+    "glosses": [
+     "plural of band (A strip of material wrapped around things to hold them together.)",
+     "he/she/it form of band (A strip of material wrapped around things to hold them together.)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8d/En-us-bands.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/b<b>æ</b>ndz/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-bands.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɑ": {
+    "word": "bottle",
+    "pron": "bottle",
+    "glosses": [
+     "A container, typically made of glass or plastic and having a tapered neck",
+     "To seal into a bottle for later consumption. Also fig."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/ad/En-us-bottle.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈb<b>ɑ</b>təl/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-bottle.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "battle",
+    "pron": "battle",
+    "glosses": [
+     "A contest, a struggle.",
+     "To join in battle",
+     "Of grass or pasture"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d5/En-us-battle.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈb<b>æ</b>təl/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-battle.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɑ": {
+    "word": "box",
+    "pron": "box",
+    "glosses": [
+     "A cuboid space",
+     "To place inside a box",
+     "Any of various evergreen shrubs or trees of genus Buxus, especially common box"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/95/En-us-box.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/b<b>ɑ</b>ks/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-box.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "backs",
+    "pron": "backs",
+    "glosses": [
+     "plural of back (At or near the rear.)",
+     "he/she/it form of back (At or near the rear.)"
+    ],
+    "highlight": [
+     1,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/0c/En-us-backs.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/b<b>æ</b>ks/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-backs.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "ɑ": {
+    "word": "chop",
+    "pron": "chop",
+    "glosses": [
+     "A cut of meat, often containing a section of a rib.",
+     "To cut into pieces with short, vigorous cutting motions.",
+     "To chap or crack."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/24/En-us-chop.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/tʃ<b>ɑ</b>p/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-chop.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "chap",
+    "pron": "chap",
+    "glosses": [
+     "A man, a fellow.",
+     "Of the skin, to split or flake due to cold weather or dryness.",
+     "A cleft, crack"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/16/En-us-chap.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/tʃ<b>æ</b>p/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-chap.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɑ": {
+    "word": "cob",
+    "pron": "cob",
+    "glosses": [
+     "A corncob.",
+     "To construct using mud blocks or to seal a wall using mud or an artificial equivalent.",
+     "To beat with a flat instrument"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/6b/En-us-cob.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/k<b>ɑ</b>b/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-cob.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "cab",
+    "pron": "cab",
+    "glosses": [
+     "A compartment at the front of a truck or train for the driver.",
+     "To travel by taxicab.",
+     "A former Hebrew unit of volume, about equal to 1.3 L as a dry measure or 1.25 L as a liquid measure."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/af/En-us-cab.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/k<b>æ</b>b/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-cab.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɑ": {
+    "word": "cot",
+    "pron": "cot",
+    "glosses": [
+     "A simple bed, especially one for portable or temporary purposes.",
+     "A pen, coop",
+     "A small, crudely-formed boat."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/78/En-us-cot.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/k<b>ɑ</b>t/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-cot.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "cat",
+    "pron": "cat",
+    "glosses": [
+     "A mammal of the family Felidae.",
+     "To hoist by its ring so that it hangs at the cathead.",
+     "A program and command in Unix that reads one or more files and directs their content to the standard output."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/46/En-us-cat.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/k<b>æ</b>t/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-cat.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɑ": {
+    "word": "don",
+    "pron": "don",
+    "glosses": [
+     "A university professor, particularly one at Oxford or Cambridge.",
+     "To put on clothing",
+     "Alternative form of don't"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f8/En-us-don.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/d<b>ɑ</b>n/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-don.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "dan",
+    "pron": "dan",
+    "glosses": [
+     "A small truck or sledge used in coal mines.",
+     "A rank of black belt in martial arts.",
+     "Synonym of picul"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/37/En-us-dan.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/d<b>æ</b>n/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-dan.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɑ": {
+    "word": "foster",
+    "pron": "foster",
+    "glosses": [
+     "Providing parental care to children not related to oneself.",
+     "A foster parent.",
+     "To nurture or bring up offspring, or to provide similar parental care to an unrelated child."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b1/En-us-foster.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈf<b>ɑ</b>stɚ/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-foster.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "faster",
+    "pron": "faster",
+    "glosses": [
+     "One who fasts, or voluntarily refrains from eating.",
+     "comparative of fast (Firm against attack)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7c/En-us-faster.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈf<b>æ</b>stɚ/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-faster.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɑ": {
+    "word": "fox",
+    "pron": "fox",
+    "glosses": [
+     "Any member of the genus Vulpes",
+     "To trick, fool or outwit by cunning or ingenuity."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/99/En-us-fox.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/f<b>ɑ</b>ks/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-fox.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "fax",
+    "pron": "fax",
+    "glosses": [
+     "The face.",
+     "Ellipsis of fax machine transmitted by telephone)",
+     "To send a document by means of a fax machine."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/cc/En-us-fax.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/f<b>æ</b>ks/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-fax.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɑ": {
+    "word": "hot",
+    "pron": "hot",
+    "glosses": [
+     "Having or giving off a high temperature.",
+     "Hotly",
+     "To heat"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/28/En-us-hot.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/h<b>ɑ</b>t/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-hot.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "hat",
+    "pron": "hat",
+    "glosses": [
+     "A covering for the head, often in the approximate form of a cone",
+     "To place a hat on."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8b/En-us-hat.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/h<b>æ</b>t/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-hat.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɑ": {
+    "word": "lock",
+    "pron": "lock",
+    "glosses": [
+     "Something used for fastening, which can only be opened with a key or combination.",
+     "To become fastened in place.",
+     "A tuft or length of hair, wool"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/73/En-us-lock.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/l<b>ɑ</b>k/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-lock.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "lack",
+    "pron": "lack",
+    "glosses": [
+     "A deficiency or need",
+     "To be without, not to have"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/62/En-us-lack.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/l<b>æ</b>k/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-lack.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɑ": {
+    "word": "mop",
+    "pron": "mop",
+    "glosses": [
+     "An implement for washing floors or similar, made of a piece of cloth",
+     "To rub, scrub",
+     "A made-up face"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/68/En-us-mop.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/m<b>ɑ</b>p/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-mop.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "map",
+    "pron": "map",
+    "glosses": [
+     "A visual representation of an area, whether real or imaginary",
+     "To represent by means of a map."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e0/En-us-map.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/m<b>æ</b>p/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-map.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɑ": {
+    "word": "non",
+    "pron": "non",
+    "glosses": [
+     "A non-Muslim citizen."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/4c/En-us-non.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/n<b>ɑ</b>n/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-non.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "nan",
+    "pron": "nan",
+    "glosses": [
+     "Synonym of nursemaid.",
+     "Alternative spelling of naan."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5b/En-us-nan.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/n<b>æ</b>n/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-nan.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ɑ": {
+    "word": "odd",
+    "pron": "odd",
+    "glosses": [
+     "Differing from what is usual, ordinary or expected.",
+     "Something left over, not forming part of a set."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/0c/En-us-odd.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ɑ</b>d/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-odd.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "add",
+    "pron": "add",
+    "glosses": [
+     "To join or unite so as to increase the number, augment the quantity",
+     "The addition of a song to a station's playlist."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/69/En-us-add.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>æ</b>d/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-add.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ɑ": {
+    "word": "odd",
+    "pron": "odd",
+    "glosses": [
+     "Differing from what is usual, ordinary or expected.",
+     "Something left over, not forming part of a set."
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/0c/En-us-odd.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ɑ</b>d/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-odd.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "ad",
+    "pron": "ad",
+    "glosses": [
+     "Clipping of advertisement.",
+     "Advantage",
+     "to, toward"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b5/En-us-ad.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>æ</b>d/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-ad.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ɑ": {
+    "word": "opt",
+    "pron": "opt",
+    "glosses": [
+     "To choose"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/6c/En-us-opt.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>ɑ</b>pt/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-opt.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "apt",
+    "pron": "apt",
+    "glosses": [
+     "Suitable",
+     "Abbreviation of apartment."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/28/En-us-apt.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>æ</b>pt/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-apt.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɑ": {
+    "word": "pot",
+    "pron": "pot",
+    "glosses": [
+     "A flat-bottomed vessel used for cooking food, possibly excluding saucepans.",
+     "To put into a pot.",
+     "Marijuana."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/fe/En-us-pot.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/p<b>ɑ</b>t/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-pot.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "pat",
+    "pron": "pat",
+    "glosses": [
+     "The sound of a light slap or tap with a soft flat object, especially of a footstep.",
+     "To tap the flat of one's hand on a person or thing.",
+     "Exactly suitable, fitting"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5b/En-us-pat.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/p<b>æ</b>t/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-pat.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɑ": {
+    "word": "rock",
+    "pron": "rock",
+    "glosses": [
+     "The naturally occurring aggregate of solid mineral matter that constitutes a significant part of the earth's crust.",
+     "To pelt with rocks",
+     "To move gently back and forth."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/25/En-us-rock.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ɹ<b>ɑ</b>k/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-rock.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "rack",
+    "pron": "rack",
+    "glosses": [
+     "A series of one or more shelves, stacked one above the other.",
+     "To place in or hang on a rack.",
+     "To drive"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/ad/En-us-rack.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ɹ<b>æ</b>k/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-rack.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɑ": {
+    "word": "rot",
+    "pron": "rot",
+    "glosses": [
+     "To suffer decomposition due to biological action, especially by fungi or bacteria.",
+     "The process of becoming rotten"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/04/En-us-rot.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ɹ<b>ɑ</b>t/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-rot.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "rat",
+    "pron": "rat",
+    "glosses": [
+     "Any of the numerous members of several rodent families that usually have short limbs, a pointy snout",
+     "To hunt or kill rats.",
+     "Damn, drat"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/96/En-us-rat.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ɹ<b>æ</b>t/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-rat.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɑ": {
+    "word": "sock",
+    "pron": "sock",
+    "glosses": [
+     "A knitted or woven covering for the foot.",
+     "The sound of a punch or powerful blow.",
+     "To hit or strike violently"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/ab/En-us-sock.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/s<b>ɑ</b>k/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-sock.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "sack",
+    "pron": "sack",
+    "glosses": [
+     "A bag",
+     "To put in a sack or sacks.",
+     "Alternative spelling of sac."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/06/En-us-sack.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/s<b>æ</b>k/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-sack.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɑ": {
+    "word": "sod",
+    "pron": "sod",
+    "glosses": [
+     "The stratum of the surface of the soil which is filled with the roots of grass, or any portion of that surface",
+     "To cover with sod.",
+     "Sodden"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/03/En-us-sod.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/s<b>ɑ</b>d/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-sod.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "sad",
+    "pron": "sad",
+    "glosses": [
+     "Feeling sorrow",
+     "Expressing contempt, ridicule or disgust",
+     "Alternative form of saad."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/51/En-us-sad.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/s<b>æ</b>d/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-sad.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɑ": {
+    "word": "solid",
+    "pron": "solid",
+    "glosses": [
+     "That can be picked up or held, having a texture",
+     "Solidly.",
+     "A substance in the fundamental state of matter that retains its size and shape without need of a container."
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/4b/En-us-solid.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈs<b>ɑ</b>ləd/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-solid.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "salad",
+    "pron": "salad",
+    "glosses": [
+     "A food consisting principally of raw vegetables, other savoury ingredients"
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/cd/En-us-salad.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈs<b>æ</b>ləd/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-salad.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  }
+ ]
+}

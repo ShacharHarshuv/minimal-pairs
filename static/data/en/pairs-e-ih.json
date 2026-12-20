@@ -1,0 +1,1416 @@
+{
+ "drillId": "en-e-ih",
+ "contrast": [
+  "ɛ",
+  "ɪ"
+ ],
+ "source": "IPA from CMUdict (Carnegie Mellon University, BSD licence), converted to IPA by rule; definitions from Wiktionary via kaikki.org — CC BY-SA 4.0; recordings from Wikimedia Commons (Lingua Libre and Wiktionary contributors), credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 2,
+   "wordInitial": false,
+   "ɛ": {
+    "word": "bear",
+    "pron": "bear",
+    "glosses": [
+     "A large, generally omnivorous mammal of the family Ursidae",
+     "To endeavour to depress the price of, or prices in.",
+     "Characterized by declining prices in securities markets or by belief that the prices will fall."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c7/En-us-bear.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/b<b>ɛ</b>ɹ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-bear.ogg"
+     }
+    ]
+   },
+   "ɪ": {
+    "word": "beer",
+    "pron": "beer",
+    "glosses": [
+     "An alcoholic drink fermented from starch material, commonly barley malt",
+     "To give beer to."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/2f/En-us-beer.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/b<b>ɪ</b>ɹ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-beer.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɛ": {
+    "word": "beg",
+    "pron": "beg",
+    "glosses": [
+     "To request the help of someone, often in the form of money.",
+     "The act of begging",
+     "Alternative form of bey."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/82/En-us-beg.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/b<b>ɛ</b>ɡ/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-beg.ogg"
+     }
+    ]
+   },
+   "ɪ": {
+    "word": "big",
+    "pron": "big",
+    "glosses": [
+     "Of great size, large.",
+     "In a loud manner.",
+     "Someone or something that is large in stature."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/96/En-us-big.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/b<b>ɪ</b>ɡ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-big.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɛ": {
+    "word": "bell",
+    "pron": "bell",
+    "glosses": [
+     "A percussive instrument made of metal or other hard material, typically but not always in the shape of an inverted cup with a flared rim",
+     "To attach a bell to.",
+     "To bellow or roar."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d6/En-us-bell.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/b<b>ɛ</b>l/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-bell.ogg"
+     }
+    ]
+   },
+   "ɪ": {
+    "word": "bill",
+    "pron": "bill",
+    "glosses": [
+     "A written list or inventory.",
+     "To advertise by a bill or public notice.",
+     "The beak of a bird, especially when small or flattish"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f9/En-us-bill.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/b<b>ɪ</b>l/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-bill.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɛ": {
+    "word": "bells",
+    "pron": "bells",
+    "glosses": [
+     "Ship's bells",
+     "plural of bell (A percussive instrument made of metal or other hard material, typically but not always in the shape of an inverted cup with a flared rim)",
+     "he/she/it form of bell (A percussive instrument made of metal or other hard material, typically but not always in the shape of an inverted cup with a flared rim)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/99/En-us-bells.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/b<b>ɛ</b>lz/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-bells.ogg"
+     }
+    ]
+   },
+   "ɪ": {
+    "word": "bills",
+    "pron": "bills",
+    "glosses": [
+     "plural of bill (A written list or inventory.)",
+     "he/she/it form of bill (A written list or inventory.)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/fa/En-us-bills.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/b<b>ɪ</b>lz/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-bills.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɛ": {
+    "word": "belly",
+    "pron": "belly",
+    "glosses": [
+     "The abdomen.",
+     "To position one’s belly"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/69/En-us-belly.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈb<b>ɛ</b>li/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-belly.ogg"
+     }
+    ]
+   },
+   "ɪ": {
+    "word": "billy",
+    "pron": "billy",
+    "glosses": [
+     "A fellow, companion",
+     "A highwayman's club, billy club."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/80/En-us-billy.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈb<b>ɪ</b>li/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-billy.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɛ": {
+    "word": "belt",
+    "pron": "belt",
+    "glosses": [
+     "A band worn around the waist to hold clothing to one's body, hold weapons",
+     "To fasten a belt on"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e0/En-us-belt.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/b<b>ɛ</b>lt/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-belt.ogg"
+     }
+    ]
+   },
+   "ɪ": {
+    "word": "built",
+    "pron": "built",
+    "glosses": [
+     "well-built, muscular or toned.",
+     "past participle of build (To form by combining materials or parts.)"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/1e/En-us-built.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/b<b>ɪ</b>lt/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-built.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɛ": {
+    "word": "bet",
+    "pron": "bet",
+    "glosses": [
+     "A wager, an agreement between two parties that a stake will be paid by the loser to the winner.",
+     "To stake or pledge upon the outcome of an event",
+     "Expression of general agreement or acceptance."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/98/En-us-bet.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/b<b>ɛ</b>t/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-bet.ogg"
+     }
+    ]
+   },
+   "ɪ": {
+    "word": "bit",
+    "pron": "bit",
+    "glosses": [
+     "A small amount of something.",
+     "To put a bridle upon",
+     "Having been bitten."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/de/En-us-bit.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/b<b>ɪ</b>t/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-bit.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɛ": {
+    "word": "better",
+    "pron": "better",
+    "glosses": [
+     "An entity, usually animate",
+     "Had better.",
+     "To improve."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/45/En-us-better.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈb<b>ɛ</b>tɚ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-better.ogg"
+     }
+    ]
+   },
+   "ɪ": {
+    "word": "bitter",
+    "pron": "bitter",
+    "glosses": [
+     "Having an acrid taste.",
+     "To an intense or severe degree",
+     "A liquid or powder, made from bitter herbs"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c3/En-us-bitter.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈb<b>ɪ</b>tɚ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-bitter.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "ɛ": {
+    "word": "chair",
+    "pron": "chair",
+    "glosses": [
+     "An item of furniture used to sit on or in, comprising a seat",
+     "To act as chairperson at"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8b/En-us-chair.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/tʃ<b>ɛ</b>ɹ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-chair.ogg"
+     }
+    ]
+   },
+   "ɪ": {
+    "word": "cheer",
+    "pron": "cheer",
+    "glosses": [
+     "A cheerful attitude",
+     "To gladden",
+     "Cheerleading, especially when practiced as a competitive sport."
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e4/En-us-cheer.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/tʃ<b>ɪ</b>ɹ/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-cheer.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "ɛ": {
+    "word": "check",
+    "pron": "check",
+    "glosses": [
+     "An inspection or examination.",
+     "To inspect",
+     "An expression showing that a requirement has been satisfied."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/ff/En-us-check.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/tʃ<b>ɛ</b>k/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-check.ogg"
+     }
+    ]
+   },
+   "ɪ": {
+    "word": "chick",
+    "pron": "chick",
+    "glosses": [
+     "A young bird.",
+     "To compress the lips and then separate them quickly, resulting in a percussive noise.",
+     "A screen or blind made of finely slit bamboo and twine, hung in doorways or windows."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5f/En-us-chick.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/tʃ<b>ɪ</b>k/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-chick.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɛ": {
+    "word": "dare",
+    "pron": "dare",
+    "glosses": [
+     "To have enough courage.",
+     "A challenge to prove courage.",
+     "A small fish, the dace"
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/9c/En-us-dare.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/d<b>ɛ</b>ɹ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-dare.ogg"
+     }
+    ]
+   },
+   "ɪ": {
+    "word": "dear",
+    "pron": "dear",
+    "glosses": [
+     "High in price",
+     "A very kind, loving person.",
+     "Dearly"
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/0f/En-us-dear.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/d<b>ɪ</b>ɹ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-dear.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɛ": {
+    "word": "fair",
+    "pron": "fair",
+    "glosses": [
+     "Unblemished",
+     "Something which is fair.",
+     "To smoothen or even a surface."
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d9/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-fair.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/f<b>ɛ</b>ɹ/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-fair.wav"
+     }
+    ]
+   },
+   "ɪ": {
+    "word": "fear",
+    "pron": "fear",
+    "glosses": [
+     "A strong, unpleasant emotion or feeling caused by actual or perceived danger or threat.",
+     "To be afraid of"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e8/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-fear.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/f<b>ɪ</b>ɹ/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-fear.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɛ": {
+    "word": "fell",
+    "pron": "fell",
+    "glosses": [
+     "To make something fall, especially a tree.",
+     "A cutting-down of timber.",
+     "A covering of hair, wool"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/47/En-us-fell.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/f<b>ɛ</b>l/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-fell.ogg"
+     }
+    ]
+   },
+   "ɪ": {
+    "word": "fill",
+    "pron": "fill",
+    "glosses": [
+     "To add contents to so that it is full.",
+     "A sufficient or more than sufficient amount.",
+     "One of the thills or shafts of a carriage."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/ad/En-us-fill.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/f<b>ɪ</b>l/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-fill.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɛ": {
+    "word": "head",
+    "pron": "head",
+    "glosses": [
+     "The part of the body of an animal or human which contains the brain, mouth",
+     "Of, relating to",
+     "To be in command of."
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5c/En-us-head.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/h<b>ɛ</b>d/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-head.ogg"
+     }
+    ]
+   },
+   "ɪ": {
+    "word": "hid",
+    "pron": "hid",
+    "glosses": [
+     "past tense of hide (To put in a place where it will be out of sight or harder to discover.)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d2/En-us-hid.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/h<b>ɪ</b>d/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-hid.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɛ": {
+    "word": "hell",
+    "pron": "hell",
+    "glosses": [
+     "A place or situation of great suffering in life."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c3/En-us-hell.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/h<b>ɛ</b>l/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-hell.ogg"
+     }
+    ]
+   },
+   "ɪ": {
+    "word": "hill",
+    "pron": "hill",
+    "glosses": [
+     "An elevated landmass smaller than a mountain.",
+     "To form into a heap or mound."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/cb/En-us-hill.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/h<b>ɪ</b>l/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-hill.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɛ": {
+    "word": "left",
+    "pron": "left",
+    "glosses": [
+     "Designating the side of the body toward the west when one is facing north",
+     "On the left side.",
+     "The left side or direction."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/70/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-left.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/l<b>ɛ</b>ft/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-left.wav"
+     }
+    ]
+   },
+   "ɪ": {
+    "word": "lift",
+    "pron": "lift",
+    "glosses": [
+     "To raise or rise.",
+     "An act of lifting or raising."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/cd/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-lift.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/l<b>ɪ</b>ft/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-lift.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɛ": {
+    "word": "lesson",
+    "pron": "lesson",
+    "glosses": [
+     "A section of learning or teaching into which a wider learning content is divided.",
+     "To give a lesson to"
+    ],
+    "highlight": [
+     1,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/3e/En-us-lesson.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈl<b>ɛ</b>sən/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-lesson.ogg"
+     }
+    ]
+   },
+   "ɪ": {
+    "word": "listen",
+    "pron": "listen",
+    "glosses": [
+     "To use one's sense of hearing and auditory cognition in an intentional way",
+     "An instance of listening."
+    ],
+    "highlight": [
+     1,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b2/En-us-listen.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈl<b>ɪ</b>sən/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-listen.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɛ": {
+    "word": "mess",
+    "pron": "mess",
+    "glosses": [
+     "A thing or group of things in a disagreeable, disorganised",
+     "To make soiled by defecating.",
+     "A number of persons who eat together, and for whom food is prepared in common"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/33/En-us-mess.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/m<b>ɛ</b>s/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-mess.ogg"
+     }
+    ]
+   },
+   "ɪ": {
+    "word": "miss",
+    "pron": "miss",
+    "glosses": [
+     "To fail to hit, catch",
+     "A failure to physically hit.",
+     "Alternative spelling of Miss when used as a term of address or title of respect."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/27/En-us-miss.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/m<b>ɪ</b>s/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-miss.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɛ": {
+    "word": "neck",
+    "pron": "neck",
+    "glosses": [
+     "The part of the body connecting the head and the trunk found in humans and some animals.",
+     "To hang by the neck",
+     "A shapeshifting water spirit in Germanic mythology and folklore"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c7/En-us-neck.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/n<b>ɛ</b>k/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-neck.ogg"
+     }
+    ]
+   },
+   "ɪ": {
+    "word": "nick",
+    "pron": "nick",
+    "glosses": [
+     "A small deflection of the ball off the edge of the bat, often going to the wicket-keeper for a catch.",
+     "To make a nick or notch in",
+     "Clipping of nickname."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e4/En-us-nick.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/n<b>ɪ</b>k/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-nick.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɛ": {
+    "word": "pen",
+    "pron": "pen",
+    "glosses": [
+     "An enclosure used to contain domesticated animals, especially sheep or cattle.",
+     "To enclose in a pen.",
+     "A tool, originally made from a feather but now usually a small tubular instrument"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c2/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-pen.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/p<b>ɛ</b>n/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-pen.wav"
+     }
+    ]
+   },
+   "ɪ": {
+    "word": "pin",
+    "pron": "pin",
+    "glosses": [
+     "A needle without an eye made of drawn-out steel wire with one end sharpened and the other flattened or rounded into a head, used for fastening.",
+     "To fasten or attach with a pin.",
+     "Alternative form of peen."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c1/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-pin.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/p<b>ɪ</b>n/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-pin.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɛ": {
+    "word": "red",
+    "pron": "red",
+    "glosses": [
+     "The color of the setting sun, blood",
+     "Of a red hue.",
+     "Used to indicate that the speaker wishes current sexual activity to stop immediately."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c9/En-us-red.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ɹ<b>ɛ</b>d/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-red.ogg"
+     }
+    ]
+   },
+   "ɪ": {
+    "word": "rid",
+    "pron": "rid",
+    "glosses": [
+     "Followed by of"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/53/En-us-rid.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ɹ<b>ɪ</b>d/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-rid.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɛ": {
+    "word": "sense",
+    "pron": "sense",
+    "glosses": [
+     "Any of the manners by which living beings perceive the physical world",
+     "To use biological senses"
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e4/En-us-sense.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/s<b>ɛ</b>ns/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-sense.ogg"
+     }
+    ]
+   },
+   "ɪ": {
+    "word": "since",
+    "pron": "since",
+    "glosses": [
+     "From a specified time in the past.",
+     "Continuously during that period of time.",
+     "From the time that."
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/46/En-us-since.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/s<b>ɪ</b>ns/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-since.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɛ": {
+    "word": "set",
+    "pron": "set",
+    "glosses": [
+     "To put down, to rest.",
+     "A punch for setting nails in wood.",
+     "Fixed in position."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/50/En-us-set.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/s<b>ɛ</b>t/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-set.ogg"
+     }
+    ]
+   },
+   "ɪ": {
+    "word": "sit",
+    "pron": "sit",
+    "glosses": [
+     "To be in a position in which the upper body is upright and supported by the buttocks.",
+     "An act of sitting.",
+     "Clipping of situation."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/40/En-us-sit.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/s<b>ɪ</b>t/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-sit.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɛ": {
+    "word": "setting",
+    "pron": "setting",
+    "glosses": [
+     "The time, place and circumstance in which something is set",
+     "That disappears below the horizon.",
+     "-ing form of set (To put down, to rest.)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/92/En-us-setting.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈs<b>ɛ</b>tɪŋ/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-setting.ogg"
+     }
+    ]
+   },
+   "ɪ": {
+    "word": "sitting",
+    "pron": "sitting",
+    "glosses": [
+     "A period during which one is seated for a specific purpose.",
+     "Executed from a sitting position.",
+     "-ing form of sit (To be in a position in which the upper body is upright and supported by the buttocks.)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/0b/En-us-sitting.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈs<b>ɪ</b>tɪŋ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-sitting.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɛ": {
+    "word": "tell",
+    "pron": "tell",
+    "glosses": [
+     "To determine the number, amount",
+     "A reflexive, often habitual behavior",
+     "A hill or mound, originally and especially in the Middle East"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a9/En-us-tell.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/t<b>ɛ</b>l/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-tell.ogg"
+     }
+    ]
+   },
+   "ɪ": {
+    "word": "till",
+    "pron": "till",
+    "glosses": [
+     "Until",
+     "Until, until the time that.",
+     "A cash register."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/4a/En-us-till.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/t<b>ɪ</b>l/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-till.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  }
+ ]
+}

@@ -1,0 +1,1420 @@
+{
+ "drillId": "en-p-b",
+ "contrast": [
+  "p",
+  "b"
+ ],
+ "source": "IPA from CMUdict (Carnegie Mellon University, BSD licence), converted to IPA by rule; definitions from Wiktionary via kaikki.org — CC BY-SA 4.0; recordings from Wikimedia Commons (Lingua Libre and Wiktionary contributors), credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 2,
+   "wordInitial": false,
+   "p": {
+    "word": "cap",
+    "pron": "cap",
+    "glosses": [
+     "A close-fitting hat, either brimless or peaked.",
+     "To cover or seal with a cap.",
+     "Capitalization."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/05/En-us-cap.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/kæ<b>p</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-cap.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "cab",
+    "pron": "cab",
+    "glosses": [
+     "A compartment at the front of a truck or train for the driver.",
+     "To travel by taxicab.",
+     "A former Hebrew unit of volume, about equal to 1.3 L as a dry measure or 1.25 L as a liquid measure."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/af/En-us-cab.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/kæ<b>b</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-cab.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "pace",
+    "pron": "pace",
+    "glosses": [
+     "A step taken with the foot.",
+     "Describing a bowler who bowls fast balls.",
+     "To walk back and forth in a small distance."
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e3/LL-Q1860_%28eng%29-Wodencafe-pace.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>p</b>eɪs/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-pace.wav"
+     }
+    ]
+   },
+   "b": {
+    "word": "base",
+    "pron": "base",
+    "glosses": [
+     "Something from which other things extend",
+     "To give as its foundation or starting point",
+     "Low in place or position."
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8d/LL-Q1860_%28eng%29-Wodencafe-base.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>b</b>eɪs/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-base.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "pack",
+    "pron": "pack",
+    "glosses": [
+     "A bundle made up and prepared to be carried",
+     "To make a pack of"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/14/LL-Q1860_%28eng%29-Wodencafe-pack.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>p</b>æk/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-pack.wav"
+     }
+    ]
+   },
+   "b": {
+    "word": "back",
+    "pron": "back",
+    "glosses": [
+     "At or near the rear.",
+     "To or in a previous condition or place.",
+     "The rear of the body, especially the part between the neck and the end of the spine and opposite the chest and belly."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d1/LL-Q1860_%28eng%29-Wodencafe-back.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>b</b>æk/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-back.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "pair",
+    "pron": "pair",
+    "glosses": [
+     "Two alike or identical things taken together",
+     "To group into one or more sets of two."
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/fa/LL-Q1860_%28eng%29-Wodencafe-pair.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>p</b>ɛɹ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-pair.wav"
+     }
+    ]
+   },
+   "b": {
+    "word": "bear",
+    "pron": "bear",
+    "glosses": [
+     "A large, generally omnivorous mammal of the family Ursidae",
+     "To endeavour to depress the price of, or prices in.",
+     "Characterized by declining prices in securities markets or by belief that the prices will fall."
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a2/LL-Q1860_%28eng%29-Wodencafe-bear.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>b</b>ɛɹ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-bear.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "pair",
+    "pron": "pair",
+    "glosses": [
+     "Two alike or identical things taken together",
+     "To group into one or more sets of two."
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d4/En-us-pair.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>p</b>ɛɹ/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-pair.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "bare",
+    "pron": "bare",
+    "glosses": [
+     "Minimal",
+     "Very",
+     "The surface, the skin."
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a5/En-us-bare.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>b</b>ɛɹ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-bare.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "pat",
+    "pron": "pat",
+    "glosses": [
+     "The sound of a light slap or tap with a soft flat object, especially of a footstep.",
+     "To tap the flat of one's hand on a person or thing.",
+     "Exactly suitable, fitting"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5b/En-us-pat.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>p</b>æt/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-pat.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "bat",
+    "pron": "bat",
+    "glosses": [
+     "Any flying mammal of the order Chiroptera, usually small and nocturnal",
+     "A club, made of wood like a baseball bat or otherwise",
+     "To hit with a bat or as if with a bat."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/bb/En-us-bat.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>b</b>æt/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-bat.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "path",
+    "pron": "path",
+    "glosses": [
+     "A trail for the use of, or worn by",
+     "To make a path in, or on",
+     "Pathology."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/79/En-us-path.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>p</b>æθ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-path.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "bath",
+    "pron": "bath",
+    "glosses": [
+     "A tub or pool which is used for bathing",
+     "To wash a person or animal in a bath.",
+     "A former Hebrew unit of liquid volume."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f9/En-us-bath.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>b</b>æθ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-bath.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "paul",
+    "pron": "paul",
+    "glosses": [
+     "An old Italian silver coin",
+     "A small tent of various kinds."
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/20/LL-Q1860_%28eng%29-Wodencafe-paul.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>p</b>ɔl/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-paul.wav"
+     }
+    ]
+   },
+   "b": {
+    "word": "ball",
+    "pron": "ball",
+    "glosses": [
+     "A solid or hollow sphere, or roughly spherical mass.",
+     "To form or wind into a ball.",
+     "An exclamation to inform players on an adjacent playing area that a loose ball from another game has entered their playing area"
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d8/LL-Q1860_%28eng%29-Wodencafe-ball.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>b</b>ɔl/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-ball.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "pay",
+    "pron": "pay",
+    "glosses": [
+     "To give money or other compensation to in exchange for goods or services.",
+     "Money given in return for work",
+     "Operable or accessible on deposit of coins."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c4/En-us-pay.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>p</b>eɪ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-pay.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "bay",
+    "pron": "bay",
+    "glosses": [
+     "A body of water contained by a concave shoreline.",
+     "A tree or shrub of species Laurus nobilis, having dark green leaves and berries.",
+     "An opening in a wall, especially between two columns."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8e/En-us-bay.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>b</b>eɪ/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-bay.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "pete",
+    "pron": "pete",
+    "glosses": [
+     "Alternative form of peter."
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d4/LL-Q1860_%28eng%29-Wodencafe-pete.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>p</b>it/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-pete.wav"
+     }
+    ]
+   },
+   "b": {
+    "word": "beat",
+    "pron": "beat",
+    "glosses": [
+     "A stroke",
+     "To hit",
+     "simple past tense of beat"
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/bc/LL-Q1860_%28eng%29-Wodencafe-beat.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>b</b>it/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-beat.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "pie",
+    "pron": "pie",
+    "glosses": [
+     "A type of pastry that consists of an outer crust and a filling.",
+     "To hit in the face with a pie, either for comic effect or as a means of protest.",
+     "A former low-denomination coin of northern India."
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/61/En-us-pie.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>p</b>aɪ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-pie.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "by",
+    "pron": "by",
+    "glosses": [
+     "Near or next to.",
+     "Along a path which runs past someone or something.",
+     "Out of the way, off to one side."
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c8/En-us-by.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>b</b>aɪ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-by.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "pie",
+    "pron": "pie",
+    "glosses": [
+     "A type of pastry that consists of an outer crust and a filling.",
+     "To hit in the face with a pie, either for comic effect or as a means of protest.",
+     "A former low-denomination coin of northern India."
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/61/En-us-pie.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>p</b>aɪ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-pie.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "bye",
+    "pron": "bye",
+    "glosses": [
+     "The position of a person or team in a tournament or competition who draws no opponent in a particular round so advances to the next round unopposed, or is awarded points for a win in a league table",
+     "Out of the way",
+     "Goodbye."
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/77/En-us-bye.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>b</b>aɪ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-bye.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "pie",
+    "pron": "pie",
+    "glosses": [
+     "A type of pastry that consists of an outer crust and a filling.",
+     "To hit in the face with a pie, either for comic effect or as a means of protest.",
+     "A former low-denomination coin of northern India."
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/61/En-us-pie.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>p</b>aɪ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-pie.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "buy",
+    "pron": "buy",
+    "glosses": [
+     "To obtain in exchange for money or goods.",
+     "Something which is bought"
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/cf/En-us-buy.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>b</b>aɪ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-buy.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "pig",
+    "pron": "pig",
+    "glosses": [
+     "Any of several mammalian species of the family Suidae, having cloven hooves",
+     "To give birth.",
+     "An earthenware pot or jar"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/05/LL-Q1860_%28eng%29-Wodencafe-pig.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>p</b>ɪɡ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-pig.wav"
+     }
+    ]
+   },
+   "b": {
+    "word": "big",
+    "pron": "big",
+    "glosses": [
+     "Of great size, large.",
+     "In a loud manner.",
+     "Someone or something that is large in stature."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a7/LL-Q1860_%28eng%29-Wodencafe-big.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>b</b>ɪɡ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-big.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "pill",
+    "pron": "pill",
+    "glosses": [
+     "A small, usually round or cylindrical object designed for easy swallowing",
+     "Of a woven fabric surface, to form small matted balls of fiber.",
+     "To peel"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/ec/En-us-pill.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>p</b>ɪl/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-pill.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "bill",
+    "pron": "bill",
+    "glosses": [
+     "A written list or inventory.",
+     "To advertise by a bill or public notice.",
+     "The beak of a bird, especially when small or flattish"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f9/En-us-bill.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>b</b>ɪl/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-bill.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "pit",
+    "pron": "pit",
+    "glosses": [
+     "A hole in the ground.",
+     "To make pits in",
+     "A seed inside a fruit"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e8/En-us-pit.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>p</b>ɪt/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-pit.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "bit",
+    "pron": "bit",
+    "glosses": [
+     "A small amount of something.",
+     "To put a bridle upon",
+     "Having been bitten."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/de/En-us-bit.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>b</b>ɪt/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-bit.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "pole",
+    "pron": "pole",
+    "glosses": [
+     "Originally, a stick",
+     "To propel by pushing with poles, to push with a pole.",
+     "Either of the two points on the earth's surface around which it rotates"
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/74/En-us-Pole.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>p</b>oʊl/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-Pole.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "bowl",
+    "pron": "bowl",
+    "glosses": [
+     "As much as is held by a bowl.",
+     "The ball rolled by players in the game of lawn bowls.",
+     "To roll or throw in the correct manner in cricket and similar games and sports."
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/63/En-us-bowl.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>b</b>oʊl/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-bowl.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "pond",
+    "pron": "pond",
+    "glosses": [
+     "An inland body of standing water, either natural or man-made",
+     "To block the flow of water so that it can escape only through evaporation or seepage"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/38/En-us-pond.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>p</b>ɑnd/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-pond.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "bond",
+    "pron": "bond",
+    "glosses": [
+     "A document constituting evidence of a long-term debt, by which the bond issuer is obliged to pay interest when due",
+     "To connect, secure or tie with a bond",
+     "A peasant"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/00/En-us-bond.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>b</b>ɑnd/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-bond.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "pound",
+    "pron": "pound",
+    "glosses": [
+     "A unit of weight in various measurement systems.",
+     "A place for the detention of stray or wandering animals.",
+     "To confine in, or as in"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/9e/LL-Q1860_%28eng%29-Wodencafe-pound.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>p</b>aʊnd/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-pound.wav"
+     }
+    ]
+   },
+   "b": {
+    "word": "bound",
+    "pron": "bound",
+    "glosses": [
+     "Obliged.",
+     "Ready to start or go",
+     "A boundary, the border which one must cross in order to enter or leave a territory."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/dc/LL-Q1860_%28eng%29-Wodencafe-bound.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>b</b>aʊnd/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-bound.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "pour",
+    "pron": "pour",
+    "glosses": [
+     "To cause to flow in a stream, either out of a container or into it.",
+     "The act of pouring."
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/1d/En-us-pour.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>p</b>ɔɹ/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-pour.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "bore",
+    "pron": "bore",
+    "glosses": [
+     "To inspire boredom in somebody.",
+     "A hole drilled, bored",
+     "A sudden and rapid flow of tide occurring in certain rivers and estuaries which rolls up as a wave."
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e6/En-us-bore.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>b</b>ɔɹ/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-bore.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "pride",
+    "pron": "pride",
+    "glosses": [
+     "A sense of one's own worth",
+     "To take or experience pride in something",
+     "The small European lamprey species Petromyzon branchialis."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/0d/En-us-pride.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>p</b>ɹaɪd/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-pride.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "bride",
+    "pron": "bride",
+    "glosses": [
+     "A woman in the context of her own wedding",
+     "an individual loop or other device connecting the patterns in lacework"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/bc/En-us-bride.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>b</b>ɹaɪd/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-bride.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "pro",
+    "pron": "pro",
+    "glosses": [
+     "An advantage of something, especially when contrasted with its disadvantages.",
+     "In favor of.",
+     "A professional sportsman."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e8/LL-Q1860_%28eng%29-Wodencafe-pro.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>p</b>ɹoʊ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-pro.wav"
+     }
+    ]
+   },
+   "b": {
+    "word": "bro",
+    "pron": "bro",
+    "glosses": [
+     "Brother."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/20/LL-Q1860_%28eng%29-Wodencafe-bro.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>b</b>ɹoʊ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-bro.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "pull",
+    "pron": "pull",
+    "glosses": [
+     "To apply a force to so that it comes toward the person or thing applying the force.",
+     "An act of pulling."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/77/En-us-pull.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>p</b>ʊl/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-pull.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "bull",
+    "pron": "bull",
+    "glosses": [
+     "Specifically, one that is uncastrated.",
+     "Large and strong, like a bull.",
+     "To force oneself"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/1c/En-us-bull.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>b</b>ʊl/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-bull.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "punch",
+    "pron": "punch",
+    "glosses": [
+     "A hit or strike with one's fist.",
+     "To strike with one's fist.",
+     "A device, generally slender and round"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5c/En-us-punch.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>p</b>ʌntʃ/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-punch.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "bunch",
+    "pron": "bunch",
+    "glosses": [
+     "A group of similar things, either growing together",
+     "To gather into a bunch."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d5/En-us-bunch.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>b</b>ʌntʃ/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-bunch.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "push",
+    "pron": "push",
+    "glosses": [
+     "To apply a force to such that it moves away from the person or thing applying the force.",
+     "A short, directed application of force"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/66/En-us-push.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>p</b>ʊʃ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-push.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "bush",
+    "pron": "bush",
+    "glosses": [
+     "A woody plant distinguished from a tree by its multiple stems and lower height, being usually less than six metres tall",
+     "To branch thickly in the manner of a bush.",
+     "Tracts of land covered in natural vegetation that are largely undeveloped and uncultivated, typically distinguished from absolute wilderness by implying a degree of marginal human engagement or proximity to settlement edges."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/20/En-us-bush.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>b</b>ʊʃ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-bush.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  }
+ ]
+}

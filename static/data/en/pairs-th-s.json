@@ -1,0 +1,1120 @@
+{
+ "drillId": "en-th-s",
+ "contrast": [
+  "θ",
+  "s"
+ ],
+ "source": "IPA from CMUdict (Carnegie Mellon University, BSD licence), converted to IPA by rule; definitions from Wiktionary via kaikki.org — CC BY-SA 4.0; recordings from Wikimedia Commons (Lingua Libre and Wiktionary contributors), credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 2,
+   "wordInitial": false,
+   "θ": {
+    "word": "faith",
+    "pron": "faith",
+    "glosses": [
+     "A trust or confidence in the intentions or abilities of a person, object"
+    ],
+    "highlight": [
+     2,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/27/LL-Q1860_%28eng%29-Wodencafe-faith.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/feɪ<b>θ</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-faith.wav"
+     }
+    ]
+   },
+   "s": {
+    "word": "face",
+    "pron": "face",
+    "glosses": [
+     "The front part of the head of a human or other animal, featuring the eyes",
+     "To position oneself or itself so as to have one's face closest to.",
+     "Intensely."
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/26/LL-Q1860_%28eng%29-Wodencafe-face.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/feɪ<b>s</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-face.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "θ": {
+    "word": "fourth",
+    "pron": "fourth",
+    "glosses": [
+     "The ordinal form of the number four.",
+     "The person or thing in the fourth position.",
+     "To agree with a proposition or statement after it has already been thirded."
+    ],
+    "highlight": [
+     2,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/cc/En-us-fourth.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/fɔɹ<b>θ</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "Public domain",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-fourth.ogg"
+     }
+    ]
+   },
+   "s": {
+    "word": "force",
+    "pron": "force",
+    "glosses": [
+     "Ability to influence",
+     "To make someone or something do something, often regardless of their will.",
+     "A waterfall or cascade."
+    ],
+    "highlight": [
+     2,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/28/En-us-force.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/fɔɹ<b>s</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-force.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "θ": {
+    "word": "growth",
+    "pron": "growth",
+    "glosses": [
+     "An increase in size, number"
+    ],
+    "highlight": [
+     3,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/3d/En-us-growth.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ɡɹoʊ<b>θ</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-growth.ogg"
+     }
+    ]
+   },
+   "s": {
+    "word": "gross",
+    "pron": "gross",
+    "glosses": [
+     "Remarkably great, big",
+     "Twelve dozen = 144.",
+     "To earn money, not including expenses."
+    ],
+    "highlight": [
+     3,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/07/En-us-gross.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ɡɹoʊ<b>s</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-gross.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "θ": {
+    "word": "math",
+    "pron": "math",
+    "glosses": [
+     "Clipping of mathematics.",
+     "To perform mathematical calculations or mathematical analysis",
+     "Clipping of matha."
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d8/En-us-math.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/mæ<b>θ</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-math.ogg"
+     }
+    ]
+   },
+   "s": {
+    "word": "mass",
+    "pron": "mass",
+    "glosses": [
+     "A quantity of matter cohering so as to make one body, or an aggregation of particles or things which collectively make one body or quantity",
+     "To form or collect into a mass",
+     "Involving a mass of things"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/9d/En-us-mass.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/mæ<b>s</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-mass.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "θ": {
+    "word": "moth",
+    "pron": "moth",
+    "glosses": [
+     "Any flying insect of the order Lepidoptera not in the superfamily Papilionoidea, most species of which are nocturnal and can be distinguished from butterflies by feather-like antennae.",
+     "To hunt for moths.",
+     "A moth bean plant."
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/22/En-us-moth.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/mɔ<b>θ</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-moth.ogg"
+     }
+    ]
+   },
+   "s": {
+    "word": "moss",
+    "pron": "moss",
+    "glosses": [
+     "Any of various small, green",
+     "To become covered with moss.",
+     "A spectacular catch made over 1 or multiple defenders, typically a jump ball."
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/32/En-us-moss.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/mɔ<b>s</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-moss.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "θ": {
+    "word": "mouth",
+    "pron": "mouth",
+    "glosses": [
+     "The front opening of a creature through which food is ingested.",
+     "To speak"
+    ],
+    "highlight": [
+     3,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/52/En-us-mouth.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/maʊ<b>θ</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-mouth.ogg"
+     }
+    ]
+   },
+   "s": {
+    "word": "mouse",
+    "pron": "mouse",
+    "glosses": [
+     "Any mammal of the many rodent families that have a small body and a long tail.",
+     "To move cautiously or furtively, in the manner of a mouse."
+    ],
+    "highlight": [
+     3,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/40/En-us-mouse.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/maʊ<b>s</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-mouse.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "θ": {
+    "word": "myth",
+    "pron": "myth",
+    "glosses": [
+     "A traditional story which embodies a belief regarding some fact or phenomenon of experience, and in which often the forces of nature and of the soul are personified"
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/de/En-us-myth.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/mɪ<b>θ</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-myth.ogg"
+     }
+    ]
+   },
+   "s": {
+    "word": "miss",
+    "pron": "miss",
+    "glosses": [
+     "To fail to hit, catch",
+     "A failure to physically hit.",
+     "Alternative spelling of Miss when used as a term of address or title of respect."
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/27/En-us-miss.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/mɪ<b>s</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-miss.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "θ": {
+    "word": "path",
+    "pron": "path",
+    "glosses": [
+     "A trail for the use of, or worn by",
+     "To make a path in, or on",
+     "Pathology."
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e9/LL-Q1860_%28eng%29-Wodencafe-path.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/pæ<b>θ</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-path.wav"
+     }
+    ]
+   },
+   "s": {
+    "word": "pass",
+    "pron": "pass",
+    "glosses": [
+     "To move or be moved from one place to another.",
+     "An opening, road",
+     "A password."
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/73/LL-Q1860_%28eng%29-Wodencafe-pass.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/pæ<b>s</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-pass.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "θ": {
+    "word": "tenth",
+    "pron": "tenth",
+    "glosses": [
+     "The ordinal numeral form of ten",
+     "The person or thing coming next after the ninth in a series",
+     "To divide by ten, into tenths."
+    ],
+    "highlight": [
+     3,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f8/En-us-tenth.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/tɛn<b>θ</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-tenth.ogg"
+     }
+    ]
+   },
+   "s": {
+    "word": "tense",
+    "pron": "tense",
+    "glosses": [
+     "The property of indicating the point in time at which an action or state of being occurs or exists.",
+     "To apply a tense to.",
+     "Showing signs of stress or strain"
+    ],
+    "highlight": [
+     3,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/88/En-us-tense.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/tɛn<b>s</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-tense.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "θ": {
+    "word": "thank",
+    "pron": "thank",
+    "glosses": [
+     "To express appreciation or gratitude toward."
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c7/LL-Q1860_%28eng%29-Wodencafe-thank.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>θ</b>æŋk/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-thank.wav"
+     }
+    ]
+   },
+   "s": {
+    "word": "sank",
+    "pron": "sank",
+    "glosses": [
+     "past tense of sink (To descend or submerge into a liquid or similar substance.)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/13/LL-Q1860_%28eng%29-Wodencafe-sank.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>s</b>æŋk/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-sank.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "θ": {
+    "word": "thaw",
+    "pron": "thaw",
+    "glosses": [
+     "To gradually cause to melt or soften by raising the temperature.",
+     "A gradual melting or softening of something frozen when the temperature rises"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8f/En-us-thaw.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>θ</b>ɔ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-thaw.ogg"
+     }
+    ]
+   },
+   "s": {
+    "word": "saw",
+    "pron": "saw",
+    "glosses": [
+     "Such a tool with a toothed blade.",
+     "To cut with a saw.",
+     "past tense of see (To perceive or detect someone or something with the eyes, or as if by sight.)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/3e/En-us-saw.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>s</b>ɔ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-saw.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "θ": {
+    "word": "thick",
+    "pron": "thick",
+    "glosses": [
+     "Relatively great in extent from one surface to the opposite in its smallest solid dimension.",
+     "In a thick manner.",
+     "The thickest, or most active or intense"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7e/LL-Q1860_%28eng%29-Wodencafe-thick.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>θ</b>ɪk/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-thick.wav"
+     }
+    ]
+   },
+   "s": {
+    "word": "sick",
+    "pron": "sick",
+    "glosses": [
+     "In poor health",
+     "Vomit.",
+     "To vomit."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8d/LL-Q1860_%28eng%29-Wodencafe-sick.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>s</b>ɪk/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-sick.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "θ": {
+    "word": "thigh",
+    "pron": "thigh",
+    "glosses": [
+     "The upper leg of a human, between the hip and the knee."
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e6/LL-Q1860_%28eng%29-Wodencafe-thigh.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>θ</b>aɪ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-thigh.wav"
+     }
+    ]
+   },
+   "s": {
+    "word": "sigh",
+    "pron": "sigh",
+    "glosses": [
+     "To inhale a larger quantity of air than usual, and immediately expel it",
+     "A deep, prolonged audible inhale and exhale of breath",
+     "An expression of fatigue, exhaustion"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/ce/LL-Q1860_%28eng%29-Wodencafe-sigh.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>s</b>aɪ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-sigh.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "θ": {
+    "word": "thighs",
+    "pron": "thighs",
+    "glosses": [
+     "plural of thigh (The upper leg of a human, between the hip and the knee.)"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/fc/LL-Q1860_%28eng%29-Wodencafe-thighs.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>θ</b>aɪz/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-thighs.wav"
+     }
+    ]
+   },
+   "s": {
+    "word": "sighs",
+    "pron": "sighs",
+    "glosses": [
+     "plural of sigh (To inhale a larger quantity of air than usual, and immediately expel it)",
+     "he/she/it form of sigh (To inhale a larger quantity of air than usual, and immediately expel it)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/9d/LL-Q1860_%28eng%29-Wodencafe-sighs.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>s</b>aɪz/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-sighs.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "θ": {
+    "word": "thing",
+    "pron": "thing",
+    "glosses": [
+     "That which is considered to exist as a separate entity, object"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8d/LL-Q1860_%28eng%29-Wodencafe-thing.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>θ</b>ɪŋ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-thing.wav"
+     }
+    ]
+   },
+   "s": {
+    "word": "sing",
+    "pron": "sing",
+    "glosses": [
+     "To produce musical or harmonious sounds with one’s voice.",
+     "The act, or event"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/42/LL-Q1860_%28eng%29-Wodencafe-sing.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>s</b>ɪŋ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-sing.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "θ": {
+    "word": "things",
+    "pron": "things",
+    "glosses": [
+     "One's clothes, furniture",
+     "plural of thing (That which is considered to exist as a separate entity, object)",
+     "he/she/it form of thing (That which is considered to exist as a separate entity, object)"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/05/En-us-things.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>θ</b>ɪŋz/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-things.ogg"
+     }
+    ]
+   },
+   "s": {
+    "word": "sings",
+    "pron": "sings",
+    "glosses": [
+     "he/she/it form of sing (To produce musical or harmonious sounds with one’s voice.)",
+     "plural of sing (To produce musical or harmonious sounds with one’s voice.)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a5/En-us-sings.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>s</b>ɪŋz/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-sings.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "θ": {
+    "word": "think",
+    "pron": "think",
+    "glosses": [
+     "To ponder, to go over in one's mind.",
+     "An act of thinking",
+     "To seem, to appear."
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/80/En-us-think.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>θ</b>ɪŋk/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-think.ogg"
+     }
+    ]
+   },
+   "s": {
+    "word": "sink",
+    "pron": "sink",
+    "glosses": [
+     "To descend or submerge into a liquid or similar substance.",
+     "A basin used for holding water for washing."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d4/En-us-sink.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>s</b>ɪŋk/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-sink.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "θ": {
+    "word": "thought",
+    "pron": "thought",
+    "glosses": [
+     "A representation created in the mind without the use of one's faculties of vision, sound",
+     "past participle of think (To ponder, to go over in one's mind.)"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/55/LL-Q1860_%28eng%29-Wodencafe-thought.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>θ</b>ɔt/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-thought.wav"
+     }
+    ]
+   },
+   "s": {
+    "word": "sought",
+    "pron": "sought",
+    "glosses": [
+     "past participle of seek (To try to find)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a9/LL-Q1860_%28eng%29-Wodencafe-sought.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>s</b>ɔt/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-sought.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "θ": {
+    "word": "truth",
+    "pron": "truth",
+    "glosses": [
+     "True facts, genuine depiction or statements of reality.",
+     "To make exact"
+    ],
+    "highlight": [
+     3,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a9/LL-Q1860_%28eng%29-Wodencafe-truth.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/tɹu<b>θ</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-truth.wav"
+     }
+    ]
+   },
+   "s": {
+    "word": "truce",
+    "pron": "truce",
+    "glosses": [
+     "A period of time in which no fighting takes place due to an agreement between the opposed parties.",
+     "To come to an agreement to cease fighting."
+    ],
+    "highlight": [
+     3,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/ef/LL-Q1860_%28eng%29-Wodencafe-truce.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/tɹu<b>s</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-truce.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "θ": {
+    "word": "worth",
+    "pron": "worth",
+    "glosses": [
+     "Having a value of",
+     "Value."
+    ],
+    "highlight": [
+     3,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/2b/LL-Q1860_%28eng%29-Wodencafe-worth.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/wɝ<b>θ</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-worth.wav"
+     }
+    ]
+   },
+   "s": {
+    "word": "worse",
+    "pron": "worse",
+    "glosses": [
+     "That which is worse",
+     "comparative of bad (Of low quality.)",
+     "comparative of badly (In a bad manner.)"
+    ],
+    "highlight": [
+     3,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8b/LL-Q1860_%28eng%29-Wodencafe-worse.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/wɝ<b>s</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-worse.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  }
+ ]
+}

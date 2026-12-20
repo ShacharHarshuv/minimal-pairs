@@ -1,0 +1,230 @@
+{
+ "drillId": "es-r-rr",
+ "contrast": [
+  "ɾ",
+  "r"
+ ],
+ "source": "Wiktionary via kaikki.org — CC BY-SA 4.0 (IPA is the Latin American, seseo variant); recordings from Lingua Libre on Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 3,
+   "wordInitial": false,
+   "ɾ": {
+    "word": "amara",
+    "pron": "amara",
+    "glosses": [
+     "feminine of amaro (clary sage)",
+     "yo form of amar (to love, have great affection for)",
+     "he/she form of amarar (to land an aircraft on water)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/07/LL-Q1321_%28spa%29-Marreromarco-amara.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/aˈma<b>ɾ</b>a/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-amara.wav"
+     }
+    ]
+   },
+   "r": {
+    "word": "amarra",
+    "pron": "amarra",
+    "glosses": [
+     "mooring line, warp",
+     "he/she form of amarrar (to moor)"
+    ],
+    "highlight": [
+     3,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7f/LL-Q1321_%28spa%29-Marreromarco-amarra.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/aˈma<b>r</b>a/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-amarra.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "ɾ": {
+    "word": "coral",
+    "pron": "coral",
+    "glosses": [
+     "coral",
+     "choral",
+     "chorale"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/0e/LL-Q1321_%28spa%29-Marreromarco-coral.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/koˈ<b>ɾ</b>al/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-coral.wav"
+     }
+    ]
+   },
+   "r": {
+    "word": "corral",
+    "pron": "corral",
+    "glosses": [
+     "corral, enclosure"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5a/LL-Q1321_%28spa%29-Marreromarco-corral.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/koˈ<b>r</b>al/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-corral.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "ɾ": {
+    "word": "derivar",
+    "pron": "derivar",
+    "glosses": [
+     "to derive"
+    ],
+    "highlight": [
+     3,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/87/LL-Q1321_%28spa%29-Marreromarco-derivar.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/de<b>ɾ</b>iˈbaɾ/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-derivar.wav"
+     }
+    ]
+   },
+   "r": {
+    "word": "derribar",
+    "pron": "derribar",
+    "glosses": [
+     "to bring down, to shoot down"
+    ],
+    "highlight": [
+     3,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d2/LL-Q1321_%28spa%29-Marreromarco-derribar.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/de<b>r</b>iˈbaɾ/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-derribar.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": false,
+   "ɾ": {
+    "word": "vara",
+    "pron": "vara",
+    "glosses": [
+     "rod, pole",
+     "feminine of varo (varus)",
+     "he/she form of varar (to beach)"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f5/LL-Q1321_%28spa%29-Marreromarco-vara.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈba<b>ɾ</b>a/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-vara.wav"
+     }
+    ]
+   },
+   "r": {
+    "word": "barra",
+    "pron": "barra",
+    "glosses": [
+     "bar, rod",
+     "yo form of barrer (to sweep)"
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/29/LL-Q1321_%28spa%29-Marreromarco-barra.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈba<b>r</b>a/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-barra.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  }
+ ]
+}

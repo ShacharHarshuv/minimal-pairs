@@ -1,0 +1,1396 @@
+{
+ "drillId": "en-th-t",
+ "contrast": [
+  "θ",
+  "t"
+ ],
+ "source": "IPA from CMUdict (Carnegie Mellon University, BSD licence), converted to IPA by rule; definitions from Wiktionary via kaikki.org — CC BY-SA 4.0; recordings from Wikimedia Commons (Lingua Libre and Wiktionary contributors), credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 2,
+   "wordInitial": false,
+   "θ": {
+    "word": "bath",
+    "pron": "bath",
+    "glosses": [
+     "A tub or pool which is used for bathing",
+     "To wash a person or animal in a bath.",
+     "A former Hebrew unit of liquid volume."
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f9/En-us-bath.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/bæ<b>θ</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-bath.ogg"
+     }
+    ]
+   },
+   "t": {
+    "word": "bat",
+    "pron": "bat",
+    "glosses": [
+     "Any flying mammal of the order Chiroptera, usually small and nocturnal",
+     "A club, made of wood like a baseball bat or otherwise",
+     "To hit with a bat or as if with a bat."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/bb/En-us-bat.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/bæ<b>t</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-bat.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "θ": {
+    "word": "both",
+    "pron": "both",
+    "glosses": [
+     "Each of the two",
+     "Each of the two, or of the two kinds.",
+     "Including both of."
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/ac/LL-Q1860_%28eng%29-Wodencafe-both.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/boʊ<b>θ</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-both.wav"
+     }
+    ]
+   },
+   "t": {
+    "word": "boat",
+    "pron": "boat",
+    "glosses": [
+     "A small, usually open craft used for travelling over water",
+     "To travel by boat."
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/db/LL-Q1860_%28eng%29-Wodencafe-boat.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/boʊ<b>t</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-boat.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "θ": {
+    "word": "broth",
+    "pron": "broth",
+    "glosses": [
+     "Water in which food has been boiled."
+    ],
+    "highlight": [
+     3,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/66/En-us-broth.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/bɹɔ<b>θ</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-broth.ogg"
+     }
+    ]
+   },
+   "t": {
+    "word": "brought",
+    "pron": "brought",
+    "glosses": [
+     "past participle of bring (To transport toward somebody/somewhere.)"
+    ],
+    "highlight": [
+     3,
+     7
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/9d/En-us-brought.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/bɹɔ<b>t</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-brought.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "θ": {
+    "word": "death",
+    "pron": "death",
+    "glosses": [
+     "The cessation of life and all associated processes"
+    ],
+    "highlight": [
+     2,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/42/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-death.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/dɛ<b>θ</b>/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-death.wav"
+     }
+    ]
+   },
+   "t": {
+    "word": "debt",
+    "pron": "debt",
+    "glosses": [
+     "An action, state of mind"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d3/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-debt.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/dɛ<b>t</b>/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-debt.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "θ": {
+    "word": "faith",
+    "pron": "faith",
+    "glosses": [
+     "A trust or confidence in the intentions or abilities of a person, object"
+    ],
+    "highlight": [
+     2,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/27/LL-Q1860_%28eng%29-Wodencafe-faith.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/feɪ<b>θ</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-faith.wav"
+     }
+    ]
+   },
+   "t": {
+    "word": "fate",
+    "pron": "fate",
+    "glosses": [
+     "The presumed cause, force",
+     "To foreordain or predetermine, to make inevitable."
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a0/LL-Q1860_%28eng%29-Wodencafe-fate.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/feɪ<b>t</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-fate.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "θ": {
+    "word": "fourth",
+    "pron": "fourth",
+    "glosses": [
+     "The ordinal form of the number four.",
+     "The person or thing in the fourth position.",
+     "To agree with a proposition or statement after it has already been thirded."
+    ],
+    "highlight": [
+     2,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/cc/En-us-fourth.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/fɔɹ<b>θ</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "Public domain",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-fourth.ogg"
+     }
+    ]
+   },
+   "t": {
+    "word": "fort",
+    "pron": "fort",
+    "glosses": [
+     "A fortified defensive structure stationed with troops.",
+     "To create a fort, fortifications"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/0d/En-us-fort.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/fɔɹ<b>t</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-fort.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "θ": {
+    "word": "hath",
+    "pron": "hath",
+    "glosses": [
+     "Alternative form of hauth."
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/57/En-us-hath.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/hæ<b>θ</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-hath.ogg"
+     }
+    ]
+   },
+   "t": {
+    "word": "hat",
+    "pron": "hat",
+    "glosses": [
+     "A covering for the head, often in the approximate form of a cone",
+     "To place a hat on."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8b/En-us-hat.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/hæ<b>t</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-hat.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "θ": {
+    "word": "heath",
+    "pron": "heath",
+    "glosses": [
+     "A tract of level uncultivated land with sandy soil and scrubby vegetation"
+    ],
+    "highlight": [
+     3,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/df/LL-Q1860_%28eng%29-Wodencafe-heath.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/hi<b>θ</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-heath.wav"
+     }
+    ]
+   },
+   "t": {
+    "word": "heat",
+    "pron": "heat",
+    "glosses": [
+     "Thermal energy.",
+     "To cause an increase in temperature of"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/68/LL-Q1860_%28eng%29-Wodencafe-heat.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/hi<b>t</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-heat.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "θ": {
+    "word": "math",
+    "pron": "math",
+    "glosses": [
+     "Clipping of mathematics.",
+     "To perform mathematical calculations or mathematical analysis",
+     "Clipping of matha."
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d8/En-us-math.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/mæ<b>θ</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-math.ogg"
+     }
+    ]
+   },
+   "t": {
+    "word": "mat",
+    "pron": "mat",
+    "glosses": [
+     "A flat piece of coarse material used for wiping one’s feet, or as a decorative or protective floor covering.",
+     "To cover, protect or decorate with mats.",
+     "Clipping of material."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8b/En-us-mat.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/mæ<b>t</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-mat.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "θ": {
+    "word": "path",
+    "pron": "path",
+    "glosses": [
+     "A trail for the use of, or worn by",
+     "To make a path in, or on",
+     "Pathology."
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/79/En-us-path.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/pæ<b>θ</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-path.ogg"
+     }
+    ]
+   },
+   "t": {
+    "word": "pat",
+    "pron": "pat",
+    "glosses": [
+     "The sound of a light slap or tap with a soft flat object, especially of a footstep.",
+     "To tap the flat of one's hand on a person or thing.",
+     "Exactly suitable, fitting"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5b/En-us-pat.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/pæ<b>t</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-pat.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "θ": {
+    "word": "tenth",
+    "pron": "tenth",
+    "glosses": [
+     "The ordinal numeral form of ten",
+     "The person or thing coming next after the ninth in a series",
+     "To divide by ten, into tenths."
+    ],
+    "highlight": [
+     3,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f8/En-us-tenth.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/tɛn<b>θ</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-tenth.ogg"
+     }
+    ]
+   },
+   "t": {
+    "word": "tent",
+    "pron": "tent",
+    "glosses": [
+     "A pavilion or portable lodge consisting of skins, canvas",
+     "To go camping.",
+     "A roll of lint or linen, or a conical or cylindrical piece of sponge or other absorbent"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7f/En-us-tent.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/tɛn<b>t</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-tent.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "θ": {
+    "word": "thank",
+    "pron": "thank",
+    "glosses": [
+     "To express appreciation or gratitude toward."
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c7/LL-Q1860_%28eng%29-Wodencafe-thank.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>θ</b>æŋk/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-thank.wav"
+     }
+    ]
+   },
+   "t": {
+    "word": "tank",
+    "pron": "tank",
+    "glosses": [
+     "A closed container for liquids or gases.",
+     "To fail or fall",
+     "A small Indian dry measure, averaging 240 grains in weight."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/9e/LL-Q1860_%28eng%29-Wodencafe-tank.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>t</b>æŋk/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-tank.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "θ": {
+    "word": "thanks",
+    "pron": "thanks",
+    "glosses": [
+     "Used to express appreciation or gratitude.",
+     "An expression of appreciation or gratitude.",
+     "he/she/it form of thank (To express appreciation or gratitude toward.)"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c8/LL-Q1860_%28eng%29-Wodencafe-thanks.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>θ</b>æŋks/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-thanks.wav"
+     }
+    ]
+   },
+   "t": {
+    "word": "tanks",
+    "pron": "tanks",
+    "glosses": [
+     "Pronunciation spelling of thanks",
+     "plural of tank (A closed container for liquids or gases.)",
+     "he/she/it form of tank (A closed container for liquids or gases.)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/6d/LL-Q1860_%28eng%29-Wodencafe-tanks.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>t</b>æŋks/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-tanks.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": true,
+   "θ": {
+    "word": "theme",
+    "pron": "theme",
+    "glosses": [
+     "A subject, now especially of a talk or an artistic piece",
+     "To give a theme to."
+    ],
+    "highlight": [
+     1,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/de/En-us-theme.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>θ</b>im/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-theme.ogg"
+     }
+    ]
+   },
+   "t": {
+    "word": "team",
+    "pron": "team",
+    "glosses": [
+     "A set of draught animals, such as two horses in front of a carriage.",
+     "To form a group, as for sports or work.",
+     "Used to propose that another player team up with the speaker."
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/fc/En-us-team.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>t</b>im/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-team.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "θ": {
+    "word": "thick",
+    "pron": "thick",
+    "glosses": [
+     "Relatively great in extent from one surface to the opposite in its smallest solid dimension.",
+     "In a thick manner.",
+     "The thickest, or most active or intense"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/31/En-us-thick.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>θ</b>ɪk/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-thick.ogg"
+     }
+    ]
+   },
+   "t": {
+    "word": "tick",
+    "pron": "tick",
+    "glosses": [
+     "A tiny woodland arachnid of the suborder Ixodida.",
+     "A relatively quiet but sharp sound generally made repeatedly by moving machinery.",
+     "To make a clicking noise similar to the movement of the hands of an analog clock."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/64/En-us-tick.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>t</b>ɪk/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-tick.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": true,
+   "θ": {
+    "word": "thick",
+    "pron": "thick",
+    "glosses": [
+     "Relatively great in extent from one surface to the opposite in its smallest solid dimension.",
+     "In a thick manner.",
+     "The thickest, or most active or intense"
+    ],
+    "highlight": [
+     1,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7e/LL-Q1860_%28eng%29-Wodencafe-thick.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>θ</b>ɪk/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-thick.wav"
+     }
+    ]
+   },
+   "t": {
+    "word": "tic",
+    "pron": "tic",
+    "glosses": [
+     "A sudden, nonrhythmic motor movement or vocalization.",
+     "To exhibit a tic",
+     "Clipping of ticket."
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/fa/LL-Q1860_%28eng%29-Wodencafe-tic.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>t</b>ɪk/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-tic.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": true,
+   "θ": {
+    "word": "thigh",
+    "pron": "thigh",
+    "glosses": [
+     "The upper leg of a human, between the hip and the knee."
+    ],
+    "highlight": [
+     1,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e6/LL-Q1860_%28eng%29-Wodencafe-thigh.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>θ</b>aɪ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-thigh.wav"
+     }
+    ]
+   },
+   "t": {
+    "word": "tie",
+    "pron": "tie",
+    "glosses": [
+     "A knot",
+     "To twist around itself securely."
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/76/LL-Q1860_%28eng%29-Wodencafe-tie.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>t</b>aɪ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-tie.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "θ": {
+    "word": "thin",
+    "pron": "thin",
+    "glosses": [
+     "Having little thickness or extent from one surface to its opposite.",
+     "A loss or tearing of paper from the back of a stamp, although not sufficient to create a complete hole.",
+     "To make thin or thinner."
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c5/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-thin.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>θ</b>ɪn/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-thin.wav"
+     }
+    ]
+   },
+   "t": {
+    "word": "tin",
+    "pron": "tin",
+    "glosses": [
+     "A malleable, ductile",
+     "Made of tin.",
+     "To place into a metal can in order to preserve."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b6/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-tin.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>t</b>ɪn/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-tin.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "θ": {
+    "word": "thinker",
+    "pron": "thinker",
+    "glosses": [
+     "One who spends time thinking, contemplating or meditating."
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/37/LL-Q1860_%28eng%29-Wodencafe-thinker.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈ<b>θ</b>ɪŋkɚ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-thinker.wav"
+     }
+    ]
+   },
+   "t": {
+    "word": "tinker",
+    "pron": "tinker",
+    "glosses": [
+     "An itinerant tinsmith and mender of household utensils made of metal.",
+     "To work as a tinker."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d9/LL-Q1860_%28eng%29-Wodencafe-tinker.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈ<b>t</b>ɪŋkɚ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-tinker.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "θ": {
+    "word": "thorn",
+    "pron": "thorn",
+    "glosses": [
+     "A modified branch that is hard and sharp like a spike.",
+     "To pierce with, or as if with"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c4/En-us-thorn.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>θ</b>ɔɹn/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-thorn.ogg"
+     }
+    ]
+   },
+   "t": {
+    "word": "torn",
+    "pron": "torn",
+    "glosses": [
+     "Having undergone tearing",
+     "past participle of tear"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d4/En-us-torn.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>t</b>ɔɹn/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-torn.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": true,
+   "θ": {
+    "word": "thought",
+    "pron": "thought",
+    "glosses": [
+     "A representation created in the mind without the use of one's faculties of vision, sound",
+     "past participle of think (To ponder, to go over in one's mind.)"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/55/LL-Q1860_%28eng%29-Wodencafe-thought.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>θ</b>ɔt/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-thought.wav"
+     }
+    ]
+   },
+   "t": {
+    "word": "taught",
+    "pron": "taught",
+    "glosses": [
+     "past participle of teach (To pass on knowledge to.)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/93/LL-Q1860_%28eng%29-Wodencafe-taught.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>t</b>ɔt/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-taught.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "θ": {
+    "word": "three",
+    "pron": "three",
+    "glosses": [
+     "A numerical value equal to 3",
+     "The digit/figure 3."
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a7/LL-Q1860_%28eng%29-Wodencafe-three.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>θ</b>ɹi/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-three.wav"
+     }
+    ]
+   },
+   "t": {
+    "word": "tree",
+    "pron": "tree",
+    "glosses": [
+     "A perennial woody plant taller and larger than a shrub with a wooden trunk and, at some distance from the ground",
+     "To chase up a tree.",
+     "Pronunciation spelling of three"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/ec/LL-Q1860_%28eng%29-Wodencafe-tree.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>t</b>ɹi/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-tree.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": true,
+   "θ": {
+    "word": "threw",
+    "pron": "threw",
+    "glosses": [
+     "past tense of throw (To hurl)"
+    ],
+    "highlight": [
+     1,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d7/LL-Q1860_%28eng%29-Wodencafe-threw.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>θ</b>ɹu/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-threw.wav"
+     }
+    ]
+   },
+   "t": {
+    "word": "true",
+    "pron": "true",
+    "glosses": [
+     "Conforming to the actual state of reality or fact",
+     "Accurately",
+     "The state of being in alignment."
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/60/LL-Q1860_%28eng%29-Wodencafe-true.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>t</b>ɹu/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-true.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "θ": {
+    "word": "thrust",
+    "pron": "thrust",
+    "glosses": [
+     "An attack made by moving the sword parallel to its length and landing with the point.",
+     "To make advance with force."
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/39/En-us-thrust.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>θ</b>ɹʌst/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-thrust.ogg"
+     }
+    ]
+   },
+   "t": {
+    "word": "trust",
+    "pron": "trust",
+    "glosses": [
+     "Confidence in or reliance on some person or quality.",
+     "To place confidence in, to rely on",
+     "Ellipsis of trust me, often used sarcastically or self-mockingly."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/6d/En-us-trust.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>t</b>ɹʌst/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-trust.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "θ": {
+    "word": "tooth",
+    "pron": "tooth",
+    "glosses": [
+     "A hard, calcareous structure present in the mouth of many vertebrate animals",
+     "To provide or furnish with teeth."
+    ],
+    "highlight": [
+     3,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/fa/En-us-tooth.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/tu<b>θ</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-tooth.ogg"
+     }
+    ]
+   },
+   "t": {
+    "word": "toot",
+    "pron": "toot",
+    "glosses": [
+     "The noise of a horn or whistle.",
+     "To stand out, or be prominent.",
+     "A toilet."
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/ea/En-us-toot.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/tu<b>t</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-toot.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  }
+ ]
+}

@@ -1,0 +1,1400 @@
+{
+ "drillId": "en-s-z",
+ "contrast": [
+  "s",
+  "z"
+ ],
+ "source": "IPA from CMUdict (Carnegie Mellon University, BSD licence), converted to IPA by rule; definitions from Wiktionary via kaikki.org — CC BY-SA 4.0; recordings from Wikimedia Commons (Lingua Libre and Wiktionary contributors), credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 2,
+   "wordInitial": false,
+   "s": {
+    "word": "bus",
+    "pron": "bus",
+    "glosses": [
+     "A motor vehicle for transporting large numbers of people along roads.",
+     "To transport via a motor bus.",
+     "To clear meal remains from."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/24/LL-Q1860_%28eng%29-Wodencafe-bus.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/bʌ<b>s</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-bus.wav"
+     }
+    ]
+   },
+   "z": {
+    "word": "buzz",
+    "pron": "buzz",
+    "glosses": [
+     "A continuous humming noise, as of bees",
+     "To make a low, continuous"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a2/LL-Q1860_%28eng%29-Wodencafe-buzz.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/bʌ<b>z</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-buzz.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": false,
+   "s": {
+    "word": "cease",
+    "pron": "cease",
+    "glosses": [
+     "To stop."
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/41/En-us-cease.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/si<b>s</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-cease.ogg"
+     }
+    ]
+   },
+   "z": {
+    "word": "seize",
+    "pron": "seize",
+    "glosses": [
+     "To deliberately take hold of"
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a5/En-us-seize.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/si<b>z</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-seize.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "s": {
+    "word": "dice",
+    "pron": "dice",
+    "glosses": [
+     "Gaming with one or more dice.",
+     "To play dice.",
+     "plural of die (To stop living)"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/9f/En-us-dice.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/daɪ<b>s</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-dice.ogg"
+     }
+    ]
+   },
+   "z": {
+    "word": "dies",
+    "pron": "dies",
+    "glosses": [
+     "he/she/it form of die (To stop living)",
+     "plural of die (To stop living)"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/0a/En-us-dies.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/daɪ<b>z</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-dies.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": false,
+   "s": {
+    "word": "face",
+    "pron": "face",
+    "glosses": [
+     "The front part of the head of a human or other animal, featuring the eyes",
+     "To position oneself or itself so as to have one's face closest to.",
+     "Intensely."
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/73/En-us-face.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/feɪ<b>s</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-face.ogg"
+     }
+    ]
+   },
+   "z": {
+    "word": "phase",
+    "pron": "phase",
+    "glosses": [
+     "A distinguishable part of a sequence or cycle occurring over time.",
+     "To begin—if construed with \"in\"—or to discontinue—if construed with out— something over a period of time.",
+     "Alternative spelling of faze"
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e8/En-us-phase.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/feɪ<b>z</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-phase.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "s": {
+    "word": "false",
+    "pron": "false",
+    "glosses": [
+     "Untrue, not factual",
+     "To incorrectly decode noise as if it were a valid signal.",
+     "In a dishonest and disloyal way"
+    ],
+    "highlight": [
+     3,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/21/En-us-false.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/fɔl<b>s</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-false.ogg"
+     }
+    ]
+   },
+   "z": {
+    "word": "falls",
+    "pron": "falls",
+    "glosses": [
+     "A waterfall.",
+     "plural of fall",
+     "he/she/it form of fall"
+    ],
+    "highlight": [
+     3,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/bb/En-us-falls.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/fɔl<b>z</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-falls.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "s": {
+    "word": "gross",
+    "pron": "gross",
+    "glosses": [
+     "Remarkably great, big",
+     "Twelve dozen = 144.",
+     "To earn money, not including expenses."
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/07/En-us-gross.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ɡɹoʊ<b>s</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-gross.ogg"
+     }
+    ]
+   },
+   "z": {
+    "word": "grows",
+    "pron": "grows",
+    "glosses": [
+     "he/she/it form of grow (To become larger, to increase in magnitude.)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e3/En-us-grows.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ɡɹoʊ<b>z</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-grows.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "s": {
+    "word": "hiss",
+    "pron": "hiss",
+    "glosses": [
+     "A sibilant sound, such as that made by a snake or escaping steam",
+     "To make a hiss, a sibilant sound of air escaping."
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b0/LL-Q1860_%28eng%29-Wodencafe-hiss.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/hɪ<b>s</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-hiss.wav"
+     }
+    ]
+   },
+   "z": {
+    "word": "his",
+    "pron": "his",
+    "glosses": [
+     "Belonging to him.",
+     "That or those belonging to him",
+     "plural of hi (A friendly, informal)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e4/LL-Q1860_%28eng%29-Wodencafe-his.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/hɪ<b>z</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-his.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": false,
+   "s": {
+    "word": "ice",
+    "pron": "ice",
+    "glosses": [
+     "Water in frozen form.",
+     "To become ice"
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f6/LL-Q1860_%28eng%29-Wodencafe-ice.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/aɪ<b>s</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-ice.wav"
+     }
+    ]
+   },
+   "z": {
+    "word": "eyes",
+    "pron": "eyes",
+    "glosses": [
+     "plural of eye (An organ through which animals see.)",
+     "he/she/it form of eye (An organ through which animals see.)"
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5c/LL-Q1860_%28eng%29-Wodencafe-eyes.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/aɪ<b>z</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-eyes.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "s": {
+    "word": "lace",
+    "pron": "lace",
+    "glosses": [
+     "A light fabric containing patterns of holes, usually built up from a single thread.",
+     "To fasten with laces."
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/eb/En-us-lace.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/leɪ<b>s</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-lace.ogg"
+     }
+    ]
+   },
+   "z": {
+    "word": "lays",
+    "pron": "lays",
+    "glosses": [
+     "plural of lay (To place down in a position of rest, or in a horizontal position.)",
+     "he/she/it form of lay (To place down in a position of rest, or in a horizontal position.)"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a9/En-us-lays.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/leɪ<b>z</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-lays.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "s": {
+    "word": "loose",
+    "pron": "loose",
+    "glosses": [
+     "To let loose, to free from restraints.",
+     "Not fixed in place tightly or firmly.",
+     "The release of an arrow."
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/fd/LL-Q1860_%28eng%29-Wodencafe-loose.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/lu<b>s</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-loose.wav"
+     }
+    ]
+   },
+   "z": {
+    "word": "lose",
+    "pron": "lose",
+    "glosses": [
+     "To cease to have in one's possession or capability.",
+     "Alternative form of loos."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/4f/LL-Q1860_%28eng%29-Wodencafe-lose.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/lu<b>z</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-lose.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "s": {
+    "word": "loss",
+    "pron": "loss",
+    "glosses": [
+     "The result of no longer possessing an object, a function",
+     "Alternative spelling of lost."
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/9f/LL-Q1860_%28eng%29-Wodencafe-loss.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/lɔ<b>s</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-loss.wav"
+     }
+    ]
+   },
+   "z": {
+    "word": "laws",
+    "pron": "laws",
+    "glosses": [
+     "plural of law",
+     "he/she/it form of law"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8a/LL-Q1860_%28eng%29-Wodencafe-laws.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/lɔ<b>z</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-laws.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "s": {
+    "word": "once",
+    "pron": "once",
+    "glosses": [
+     "One and only one time.",
+     "As soon as"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/4e/LL-Q1860_%28eng%29-Wodencafe-once.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/wʌn<b>s</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-once.wav"
+     }
+    ]
+   },
+   "z": {
+    "word": "ones",
+    "pron": "ones",
+    "glosses": [
+     "A senior or first team.",
+     "plural of one (The number represented by the Arabic numeral 1)",
+     "he/she/it form of one (The number represented by the Arabic numeral 1)"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f1/LL-Q1860_%28eng%29-Wodencafe-ones.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/wʌn<b>z</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-ones.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "s": {
+    "word": "pace",
+    "pron": "pace",
+    "glosses": [
+     "A step taken with the foot.",
+     "Describing a bowler who bowls fast balls.",
+     "To walk back and forth in a small distance."
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b6/En-us-pace.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/peɪ<b>s</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-pace.ogg"
+     }
+    ]
+   },
+   "z": {
+    "word": "pays",
+    "pron": "pays",
+    "glosses": [
+     "he/she/it form of pay (To give money or other compensation to in exchange for goods or services.)",
+     "plural of pay (To give money or other compensation to in exchange for goods or services.)"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c5/En-us-pays.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/peɪ<b>z</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-pays.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "s": {
+    "word": "peace",
+    "pron": "peace",
+    "glosses": [
+     "A state of tranquility, quiet",
+     "Peace out",
+     "To make peace"
+    ],
+    "highlight": [
+     3,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/99/LL-Q1860_%28eng%29-Wodencafe-peace.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/pi<b>s</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-peace.wav"
+     }
+    ]
+   },
+   "z": {
+    "word": "peas",
+    "pron": "peas",
+    "glosses": [
+     "plural of pea (Any of certain plants of the family Fabaceae)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/bc/LL-Q1860_%28eng%29-Wodencafe-peas.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/pi<b>z</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-peas.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "s": {
+    "word": "piece",
+    "pron": "piece",
+    "glosses": [
+     "A part of a larger whole, usually in such a form that it is able to be separated from other parts.",
+     "To assemble."
+    ],
+    "highlight": [
+     1,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/4c/LL-Q1860_%28eng%29-Wodencafe-piece.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/pi<b>s</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-piece.wav"
+     }
+    ]
+   },
+   "z": {
+    "word": "peas",
+    "pron": "peas",
+    "glosses": [
+     "plural of pea (Any of certain plants of the family Fabaceae)"
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/bc/LL-Q1860_%28eng%29-Wodencafe-peas.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/pi<b>z</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-peas.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "s": {
+    "word": "place",
+    "pron": "place",
+    "glosses": [
+     "An open space, particularly a city square",
+     "To put in a specific location."
+    ],
+    "highlight": [
+     3,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/05/LL-Q1860_%28eng%29-Wodencafe-place.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/pleɪ<b>s</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-place.wav"
+     }
+    ]
+   },
+   "z": {
+    "word": "plays",
+    "pron": "plays",
+    "glosses": [
+     "plural of play (To act in a manner such that one has fun)",
+     "he/she/it form of play (To act in a manner such that one has fun)"
+    ],
+    "highlight": [
+     3,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/98/LL-Q1860_%28eng%29-Wodencafe-plays.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/pleɪ<b>z</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-plays.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "s": {
+    "word": "price",
+    "pron": "price",
+    "glosses": [
+     "The cost required to gain possession of something.",
+     "To determine the monetary value of"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/04/En-us-price.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/pɹaɪ<b>s</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-price.ogg"
+     }
+    ]
+   },
+   "z": {
+    "word": "prize",
+    "pron": "prize",
+    "glosses": [
+     "That which is taken from another",
+     "To consider highly valuable",
+     "Having won a prize"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/fb/En-us-prize.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/pɹaɪ<b>z</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-prize.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "s": {
+    "word": "race",
+    "pron": "race",
+    "glosses": [
+     "A contest between people, animals",
+     "To take part in a race.",
+     "A large group of people distinguished from others on the basis of a common heritage."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/51/LL-Q1860_%28eng%29-Wodencafe-race.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ɹeɪ<b>s</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-race.wav"
+     }
+    ]
+   },
+   "z": {
+    "word": "raise",
+    "pron": "raise",
+    "glosses": [
+     "To cause to rise",
+     "Ellipsis of pay raise.",
+     "A cairn or pile of stones."
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/60/LL-Q1860_%28eng%29-Wodencafe-raise.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ɹeɪ<b>z</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-raise.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "s": {
+    "word": "rice",
+    "pron": "rice",
+    "glosses": [
+     "Cereal plants, Oryza sativa of the grass family whose seeds are used as food.",
+     "To squeeze through a ricer"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f9/En-us-rice.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ɹaɪ<b>s</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-rice.ogg"
+     }
+    ]
+   },
+   "z": {
+    "word": "rise",
+    "pron": "rise",
+    "glosses": [
+     "To move upwards.",
+     "The process of or an action or instance of moving upwards or becoming greater.",
+     "Alternative form of rice."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/de/En-us-rise.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ɹaɪ<b>z</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-rise.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "s": {
+    "word": "sap",
+    "pron": "sap",
+    "glosses": [
+     "The juice of plants of any kind, especially the ascending and descending juices or circulating fluid essential to nutrition.",
+     "To exhaust the vitality of.",
+     "To make unstable or infirm"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/16/En-us-sap.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>s</b>æp/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-sap.ogg"
+     }
+    ]
+   },
+   "z": {
+    "word": "zap",
+    "pron": "zap",
+    "glosses": [
+     "A sound made by a sudden release of electricity or some similar energy.",
+     "To make a zap sound.",
+     "Representing the sound or action of a zap."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/39/En-us-zap.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>z</b>æp/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-zap.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "s": {
+    "word": "sea",
+    "pron": "sea",
+    "glosses": [
+     "A large body of salt water."
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/6e/En-us-sea.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>s</b>i/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-sea.ogg"
+     }
+    ]
+   },
+   "z": {
+    "word": "zee",
+    "pron": "zee",
+    "glosses": [
+     "The name of the Latin script letter Z/z.",
+     "To sleep or nap.",
+     "Pronunciation spelling of the, representing primarily French or German accented English."
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/19/En-us-zee.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>z</b>i/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-zee.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "s": {
+    "word": "seal",
+    "pron": "seal",
+    "glosses": [
+     "A pinniped, particularly an earless seal or eared seal.",
+     "To hunt seals.",
+     "A stamp used to impress a design on a soft substance such as wax."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/2d/En-us-seal.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>s</b>il/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-seal.ogg"
+     }
+    ]
+   },
+   "z": {
+    "word": "zeal",
+    "pron": "zeal",
+    "glosses": [
+     "The fervour or tireless devotion for a person, cause"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/fd/En-us-zeal.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>z</b>il/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-zeal.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "s": {
+    "word": "see",
+    "pron": "see",
+    "glosses": [
+     "To perceive or detect someone or something with the eyes, or as if by sight.",
+     "Introducing an explanation.",
+     "A diocese or archdiocese"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a2/En-us-see.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>s</b>i/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-see.ogg"
+     }
+    ]
+   },
+   "z": {
+    "word": "zee",
+    "pron": "zee",
+    "glosses": [
+     "The name of the Latin script letter Z/z.",
+     "To sleep or nap.",
+     "Pronunciation spelling of the, representing primarily French or German accented English."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/19/En-us-zee.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>z</b>i/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-zee.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "s": {
+    "word": "since",
+    "pron": "since",
+    "glosses": [
+     "From a specified time in the past.",
+     "Continuously during that period of time.",
+     "From the time that."
+    ],
+    "highlight": [
+     3,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/46/En-us-since.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/sɪn<b>s</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-since.ogg"
+     }
+    ]
+   },
+   "z": {
+    "word": "sins",
+    "pron": "sins",
+    "glosses": [
+     "plural of sin (A violation of divine will or religious law.)",
+     "he/she/it form of sin (A violation of divine will or religious law.)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f0/En-us-sins.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/sɪn<b>z</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-sins.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "s": {
+    "word": "sink",
+    "pron": "sink",
+    "glosses": [
+     "To descend or submerge into a liquid or similar substance.",
+     "A basin used for holding water for washing."
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d4/En-us-sink.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>s</b>ɪŋk/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-sink.ogg"
+     }
+    ]
+   },
+   "z": {
+    "word": "zinc",
+    "pron": "zinc",
+    "glosses": [
+     "A chemical element with an atomic number of 30, a blue-silvery metal that is slightly brittle at room temperature and tarnishes slightly in moist air."
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/84/En-us-zinc.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>z</b>ɪŋk/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-zinc.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  }
+ ]
+}

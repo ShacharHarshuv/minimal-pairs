@@ -1,0 +1,1365 @@
+{
+ "drillId": "es-e-o",
+ "contrast": [
+  "e",
+  "o"
+ ],
+ "source": "Wiktionary via kaikki.org — CC BY-SA 4.0 (IPA is the Latin American, seseo variant); recordings from Lingua Libre on Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 7,
+   "wordInitial": false,
+   "e": {
+    "word": "abandoné",
+    "pron": "abandoné",
+    "glosses": [
+     "yo form of abandonar (to abandon, to leave)"
+    ],
+    "highlight": [
+     7,
+     8
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8a/LL-Q1321_%28spa%29-Marreromarco-abandon%C3%A9.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/abandoˈn<b>e</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-abandon%C3%A9.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "abandonó",
+    "pron": "abandonó",
+    "glosses": [
+     "he/she form of abandonar (to abandon, to leave)"
+    ],
+    "highlight": [
+     7,
+     8
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/56/LL-Q1321_%28spa%29-Marreromarco-abandon%C3%B3.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/abandoˈn<b>o</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-abandon%C3%B3.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "e": {
+    "word": "abre",
+    "pron": "abre",
+    "glosses": [
+     "he/she form of abrir (to open, open up)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/1d/LL-Q1321_%28spa%29-Marreromarco-abre.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈabɾ<b>e</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-abre.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "abro",
+    "pron": "abro",
+    "glosses": [
+     "yo form of abrir (to open, open up)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a2/LL-Q1321_%28spa%29-Marreromarco-abro.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈabɾ<b>o</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-abro.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 7,
+   "wordInitial": false,
+   "e": {
+    "word": "adelante",
+    "pron": "adelante",
+    "glosses": [
+     "forward",
+     "come in",
+     "yo form of adelantar (to bring forward, advance)"
+    ],
+    "highlight": [
+     7,
+     8
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d1/LL-Q1321_%28spa%29-Marreromarco-adelante.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/adeˈlant<b>e</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-adelante.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "adelanto",
+    "pron": "adelanto",
+    "glosses": [
+     "progress, advancement",
+     "yo form of adelantar (to bring forward, advance)"
+    ],
+    "highlight": [
+     7,
+     8
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7f/LL-Q1321_%28spa%29-Marreromarco-adelanto.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/adeˈlant<b>o</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-adelanto.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "e": {
+    "word": "alejar",
+    "pron": "alejar",
+    "glosses": [
+     "to remove to a distance, put farther away"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e6/LL-Q1321_%28spa%29-Marreromarco-alejar.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/al<b>e</b>ˈxaɾ/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-alejar.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "alojar",
+    "pron": "alojar",
+    "glosses": [
+     "to house, accommodate"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/0c/LL-Q1321_%28spa%29-Marreromarco-alojar.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/al<b>o</b>ˈxaɾ/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-alojar.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "e": {
+    "word": "apestar",
+    "pron": "apestar",
+    "glosses": [
+     "to stink"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/6b/LL-Q1321_%28spa%29-Marreromarco-apestar.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ap<b>e</b>sˈtaɾ/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-apestar.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "apostar",
+    "pron": "apostar",
+    "glosses": [
+     "to bet",
+     "to post"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e1/LL-Q1321_%28spa%29-Marreromarco-apostar.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ap<b>o</b>sˈtaɾ/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-apostar.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "e": {
+    "word": "bebe",
+    "pron": "bebe",
+    "glosses": [
+     "baby",
+     "he/she form of beber (to drink)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/6c/LL-Q1321_%28spa%29-Marreromarco-bebe.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈbeb<b>e</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-bebe.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "bebo",
+    "pron": "bebo",
+    "glosses": [
+     "baby",
+     "yo form of beber (to drink)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/3b/LL-Q1321_%28spa%29-Marreromarco-bebo.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈbeb<b>o</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-bebo.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 4,
+   "wordInitial": false,
+   "e": {
+    "word": "canté",
+    "pron": "canté",
+    "glosses": [
+     "yo form of cantar (to sing)"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/43/LL-Q1321_%28spa%29-Marreromarco-cant%C3%A9.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/kanˈt<b>e</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-cant%C3%A9.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "cantó",
+    "pron": "cantó",
+    "glosses": [
+     "he/she form of cantar (to sing)"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/83/LL-Q1321_%28spa%29-Marreromarco-cant%C3%B3.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/kanˈt<b>o</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-cant%C3%B3.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "e": {
+    "word": "decena",
+    "pron": "decena",
+    "glosses": [
+     "ten",
+     "feminine of deceno (tenth)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/63/LL-Q1321_%28spa%29-Marreromarco-decena.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/d<b>e</b>ˈsena/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-decena.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "docena",
+    "pron": "docena",
+    "glosses": [
+     "dozen",
+     "feminine of doceno (twelfth)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b1/LL-Q1321_%28spa%29-Marreromarco-docena.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/d<b>o</b>ˈsena/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-docena.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "e": {
+    "word": "den",
+    "pron": "den",
+    "glosses": [
+     "plural of dar (to give, to give out)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7e/LL-Q1321_%28spa%29-Marreromarco-den.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈd<b>e</b>n/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-den.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "don",
+    "pron": "don",
+    "glosses": [
+     "a title of respect to a man, prefixed to first names",
+     "gift, present"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/13/LL-Q1321_%28spa%29-Marreromarco-don.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/d<b>o</b>n/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-don.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "e": {
+    "word": "eras",
+    "pron": "eras",
+    "glosses": [
+     "feminine plural of era (era, age)",
+     "tú form of ser (to be)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/12/LL-Q1321_%28spa%29-Marreromarco-eras.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈ<b>e</b>ɾas/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-eras.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "oras",
+    "pron": "oras",
+    "glosses": [
+     "tú form of orar (to pray)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/65/LL-Q1321_%28spa%29-Marreromarco-oras.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈ<b>o</b>ɾas/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-oras.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 6,
+   "wordInitial": false,
+   "e": {
+    "word": "estable",
+    "pron": "estable",
+    "glosses": [
+     "stable",
+     "he/she form of establir"
+    ],
+    "highlight": [
+     6,
+     7
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f0/LL-Q1321_%28spa%29-Marreromarco-estable.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/esˈtabl<b>e</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-estable.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "establo",
+    "pron": "establo",
+    "glosses": [
+     "stable",
+     "yo form of establir"
+    ],
+    "highlight": [
+     6,
+     7
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/97/LL-Q1321_%28spa%29-Marreromarco-establo.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/esˈtabl<b>o</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-establo.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "e": {
+    "word": "este",
+    "pron": "este",
+    "glosses": [
+     "this",
+     "alternative spelling of éste",
+     "uh, well"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/fd/LL-Q1321_%28spa%29-Rodrigo5260-este.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈest<b>e</b>/",
+    "credits": [
+     {
+      "author": "Rodrigo5260",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-este.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "esto",
+    "pron": "esto",
+    "glosses": [
+     "form of éste (this one)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/08/LL-Q1321_%28spa%29-Rodrigo5260-esto.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈest<b>o</b>/",
+    "credits": [
+     {
+      "author": "Rodrigo5260",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-esto.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 4,
+   "wordInitial": false,
+   "e": {
+    "word": "hablé",
+    "pron": "hablé",
+    "glosses": [
+     "yo form of hablar (to talk)"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d2/LL-Q1321_%28spa%29-Marreromarco-habl%C3%A9.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/aˈbl<b>e</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-habl%C3%A9.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "habló",
+    "pron": "habló",
+    "glosses": [
+     "he/she form of hablar (to talk)"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8d/LL-Q1321_%28spa%29-Marreromarco-habl%C3%B3.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/aˈbl<b>o</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-habl%C3%B3.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "e": {
+    "word": "lema",
+    "pron": "lema",
+    "glosses": [
+     "motto"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/34/LL-Q1321_%28spa%29-Marreromarco-lema.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈl<b>e</b>ma/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-lema.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "loma",
+    "pron": "loma",
+    "glosses": [
+     "a long hill or mountain"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/43/LL-Q1321_%28spa%29-Marreromarco-loma.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈl<b>o</b>ma/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-loma.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "e": {
+    "word": "manejo",
+    "pron": "manejo",
+    "glosses": [
+     "handling",
+     "yo form of manejar (to handle)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/94/LL-Q1321_%28spa%29-Emanuelps27-manejo.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/maˈn<b>e</b>xo/",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-manejo.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "manojo",
+    "pron": "manojo",
+    "glosses": [
+     "handful, bunch"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/9e/LL-Q1321_%28spa%29-Emanuelps27-manojo.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/maˈn<b>o</b>xo/",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-manojo.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "e": {
+    "word": "pare",
+    "pron": "pare",
+    "glosses": [
+     "stop, an act of stopping",
+     "yo form of parar (to stop, halt)",
+     "he/she form of parir (to think up)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/69/LL-Q1321_%28spa%29-Marreromarco-pare.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈpaɾ<b>e</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-pare.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "paro",
+    "pron": "paro",
+    "glosses": [
+     "stop, stagnation",
+     "yo form of parar (to stop, halt)",
+     "yo form of parir (to think up)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/88/LL-Q1321_%28spa%29-Marreromarco-paro.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈpaɾ<b>o</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-paro.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "e": {
+    "word": "pelar",
+    "pron": "pelar",
+    "glosses": [
+     "to peel"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/36/LL-Q1321_%28spa%29-Marreromarco-pelar.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/p<b>e</b>ˈlaɾ/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-pelar.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "polar",
+    "pron": "polar",
+    "glosses": [
+     "polar",
+     "fleecy",
+     "a texture resembling or equal to polar fleece"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/0f/LL-Q1321_%28spa%29-Marreromarco-polar.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/p<b>o</b>ˈlaɾ/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-polar.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "e": {
+    "word": "peste",
+    "pron": "peste",
+    "glosses": [
+     "plague"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/df/LL-Q1321_%28spa%29-Marreromarco-peste.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈp<b>e</b>ste/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-peste.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "poste",
+    "pron": "poste",
+    "glosses": [
+     "post, pole"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/3c/LL-Q1321_%28spa%29-Marreromarco-poste.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈp<b>o</b>ste/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-poste.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "e": {
+    "word": "preceder",
+    "pron": "preceder",
+    "glosses": [
+     "to precede"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/fc/LL-Q1321_%28spa%29-Marreromarco-preceder.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/pɾ<b>e</b>seˈdeɾ/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-preceder.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "proceder",
+    "pron": "proceder",
+    "glosses": [
+     "to proceed",
+     "demeanor"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/07/LL-Q1321_%28spa%29-Marreromarco-proceder.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/pɾ<b>o</b>seˈdeɾ/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-proceder.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "e": {
+    "word": "presa",
+    "pron": "presa",
+    "glosses": [
+     "reservoir, dam",
+     "feminine of preso (imprisoned)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d6/LL-Q1321_%28spa%29-Marreromarco-presa.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈpɾ<b>e</b>sa/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-presa.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "prosa",
+    "pron": "prosa",
+    "glosses": [
+     "prose"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/1a/LL-Q1321_%28spa%29-Marreromarco-prosa.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈpɾ<b>o</b>sa/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-prosa.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "e": {
+    "word": "regar",
+    "pron": "regar",
+    "glosses": [
+     "to irrigate"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/1d/LL-Q1321_%28spa%29-Marreromarco-regar.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/r<b>e</b>ˈɡaɾ/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-regar.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "rogar",
+    "pron": "rogar",
+    "glosses": [
+     "to beg, entreat"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/4d/LL-Q1321_%28spa%29-Marreromarco-rogar.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/r<b>o</b>ˈɡaɾ/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-rogar.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "e": {
+    "word": "reja",
+    "pron": "reja",
+    "glosses": [
+     "grate, grating",
+     "plowshare"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/10/LL-Q1321_%28spa%29-Marreromarco-reja.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈr<b>e</b>xa/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-reja.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "roja",
+    "pron": "roja",
+    "glosses": [
+     "feminine of rojo (red)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/9e/LL-Q1321_%28spa%29-Marreromarco-roja.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈr<b>o</b>xa/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-roja.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "e": {
+    "word": "reto",
+    "pron": "reto",
+    "glosses": [
+     "challenge",
+     "yo form of retar (to defy, challenge)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/bc/LL-Q1321_%28spa%29-Marreromarco-reto.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈr<b>e</b>to/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-reto.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "roto",
+    "pron": "roto",
+    "glosses": [
+     "broken",
+     "a broken thing or person",
+     "participle of romper (to break)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/77/LL-Q1321_%28spa%29-Marreromarco-roto.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈr<b>o</b>to/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-roto.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 4,
+   "wordInitial": false,
+   "e": {
+    "word": "serie",
+    "pron": "serie",
+    "glosses": [
+     "series",
+     "yo form of seriar (to put in a series)"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/0e/LL-Q1321_%28spa%29-Marreromarco-serie.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈseɾj<b>e</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-serie.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "serio",
+    "pron": "serio",
+    "glosses": [
+     "serious, earnest",
+     "yo form of seriar (to put in a series)"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/80/LL-Q1321_%28spa%29-Marreromarco-serio.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈseɾj<b>o</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-serio.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": false,
+   "e": {
+    "word": "vecina",
+    "pron": "vecina",
+    "glosses": [
+     "feminine of vecino (neighbour)"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/40/LL-Q1321_%28spa%29-Marreromarco-vecina.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/b<b>e</b>ˈsina/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-vecina.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "bocina",
+    "pron": "bocina",
+    "glosses": [
+     "horn",
+     "he/she form of bocinar (to honk the horn)"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/3f/LL-Q1321_%28spa%29-Marreromarco-bocina.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/b<b>o</b>ˈsina/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-bocina.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  }
+ ]
+}

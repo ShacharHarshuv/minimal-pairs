@@ -1,0 +1,1411 @@
+{
+ "drillId": "en-k-g",
+ "contrast": [
+  "k",
+  "ɡ"
+ ],
+ "source": "IPA from CMUdict (Carnegie Mellon University, BSD licence), converted to IPA by rule; definitions from Wiktionary via kaikki.org — CC BY-SA 4.0; recordings from Wikimedia Commons (Lingua Libre and Wiktionary contributors), credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 2,
+   "wordInitial": false,
+   "k": {
+    "word": "anchor",
+    "pron": "anchor",
+    "glosses": [
+     "A tool used to moor a vessel to the bottom of a sea or river to resist movement.",
+     "To connect an object, especially a ship or a boat",
+     "Alternative form of anker."
+    ],
+    "highlight": [
+     2,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/88/En-us-anchor.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈæŋ<b>k</b>ɚ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-anchor.ogg"
+     }
+    ]
+   },
+   "ɡ": {
+    "word": "anger",
+    "pron": "anger",
+    "glosses": [
+     "A strong and unpleasant feeling of displeasure, hostility",
+     "To cause such a feeling of antagonism in."
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/dc/En-us-anger.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈæŋ<b>ɡ</b>ɚ/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-anger.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "k": {
+    "word": "ankle",
+    "pron": "ankle",
+    "glosses": [
+     "The skeletal joint which connects the foot with the leg",
+     "To walk."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a8/En-us-ankle.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈæŋ<b>k</b>əl/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-ankle.ogg"
+     }
+    ]
+   },
+   "ɡ": {
+    "word": "angle",
+    "pron": "angle",
+    "glosses": [
+     "A figure formed by two rays which start from a common point or by three planes that intersect.",
+     "To place at an angle.",
+     "A fishhook"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/11/En-us-angle.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈæŋ<b>ɡ</b>əl/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-angle.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "k": {
+    "word": "ankles",
+    "pron": "ankles",
+    "glosses": [
+     "plural of ankle (The skeletal joint which connects the foot with the leg)",
+     "he/she/it form of ankle (The skeletal joint which connects the foot with the leg)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/20/LL-Q1860_%28eng%29-Wodencafe-ankles.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈæŋ<b>k</b>əlz/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-ankles.wav"
+     }
+    ]
+   },
+   "ɡ": {
+    "word": "angles",
+    "pron": "angles",
+    "glosses": [
+     "plural of angle (A figure formed by two rays which start from a common point or by three planes that intersect.)",
+     "he/she/it form of angle (A figure formed by two rays which start from a common point or by three planes that intersect.)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/50/LL-Q1860_%28eng%29-Wodencafe-angles.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈæŋ<b>ɡ</b>əlz/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-angles.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "k": {
+    "word": "back",
+    "pron": "back",
+    "glosses": [
+     "At or near the rear.",
+     "To or in a previous condition or place.",
+     "The rear of the body, especially the part between the neck and the end of the spine and opposite the chest and belly."
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/3e/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-back.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/bæ<b>k</b>/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-back.wav"
+     }
+    ]
+   },
+   "ɡ": {
+    "word": "bag",
+    "pron": "bag",
+    "glosses": [
+     "A soft container made out of cloth, paper",
+     "To put into a bag."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/20/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-bag.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/bæ<b>ɡ</b>/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-bag.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "k": {
+    "word": "cage",
+    "pron": "cage",
+    "glosses": [
+     "An enclosure made of spaced bars, normally to hold animals while providing some ventilation.",
+     "To confine in a cage"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/61/En-us-cage.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>k</b>eɪdʒ/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-cage.ogg"
+     }
+    ]
+   },
+   "ɡ": {
+    "word": "gauge",
+    "pron": "gauge",
+    "glosses": [
+     "A measure",
+     "To measure or determine with a gauge"
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/47/En-us-gauge.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>ɡ</b>eɪdʒ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-gauge.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "k": {
+    "word": "came",
+    "pron": "came",
+    "glosses": [
+     "Used to indicate that the following event, period",
+     "A grooved strip of metal, traditionally usually lead or brass and today sometimes stainless steel",
+     "past tense of come (To move nearer to the point of perspective.)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/92/LL-Q1860_%28eng%29-Wodencafe-came.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>k</b>eɪm/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-came.wav"
+     }
+    ]
+   },
+   "ɡ": {
+    "word": "game",
+    "pron": "game",
+    "glosses": [
+     "A playful activity that may be unstructured",
+     "Willing and able to participate.",
+     "To gamble."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b7/LL-Q1860_%28eng%29-Wodencafe-game.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ɡ</b>eɪm/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-game.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "k": {
+    "word": "cane",
+    "pron": "cane",
+    "glosses": [
+     "The slender, flexible main stem of a plant such as bamboo",
+     "To strike or beat with a cane or similar implement."
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e4/En-us-cane.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>k</b>eɪn/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-cane.ogg"
+     }
+    ]
+   },
+   "ɡ": {
+    "word": "gain",
+    "pron": "gain",
+    "glosses": [
+     "To acquire possession of.",
+     "The act of gaining",
+     "A square or bevelled notch cut out of a girder, binding joist"
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5a/En-us-gain.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>ɡ</b>eɪn/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-gain.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "k": {
+    "word": "cap",
+    "pron": "cap",
+    "glosses": [
+     "A close-fitting hat, either brimless or peaked.",
+     "To cover or seal with a cap.",
+     "Capitalization."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/05/En-us-cap.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>k</b>æp/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-cap.ogg"
+     }
+    ]
+   },
+   "ɡ": {
+    "word": "gap",
+    "pron": "gap",
+    "glosses": [
+     "An opening in anything, made by breaking or parting.",
+     "To notch, as a sword or knife.",
+     "Alternative form of gup."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/ae/En-us-gap.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>ɡ</b>æp/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-gap.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "k": {
+    "word": "card",
+    "pron": "card",
+    "glosses": [
+     "A playing card.",
+     "To check IDs, especially against a minimum age requirement.",
+     "A hand-held tool formed similarly to a hairbrush but with bristles of wire or other rigid material. It is used principally with raw cotton, wool"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/38/LL-Q1860_%28eng%29-Wodencafe-card.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>k</b>ɑɹd/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-card.wav"
+     }
+    ]
+   },
+   "ɡ": {
+    "word": "guard",
+    "pron": "guard",
+    "glosses": [
+     "A person who, or thing that",
+     "To protect from danger"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/44/LL-Q1860_%28eng%29-Wodencafe-guard.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ɡ</b>ɑɹd/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-guard.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "k": {
+    "word": "cave",
+    "pron": "cave",
+    "glosses": [
+     "A large, naturally-occurring cavity formed underground or in the face of a cliff or a hillside.",
+     "To surrender.",
+     "look out!"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/cf/En-us-cave.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>k</b>eɪv/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-cave.ogg"
+     }
+    ]
+   },
+   "ɡ": {
+    "word": "gave",
+    "pron": "gave",
+    "glosses": [
+     "past tense of give (To transfer one's possession or holding of to.)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/bb/En-us-gave.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ɡ</b>eɪv/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-gave.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "k": {
+    "word": "class",
+    "pron": "class",
+    "glosses": [
+     "A group, collection",
+     "To assign to a class",
+     "great"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/2b/LL-Q1860_%28eng%29-Wodencafe-class.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>k</b>læs/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-class.wav"
+     }
+    ]
+   },
+   "ɡ": {
+    "word": "glass",
+    "pron": "glass",
+    "glosses": [
+     "An amorphous solid, often transparent substance",
+     "To fit with glass"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b8/LL-Q1860_%28eng%29-Wodencafe-glass.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ɡ</b>læs/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-glass.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "k": {
+    "word": "coal",
+    "pron": "coal",
+    "glosses": [
+     "A black or brownish black rock formed from prehistoric plant remains, composed largely of carbon and burned as a fuel.",
+     "To take on a supply of coal.",
+     "Black like coal"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d0/En-us-coal.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>k</b>oʊl/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-coal.ogg"
+     }
+    ]
+   },
+   "ɡ": {
+    "word": "goal",
+    "pron": "goal",
+    "glosses": [
+     "A result that one is attempting to achieve.",
+     "To score a goal."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f1/En-us-goal.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ɡ</b>oʊl/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-goal.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "k": {
+    "word": "coast",
+    "pron": "coast",
+    "glosses": [
+     "The edge of the land where it meets an ocean, sea",
+     "To glide along without adding energy"
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b9/LL-Q1860_%28eng%29-Wodencafe-coast.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>k</b>oʊst/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-coast.wav"
+     }
+    ]
+   },
+   "ɡ": {
+    "word": "ghost",
+    "pron": "ghost",
+    "glosses": [
+     "A disembodied soul",
+     "In the form be ghost",
+     "To continuously cause trouble"
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/fd/LL-Q1860_%28eng%29-Wodencafe-ghost.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ɡ</b>oʊst/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-ghost.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "k": {
+    "word": "coat",
+    "pron": "coat",
+    "glosses": [
+     "An outer garment covering the upper torso and arms.",
+     "To cover with a coating of some material."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b1/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-coat.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>k</b>oʊt/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-coat.wav"
+     }
+    ]
+   },
+   "ɡ": {
+    "word": "goat",
+    "pron": "goat",
+    "glosses": [
+     "Any ruminant of the genus Capra.",
+     "To allow goats to feed on.",
+     "Alternative letter-case form of GOAT."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b8/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-goat.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>ɡ</b>oʊt/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-goat.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "k": {
+    "word": "cold",
+    "pron": "cold",
+    "glosses": [
+     "Having a low temperature.",
+     "A condition of low temperature.",
+     "At a low temperature."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b4/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-cold.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>k</b>oʊld/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-cold.wav"
+     }
+    ]
+   },
+   "ɡ": {
+    "word": "gold",
+    "pron": "gold",
+    "glosses": [
+     "A heavy yellow elemental metal of great value, with atomic number 79.",
+     "☉",
+     "Made of gold."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/34/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-gold.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ɡ</b>oʊld/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-gold.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "k": {
+    "word": "come",
+    "pron": "come",
+    "glosses": [
+     "To move nearer to the point of perspective.",
+     "Used to indicate a point in time at or after which a stated event or situation occurs."
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d9/En-us-come.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>k</b>ʌm/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-come.ogg"
+     }
+    ]
+   },
+   "ɡ": {
+    "word": "gum",
+    "pron": "gum",
+    "glosses": [
+     "The flesh around the teeth.",
+     "To chew, especially of a toothless person or animal.",
+     "A viscous water-soluble carbohydrate exudate of certain plants that hardens when it becomes dry, or such a substance as a component of a plant exudate."
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c8/En-us-gum.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>ɡ</b>ʌm/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-gum.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "k": {
+    "word": "crab",
+    "pron": "crab",
+    "glosses": [
+     "Any crustacean of the infraorder Brachyura, having five pairs of legs",
+     "To fish for crabs.",
+     "A crab apple or wild apple."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/4f/En-us-crab.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>k</b>ɹæb/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-crab.ogg"
+     }
+    ]
+   },
+   "ɡ": {
+    "word": "grab",
+    "pron": "grab",
+    "glosses": [
+     "To grip suddenly",
+     "A sudden snatch at something.",
+     "A two- or three-masted vessel used on the Malabar coast."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/0f/En-us-grab.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ɡ</b>ɹæb/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-grab.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "k": {
+    "word": "crew",
+    "pron": "crew",
+    "glosses": [
+     "A group of people manning and operating a large facility or piece of equipment such as a factory, ship",
+     "To be a member of a vessel's crew."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d3/LL-Q1860_%28eng%29-Wodencafe-crew.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>k</b>ɹu/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-crew.wav"
+     }
+    ]
+   },
+   "ɡ": {
+    "word": "grew",
+    "pron": "grew",
+    "glosses": [
+     "Alternative form of grue.",
+     "past tense of grow (To become larger, to increase in magnitude.)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/ce/LL-Q1860_%28eng%29-Wodencafe-grew.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ɡ</b>ɹu/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-grew.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "k": {
+    "word": "crow",
+    "pron": "crow",
+    "glosses": [
+     "A bird, usually black",
+     "To use a crowbar, wedge",
+     "To make the shrill sound characteristic of a rooster"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/6a/En-us-crow.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>k</b>ɹoʊ/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-crow.ogg"
+     }
+    ]
+   },
+   "ɡ": {
+    "word": "grow",
+    "pron": "grow",
+    "glosses": [
+     "To become larger, to increase in magnitude.",
+     "An illicit cannabis farm."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c6/En-us-grow.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ɡ</b>ɹoʊ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-grow.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "k": {
+    "word": "cut",
+    "pron": "cut",
+    "glosses": [
+     "To perform an incision on, for example with a knife.",
+     "Having been cut.",
+     "The act of cutting."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/23/LL-Q1860_%28eng%29-Wodencafe-cut.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>k</b>ʌt/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-cut.wav"
+     }
+    ]
+   },
+   "ɡ": {
+    "word": "gut",
+    "pron": "gut",
+    "glosses": [
+     "The alimentary canal, especially the intestine.",
+     "To eviscerate.",
+     "Made of gut."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/81/LL-Q1860_%28eng%29-Wodencafe-gut.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>ɡ</b>ʌt/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-gut.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "k": {
+    "word": "kay",
+    "pron": "kay",
+    "glosses": [
+     "The name of the Latin script letter K/k.",
+     "Apheretic form of okay."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/53/En-us-kay.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>k</b>eɪ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-kay.ogg"
+     }
+    ]
+   },
+   "ɡ": {
+    "word": "gay",
+    "pron": "gay",
+    "glosses": [
+     "Only possessing sexual and/or romantic attraction towards people one perceives to be the same sex or gender as oneself.",
+     "A homosexual, especially a male homosexual.",
+     "Considerably, very."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/ea/En-us-gay.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ɡ</b>eɪ/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-gay.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "k": {
+    "word": "kit",
+    "pron": "kit",
+    "glosses": [
+     "A circular wooden vessel, made of hooped staves.",
+     "To assemble or collect something into kits.",
+     "A kitten."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/85/En-us-kit.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>k</b>ɪt/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-kit.ogg"
+     }
+    ]
+   },
+   "ɡ": {
+    "word": "git",
+    "pron": "git",
+    "glosses": [
+     "Pronunciation spelling of get.",
+     "Shoot! go away!",
+     "Alternative form of geat"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a2/En-us-git.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>ɡ</b>ɪt/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-git.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "k": {
+    "word": "pick",
+    "pron": "pick",
+    "glosses": [
+     "A tool used for digging",
+     "To grasp and pull with the fingers or fingernails."
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5a/LL-Q1860_%28eng%29-Wodencafe-pick.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/pɪ<b>k</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-pick.wav"
+     }
+    ]
+   },
+   "ɡ": {
+    "word": "pig",
+    "pron": "pig",
+    "glosses": [
+     "Any of several mammalian species of the family Suidae, having cloven hooves",
+     "To give birth.",
+     "An earthenware pot or jar"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/05/LL-Q1860_%28eng%29-Wodencafe-pig.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/pɪ<b>ɡ</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-pig.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "k": {
+    "word": "pluck",
+    "pron": "pluck",
+    "glosses": [
+     "To pull something sharply",
+     "An instance of plucking or pulling sharply."
+    ],
+    "highlight": [
+     3,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/85/En-us-pluck.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/plʌ<b>k</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-pluck.ogg"
+     }
+    ]
+   },
+   "ɡ": {
+    "word": "plug",
+    "pron": "plug",
+    "glosses": [
+     "A pronged connecting device which fits into a mating socket, especially an electrical one.",
+     "To stop with a plug"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/9d/En-us-plug.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/plʌ<b>ɡ</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-plug.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "k": {
+    "word": "rack",
+    "pron": "rack",
+    "glosses": [
+     "A series of one or more shelves, stacked one above the other.",
+     "To place in or hang on a rack.",
+     "To drive"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/ad/En-us-rack.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ɹæ<b>k</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-rack.ogg"
+     }
+    ]
+   },
+   "ɡ": {
+    "word": "rag",
+    "pron": "rag",
+    "glosses": [
+     "Tattered clothes.",
+     "To decorate by applying paint with a rag.",
+     "A coarse kind of rock, somewhat cellular in texture"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/99/En-us-rag.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ɹæ<b>ɡ</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "Public domain",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-rag.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  }
+ ]
+}

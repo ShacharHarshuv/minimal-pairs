@@ -1,0 +1,394 @@
+{
+ "drillId": "en-dh-d",
+ "contrast": [
+  "ð",
+  "d"
+ ],
+ "source": "IPA from CMUdict (Carnegie Mellon University, BSD licence), converted to IPA by rule; definitions from Wiktionary via kaikki.org — CC BY-SA 4.0; recordings from Wikimedia Commons (Lingua Libre and Wiktionary contributors), credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 3,
+   "wordInitial": false,
+   "ð": {
+    "word": "breathe",
+    "pron": "breathe",
+    "glosses": [
+     "To draw air into, and expel air from"
+    ],
+    "highlight": [
+     3,
+     7
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/4b/En-us-breathe.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/bɹi<b>ð</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-breathe.ogg"
+     }
+    ]
+   },
+   "d": {
+    "word": "breed",
+    "pron": "breed",
+    "glosses": [
+     "To produce offspring sexually",
+     "All animals or plants of the same species or subspecies."
+    ],
+    "highlight": [
+     3,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/13/En-us-breed.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/bɹi<b>d</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-breed.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ð": {
+    "word": "father",
+    "pron": "father",
+    "glosses": [
+     "A male parent, especially of a human",
+     "To be a father to"
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b0/En-us-father.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈfɑ<b>ð</b>ɚ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-father.ogg"
+     }
+    ]
+   },
+   "d": {
+    "word": "fodder",
+    "pron": "fodder",
+    "glosses": [
+     "Food for animals"
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f1/En-us-fodder.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈfɑ<b>d</b>ɚ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-fodder.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ð": {
+    "word": "then",
+    "pron": "then",
+    "glosses": [
+     "At that time.",
+     "Being so at that time.",
+     "That time."
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a5/En-us-then.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ð</b>ɛn/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-then.ogg"
+     }
+    ]
+   },
+   "d": {
+    "word": "den",
+    "pron": "den",
+    "glosses": [
+     "A small cavern or hollow place in the side of a hill, or among rocks",
+     "To ensconce or hide oneself in a den.",
+     "Abbreviation of denier."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/09/En-us-den.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>d</b>ɛn/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-den.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ð": {
+    "word": "there",
+    "pron": "there",
+    "glosses": [
+     "In or at a place or location that is perceived to be away from, or at a relative distance from",
+     "Used to offer encouragement or sympathy",
+     "That place."
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/12/LL-Q1860_%28eng%29-Wodencafe-there.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ð</b>ɛɹ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-there.wav"
+     }
+    ]
+   },
+   "d": {
+    "word": "dare",
+    "pron": "dare",
+    "glosses": [
+     "To have enough courage.",
+     "A challenge to prove courage.",
+     "A small fish, the dace"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/03/LL-Q1860_%28eng%29-Wodencafe-dare.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>d</b>ɛɹ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-dare.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ð": {
+    "word": "they",
+    "pron": "they",
+    "glosses": [
+     "A group of entities previously mentioned.",
+     "To refer to using they/them pronouns."
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/1a/LL-Q1860_%28eng%29-Wodencafe-they.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ð</b>eɪ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-they.wav"
+     }
+    ]
+   },
+   "d": {
+    "word": "day",
+    "pron": "day",
+    "glosses": [
+     "The time when the Sun is above the horizon and it lights the sky."
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/2a/LL-Q1860_%28eng%29-Wodencafe-day.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>d</b>eɪ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-day.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ð": {
+    "word": "those",
+    "pron": "those",
+    "glosses": [
+     "plural of that"
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/2b/En-us-those.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ð</b>oʊz/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-those.ogg"
+     }
+    ]
+   },
+   "d": {
+    "word": "doze",
+    "pron": "doze",
+    "glosses": [
+     "To sleep lightly or briefly",
+     "A light, short sleep or nap.",
+     "To bulldoze."
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c1/En-us-doze.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>d</b>oʊz/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "Public domain",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-doze.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ð": {
+    "word": "though",
+    "pron": "though",
+    "glosses": [
+     "Despite that",
+     "Despite the fact that"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/de/En-us-though.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ð</b>oʊ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-though.ogg"
+     }
+    ]
+   },
+   "d": {
+    "word": "dough",
+    "pron": "dough",
+    "glosses": [
+     "A thick, malleable substance made by mixing flour with other ingredients such as water",
+     "To make into dough."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/25/En-us-dough.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>d</b>oʊ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "Public domain",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-dough.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  }
+ ]
+}

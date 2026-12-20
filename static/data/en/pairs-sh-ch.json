@@ -1,0 +1,788 @@
+{
+ "drillId": "en-sh-ch",
+ "contrast": [
+  "ʃ",
+  "tʃ"
+ ],
+ "source": "IPA from CMUdict (Carnegie Mellon University, BSD licence), converted to IPA by rule; definitions from Wiktionary via kaikki.org — CC BY-SA 4.0; recordings from Wikimedia Commons (Lingua Libre and Wiktionary contributors), credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 2,
+   "wordInitial": false,
+   "ʃ": {
+    "word": "cash",
+    "pron": "cash",
+    "glosses": [
+     "Money in the form of notes or bills and coins, as opposed to checks",
+     "To exchange for money in the form of notes/bills.",
+     "Great"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d8/LL-Q1860_%28eng%29-Wodencafe-cash.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/kæ<b>ʃ</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-cash.wav"
+     }
+    ]
+   },
+   "tʃ": {
+    "word": "catch",
+    "pron": "catch",
+    "glosses": [
+     "The act of seizing or capturing.",
+     "To capture or snare."
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b0/LL-Q1860_%28eng%29-Wodencafe-catch.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/kæ<b>tʃ</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-catch.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "ʃ": {
+    "word": "dish",
+    "pron": "dish",
+    "glosses": [
+     "A vessel such as a plate for holding or serving food, often flat with a depressed region in the middle.",
+     "To put in a dish or dishes"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/56/En-us-dish.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/dɪ<b>ʃ</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-dish.ogg"
+     }
+    ]
+   },
+   "tʃ": {
+    "word": "ditch",
+    "pron": "ditch",
+    "glosses": [
+     "A trench",
+     "To discard or abandon",
+     "Alternative form of deech."
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/6b/En-us-ditch.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/dɪ<b>tʃ</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "Public domain",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-ditch.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "ʃ": {
+    "word": "lash",
+    "pron": "lash",
+    "glosses": [
+     "The thong or braided cord of a whip, with which the blow is given.",
+     "To strike with a lash",
+     "To bind with a rope, cord"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d5/En-us-lash.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/læ<b>ʃ</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-lash.ogg"
+     }
+    ]
+   },
+   "tʃ": {
+    "word": "latch",
+    "pron": "latch",
+    "glosses": [
+     "To close or lock as if with a latch.",
+     "A fastening for a door that has a bar that fits into a notch or slot, and is lifted by a lever or string from either side."
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/86/En-us-latch.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/læ<b>tʃ</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-latch.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "ʃ": {
+    "word": "marsh",
+    "pron": "marsh",
+    "glosses": [
+     "An area of low, wet land"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/08/En-us-marsh.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/mɑɹ<b>ʃ</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-marsh.ogg"
+     }
+    ]
+   },
+   "tʃ": {
+    "word": "march",
+    "pron": "march",
+    "glosses": [
+     "A formal, rhythmic way of walking",
+     "To walk with long, regular strides",
+     "A region at a frontier governed by a marquess."
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/6a/En-us-March.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/mɑɹ<b>tʃ</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-March.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "ʃ": {
+    "word": "mush",
+    "pron": "mush",
+    "glosses": [
+     "A somewhat liquid mess, often of food",
+     "To squish so as to break into smaller pieces or to combine with something else.",
+     "A food comprising cracked or rolled grains cooked in water or milk"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/dd/En-us-mush.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/mʌ<b>ʃ</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-mush.ogg"
+     }
+    ]
+   },
+   "tʃ": {
+    "word": "much",
+    "pron": "much",
+    "glosses": [
+     "A large amount of.",
+     "To a great extent.",
+     "A large amount or great extent"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/99/En-us-much.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/mʌ<b>tʃ</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-much.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "ʃ": {
+    "word": "racial",
+    "pron": "racial",
+    "glosses": [
+     "Of or relating to a race.",
+     "A skill possessed by all characters of a certain race."
+    ],
+    "highlight": [
+     3,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/bc/LL-Q1860_%28eng%29-Wodencafe-racial.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈɹeɪ<b>ʃ</b>əl/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-racial.wav"
+     }
+    ]
+   },
+   "tʃ": {
+    "word": "rachel",
+    "pron": "rachel",
+    "glosses": [
+     "A light tan colour, chiefly with reference to cosmetic powder."
+    ],
+    "highlight": [
+     3,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d7/LL-Q1860_%28eng%29-Wodencafe-rachel.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈɹeɪ<b>tʃ</b>əl/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-rachel.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ʃ": {
+    "word": "sheep",
+    "pron": "sheep",
+    "glosses": [
+     "A woolly ruminant of the genus Ovis.",
+     "plural of shoop"
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/05/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-sheep.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>ʃ</b>ip/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-sheep.wav"
+     }
+    ]
+   },
+   "tʃ": {
+    "word": "cheap",
+    "pron": "cheap",
+    "glosses": [
+     "Low or reduced in price."
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d4/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-cheap.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>tʃ</b>ip/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-cheap.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ʃ": {
+    "word": "sheer",
+    "pron": "sheer",
+    "glosses": [
+     "Very thin or transparent.",
+     "A sheer curtain or fabric.",
+     "The curve of the main deck or gunwale from bow to stern."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a3/En-us-sheer.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>ʃ</b>ɪɹ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-sheer.ogg"
+     }
+    ]
+   },
+   "tʃ": {
+    "word": "cheer",
+    "pron": "cheer",
+    "glosses": [
+     "A cheerful attitude",
+     "To gladden",
+     "Cheerleading, especially when practiced as a competitive sport."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e4/En-us-cheer.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>tʃ</b>ɪɹ/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-cheer.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ʃ": {
+    "word": "sheet",
+    "pron": "sheet",
+    "glosses": [
+     "Bedsheet",
+     "To cover or wrap with cloth, or paper",
+     "form of shit"
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5c/En-us-sheet.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>ʃ</b>it/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-sheet.ogg"
+     }
+    ]
+   },
+   "tʃ": {
+    "word": "cheat",
+    "pron": "cheat",
+    "glosses": [
+     "To violate rules in order to gain, or attempt to gain",
+     "An act of deception or fraud"
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f1/En-us-cheat.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>tʃ</b>it/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-cheat.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ʃ": {
+    "word": "sherry",
+    "pron": "sherry",
+    "glosses": [
+     "A fortified wine produced in Jerez de la Frontera in Spain, or a similar wine produced elsewhere."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/ce/En-us-sherry.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>ʃ</b>ɛɹi/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-sherry.ogg"
+     }
+    ]
+   },
+   "tʃ": {
+    "word": "cherry",
+    "pron": "cherry",
+    "glosses": [
+     "A small fruit, usually red",
+     "Containing or having the taste of cherries."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/9b/En-us-cherry.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>tʃ</b>ɛɹi/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-cherry.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ʃ": {
+    "word": "ship",
+    "pron": "ship",
+    "glosses": [
+     "A water-borne vessel generally larger than a boat.",
+     "To send by water-borne transport.",
+     "A romantic pairing of two or more characters or real people, especially one imagined by fans."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a9/En-us-ship.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ʃ</b>ɪp/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-ship.ogg"
+     }
+    ]
+   },
+   "tʃ": {
+    "word": "chip",
+    "pron": "chip",
+    "glosses": [
+     "A small piece broken from a larger piece of solid material.",
+     "To chop or cut into small pieces.",
+     "To leave."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/6d/En-us-chip.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>tʃ</b>ɪp/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-chip.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ʃ": {
+    "word": "shoe",
+    "pron": "shoe",
+    "glosses": [
+     "A protective covering for the foot, with a bottom part composed of thick leather or plastic sole and often a thicker heel",
+     "To put shoes on one's own feet."
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/44/En-us-shoe.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>ʃ</b>u/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-shoe.ogg"
+     }
+    ]
+   },
+   "tʃ": {
+    "word": "chew",
+    "pron": "chew",
+    "glosses": [
+     "To crush with the teeth by repeated closing and opening of the jaws",
+     "The act of chewing"
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f1/En-us-chew.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>tʃ</b>u/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-chew.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ʃ": {
+    "word": "shop",
+    "pron": "shop",
+    "glosses": [
+     "An establishment that sells goods or services to the public",
+     "To visit stores or shops to browse or explore merchandise, especially with the intention of buying such merchandise."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/83/LL-Q1860_%28eng%29-Wodencafe-shop.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ʃ</b>ɑp/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-shop.wav"
+     }
+    ]
+   },
+   "tʃ": {
+    "word": "chop",
+    "pron": "chop",
+    "glosses": [
+     "A cut of meat, often containing a section of a rib.",
+     "To cut into pieces with short, vigorous cutting motions.",
+     "To chap or crack."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/ff/LL-Q1860_%28eng%29-Wodencafe-chop.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>tʃ</b>ɑp/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-chop.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "ʃ": {
+    "word": "wish",
+    "pron": "wish",
+    "glosses": [
+     "A desire, hope",
+     "To desire"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7e/En-us-wish.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/wɪ<b>ʃ</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-wish.ogg"
+     }
+    ]
+   },
+   "tʃ": {
+    "word": "witch",
+    "pron": "witch",
+    "glosses": [
+     "A person who uses magical or supernatural powers to influence or predict events, particularly one with malicious motives.",
+     "To dowse for water.",
+     "To bewitch."
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/cc/En-us-witch.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/wɪ<b>tʃ</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-witch.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  }
+ ]
+}

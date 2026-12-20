@@ -1,0 +1,1383 @@
+{
+ "drillId": "es-a-o",
+ "contrast": [
+  "a",
+  "o"
+ ],
+ "source": "Wiktionary via kaikki.org — CC BY-SA 4.0 (IPA is the Latin American, seseo variant); recordings from Lingua Libre on Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 0,
+   "wordInitial": true,
+   "a": {
+    "word": "a",
+    "pron": "a",
+    "glosses": [
+     "The first letter of the Spanish alphabet, written in the Latin script.",
+     "Name of the letter A.",
+     "to"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/dd/LL-Q1321_%28spa%29-Rodrigo5260-a.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>a</b>/",
+    "credits": [
+     {
+      "author": "Rodrigo5260",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-a.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "o",
+    "pron": "o",
+    "glosses": [
+     "The sixteenth letter of the Spanish alphabet, called o and written in the Latin script.",
+     "Name of the letter O",
+     "or"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b7/LL-Q1321_%28spa%29-Rodrigo5260-o.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>o</b>/",
+    "credits": [
+     {
+      "author": "Rodrigo5260",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-o.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "a": {
+    "word": "abra",
+    "pron": "abra",
+    "glosses": [
+     "small bay, inlet",
+     "yo form of abrir (to open, open up)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/65/LL-Q1321_%28spa%29-Marreromarco-abra.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>a</b>bɾa/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-abra.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "obra",
+    "pron": "obra",
+    "glosses": [
+     "work",
+     "he/she form of obrar (to act, to behave)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f9/LL-Q1321_%28spa%29-Marreromarco-obra.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈ<b>o</b>bɾa/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-obra.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 5,
+   "wordInitial": false,
+   "a": {
+    "word": "armada",
+    "pron": "armada",
+    "glosses": [
+     "navy",
+     "feminine of armado (armed)"
+    ],
+    "highlight": [
+     5,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/ae/LL-Q1321_%28spa%29-Marreromarco-armada.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/aɾˈmad<b>a</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-armada.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "armado",
+    "pron": "armado",
+    "glosses": [
+     "armed",
+     "participle of armar (to arm)"
+    ],
+    "highlight": [
+     5,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d7/LL-Q1321_%28spa%29-Marreromarco-armado.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/aɾˈmad<b>o</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-armado.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "a": {
+    "word": "as",
+    "pron": "as",
+    "glosses": [
+     "an ace"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/da/LL-Q1321_%28spa%29-Marreromarco-as.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>a</b>s/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-as.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "os",
+    "pron": "os",
+    "glosses": [
+     "alternative form of ox",
+     "form of vosotros"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/87/LL-Q1321_%28spa%29-Marreromarco-os.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈ<b>o</b>s/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-os.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 5,
+   "wordInitial": false,
+   "a": {
+    "word": "blancas",
+    "pron": "blancas",
+    "glosses": [
+     "feminine plural of blanco (white)"
+    ],
+    "highlight": [
+     5,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e7/LL-Q1321_%28spa%29-Marreromarco-blancas.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈblank<b>a</b>s/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-blancas.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "blancos",
+    "pron": "blancos",
+    "glosses": [
+     "plural of blanco (white)"
+    ],
+    "highlight": [
+     5,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/59/LL-Q1321_%28spa%29-Marreromarco-blancos.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈblank<b>o</b>s/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-blancos.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 5,
+   "wordInitial": false,
+   "a": {
+    "word": "cómoda",
+    "pron": "cómoda",
+    "glosses": [
+     "chest of drawers",
+     "feminine of cómodo (comfortable)"
+    ],
+    "highlight": [
+     5,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/88/LL-Q1321_%28spa%29-Marreromarco-c%C3%B3moda.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈkomod<b>a</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-c%C3%B3moda.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "cómodo",
+    "pron": "cómodo",
+    "glosses": [
+     "comfortable"
+    ],
+    "highlight": [
+     5,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/88/LL-Q1321_%28spa%29-Marreromarco-c%C3%B3modo.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈkomod<b>o</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-c%C3%B3modo.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "a": {
+    "word": "cuba",
+    "pron": "cuba",
+    "glosses": [
+     "barrel"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/10/LL-Q1321_%28spa%29-Marreromarco-cuba.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈkub<b>a</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-cuba.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "cubo",
+    "pron": "cubo",
+    "glosses": [
+     "cube",
+     "bucket, pail"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/57/LL-Q1321_%28spa%29-Marreromarco-cubo.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈkub<b>o</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-cubo.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "a": {
+    "word": "dan",
+    "pron": "dan",
+    "glosses": [
+     "dan",
+     "plural of dar (to give, to give out)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/50/LL-Q1321_%28spa%29-Marreromarco-dan.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈd<b>a</b>n/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-dan.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "don",
+    "pron": "don",
+    "glosses": [
+     "a title of respect to a man, prefixed to first names",
+     "gift, present"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/13/LL-Q1321_%28spa%29-Marreromarco-don.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/d<b>o</b>n/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-don.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "a": {
+    "word": "estas",
+    "pron": "estas",
+    "glosses": [
+     "alternative spelling of éstas",
+     "feminine plural of este (this)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b1/LL-Q1321_%28spa%29-Marreromarco-estas.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈest<b>a</b>s/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-estas.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "estos",
+    "pron": "estos",
+    "glosses": [
+     "alternative spelling of éstos",
+     "plural of este (this)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/11/LL-Q1321_%28spa%29-Marreromarco-estos.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈest<b>o</b>s/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-estos.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "a": {
+    "word": "gira",
+    "pron": "gira",
+    "glosses": [
+     "tour",
+     "he/she form of girar (to turn, pivot)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c6/LL-Q1321_%28spa%29-Emanuelps27-gira.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈxiɾ<b>a</b>/",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-gira.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "giro",
+    "pron": "giro",
+    "glosses": [
+     "turn, spin",
+     "yo form of girar (to turn, pivot)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/26/LL-Q1321_%28spa%29-Emanuelps27-giro.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈxiɾ<b>o</b>/",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-giro.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "a": {
+    "word": "has",
+    "pron": "has",
+    "glosses": [
+     "tú form of haber (to have)"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c0/LL-Q1321_%28spa%29-Marreromarco-has.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈ<b>a</b>s/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-has.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "os",
+    "pron": "os",
+    "glosses": [
+     "alternative form of ox",
+     "form of vosotros"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/87/LL-Q1321_%28spa%29-Marreromarco-os.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈ<b>o</b>s/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-os.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "a": {
+    "word": "haz",
+    "pron": "haz",
+    "glosses": [
+     "bundle",
+     "tú form of hacer (to do, perform)"
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/90/LL-Q1321_%28spa%29-Marreromarco-haz.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈ<b>a</b>s/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-haz.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "os",
+    "pron": "os",
+    "glosses": [
+     "alternative form of ox",
+     "form of vosotros"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/87/LL-Q1321_%28spa%29-Marreromarco-os.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈ<b>o</b>s/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-os.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 4,
+   "wordInitial": false,
+   "a": {
+    "word": "junta",
+    "pron": "junta",
+    "glosses": [
+     "board, council",
+     "feminine of junto (together)",
+     "he/she form of juntar (to combine, unite)"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7e/LL-Q1321_%28spa%29-Marreromarco-junta.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈxunt<b>a</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-junta.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "junto",
+    "pron": "junto",
+    "glosses": [
+     "together",
+     "next to, together with",
+     "yo form of juntar (to combine, unite)"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/ee/LL-Q1321_%28spa%29-Marreromarco-junto.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈxunt<b>o</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-junto.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 6,
+   "wordInitial": false,
+   "a": {
+    "word": "llamada",
+    "pron": "llamada",
+    "glosses": [
+     "call",
+     "feminine of llamado (call)"
+    ],
+    "highlight": [
+     6,
+     7
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/52/LL-Q1321_%28spa%29-Marreromarco-llamada.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ʝaˈmad<b>a</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-llamada.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "llamado",
+    "pron": "llamado",
+    "glosses": [
+     "call",
+     "called",
+     "participle of llamar (to summon, to call)"
+    ],
+    "highlight": [
+     6,
+     7
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c7/LL-Q1321_%28spa%29-Marreromarco-llamado.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ʝaˈmad<b>o</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-llamado.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 5,
+   "wordInitial": false,
+   "a": {
+    "word": "lógica",
+    "pron": "lógica",
+    "glosses": [
+     "logic",
+     "feminine of lógico (logical)"
+    ],
+    "highlight": [
+     5,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/89/LL-Q1321_%28spa%29-Marreromarco-l%C3%B3gica.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈloxik<b>a</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-l%C3%B3gica.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "lógico",
+    "pron": "lógico",
+    "glosses": [
+     "logical",
+     "logician"
+    ],
+    "highlight": [
+     5,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/82/LL-Q1321_%28spa%29-Marreromarco-l%C3%B3gico.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈloxik<b>o</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-l%C3%B3gico.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 4,
+   "wordInitial": false,
+   "a": {
+    "word": "marca",
+    "pron": "marca",
+    "glosses": [
+     "brand",
+     "marker",
+     "he/she form of marcar (to mark, to set)"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/ff/LL-Q1321_%28spa%29-Marreromarco-marca.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈmaɾk<b>a</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-marca.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "marco",
+    "pron": "marco",
+    "glosses": [
+     "frame",
+     "marco, Spanish mark",
+     "yo form of marcar (to mark, to set)"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/21/LL-Q1321_%28spa%29-Marreromarco-marco.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈmaɾk<b>o</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-marco.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "a": {
+    "word": "mato",
+    "pron": "mato",
+    "glosses": [
+     "bushes",
+     "yo form of matar (to kill, slay)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a5/LL-Q1321_%28spa%29-Marreromarco-mato.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈm<b>a</b>to/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-mato.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "moto",
+    "pron": "moto",
+    "glosses": [
+     "clipping of motocicleta",
+     "milestone"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/3b/LL-Q1321_%28spa%29-Marreromarco-moto.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈm<b>o</b>to/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-moto.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "a": {
+    "word": "niñas",
+    "pron": "niñas",
+    "glosses": [
+     "feminine plural of niña (girl, female equivalent of niño)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e0/LL-Q1321_%28spa%29-Marreromarco-ni%C3%B1as.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈniɲ<b>a</b>s/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-ni%C3%B1as.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "niños",
+    "pron": "niños",
+    "glosses": [
+     "plural of niño (child, boy)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/02/LL-Q1321_%28spa%29-Marreromarco-ni%C3%B1os.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈniɲ<b>o</b>s/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-ni%C3%B1os.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "a": {
+    "word": "rota",
+    "pron": "rota",
+    "glosses": [
+     "feminine of roto (broken)",
+     "he/she form of rotar (to spin, rotate)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7b/LL-Q1321_%28spa%29-Marreromarco-rota.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈrot<b>a</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-rota.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "roto",
+    "pron": "roto",
+    "glosses": [
+     "broken",
+     "a broken thing or person",
+     "participle of romper (to break)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/77/LL-Q1321_%28spa%29-Marreromarco-roto.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈrot<b>o</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-roto.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 4,
+   "wordInitial": false,
+   "a": {
+    "word": "salva",
+    "pron": "salva",
+    "glosses": [
+     "salvo, volley",
+     "feminine of salvo (safe)",
+     "he/she form of salvar (to save)"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/3f/LL-Q1321_%28spa%29-Marreromarco-salva.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈsalb<b>a</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-salva.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "salvo",
+    "pron": "salvo",
+    "glosses": [
+     "safe",
+     "except, apart from",
+     "unless"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5c/LL-Q1321_%28spa%29-Marreromarco-salvo.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈsalb<b>o</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-salvo.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 9,
+   "wordInitial": false,
+   "a": {
+    "word": "secretaria",
+    "pron": "secretaria",
+    "glosses": [
+     "feminine of secretario (secretary)"
+    ],
+    "highlight": [
+     9,
+     10
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f8/LL-Q1321_%28spa%29-Marreromarco-secretaria.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/sekɾeˈtaɾj<b>a</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-secretaria.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "secretario",
+    "pron": "secretario",
+    "glosses": [
+     "secretary"
+    ],
+    "highlight": [
+     9,
+     10
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/26/LL-Q1321_%28spa%29-Marreromarco-secretario.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/sekɾeˈtaɾj<b>o</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-secretario.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "a": {
+    "word": "tira",
+    "pron": "tira",
+    "glosses": [
+     "tie, ribbon",
+     "cop",
+     "he/she form of tirar (to drop intentionally)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/ca/LL-Q1321_%28spa%29-Marreromarco-tira.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈtiɾ<b>a</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-tira.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "tiro",
+    "pron": "tiro",
+    "glosses": [
+     "throw",
+     "yo form of tirar (to drop intentionally)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a2/LL-Q1321_%28spa%29-Marreromarco-tiro.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈtiɾ<b>o</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-tiro.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "a": {
+    "word": "todas",
+    "pron": "todas",
+    "glosses": [
+     "feminine plural of todo (all)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/94/LL-Q1321_%28spa%29-Marreromarco-todas.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈtod<b>a</b>s/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-todas.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "todos",
+    "pron": "todos",
+    "glosses": [
+     "plural of todo (all)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/6d/LL-Q1321_%28spa%29-Marreromarco-todos.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈtod<b>o</b>s/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-todos.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "a": {
+    "word": "unas",
+    "pron": "unas",
+    "glosses": [
+     "feminine plural of un (an)",
+     "feminine plural of uno (one)",
+     "feminine plural of una (one)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/98/LL-Q1321_%28spa%29-Marreromarco-unas.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈun<b>a</b>s/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-unas.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "unos",
+    "pron": "unos",
+    "glosses": [
+     "plural of un (an)",
+     "plural of uno (one)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c2/LL-Q1321_%28spa%29-Marreromarco-unos.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈun<b>o</b>s/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-unos.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "a": {
+    "word": "vas",
+    "pron": "vas",
+    "glosses": [
+     "tú form of ir (to go)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f2/LL-Q1321_%28spa%29-Marreromarco-vas.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈb<b>a</b>s/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-vas.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "vos",
+    "pron": "vos",
+    "glosses": [
+     "you, familiar form of the second-person singular pronoun"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/77/LL-Q1321_%28spa%29-Marreromarco-vos.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈb<b>o</b>s/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-vos.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  }
+ ]
+}

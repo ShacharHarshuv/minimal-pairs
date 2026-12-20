@@ -1,0 +1,1407 @@
+{
+ "drillId": "en-uh-ae",
+ "contrast": [
+  "ʌ",
+  "æ"
+ ],
+ "source": "IPA from CMUdict (Carnegie Mellon University, BSD licence), converted to IPA by rule; definitions from Wiktionary via kaikki.org — CC BY-SA 4.0; recordings from Wikimedia Commons (Lingua Libre and Wiktionary contributors), credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ʌ": {
+    "word": "bud",
+    "pron": "bud",
+    "glosses": [
+     "A newly sprouted leaf or blossom that has not yet unfolded.",
+     "To form buds.",
+     "Buddy, friend."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/ad/En-us-bud.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/b<b>ʌ</b>d/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-bud.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "bad",
+    "pron": "bad",
+    "glosses": [
+     "Of low quality.",
+     "Not covered by funds on account.",
+     "Bold, daring"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f2/En-us-bad.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/b<b>æ</b>d/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-bad.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ʌ": {
+    "word": "bug",
+    "pron": "bug",
+    "glosses": [
+     "An insect of the order Hemiptera.",
+     "To annoy."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b6/En-us-bug.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/b<b>ʌ</b>ɡ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-bug.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "bag",
+    "pron": "bag",
+    "glosses": [
+     "A soft container made out of cloth, paper",
+     "To put into a bag."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e1/En-us-bag.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/b<b>æ</b>ɡ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-bag.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ʌ": {
+    "word": "but",
+    "pron": "but",
+    "glosses": [
+     "Apart from, except",
+     "Though, however.",
+     "However, although"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7d/En-us-but.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/b<b>ʌ</b>t/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-but.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "bat",
+    "pron": "bat",
+    "glosses": [
+     "Any flying mammal of the order Chiroptera, usually small and nocturnal",
+     "A club, made of wood like a baseball bat or otherwise",
+     "To hit with a bat or as if with a bat."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/bb/En-us-bat.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/b<b>æ</b>t/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-bat.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ʌ": {
+    "word": "butt",
+    "pron": "butt",
+    "glosses": [
+     "The buttocks or anus.",
+     "To join at the butt, end",
+     "To strike bluntly, particularly with the head."
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/43/En-us-butt.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/b<b>ʌ</b>t/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-butt.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "bat",
+    "pron": "bat",
+    "glosses": [
+     "Any flying mammal of the order Chiroptera, usually small and nocturnal",
+     "A club, made of wood like a baseball bat or otherwise",
+     "To hit with a bat or as if with a bat."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/bb/En-us-bat.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/b<b>æ</b>t/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-bat.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "ʌ": {
+    "word": "crush",
+    "pron": "crush",
+    "glosses": [
+     "A violent collision or compression",
+     "To press between two hard objects"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/22/En-us-crush.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/kɹ<b>ʌ</b>ʃ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-crush.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "crash",
+    "pron": "crash",
+    "glosses": [
+     "A sudden, intense",
+     "Quick, fast",
+     "To collide with something destructively"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/58/En-us-crash.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/kɹ<b>æ</b>ʃ/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-crash.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ʌ": {
+    "word": "cup",
+    "pron": "cup",
+    "glosses": [
+     "A concave vessel for drinking, usually made of opaque material and with a handle.",
+     "To form into the shape of a cup, particularly of the hands."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/57/En-us-cup.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/k<b>ʌ</b>p/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-cup.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "cap",
+    "pron": "cap",
+    "glosses": [
+     "A close-fitting hat, either brimless or peaked.",
+     "To cover or seal with a cap.",
+     "Capitalization."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/05/En-us-cap.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/k<b>æ</b>p/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-cap.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ʌ": {
+    "word": "cut",
+    "pron": "cut",
+    "glosses": [
+     "To perform an incision on, for example with a knife.",
+     "Having been cut.",
+     "The act of cutting."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/3b/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-cut.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/k<b>ʌ</b>t/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-cut.wav"
+     }
+    ]
+   },
+   "æ": {
+    "word": "cat",
+    "pron": "cat",
+    "glosses": [
+     "A mammal of the family Felidae.",
+     "To hoist by its ring so that it hangs at the cathead.",
+     "A program and command in Unix that reads one or more files and directs their content to the standard output."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/82/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-cat.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/k<b>æ</b>t/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-cat.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "ʌ": {
+    "word": "drug",
+    "pron": "drug",
+    "glosses": [
+     "A substance used to treat an illness, relieve a symptom",
+     "To administer intoxicating drugs to, generally without the recipient's knowledge or consent."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/35/En-us-drug.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/dɹ<b>ʌ</b>ɡ/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-drug.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "drag",
+    "pron": "drag",
+    "glosses": [
+     "Resistance of a fluid to something moving through it.",
+     "To pull along a surface or through a medium, sometimes with difficulty.",
+     "Dragged on"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/50/En-us-drag.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/dɹ<b>æ</b>ɡ/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-drag.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "ʌ": {
+    "word": "drunk",
+    "pron": "drunk",
+    "glosses": [
+     "Intoxicated as a result of excessive alcohol consumption, usually by drinking alcoholic beverages.",
+     "While drunk.",
+     "One who is intoxicated with alcohol."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/27/En-us-drunk.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/dɹ<b>ʌ</b>ŋk/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-drunk.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "drank",
+    "pron": "drank",
+    "glosses": [
+     "Dextromethorphan.",
+     "past tense of drink (To consume through the mouth.)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/80/En-us-drank.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/dɹ<b>æ</b>ŋk/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-drank.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ʌ": {
+    "word": "hut",
+    "pron": "hut",
+    "glosses": [
+     "A small, simple one-storey dwelling or shelter",
+     "Called by the quarterback to prepare the team for a play."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/16/En-us-hut.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/h<b>ʌ</b>t/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-hut.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "hat",
+    "pron": "hat",
+    "glosses": [
+     "A covering for the head, often in the approximate form of a cone",
+     "To place a hat on."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8b/En-us-hat.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/h<b>æ</b>t/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-hat.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ʌ": {
+    "word": "luck",
+    "pron": "luck",
+    "glosses": [
+     "Something that happens to someone by chance, a chance occurrence.",
+     "To find something through good fortune"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8d/En-us-luck.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/l<b>ʌ</b>k/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-luck.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "lack",
+    "pron": "lack",
+    "glosses": [
+     "A deficiency or need",
+     "To be without, not to have"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/62/En-us-lack.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/l<b>æ</b>k/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-lack.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ʌ": {
+    "word": "much",
+    "pron": "much",
+    "glosses": [
+     "A large amount of.",
+     "To a great extent.",
+     "A large amount or great extent"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/51/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-much.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/m<b>ʌ</b>tʃ/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-much.wav"
+     }
+    ]
+   },
+   "æ": {
+    "word": "match",
+    "pron": "match",
+    "glosses": [
+     "Any contest or trial of strength or skill, or to determine superiority.",
+     "To agree",
+     "A small wooden stick specially treated with chemicals to produce flame upon contact with another chemical, from the frictional heat produced by striking it against a surface"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/0c/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-match.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/m<b>æ</b>tʃ/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-match.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ʌ": {
+    "word": "mud",
+    "pron": "mud",
+    "glosses": [
+     "A mixture of water and soil or fine grained sediment.",
+     "To make muddy or dirty",
+     "A traditional Dutch unit of dry measure of variable size, frequently about 3 bushels."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/fa/En-us-mud.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/m<b>ʌ</b>d/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-mud.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "mad",
+    "pron": "mad",
+    "glosses": [
+     "Insane",
+     "To madden, to anger"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b6/En-us-mad.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/m<b>æ</b>d/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-mad.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ʌ": {
+    "word": "none",
+    "pron": "none",
+    "glosses": [
+     "Not any of a given number or group.",
+     "Not any",
+     "To no extent, in no way."
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/32/En-us-none.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/n<b>ʌ</b>n/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-none.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "nan",
+    "pron": "nan",
+    "glosses": [
+     "Synonym of nursemaid.",
+     "Alternative spelling of naan."
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5b/En-us-nan.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/n<b>æ</b>n/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-nan.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ʌ": {
+    "word": "rum",
+    "pron": "rum",
+    "glosses": [
+     "A spirit distilled from various preparations of sugarcane, particularly fermented cane sugar and molasses."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/55/En-us-rum.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ɹ<b>ʌ</b>m/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-rum.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "ram",
+    "pron": "ram",
+    "glosses": [
+     "A male sheep, typically uncastrated.",
+     "To collide with, usually with the intention of damaging it or disabling its function.",
+     "Rancid"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/bd/En-us-ram.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ɹ<b>æ</b>m/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-ram.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ʌ": {
+    "word": "run",
+    "pron": "run",
+    "glosses": [
+     "To move forward quickly upon two feet by alternately making a short jump off either foot.",
+     "Act or instance of running, of moving rapidly using the feet.",
+     "In a liquid state"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a9/En-us-run.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ɹ<b>ʌ</b>n/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-run.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "ran",
+    "pron": "ran",
+    "glosses": [
+     "Yarns coiled on a spun-yarn winch.",
+     "past tense of run (To move forward quickly upon two feet by alternately making a short jump off either foot.)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c1/En-us-ran.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ɹ<b>æ</b>n/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-ran.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ʌ": {
+    "word": "rush",
+    "pron": "rush",
+    "glosses": [
+     "A sudden forward motion.",
+     "To hurry",
+     "Performed with, or requiring urgency or great haste"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5a/En-us-rush.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ɹ<b>ʌ</b>ʃ/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-rush.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "rash",
+    "pron": "rash",
+    "glosses": [
+     "Acting too quickly without considering the consequences and risks",
+     "An area of inflamed and irritated skin characterized by reddened spots that may be filled with fluid or pus. Also, preceded by a descriptive word",
+     "Chiefly preceded by a descriptive word"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/44/En-us-rash.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ɹ<b>æ</b>ʃ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "Public domain",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-rash.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ʌ": {
+    "word": "some",
+    "pron": "some",
+    "glosses": [
+     "A certain number.",
+     "A nonzero, unspecified proportion of",
+     "Of a measurement"
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/aa/En-us-some.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/s<b>ʌ</b>m/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-some.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "sam",
+    "pron": "sam",
+    "glosses": [
+     "Half-heated.",
+     "Federal narcotics agent."
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f9/En-us-Sam.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/s<b>æ</b>m/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-Sam.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ʌ": {
+    "word": "son",
+    "pron": "son",
+    "glosses": [
+     "One's male offspring.",
+     "To produce a son.",
+     "Son cubano, a genre of music and dance blending Spanish and African elements that originated in Cuba during the late 19th century."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/68/En-us-son.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/s<b>ʌ</b>n/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-son.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "san",
+    "pron": "san",
+    "glosses": [
+     "An Ancient Greek letter representing /s/, originally used in some dialects instead of sigma."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8c/En-us-san.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/s<b>æ</b>n/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-san.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "ʌ": {
+    "word": "stuff",
+    "pron": "stuff",
+    "glosses": [
+     "Miscellaneous items or objects",
+     "To fill by packing or crowding something into"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/86/En-us-stuff.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/st<b>ʌ</b>f/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-stuff.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "staff",
+    "pron": "staff",
+    "glosses": [
+     "A long, straight",
+     "To supply with employees or staff members."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7a/En-us-staff.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/st<b>æ</b>f/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-staff.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ʌ": {
+    "word": "suck",
+    "pron": "suck",
+    "glosses": [
+     "An instance of drawing something into one's lungs by inhaling or into one's mouth by suction.",
+     "To use the mouth and lips to pull in."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7f/En-us-suck.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/s<b>ʌ</b>k/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-suck.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "sack",
+    "pron": "sack",
+    "glosses": [
+     "A bag",
+     "To put in a sack or sacks.",
+     "Alternative spelling of sac."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/06/En-us-sack.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/s<b>æ</b>k/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-sack.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ʌ": {
+    "word": "sum",
+    "pron": "sum",
+    "glosses": [
+     "A quantity obtained by addition or aggregation.",
+     "To add together.",
+     "The basic unit of money in Kyrgyzstan."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f8/En-us-sum.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/s<b>ʌ</b>m/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-sum.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "sam",
+    "pron": "sam",
+    "glosses": [
+     "Half-heated.",
+     "Federal narcotics agent."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f9/En-us-Sam.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/s<b>æ</b>m/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-Sam.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ʌ": {
+    "word": "sun",
+    "pron": "sun",
+    "glosses": [
+     "A star, especially when seen as the centre of any single solar system.",
+     "To expose to the heat and radiation of the sun.",
+     "A traditional Japanese unit of length, approximately 30.3 millimetres."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/4b/En-us-Sun.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/s<b>ʌ</b>n/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-Sun.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "san",
+    "pron": "san",
+    "glosses": [
+     "An Ancient Greek letter representing /s/, originally used in some dialects instead of sigma."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8c/En-us-san.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/s<b>æ</b>n/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-san.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "ʌ": {
+    "word": "truck",
+    "pron": "truck",
+    "glosses": [
+     "A small wheel or roller, specifically the wheel of a gun carriage.",
+     "To drive a truck."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5c/En-us-truck.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/tɹ<b>ʌ</b>k/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-truck.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "track",
+    "pron": "track",
+    "glosses": [
+     "A mark left by something that has passed along.",
+     "To observe the state of a person or object over time."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/33/En-us-track.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/tɹ<b>æ</b>k/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-track.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ʌ": {
+    "word": "uncle",
+    "pron": "uncle",
+    "glosses": [
+     "The brother or brother-in-law of one’s parent.",
+     "A cry used to indicate surrender.",
+     "To address somebody by the term uncle."
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/44/En-us-uncle.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈ<b>ʌ</b>ŋkəl/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-uncle.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "ankle",
+    "pron": "ankle",
+    "glosses": [
+     "The skeletal joint which connects the foot with the leg",
+     "To walk."
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a8/En-us-ankle.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>æ</b>ŋkəl/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-ankle.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  }
+ ]
+}

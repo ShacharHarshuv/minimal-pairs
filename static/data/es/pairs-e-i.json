@@ -1,0 +1,762 @@
+{
+ "drillId": "es-e-i",
+ "contrast": [
+  "e",
+  "i"
+ ],
+ "source": "Wiktionary via kaikki.org — CC BY-SA 4.0 (IPA is the Latin American, seseo variant); recordings from Lingua Libre on Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 2,
+   "wordInitial": false,
+   "e": {
+    "word": "apelar",
+    "pron": "apelar",
+    "glosses": [
+     "to appeal"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/de/LL-Q1321_%28spa%29-Marreromarco-apelar.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ap<b>e</b>ˈlaɾ/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-apelar.wav"
+     }
+    ]
+   },
+   "i": {
+    "word": "apilar",
+    "pron": "apilar",
+    "glosses": [
+     "to stack, to pile up"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a2/LL-Q1321_%28spa%29-Marreromarco-apilar.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ap<b>i</b>ˈlaɾ/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-apilar.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": false,
+   "e": {
+    "word": "be",
+    "pron": "be",
+    "glosses": [
+     "The name of the Latin script letter B/b.",
+     "baa"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c9/LL-Q1321_%28spa%29-Marreromarco-be.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈb<b>e</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-be.wav"
+     }
+    ]
+   },
+   "i": {
+    "word": "vi",
+    "pron": "vi",
+    "glosses": [
+     "yo form of ver (to see, to spot)"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/38/LL-Q1321_%28spa%29-Marreromarco-vi.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈb<b>i</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-vi.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "e": {
+    "word": "delatar",
+    "pron": "delatar",
+    "glosses": [
+     "to inform on, squeal"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/21/LL-Q1321_%28spa%29-Emanuelps27-delatar.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/d<b>e</b>laˈtaɾ/",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-delatar.wav"
+     }
+    ]
+   },
+   "i": {
+    "word": "dilatar",
+    "pron": "dilatar",
+    "glosses": [
+     "to prolong"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/89/LL-Q1321_%28spa%29-Emanuelps27-dilatar.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/d<b>i</b>laˈtaɾ/",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-dilatar.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "e": {
+    "word": "desertar",
+    "pron": "desertar",
+    "glosses": [
+     "to desert"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e8/LL-Q1321_%28spa%29-Emanuelps27-desertar.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/d<b>e</b>seɾˈtaɾ/",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-desertar.wav"
+     }
+    ]
+   },
+   "i": {
+    "word": "disertar",
+    "pron": "disertar",
+    "glosses": [
+     "to lecture"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/85/LL-Q1321_%28spa%29-Emanuelps27-disertar.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/d<b>i</b>seɾˈtaɾ/",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-disertar.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "e": {
+    "word": "ego",
+    "pron": "ego",
+    "glosses": [
+     "ego"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/2a/LL-Q1321_%28spa%29-Marreromarco-ego.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>e</b>ɡo/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-ego.wav"
+     }
+    ]
+   },
+   "i": {
+    "word": "higo",
+    "pron": "higo",
+    "glosses": [
+     "fig"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/4e/LL-Q1321_%28spa%29-Marreromarco-higo.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈ<b>i</b>ɡo/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-higo.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "e": {
+    "word": "enojo",
+    "pron": "enojo",
+    "glosses": [
+     "anger",
+     "yo form of enojar"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/78/LL-Q1321_%28spa%29-Marreromarco-enojo.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>e</b>ˈnoxo/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-enojo.wav"
+     }
+    ]
+   },
+   "i": {
+    "word": "hinojo",
+    "pron": "hinojo",
+    "glosses": [
+     "fennel",
+     "knee"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/9f/LL-Q1321_%28spa%29-Marreromarco-hinojo.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>i</b>ˈnoxo/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-hinojo.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "e": {
+    "word": "extensión",
+    "pron": "extensión",
+    "glosses": [
+     "tract"
+    ],
+    "highlight": [
+     3,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/80/LL-Q1321_%28spa%29-Marreromarco-extensi%C3%B3n.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/eɡst<b>e</b>nˈsjon/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-extensi%C3%B3n.wav"
+     }
+    ]
+   },
+   "i": {
+    "word": "extinción",
+    "pron": "extinción",
+    "glosses": [
+     "extinction"
+    ],
+    "highlight": [
+     3,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/6c/LL-Q1321_%28spa%29-Marreromarco-extinci%C3%B3n.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/eɡst<b>i</b>nˈsjon/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-extinci%C3%B3n.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "e": {
+    "word": "fue",
+    "pron": "fue",
+    "glosses": [
+     "he/she form of ir (to go)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/1a/LL-Q1321_%28spa%29-Marreromarco-fue.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈfw<b>e</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-fue.wav"
+     }
+    ]
+   },
+   "i": {
+    "word": "fui",
+    "pron": "fui",
+    "glosses": [
+     "yo form of ir (to go)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8e/LL-Q1321_%28spa%29-Marreromarco-fui.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈfw<b>i</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-fui.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "e": {
+    "word": "peca",
+    "pron": "peca",
+    "glosses": [
+     "freckle",
+     "he/she form of pecar (to sin)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d0/LL-Q1321_%28spa%29-Marreromarco-peca.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈp<b>e</b>ka/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-peca.wav"
+     }
+    ]
+   },
+   "i": {
+    "word": "pica",
+    "pron": "pica",
+    "glosses": [
+     "pike, lance",
+     "pica",
+     "he/she form of picar (to itch)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/75/LL-Q1321_%28spa%29-Marreromarco-pica.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈp<b>i</b>ka/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-pica.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "e": {
+    "word": "pecar",
+    "pron": "pecar",
+    "glosses": [
+     "to sin"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/49/LL-Q1321_%28spa%29-Marreromarco-pecar.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/p<b>e</b>ˈkaɾ/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-pecar.wav"
+     }
+    ]
+   },
+   "i": {
+    "word": "picar",
+    "pron": "picar",
+    "glosses": [
+     "to itch"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d6/LL-Q1321_%28spa%29-Marreromarco-picar.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/p<b>i</b>ˈkaɾ/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-picar.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "e": {
+    "word": "presa",
+    "pron": "presa",
+    "glosses": [
+     "reservoir, dam",
+     "feminine of preso (imprisoned)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d6/LL-Q1321_%28spa%29-Marreromarco-presa.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈpɾ<b>e</b>sa/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-presa.wav"
+     }
+    ]
+   },
+   "i": {
+    "word": "prisa",
+    "pron": "prisa",
+    "glosses": [
+     "hurry, rush"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/72/LL-Q1321_%28spa%29-Marreromarco-prisa.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈpɾ<b>i</b>sa/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-prisa.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "e": {
+    "word": "presión",
+    "pron": "presión",
+    "glosses": [
+     "pressure"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f4/LL-Q1321_%28spa%29-Marreromarco-presi%C3%B3n.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/pɾ<b>e</b>ˈsjon/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-presi%C3%B3n.wav"
+     }
+    ]
+   },
+   "i": {
+    "word": "prisión",
+    "pron": "prisión",
+    "glosses": [
+     "prison"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/36/LL-Q1321_%28spa%29-Marreromarco-prisi%C3%B3n.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/pɾ<b>i</b>ˈsjon/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-prisi%C3%B3n.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": false,
+   "e": {
+    "word": "serio",
+    "pron": "serio",
+    "glosses": [
+     "serious, earnest",
+     "yo form of seriar (to put in a series)"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/80/LL-Q1321_%28spa%29-Marreromarco-serio.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈs<b>e</b>ɾjo/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-serio.wav"
+     }
+    ]
+   },
+   "i": {
+    "word": "cirio",
+    "pron": "cirio",
+    "glosses": [
+     "a long, thick wax candle"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7c/LL-Q1321_%28spa%29-Marreromarco-cirio.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈs<b>i</b>ɾjo/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-cirio.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "e": {
+    "word": "ve",
+    "pron": "ve",
+    "glosses": [
+     "The name of the Latin script letter V/v.",
+     "he/she form of ver (to see, to spot)",
+     "tú form of ir (to go)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/1a/LL-Q1321_%28spa%29-Marreromarco-ve.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈb<b>e</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-ve.wav"
+     }
+    ]
+   },
+   "i": {
+    "word": "vi",
+    "pron": "vi",
+    "glosses": [
+     "yo form of ver (to see, to spot)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/38/LL-Q1321_%28spa%29-Marreromarco-vi.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈb<b>i</b>/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-vi.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  }
+ ]
+}

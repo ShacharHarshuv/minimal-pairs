@@ -1,0 +1,1396 @@
+{
+ "drillId": "en-t-d",
+ "contrast": [
+  "t",
+  "d"
+ ],
+ "source": "IPA from CMUdict (Carnegie Mellon University, BSD licence), converted to IPA by rule; definitions from Wiktionary via kaikki.org — CC BY-SA 4.0; recordings from Wikimedia Commons (Lingua Libre and Wiktionary contributors), credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 1,
+   "wordInitial": false,
+   "t": {
+    "word": "at",
+    "pron": "at",
+    "glosses": [
+     "In, near",
+     "The at sign.",
+     "Alternative form of att"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/12/En-us-at.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/æ<b>t</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-at.ogg"
+     }
+    ]
+   },
+   "d": {
+    "word": "add",
+    "pron": "add",
+    "glosses": [
+     "To join or unite so as to increase the number, augment the quantity",
+     "The addition of a song to a station's playlist."
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/69/En-us-add.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/æ<b>d</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-add.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "t": {
+    "word": "bet",
+    "pron": "bet",
+    "glosses": [
+     "A wager, an agreement between two parties that a stake will be paid by the loser to the winner.",
+     "To stake or pledge upon the outcome of an event",
+     "Expression of general agreement or acceptance."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/af/LL-Q1860_%28eng%29-Wodencafe-bet.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/bɛ<b>t</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-bet.wav"
+     }
+    ]
+   },
+   "d": {
+    "word": "bed",
+    "pron": "bed",
+    "glosses": [
+     "A piece of furniture, usually flat and soft",
+     "To go to bed"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a6/LL-Q1860_%28eng%29-Wodencafe-bed.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/bɛ<b>d</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-bed.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 4,
+   "wordInitial": false,
+   "t": {
+    "word": "built",
+    "pron": "built",
+    "glosses": [
+     "well-built, muscular or toned.",
+     "past participle of build (To form by combining materials or parts.)"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c2/LL-Q1860_%28eng%29-Wodencafe-built.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/bɪl<b>t</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-built.wav"
+     }
+    ]
+   },
+   "d": {
+    "word": "build",
+    "pron": "build",
+    "glosses": [
+     "To form by combining materials or parts.",
+     "The physique of a human or animal body, or other object"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e3/LL-Q1860_%28eng%29-Wodencafe-build.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/bɪl<b>d</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-build.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "t": {
+    "word": "coat",
+    "pron": "coat",
+    "glosses": [
+     "An outer garment covering the upper torso and arms.",
+     "To cover with a coating of some material."
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/74/LL-Q1860_%28eng%29-Wodencafe-coat.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/koʊ<b>t</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-coat.wav"
+     }
+    ]
+   },
+   "d": {
+    "word": "code",
+    "pron": "code",
+    "glosses": [
+     "A short textual designation, often with little relation to the item it represents.",
+     "To write software programs.",
+     "Alternative form of cod."
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/98/LL-Q1860_%28eng%29-Wodencafe-code.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/koʊ<b>d</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-code.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "t": {
+    "word": "feet",
+    "pron": "feet",
+    "glosses": [
+     "plural of foot (A biological structure found in many animals that is used for locomotion and that is frequently a separate organ at the terminal part of the leg.)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/33/LL-Q1860_%28eng%29-Wodencafe-feet.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/fi<b>t</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-feet.wav"
+     }
+    ]
+   },
+   "d": {
+    "word": "feed",
+    "pron": "feed",
+    "glosses": [
+     "To give food to eat.",
+     "Food given to non-human animals.",
+     "past participle of fee (An amount charged in return for permission to do something)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/50/LL-Q1860_%28eng%29-Wodencafe-feed.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/fi<b>d</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-feed.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "t": {
+    "word": "got",
+    "pron": "got",
+    "glosses": [
+     "Expressing obligation",
+     "Have",
+     "past tense of get"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a4/LL-Q1860_%28eng%29-Wodencafe-got.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ɡɑ<b>t</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-got.wav"
+     }
+    ]
+   },
+   "d": {
+    "word": "god",
+    "pron": "god",
+    "glosses": [
+     "A deity or supreme being",
+     "To idolize."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e6/LL-Q1860_%28eng%29-Wodencafe-god.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ɡɑ<b>d</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-god.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "t": {
+    "word": "hat",
+    "pron": "hat",
+    "glosses": [
+     "A covering for the head, often in the approximate form of a cone",
+     "To place a hat on."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/9e/LL-Q1860_%28eng%29-Wodencafe-hat.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/hæ<b>t</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-hat.wav"
+     }
+    ]
+   },
+   "d": {
+    "word": "had",
+    "pron": "had",
+    "glosses": [
+     "past participle of have (To possess, own.)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/99/LL-Q1860_%28eng%29-Wodencafe-had.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/hæ<b>d</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-had.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "t": {
+    "word": "heart",
+    "pron": "heart",
+    "glosses": [
+     "A muscular organ that pumps blood through the body, traditionally thought to be the seat of emotion.",
+     "To be fond of. Often bracketed or abbreviated with a heart symbol."
+    ],
+    "highlight": [
+     1,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e8/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-heart.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/hɑɹ<b>t</b>/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-heart.wav"
+     }
+    ]
+   },
+   "d": {
+    "word": "hard",
+    "pron": "hard",
+    "glosses": [
+     "Solid and firm.",
+     "With much force or effort.",
+     "A firm or paved beach or slope convenient for hauling vessels out of the water."
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/84/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-hard.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/hɑɹ<b>d</b>/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-hard.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "t": {
+    "word": "hurt",
+    "pron": "hurt",
+    "glosses": [
+     "To cause physical pain and/or injury.",
+     "Wounded, physically injured.",
+     "An emotional or psychological humiliation or bad experience."
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/af/LL-Q1860_%28eng%29-Wodencafe-hurt.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/hɝ<b>t</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-hurt.wav"
+     }
+    ]
+   },
+   "d": {
+    "word": "heard",
+    "pron": "heard",
+    "glosses": [
+     "That has been perceived aurally.",
+     "I understand",
+     "past participle of hear (To perceive sounds through the ear.)"
+    ],
+    "highlight": [
+     1,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/1b/LL-Q1860_%28eng%29-Wodencafe-heard.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/hɝ<b>d</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-heard.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "t": {
+    "word": "light",
+    "pron": "light",
+    "glosses": [
+     "Electromagnetic radiation in the wavelength range visible to the human eye",
+     "To start.",
+     "Having light"
+    ],
+    "highlight": [
+     2,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/53/LL-Q1860_%28eng%29-Wodencafe-light.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/laɪ<b>t</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-light.wav"
+     }
+    ]
+   },
+   "d": {
+    "word": "lied",
+    "pron": "lied",
+    "glosses": [
+     "An art song, usually sung solo in German and accompanied on the piano.",
+     "past participle of lie (To rest in a horizontal position on a surface.)"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/6f/LL-Q1860_%28eng%29-Wodencafe-lied.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/laɪ<b>d</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-lied.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "t": {
+    "word": "mate",
+    "pron": "mate",
+    "glosses": [
+     "A fellow, comrade",
+     "To match, fit together without space between.",
+     "Clipping of checkmate."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/26/LL-Q1860_%28eng%29-Wodencafe-mate.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/meɪ<b>t</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-mate.wav"
+     }
+    ]
+   },
+   "d": {
+    "word": "made",
+    "pron": "made",
+    "glosses": [
+     "past participle of make (To build, construct)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/06/LL-Q1860_%28eng%29-Wodencafe-made.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/meɪ<b>d</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-made.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "t": {
+    "word": "matt",
+    "pron": "matt",
+    "glosses": [
+     "Alternative spelling of matte.",
+     "Alternative form of matte."
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d5/LL-Q1860_%28eng%29-Wodencafe-matt.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/mæ<b>t</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-matt.wav"
+     }
+    ]
+   },
+   "d": {
+    "word": "mad",
+    "pron": "mad",
+    "glosses": [
+     "Insane",
+     "To madden, to anger"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a4/LL-Q1860_%28eng%29-Wodencafe-mad.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/mæ<b>d</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-mad.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "t": {
+    "word": "right",
+    "pron": "right",
+    "glosses": [
+     "Designating the side of the body which is positioned to the east if one is facing north, the side on which the heart is not located in most humans. This arrow points to the reader's right",
+     "On the right side.",
+     "Yes, that is correct"
+    ],
+    "highlight": [
+     2,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/9f/LL-Q1860_%28eng%29-Wodencafe-right.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ɹaɪ<b>t</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-right.wav"
+     }
+    ]
+   },
+   "d": {
+    "word": "ride",
+    "pron": "ride",
+    "glosses": [
+     "To transport oneself by sitting on and directing a horse, later also a bicycle etc.",
+     "An instance of riding."
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/41/LL-Q1860_%28eng%29-Wodencafe-ride.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ɹaɪ<b>d</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-ride.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "t": {
+    "word": "sent",
+    "pron": "sent",
+    "glosses": [
+     "A subdivision of currency, equal to one hundredth of an Estonian kroon.",
+     "past participle of send (To make something go from one place to another.)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/28/LL-Q1860_%28eng%29-Wodencafe-sent.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/sɛn<b>t</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-sent.wav"
+     }
+    ]
+   },
+   "d": {
+    "word": "send",
+    "pron": "send",
+    "glosses": [
+     "To make something go from one place to another.",
+     "An operation in which data is transmitted."
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f2/LL-Q1860_%28eng%29-Wodencafe-send.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/sɛn<b>d</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-send.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "t": {
+    "word": "set",
+    "pron": "set",
+    "glosses": [
+     "To put down, to rest.",
+     "A punch for setting nails in wood.",
+     "Fixed in position."
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a9/LL-Q1860_%28eng%29-Wodencafe-set.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/sɛ<b>t</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-set.wav"
+     }
+    ]
+   },
+   "d": {
+    "word": "said",
+    "pron": "said",
+    "glosses": [
+     "Mentioned earlier",
+     "past participle of say (To pronounce.)"
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/ed/LL-Q1860_%28eng%29-Wodencafe-said.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/sɛ<b>d</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-said.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "t": {
+    "word": "sight",
+    "pron": "sight",
+    "glosses": [
+     "The sense or faculty by which objects are perceived through the agency of light",
+     "To see"
+    ],
+    "highlight": [
+     2,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/19/LL-Q1860_%28eng%29-Wodencafe-sight.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/saɪ<b>t</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-sight.wav"
+     }
+    ]
+   },
+   "d": {
+    "word": "side",
+    "pron": "side",
+    "glosses": [
+     "A bounding straight edge of a two-dimensional shape.",
+     "Being on the left or right, or toward the left or right",
+     "To ally oneself, be in an alliance"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/0b/LL-Q1860_%28eng%29-Wodencafe-side.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/saɪ<b>d</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-side.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "t": {
+    "word": "sort",
+    "pron": "sort",
+    "glosses": [
+     "A general type.",
+     "To separate items into different categories according to certain criteria that determine their sorts."
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/93/En-us-sort.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/sɔɹ<b>t</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-sort.ogg"
+     }
+    ]
+   },
+   "d": {
+    "word": "sword",
+    "pron": "sword",
+    "glosses": [
+     "A long bladed weapon with a grip and typically a pommel and crossguard, which is designed to cut"
+    ],
+    "highlight": [
+     1,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/74/En-us-sword.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/sɔɹ<b>d</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-sword.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 4,
+   "wordInitial": false,
+   "t": {
+    "word": "spent",
+    "pron": "spent",
+    "glosses": [
+     "Consumed, used up",
+     "past participle of spend (To pay out.)"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f0/LL-Q1860_%28eng%29-Wodencafe-spent.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/spɛn<b>t</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-spent.wav"
+     }
+    ]
+   },
+   "d": {
+    "word": "spend",
+    "pron": "spend",
+    "glosses": [
+     "To pay out.",
+     "Amount of money spent"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8a/LL-Q1860_%28eng%29-Wodencafe-spend.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/spɛn<b>d</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-spend.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "t": {
+    "word": "state",
+    "pron": "state",
+    "glosses": [
+     "A condition",
+     "To declare to be a fact."
+    ],
+    "highlight": [
+     3,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f5/En-us-state.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/steɪ<b>t</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-state.ogg"
+     }
+    ]
+   },
+   "d": {
+    "word": "stayed",
+    "pron": "stayed",
+    "glosses": [
+     "past participle of stay (To remain in a particular place, especially for a definite or short period of time)"
+    ],
+    "highlight": [
+     3,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/17/En-us-stayed.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/steɪ<b>d</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-stayed.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "t": {
+    "word": "tie",
+    "pron": "tie",
+    "glosses": [
+     "A knot",
+     "To twist around itself securely."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/76/LL-Q1860_%28eng%29-Wodencafe-tie.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>t</b>aɪ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-tie.wav"
+     }
+    ]
+   },
+   "d": {
+    "word": "die",
+    "pron": "die",
+    "glosses": [
+     "To stop living",
+     "The cubical part of a pedestal",
+     "An isohedral polyhedron, usually a cube"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/23/LL-Q1860_%28eng%29-Wodencafe-die.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>d</b>aɪ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-die.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "t": {
+    "word": "too",
+    "pron": "too",
+    "glosses": [
+     "Likewise."
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/07/LL-Q1860_%28eng%29-Wodencafe-too.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>t</b>u/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-too.wav"
+     }
+    ]
+   },
+   "d": {
+    "word": "do",
+    "pron": "do",
+    "glosses": [
+     "A syntactic marker in a question whose main verb is not another auxiliary verb or be.",
+     "A party, celebration",
+     "A syllable used in solfège to represent the first and eighth tonic of a major scale."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f8/LL-Q1860_%28eng%29-Wodencafe-do.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>d</b>u/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-do.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "t": {
+    "word": "town",
+    "pron": "town",
+    "glosses": [
+     "A settlement"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8b/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-town.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>t</b>aʊn/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-town.wav"
+     }
+    ]
+   },
+   "d": {
+    "word": "down",
+    "pron": "down",
+    "glosses": [
+     "From a higher position to a lower one",
+     "From the higher end to the lower of.",
+     "Facing downwards."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a2/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-down.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>d</b>aʊn/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-down.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "t": {
+    "word": "try",
+    "pron": "try",
+    "glosses": [
+     "To attempt",
+     "An attempt."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/9d/LL-Q1860_%28eng%29-Wodencafe-try.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>t</b>ɹaɪ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-try.wav"
+     }
+    ]
+   },
+   "d": {
+    "word": "dry",
+    "pron": "dry",
+    "glosses": [
+     "Free from or lacking moisture.",
+     "The process by which something is dried.",
+     "To lose moisture."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e2/LL-Q1860_%28eng%29-Wodencafe-dry.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>d</b>ɹaɪ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-dry.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "t": {
+    "word": "two",
+    "pron": "two",
+    "glosses": [
+     "A numerical value equal to 2",
+     "The digit/figure 2."
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e8/LL-Q1860_%28eng%29-Wodencafe-two.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>t</b>u/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-two.wav"
+     }
+    ]
+   },
+   "d": {
+    "word": "do",
+    "pron": "do",
+    "glosses": [
+     "A syntactic marker in a question whose main verb is not another auxiliary verb or be.",
+     "A party, celebration",
+     "A syllable used in solfège to represent the first and eighth tonic of a major scale."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f8/LL-Q1860_%28eng%29-Wodencafe-do.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>d</b>u/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-do.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": false,
+   "t": {
+    "word": "write",
+    "pron": "write",
+    "glosses": [
+     "To form letters, words or symbols on a surface in order to communicate.",
+     "The act or style of writing."
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/6e/LL-Q1860_%28eng%29-Wodencafe-write.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ɹaɪ<b>t</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-write.wav"
+     }
+    ]
+   },
+   "d": {
+    "word": "ride",
+    "pron": "ride",
+    "glosses": [
+     "To transport oneself by sitting on and directing a horse, later also a bicycle etc.",
+     "An instance of riding."
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/41/LL-Q1860_%28eng%29-Wodencafe-ride.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ɹaɪ<b>d</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-ride.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  }
+ ]
+}

@@ -1,0 +1,1401 @@
+{
+ "drillId": "en-p-f",
+ "contrast": [
+  "p",
+  "f"
+ ],
+ "source": "IPA from CMUdict (Carnegie Mellon University, BSD licence), converted to IPA by rule; definitions from Wiktionary via kaikki.org — CC BY-SA 4.0; recordings from Wikimedia Commons (Lingua Libre and Wiktionary contributors), credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 2,
+   "wordInitial": false,
+   "p": {
+    "word": "cheap",
+    "pron": "cheap",
+    "glosses": [
+     "Low or reduced in price."
+    ],
+    "highlight": [
+     2,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d4/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-cheap.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/tʃi<b>p</b>/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-cheap.wav"
+     }
+    ]
+   },
+   "f": {
+    "word": "chief",
+    "pron": "chief",
+    "glosses": [
+     "The leader or head of a tribe, organisation",
+     "Primary",
+     "To smoke cannabis."
+    ],
+    "highlight": [
+     2,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/9d/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-chief.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/tʃi<b>f</b>/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-chief.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "p": {
+    "word": "depend",
+    "pron": "depend",
+    "glosses": [
+     "To be contingent or conditioned"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8d/En-us-depend.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/dɪˈ<b>p</b>ɛnd/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-depend.ogg"
+     }
+    ]
+   },
+   "f": {
+    "word": "defend",
+    "pron": "defend",
+    "glosses": [
+     "To ward off attacks against."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/4c/En-us-defend.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/dɪˈ<b>f</b>ɛnd/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-defend.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "p": {
+    "word": "lap",
+    "pron": "lap",
+    "glosses": [
+     "The loose part of a coat",
+     "To enfold",
+     "To fold"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/60/En-us-lap.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/læ<b>p</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-lap.ogg"
+     }
+    ]
+   },
+   "f": {
+    "word": "laugh",
+    "pron": "laugh",
+    "glosses": [
+     "An expression of mirth particular to the human species",
+     "To show mirth, satisfaction"
+    ],
+    "highlight": [
+     2,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a8/En-us-laugh.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/læ<b>f</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "Public domain",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-laugh.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "pace",
+    "pron": "pace",
+    "glosses": [
+     "A step taken with the foot.",
+     "Describing a bowler who bowls fast balls.",
+     "To walk back and forth in a small distance."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e3/LL-Q1860_%28eng%29-Wodencafe-pace.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>p</b>eɪs/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-pace.wav"
+     }
+    ]
+   },
+   "f": {
+    "word": "face",
+    "pron": "face",
+    "glosses": [
+     "The front part of the head of a human or other animal, featuring the eyes",
+     "To position oneself or itself so as to have one's face closest to.",
+     "Intensely."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/26/LL-Q1860_%28eng%29-Wodencafe-face.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>f</b>eɪs/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-face.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "paint",
+    "pron": "paint",
+    "glosses": [
+     "A substance that is applied as a liquid or paste, and dries into a solid coating that protects or adds colour to an object or surface to which it has been applied.",
+     "To apply paint to."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/3d/En-us-paint.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>p</b>eɪnt/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-paint.ogg"
+     }
+    ]
+   },
+   "f": {
+    "word": "faint",
+    "pron": "faint",
+    "glosses": [
+     "Lacking strength",
+     "The act of fainting, syncope.",
+     "To lose consciousness through a lack of oxygen or nutrients to the brain, usually as a result of suddenly reduced blood flow."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c0/En-us-faint.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>f</b>eɪnt/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-faint.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "pair",
+    "pron": "pair",
+    "glosses": [
+     "Two alike or identical things taken together",
+     "To group into one or more sets of two."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/fa/LL-Q1860_%28eng%29-Wodencafe-pair.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>p</b>ɛɹ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-pair.wav"
+     }
+    ]
+   },
+   "f": {
+    "word": "fair",
+    "pron": "fair",
+    "glosses": [
+     "Unblemished",
+     "Something which is fair.",
+     "To smoothen or even a surface."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e0/LL-Q1860_%28eng%29-Wodencafe-fair.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>f</b>ɛɹ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-fair.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "pale",
+    "pron": "pale",
+    "glosses": [
+     "Light in color.",
+     "To turn pale",
+     "A wooden stake"
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e2/En-us-pale.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>p</b>eɪl/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-pale.ogg"
+     }
+    ]
+   },
+   "f": {
+    "word": "fail",
+    "pron": "fail",
+    "glosses": [
+     "To be unsuccessful.",
+     "A failure, especially of a financial transaction.",
+     "Unsuccessful"
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/1b/En-us-fail.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>f</b>eɪl/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-fail.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "passion",
+    "pron": "passion",
+    "glosses": [
+     "A true desire sustained or prolonged.",
+     "To give a passionate character to."
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/84/En-us-passion.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>p</b>æʃən/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-passion.ogg"
+     }
+    ]
+   },
+   "f": {
+    "word": "fashion",
+    "pron": "fashion",
+    "glosses": [
+     "A current trend, favored for frivolous rather than practical",
+     "To make, build or construct"
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a8/En-us-fashion.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>f</b>æʃən/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-fashion.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "past",
+    "pron": "past",
+    "glosses": [
+     "The period of time that has already happened, in contrast to the present and the future.",
+     "Having already happened",
+     "In a direction that passes."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f7/LL-Q1860_%28eng%29-Wodencafe-past.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>p</b>æst/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-past.wav"
+     }
+    ]
+   },
+   "f": {
+    "word": "fast",
+    "pron": "fast",
+    "glosses": [
+     "Firm against attack",
+     "A train that calls at only some stations it passes between its origin and destination, typically just the principal stations.",
+     "Ellipsis of stand fast, a warning not to pass between the arrow and the target."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/87/LL-Q1860_%28eng%29-Wodencafe-fast.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>f</b>æst/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-fast.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": true,
+   "p": {
+    "word": "pays",
+    "pron": "pays",
+    "glosses": [
+     "he/she/it form of pay (To give money or other compensation to in exchange for goods or services.)",
+     "plural of pay (To give money or other compensation to in exchange for goods or services.)"
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c5/En-us-pays.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>p</b>eɪz/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-pays.ogg"
+     }
+    ]
+   },
+   "f": {
+    "word": "phase",
+    "pron": "phase",
+    "glosses": [
+     "A distinguishable part of a sequence or cycle occurring over time.",
+     "To begin—if construed with \"in\"—or to discontinue—if construed with out— something over a period of time.",
+     "Alternative spelling of faze"
+    ],
+    "highlight": [
+     1,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e8/En-us-phase.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>f</b>eɪz/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-phase.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "per",
+    "pron": "per",
+    "glosses": [
+     "For each."
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/ba/En-us-per.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>p</b>ɝ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-per.ogg"
+     }
+    ]
+   },
+   "f": {
+    "word": "fur",
+    "pron": "fur",
+    "glosses": [
+     "The hairy coat of various mammal species, especially when fine",
+     "To cover with fur or a fur-like coating.",
+     "Pronunciation spelling of for."
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5e/En-us-fur.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>f</b>ɝ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-fur.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "pete",
+    "pron": "pete",
+    "glosses": [
+     "Alternative form of peter."
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d4/LL-Q1860_%28eng%29-Wodencafe-pete.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>p</b>it/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-pete.wav"
+     }
+    ]
+   },
+   "f": {
+    "word": "feet",
+    "pron": "feet",
+    "glosses": [
+     "plural of foot (A biological structure found in many animals that is used for locomotion and that is frequently a separate organ at the terminal part of the leg.)"
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/33/LL-Q1860_%28eng%29-Wodencafe-feet.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>f</b>it/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-feet.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "pile",
+    "pron": "pile",
+    "glosses": [
+     "A mass of things heaped together",
+     "To lay or throw into a pile or heap",
+     "The head of an arrow or spear."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b4/En-us-pile.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>p</b>aɪl/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-pile.ogg"
+     }
+    ]
+   },
+   "f": {
+    "word": "file",
+    "pron": "file",
+    "glosses": [
+     "A collection of papers collated and archived together.",
+     "To commit to some office.",
+     "A column of people one behind another, whether \"single file\" or in a grid pattern."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e8/En-us-file.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>f</b>aɪl/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-file.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "pill",
+    "pron": "pill",
+    "glosses": [
+     "A small, usually round or cylindrical object designed for easy swallowing",
+     "Of a woven fabric surface, to form small matted balls of fiber.",
+     "To peel"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/ec/En-us-pill.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>p</b>ɪl/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-pill.ogg"
+     }
+    ]
+   },
+   "f": {
+    "word": "fill",
+    "pron": "fill",
+    "glosses": [
+     "To add contents to so that it is full.",
+     "A sufficient or more than sufficient amount.",
+     "One of the thills or shafts of a carriage."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/ad/En-us-fill.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>f</b>ɪl/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-fill.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "pit",
+    "pron": "pit",
+    "glosses": [
+     "A hole in the ground.",
+     "To make pits in",
+     "A seed inside a fruit"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e8/En-us-pit.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>p</b>ɪt/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-pit.ogg"
+     }
+    ]
+   },
+   "f": {
+    "word": "fit",
+    "pron": "fit",
+    "glosses": [
+     "Suitable",
+     "To be suitable for.",
+     "The degree to which something fits."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d9/En-us-fit.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>f</b>ɪt/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "Public domain",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-fit.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "pond",
+    "pron": "pond",
+    "glosses": [
+     "An inland body of standing water, either natural or man-made",
+     "To block the flow of water so that it can escape only through evaporation or seepage"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/38/En-us-pond.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>p</b>ɑnd/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-pond.ogg"
+     }
+    ]
+   },
+   "f": {
+    "word": "fond",
+    "pron": "fond",
+    "glosses": [
+     "Having a liking or affection.",
+     "The background design in lace-making."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/bf/En-us-fond.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>f</b>ɑnd/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-fond.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "pool",
+    "pron": "pool",
+    "glosses": [
+     "A small and rather deep area of fresh water, as one supplied by a spring",
+     "To form a pool.",
+     "A supply of resources."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/12/LL-Q1860_%28eng%29-Wodencafe-pool.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>p</b>ul/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-pool.wav"
+     }
+    ]
+   },
+   "f": {
+    "word": "fool",
+    "pron": "fool",
+    "glosses": [
+     "A jester",
+     "To trick",
+     "Foolish."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/20/LL-Q1860_%28eng%29-Wodencafe-fool.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>f</b>ul/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-fool.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "port",
+    "pron": "port",
+    "glosses": [
+     "A place on the coast at which ships can shelter, or dock to load and unload cargo or passengers.",
+     "Of or relating to port, the left-hand side of a vessel when facing the bow.",
+     "To turn or put to the left or larboard side of a ship"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a5/En-us-port.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>p</b>ɔɹt/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-port.ogg"
+     }
+    ]
+   },
+   "f": {
+    "word": "fort",
+    "pron": "fort",
+    "glosses": [
+     "A fortified defensive structure stationed with troops.",
+     "To create a fort, fortifications"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/0d/En-us-fort.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>f</b>ɔɹt/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-fort.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "pound",
+    "pron": "pound",
+    "glosses": [
+     "A unit of weight in various measurement systems.",
+     "A place for the detention of stray or wandering animals.",
+     "To confine in, or as in"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/9e/LL-Q1860_%28eng%29-Wodencafe-pound.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>p</b>aʊnd/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-pound.wav"
+     }
+    ]
+   },
+   "f": {
+    "word": "found",
+    "pron": "found",
+    "glosses": [
+     "Food and lodging",
+     "To start.",
+     "To melt, especially of metal or glass in an industrial setting."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/3d/LL-Q1860_%28eng%29-Wodencafe-found.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>f</b>aʊnd/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-found.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "pour",
+    "pron": "pour",
+    "glosses": [
+     "To cause to flow in a stream, either out of a container or into it.",
+     "The act of pouring."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/1d/En-us-pour.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>p</b>ɔɹ/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-pour.ogg"
+     }
+    ]
+   },
+   "f": {
+    "word": "four",
+    "pron": "four",
+    "glosses": [
+     "A numerical value equal to 4",
+     "The digit or figure 4"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/88/En-us-four.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>f</b>ɔɹ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "Public domain",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-four.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": true,
+   "p": {
+    "word": "praise",
+    "pron": "praise",
+    "glosses": [
+     "Commendation",
+     "To give praise to"
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/98/En-us-praise.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>p</b>ɹeɪz/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-praise.ogg"
+     }
+    ]
+   },
+   "f": {
+    "word": "phrase",
+    "pron": "phrase",
+    "glosses": [
+     "A short written or spoken expression.",
+     "To express by means of particular words."
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/2e/En-us-phrase.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>f</b>ɹeɪz/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-phrase.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "pull",
+    "pron": "pull",
+    "glosses": [
+     "To apply a force to so that it comes toward the person or thing applying the force.",
+     "An act of pulling."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b7/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-pull.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>p</b>ʊl/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-pull.wav"
+     }
+    ]
+   },
+   "f": {
+    "word": "full",
+    "pron": "full",
+    "glosses": [
+     "Containing the maximum possible amount that can fit in the space available.",
+     "Utmost measure or extent",
+     "To become full or wholly illuminated."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/ac/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-full.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>f</b>ʊl/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-full.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "put",
+    "pron": "put",
+    "glosses": [
+     "To physically place",
+     "Ellipsis of put option"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/3f/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-put.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>p</b>ʊt/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-put.wav"
+     }
+    ]
+   },
+   "f": {
+    "word": "foot",
+    "pron": "foot",
+    "glosses": [
+     "A biological structure found in many animals that is used for locomotion and that is frequently a separate organ at the terminal part of the leg.",
+     "To use the foot to kick."
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/1b/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-foot.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>f</b>ʊt/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-foot.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "p": {
+    "word": "supper",
+    "pron": "supper",
+    "glosses": [
+     "An optional light meal consumed shortly before going to bed.",
+     "To consume a snack before going to bed.",
+     "A drinker, especially one who drinks slowly."
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/eb/En-us-supper.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈsʌ<b>p</b>ɚ/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-supper.ogg"
+     }
+    ]
+   },
+   "f": {
+    "word": "suffer",
+    "pron": "suffer",
+    "glosses": [
+     "To undergo hardship."
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/2b/En-us-suffer.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈsʌ<b>f</b>ɚ/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-suffer.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "p": {
+    "word": "wipe",
+    "pron": "wipe",
+    "glosses": [
+     "To move an object over, maintaining contact",
+     "The act of wiping something.",
+     "A lapwing, especially a northern lapwing."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/41/En-us-wipe.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/waɪ<b>p</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-wipe.ogg"
+     }
+    ]
+   },
+   "f": {
+    "word": "wife",
+    "pron": "wife",
+    "glosses": [
+     "A married woman, especially in relation to her spouse.",
+     "To marry."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7a/En-us-wife.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/waɪ<b>f</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-wife.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  }
+ ]
+}

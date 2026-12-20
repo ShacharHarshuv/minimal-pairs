@@ -1,0 +1,655 @@
+{
+ "drillId": "es-p-b",
+ "contrast": [
+  "p",
+  "b"
+ ],
+ "source": "Wiktionary via kaikki.org — CC BY-SA 4.0 (IPA is the Latin American, seseo variant); recordings from Lingua Libre on Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 1,
+   "wordInitial": false,
+   "p": {
+    "word": "apertura",
+    "pron": "apertura",
+    "glosses": [
+     "opening",
+     "he/she form of aperturar (to open)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/63/LL-Q1321_%28spa%29-Marreromarco-apertura.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/a<b>p</b>eɾˈtuɾa/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-apertura.wav"
+     }
+    ]
+   },
+   "b": {
+    "word": "abertura",
+    "pron": "abertura",
+    "glosses": [
+     "opening"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a8/LL-Q1321_%28spa%29-Marreromarco-abertura.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/a<b>b</b>eɾˈtuɾa/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-abertura.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "panal",
+    "pron": "panal",
+    "glosses": [
+     "honeycomb"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/54/LL-Q1321_%28spa%29-Marreromarco-panal.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>p</b>aˈnal/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-panal.wav"
+     }
+    ]
+   },
+   "b": {
+    "word": "banal",
+    "pron": "banal",
+    "glosses": [
+     "banal"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d7/LL-Q1321_%28spa%29-Marreromarco-banal.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>b</b>aˈnal/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-banal.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "parra",
+    "pron": "parra",
+    "glosses": [
+     "grapevine"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/de/LL-Q1321_%28spa%29-Marreromarco-parra.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈ<b>p</b>ara/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-parra.wav"
+     }
+    ]
+   },
+   "b": {
+    "word": "barra",
+    "pron": "barra",
+    "glosses": [
+     "bar, rod",
+     "yo form of barrer (to sweep)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/29/LL-Q1321_%28spa%29-Marreromarco-barra.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>b</b>ara/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-barra.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "pavor",
+    "pron": "pavor",
+    "glosses": [
+     "dread, fright"
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/73/LL-Q1321_%28spa%29-Marreromarco-pavor.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>p</b>aˈboɾ/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-pavor.wav"
+     }
+    ]
+   },
+   "b": {
+    "word": "babor",
+    "pron": "babor",
+    "glosses": [
+     "port"
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a4/LL-Q1321_%28spa%29-Marreromarco-babor.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>b</b>aˈboɾ/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-babor.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "peca",
+    "pron": "peca",
+    "glosses": [
+     "freckle",
+     "he/she form of pecar (to sin)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d0/LL-Q1321_%28spa%29-Marreromarco-peca.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈ<b>p</b>eka/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-peca.wav"
+     }
+    ]
+   },
+   "b": {
+    "word": "beca",
+    "pron": "beca",
+    "glosses": [
+     "grant, stipend",
+     "he/she form of becar (to grant a stipend or scholarship for studying)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f9/LL-Q1321_%28spa%29-Marreromarco-beca.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>b</b>eka/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-beca.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "pelar",
+    "pron": "pelar",
+    "glosses": [
+     "to peel"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/36/LL-Q1321_%28spa%29-Marreromarco-pelar.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>p</b>eˈlaɾ/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-pelar.wav"
+     }
+    ]
+   },
+   "b": {
+    "word": "velar",
+    "pron": "velar",
+    "glosses": [
+     "to watch, guard",
+     "to veil",
+     "velar"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e8/LL-Q1321_%28spa%29-Marreromarco-velar.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>b</b>eˈlaɾ/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-velar.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "persa",
+    "pron": "persa",
+    "glosses": [
+     "Persian"
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/22/LL-Q1321_%28spa%29-Marreromarco-persa.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈ<b>p</b>eɾsa/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-persa.wav"
+     }
+    ]
+   },
+   "b": {
+    "word": "berza",
+    "pron": "berza",
+    "glosses": [
+     "cabbage"
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e4/LL-Q1321_%28spa%29-Marreromarco-berza.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈ<b>b</b>eɾsa/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-berza.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "peso",
+    "pron": "peso",
+    "glosses": [
+     "weight",
+     "yo form of pesar (to weigh)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f9/LL-Q1321_%28spa%29-Rodrigo5260-peso.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈ<b>p</b>eso/",
+    "credits": [
+     {
+      "author": "Rodrigo5260",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-peso.wav"
+     }
+    ]
+   },
+   "b": {
+    "word": "beso",
+    "pron": "beso",
+    "glosses": [
+     "kiss",
+     "yo form of besar (to kiss)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/12/LL-Q1321_%28spa%29-Rodrigo5260-beso.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈ<b>b</b>eso/",
+    "credits": [
+     {
+      "author": "Rodrigo5260",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-beso.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "pino",
+    "pron": "pino",
+    "glosses": [
+     "pine"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/00/LL-Q1321_%28spa%29-Rodrigo5260-pino.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈ<b>p</b>ino/",
+    "credits": [
+     {
+      "author": "Rodrigo5260",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-pino.wav"
+     }
+    ]
+   },
+   "b": {
+    "word": "vino",
+    "pron": "vino",
+    "glosses": [
+     "wine",
+     "he/she form of venir (to come, by default the speaker's location))"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8d/LL-Q1321_%28spa%29-Rodrigo5260-vino.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈ<b>b</b>ino/",
+    "credits": [
+     {
+      "author": "Rodrigo5260",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-vino.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "prisa",
+    "pron": "prisa",
+    "glosses": [
+     "hurry, rush"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/72/LL-Q1321_%28spa%29-Marreromarco-prisa.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈ<b>p</b>ɾisa/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-prisa.wav"
+     }
+    ]
+   },
+   "b": {
+    "word": "brisa",
+    "pron": "brisa",
+    "glosses": [
+     "breeze"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/2e/LL-Q1321_%28spa%29-Marreromarco-brisa.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>b</b>ɾisa/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-brisa.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "p": {
+    "word": "templar",
+    "pron": "templar",
+    "glosses": [
+     "to temper"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/1d/LL-Q1321_%28spa%29-Marreromarco-templar.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/temˈ<b>p</b>laɾ/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-templar.wav"
+     }
+    ]
+   },
+   "b": {
+    "word": "temblar",
+    "pron": "temblar",
+    "glosses": [
+     "to tremble, to quiver"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a4/LL-Q1321_%28spa%29-Marreromarco-temblar.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/temˈ<b>b</b>laɾ/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-temblar.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": false,
+   "p": {
+    "word": "vapor",
+    "pron": "vapor",
+    "glosses": [
+     "steam, vapor"
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/81/LL-Q1321_%28spa%29-Marreromarco-vapor.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/baˈ<b>p</b>oɾ/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-vapor.wav"
+     }
+    ]
+   },
+   "b": {
+    "word": "babor",
+    "pron": "babor",
+    "glosses": [
+     "port"
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a4/LL-Q1321_%28spa%29-Marreromarco-babor.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/baˈ<b>b</b>oɾ/",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-babor.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  }
+ ]
+}

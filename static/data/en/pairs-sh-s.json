@@ -1,0 +1,1409 @@
+{
+ "drillId": "en-sh-s",
+ "contrast": [
+  "ʃ",
+  "s"
+ ],
+ "source": "IPA from CMUdict (Carnegie Mellon University, BSD licence), converted to IPA by rule; definitions from Wiktionary via kaikki.org — CC BY-SA 4.0; recordings from Wikimedia Commons (Lingua Libre and Wiktionary contributors), credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 4,
+   "wordInitial": false,
+   "ʃ": {
+    "word": "clash",
+    "pron": "clash",
+    "glosses": [
+     "A loud sound, like the crashing together of metal objects",
+     "To make a clashing sound."
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/70/LL-Q1860_%28eng%29-Wodencafe-clash.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/klæ<b>ʃ</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-clash.wav"
+     }
+    ]
+   },
+   "s": {
+    "word": "class",
+    "pron": "class",
+    "glosses": [
+     "A group, collection",
+     "To assign to a class",
+     "great"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/2b/LL-Q1860_%28eng%29-Wodencafe-class.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/klæ<b>s</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-class.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 4,
+   "wordInitial": false,
+   "ʃ": {
+    "word": "leash",
+    "pron": "leash",
+    "glosses": [
+     "A strap, cord or rope with which to restrain an animal",
+     "To fasten or secure with a leash."
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/48/En-us-leash.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/li<b>ʃ</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-leash.ogg"
+     }
+    ]
+   },
+   "s": {
+    "word": "lease",
+    "pron": "lease",
+    "glosses": [
+     "An interest in land granting exclusive use or occupation of real estate for a limited period",
+     "To grant a lease as a landlord"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/ef/En-us-lease.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/li<b>s</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-lease.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "ʃ": {
+    "word": "rushed",
+    "pron": "rushed",
+    "glosses": [
+     "Very busy.",
+     "past participle of rush (A sudden forward motion.)"
+    ],
+    "highlight": [
+     3,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f5/En-us-rushed.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ɹʌ<b>ʃ</b>t/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-rushed.ogg"
+     }
+    ]
+   },
+   "s": {
+    "word": "rust",
+    "pron": "rust",
+    "glosses": [
+     "The deteriorated state of iron or steel as a result of moisture and oxidation",
+     "To oxidize, especially of iron or steel."
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/12/En-us-rust.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ɹʌ<b>s</b>t/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-rust.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ʃ": {
+    "word": "shake",
+    "pron": "shake",
+    "glosses": [
+     "To cause to move rapidly in opposite directions alternatingly.",
+     "The act of shaking or being shaken"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/92/LL-Q1860_%28eng%29-Wodencafe-shake.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ʃ</b>eɪk/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-shake.wav"
+     }
+    ]
+   },
+   "s": {
+    "word": "sake",
+    "pron": "sake",
+    "glosses": [
+     "Cause, interest or account.",
+     "Alternative spelling of saké."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b3/LL-Q1860_%28eng%29-Wodencafe-sake.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>s</b>eɪk/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-sake.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ʃ": {
+    "word": "shame",
+    "pron": "shame",
+    "glosses": [
+     "An uncomfortable or painful feeling due to recognition or consciousness of one's own impropriety or dishonor, or something being exposed that should have been kept private.",
+     "A cry of admonition for the subject of a speech, either to denounce the speaker or to agree with the speaker's denunciation of some person or matter",
+     "Embarrassed and shy, particularly because one is the subject of attention."
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c1/LL-Q1860_%28eng%29-Wodencafe-shame.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ʃ</b>eɪm/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-shame.wav"
+     }
+    ]
+   },
+   "s": {
+    "word": "same",
+    "pron": "same",
+    "glosses": [
+     "Not different or other",
+     "The same way",
+     "The identical thing, ditto."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/27/LL-Q1860_%28eng%29-Wodencafe-same.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>s</b>eɪm/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-same.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ʃ": {
+    "word": "shave",
+    "pron": "shave",
+    "glosses": [
+     "To make bald or shorter by using a tool such as a razor or electric clippers to cut the hair close to the skin.",
+     "An instance of shaving."
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/bc/En-us-shave.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>ʃ</b>eɪv/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-shave.ogg"
+     }
+    ]
+   },
+   "s": {
+    "word": "save",
+    "pron": "save",
+    "glosses": [
+     "To help to survive, or rescue from harm.",
+     "An instance of preventing harm or difficulty.",
+     "Except"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/58/En-us-save.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>s</b>eɪv/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-save.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": true,
+   "ʃ": {
+    "word": "she",
+    "pron": "she",
+    "glosses": [
+     "The female person or animal previously mentioned or implied.",
+     "A female.",
+     "To refer to using she/her pronouns."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/ae/LL-Q1860_%28eng%29-Wodencafe-she.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ʃ</b>i/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-she.wav"
+     }
+    ]
+   },
+   "s": {
+    "word": "see",
+    "pron": "see",
+    "glosses": [
+     "To perceive or detect someone or something with the eyes, or as if by sight.",
+     "Introducing an explanation.",
+     "A diocese or archdiocese"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/3a/LL-Q1860_%28eng%29-Wodencafe-see.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>s</b>i/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-see.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": true,
+   "ʃ": {
+    "word": "she",
+    "pron": "she",
+    "glosses": [
+     "The female person or animal previously mentioned or implied.",
+     "A female.",
+     "To refer to using she/her pronouns."
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/ae/LL-Q1860_%28eng%29-Wodencafe-she.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ʃ</b>i/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-she.wav"
+     }
+    ]
+   },
+   "s": {
+    "word": "sea",
+    "pron": "sea",
+    "glosses": [
+     "A large body of salt water."
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/41/LL-Q1860_%28eng%29-Wodencafe-sea.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>s</b>i/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-sea.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": true,
+   "ʃ": {
+    "word": "shed",
+    "pron": "shed",
+    "glosses": [
+     "To part with, separate from",
+     "An opening between upper and lower warp yarns through which the weft is woven.",
+     "A slight or temporary structure built to shade or shelter something"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/92/En-us-shed.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>ʃ</b>ɛd/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-shed.ogg"
+     }
+    ]
+   },
+   "s": {
+    "word": "said",
+    "pron": "said",
+    "glosses": [
+     "Mentioned earlier",
+     "past participle of say (To pronounce.)"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/dc/En-us-said.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>s</b>ɛd/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-said.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": true,
+   "ʃ": {
+    "word": "sheet",
+    "pron": "sheet",
+    "glosses": [
+     "Bedsheet",
+     "To cover or wrap with cloth, or paper",
+     "form of shit"
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5c/En-us-sheet.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>ʃ</b>it/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-sheet.ogg"
+     }
+    ]
+   },
+   "s": {
+    "word": "seat",
+    "pron": "seat",
+    "glosses": [
+     "A place in which to sit.",
+     "To put an object into a place where it will rest"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/21/En-us-seat.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>s</b>it/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-seat.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": true,
+   "ʃ": {
+    "word": "sheets",
+    "pron": "sheets",
+    "glosses": [
+     "Great amounts, coming or moving in intense waves.",
+     "plural of sheet (Bedsheet)",
+     "he/she/it form of sheet (Bedsheet)"
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b5/En-us-sheets.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>ʃ</b>its/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-sheets.ogg"
+     }
+    ]
+   },
+   "s": {
+    "word": "seats",
+    "pron": "seats",
+    "glosses": [
+     "plural of seat (A place in which to sit.)",
+     "he/she/it form of seat (A place in which to sit.)"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f0/En-us-seats.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>s</b>its/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-seats.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ʃ": {
+    "word": "shelf",
+    "pron": "shelf",
+    "glosses": [
+     "A flat, rigid structure",
+     "Alternative form of shelve.",
+     "A reef, sandbar"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e4/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-shelf.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>ʃ</b>ɛlf/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-shelf.wav"
+     }
+    ]
+   },
+   "s": {
+    "word": "self",
+    "pron": "self",
+    "glosses": [
+     "Myself, oneself.",
+     "One individual's personality, character",
+     "To fertilize by the same individual"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/22/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-self.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>s</b>ɛlf/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-self.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ʃ": {
+    "word": "shell",
+    "pron": "shell",
+    "glosses": [
+     "The calcareous or chitinous external covering of mollusks, crustaceans",
+     "To remove the outer covering or shell of something."
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/73/En-us-shell.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>ʃ</b>ɛl/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-shell.ogg"
+     }
+    ]
+   },
+   "s": {
+    "word": "sell",
+    "pron": "sell",
+    "glosses": [
+     "To transfer goods or provide services in exchange for money.",
+     "An act of selling"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c4/En-us-sell.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>s</b>ɛl/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-sell.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": true,
+   "ʃ": {
+    "word": "shine",
+    "pron": "shine",
+    "glosses": [
+     "To emit or reflect light so as to glow.",
+     "Brightness from a source of light.",
+     "To cause to be smooth and shiny by rubbing"
+    ],
+    "highlight": [
+     1,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/3a/LL-Q1860_%28eng%29-Wodencafe-shine.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>ʃ</b>aɪn/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-shine.wav"
+     }
+    ]
+   },
+   "s": {
+    "word": "sign",
+    "pron": "sign",
+    "glosses": [
+     "A visible fact that shows that something exists or may happen.",
+     "To mark, to put or leave a mark on."
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/3c/LL-Q1860_%28eng%29-Wodencafe-sign.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>s</b>aɪn/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-sign.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": true,
+   "ʃ": {
+    "word": "shining",
+    "pron": "shining",
+    "glosses": [
+     "Emitting light.",
+     "A bright emission of light",
+     "-ing form of shine (To emit or reflect light so as to glow.)"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/71/LL-Q1860_%28eng%29-Wodencafe-shining.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>ʃ</b>aɪnɪŋ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-shining.wav"
+     }
+    ]
+   },
+   "s": {
+    "word": "signing",
+    "pron": "signing",
+    "glosses": [
+     "The act of concluding a contract, especially by an athlete or entertainer with a company.",
+     "-ing form of sign (A visible fact that shows that something exists or may happen.)"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/6a/LL-Q1860_%28eng%29-Wodencafe-signing.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>s</b>aɪnɪŋ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-signing.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ʃ": {
+    "word": "shock",
+    "pron": "shock",
+    "glosses": [
+     "A sudden, heavy impact.",
+     "Causing intense surprise, horror",
+     "To cause to be emotionally shocked"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e2/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-shock.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ʃ</b>ɑk/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-shock.wav"
+     }
+    ]
+   },
+   "s": {
+    "word": "sock",
+    "pron": "sock",
+    "glosses": [
+     "A knitted or woven covering for the foot.",
+     "The sound of a punch or powerful blow.",
+     "To hit or strike violently"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/92/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-sock.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>s</b>ɑk/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-sock.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": true,
+   "ʃ": {
+    "word": "shoe",
+    "pron": "shoe",
+    "glosses": [
+     "A protective covering for the foot, with a bottom part composed of thick leather or plastic sole and often a thicker heel",
+     "To put shoes on one's own feet."
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/44/En-us-shoe.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>ʃ</b>u/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-shoe.ogg"
+     }
+    ]
+   },
+   "s": {
+    "word": "sue",
+    "pron": "sue",
+    "glosses": [
+     "To file a legal action against someone, generally a non-criminal action."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/86/En-us-sue.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>s</b>u/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-sue.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": true,
+   "ʃ": {
+    "word": "shoot",
+    "pron": "shoot",
+    "glosses": [
+     "To fire.",
+     "The emerging stem and embryonic leaves of a new plant.",
+     "A mild expletive, expressing disbelief or dismay"
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/88/LL-Q1860_%28eng%29-Wodencafe-shoot.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ʃ</b>ut/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-shoot.wav"
+     }
+    ]
+   },
+   "s": {
+    "word": "suit",
+    "pron": "suit",
+    "glosses": [
+     "A set of clothes to be worn together, now especially a man's matching jacket and trousers",
+     "To make proper or suitable"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7a/LL-Q1860_%28eng%29-Wodencafe-suit.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>s</b>ut/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-suit.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": true,
+   "ʃ": {
+    "word": "shoots",
+    "pron": "shoots",
+    "glosses": [
+     "Alright",
+     "Goodbye.",
+     "plural of shoot (To fire.)"
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/33/En-us-shoots.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>ʃ</b>uts/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-shoots.ogg"
+     }
+    ]
+   },
+   "s": {
+    "word": "suits",
+    "pron": "suits",
+    "glosses": [
+     "plural of suit (A set of clothes to be worn together, now especially a man's matching jacket and trousers)",
+     "he/she/it form of suit (A set of clothes to be worn together, now especially a man's matching jacket and trousers)"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/03/En-us-suits.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>s</b>uts/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-suits.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ʃ": {
+    "word": "shore",
+    "pron": "shore",
+    "glosses": [
+     "Land adjoining a non-flowing body of water, such as an ocean",
+     "A prop or strut supporting some structure or weight above it.",
+     "Not followed by up"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c7/En-us-shore.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>ʃ</b>ɔɹ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-shore.ogg"
+     }
+    ]
+   },
+   "s": {
+    "word": "sore",
+    "pron": "sore",
+    "glosses": [
+     "Causing pain or discomfort",
+     "Sorely.",
+     "An injured, infected"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/58/En-us-sore.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>s</b>ɔɹ/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-sore.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ʃ": {
+    "word": "short",
+    "pron": "short",
+    "glosses": [
+     "Having a small distance from one end or edge to another, either horizontally or vertically.",
+     "Abruptly, curtly",
+     "A short circuit."
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/79/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-short.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ʃ</b>ɔɹt/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-short.wav"
+     }
+    ]
+   },
+   "s": {
+    "word": "sort",
+    "pron": "sort",
+    "glosses": [
+     "A general type.",
+     "To separate items into different categories according to certain criteria that determine their sorts."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8e/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-sort.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>s</b>ɔɹt/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-sort.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": true,
+   "ʃ": {
+    "word": "show",
+    "pron": "show",
+    "glosses": [
+     "To display, convey or exhibit",
+     "A play, dance",
+     "Synonym of shive."
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f0/LL-Q1860_%28eng%29-Wodencafe-show.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ʃ</b>oʊ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-show.wav"
+     }
+    ]
+   },
+   "s": {
+    "word": "so",
+    "pron": "so",
+    "glosses": [
+     "To the extent.",
+     "Agreeing with actual facts or reality",
+     "Used after a pause for thought to introduce a new topic, question or story"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f7/LL-Q1860_%28eng%29-Wodencafe-so.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>s</b>oʊ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-so.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": true,
+   "ʃ": {
+    "word": "show",
+    "pron": "show",
+    "glosses": [
+     "To display, convey or exhibit",
+     "A play, dance",
+     "Synonym of shive."
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/43/En-us-show.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ʃ</b>oʊ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-show.ogg"
+     }
+    ]
+   },
+   "s": {
+    "word": "sew",
+    "pron": "sew",
+    "glosses": [
+     "To use a needle to pass thread repeatedly through in order to join them together.",
+     "Of a ship, to be grounded."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/88/En-us-sew.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>s</b>oʊ/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-sew.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": true,
+   "ʃ": {
+    "word": "showing",
+    "pron": "showing",
+    "glosses": [
+     "An occasion when something is shown.",
+     "-ing form of show (To display, convey or exhibit)"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a4/LL-Q1860_%28eng%29-Wodencafe-showing.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈ<b>ʃ</b>oʊɪŋ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-showing.wav"
+     }
+    ]
+   },
+   "s": {
+    "word": "sewing",
+    "pron": "sewing",
+    "glosses": [
+     "The action of the verb to sew.",
+     "-ing form of sew (To use a needle to pass thread repeatedly through in order to join them together.)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/41/LL-Q1860_%28eng%29-Wodencafe-sewing.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>s</b>oʊɪŋ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-sewing.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": true,
+   "ʃ": {
+    "word": "shy",
+    "pron": "shy",
+    "glosses": [
+     "Easily frightened",
+     "To avoid due to caution, embarrassment or timidness.",
+     "An act of throwing."
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8a/En-us-shy.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>ʃ</b>aɪ/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-shy.ogg"
+     }
+    ]
+   },
+   "s": {
+    "word": "sigh",
+    "pron": "sigh",
+    "glosses": [
+     "To inhale a larger quantity of air than usual, and immediately expel it",
+     "A deep, prolonged audible inhale and exhale of breath",
+     "An expression of fatigue, exhaustion"
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/62/En-us-sigh.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>s</b>aɪ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-sigh.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  }
+ ]
+}
