@@ -518,11 +518,13 @@
 			{/if}
 
 			<div
-				class="mt-5 flex min-h-24 flex-wrap items-center justify-between gap-3 gap-x-5 rounded-[18px] border-[3px] border-dashed border-[var(--line)] p-4 px-5 {verdict ===
+				class="mt-5 flex min-h-24 flex-wrap items-center justify-between gap-3 gap-x-5 rounded-[18px] p-4 px-5 {verdict
+					? ''
+					: 'border-[3px] border-dashed border-(--line)'} {verdict ===
 				'ok'
-					? 'animate-[pop_0.25s_ease-out] border-0 bg-[light-dark(#0f7a50,#178a5c)] text-white'
+					? 'animate-[pop_0.25s_ease-out] bg-[light-dark(#0f7a50,#178a5c)] text-white'
 					: ''} {verdict === 'bad'
-					? 'animate-[pop_0.25s_ease-out] border-0 bg-[light-dark(#c62e1f,#c43a2a)] text-white'
+					? 'animate-[pop_0.25s_ease-out] bg-[light-dark(#c62e1f,#c43a2a)] text-white'
 					: ''} {fbPop ? '' : ''}"
 				style:animation={verdict && fbPop ? undefined : verdict ? 'none' : undefined}
 			>
