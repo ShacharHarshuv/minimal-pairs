@@ -1,0 +1,703 @@
+{
+ "drillId": "de-k-g",
+ "contrast": [
+  "k",
+  "ɡ"
+ ],
+ "source": "Wiktionary via kaikki.org — CC BY-SA 4.0; recordings from Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 2,
+   "wordInitial": false,
+   "k": {
+    "word": "bekehren",
+    "pron": "bekehren",
+    "glosses": [
+     "to convert"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/97/De-bekehren.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/bəˈ<b>k</b>eːʁən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-bekehren.ogg"
+     }
+    ]
+   },
+   "ɡ": {
+    "word": "Begehren",
+    "pron": "Begehren",
+    "glosses": [
+     "form of begehren (to desire)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/69/De-Begehren.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/bəˈ<b>ɡ</b>eːʁən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Begehren.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "k": {
+    "word": "Dicker",
+    "pron": "Dicker",
+    "glosses": [
+     "fat man"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/77/De-Dicker.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈdɪ<b>k</b>ɐ/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Dicker.ogg"
+     }
+    ]
+   },
+   "ɡ": {
+    "word": "Digger",
+    "pron": "Digger",
+    "glosses": [
+     "digger",
+     "pronunciation spelling of Dicker, used as an informal term of address."
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/3a/De-Digger.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈdɪ<b>ɡ</b>ɐ/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Digger.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "k": {
+    "word": "Kar",
+    "pron": "Kar",
+    "glosses": [
+     "cirque",
+     "abbreviation of Karabiner"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/68/De-Kar.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>k</b>aːr/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Kar.ogg"
+     }
+    ]
+   },
+   "ɡ": {
+    "word": "gar",
+    "pron": "gar",
+    "glosses": [
+     "cooked, done",
+     "at all"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/1f/De-gar2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ɡ</b>aːr/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-gar2.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "k": {
+    "word": "Kasse",
+    "pron": "Kasse",
+    "glosses": [
+     "cash register, cash box"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/9d/De-Kasse.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>k</b>asə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Kasse.ogg"
+     }
+    ]
+   },
+   "ɡ": {
+    "word": "Gasse",
+    "pron": "Gasse",
+    "glosses": [
+     "alley, lane"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/39/De-Gasse.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "[ˈ<b>ɡ</b>asə]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Gasse.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "k": {
+    "word": "Keil",
+    "pron": "Keil",
+    "glosses": [
+     "a wedge"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d7/De-Keil.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>k</b>aɪ̯l/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Keil.ogg"
+     }
+    ]
+   },
+   "ɡ": {
+    "word": "geil",
+    "pron": "geil",
+    "glosses": [
+     "fatty, heavy"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/65/De-geil.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>ɡ</b>aɪ̯l/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-geil.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "k": {
+    "word": "Kern",
+    "pron": "Kern",
+    "glosses": [
+     "kernel"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/50/De-Kern.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>k</b>ɛrn/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Kern.ogg"
+     }
+    ]
+   },
+   "ɡ": {
+    "word": "gern",
+    "pron": "gern",
+    "glosses": [
+     "willingly"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/53/De-gern.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ɡ</b>ɛrn/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-gern.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "k": {
+    "word": "Kick",
+    "pron": "Kick",
+    "glosses": [
+     "thrill"
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/ad/De-Kick.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>k</b>ɪk/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Kick.ogg"
+     }
+    ]
+   },
+   "ɡ": {
+    "word": "Gig",
+    "pron": "Gig",
+    "glosses": [
+     "gig"
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/72/De-Gig.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>ɡ</b>ɪk/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Gig.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "k": {
+    "word": "können",
+    "pron": "können",
+    "glosses": [
+     "to be able, to have the possibility of"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/dd/De-k%C3%B6nnen2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈ<b>k</b>œnən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-k%C3%B6nnen2.ogg"
+     }
+    ]
+   },
+   "ɡ": {
+    "word": "gönnen",
+    "pron": "gönnen",
+    "glosses": [
+     "to bestow, to indulge"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/3c/De-g%C3%B6nnen.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>ɡ</b>œnən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-g%C3%B6nnen.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "k": {
+    "word": "Kreis",
+    "pron": "Kreis",
+    "glosses": [
+     "circle"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5d/De-Kreis.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>k</b>ʁaɪ̯s/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Kreis.ogg"
+     }
+    ]
+   },
+   "ɡ": {
+    "word": "Greis",
+    "pron": "Greis",
+    "glosses": [
+     "old person, old man"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/54/De-Greis.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>ɡ</b>ʀaɪ̯s]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Greis.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "k": {
+    "word": "Krippe",
+    "pron": "Krippe",
+    "glosses": [
+     "crib, manger"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/97/De-Krippe.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈ<b>k</b>ʁɪpə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Krippe.ogg"
+     }
+    ]
+   },
+   "ɡ": {
+    "word": "Grippe",
+    "pron": "Grippe",
+    "glosses": [
+     "flu"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/88/De-Grippe.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>ɡ</b>ʁɪpə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Grippe.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "k": {
+    "word": "Kunst",
+    "pron": "Kunst",
+    "glosses": [
+     "art"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/99/De-Kunst.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>k</b>ʊnst/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Kunst.ogg"
+     }
+    ]
+   },
+   "ɡ": {
+    "word": "Gunst",
+    "pron": "Gunst",
+    "glosses": [
+     "favor"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7c/De-Gunst.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>ɡ</b>ʊnst/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Gunst.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "k": {
+    "word": "Lake",
+    "pron": "Lake",
+    "glosses": [
+     "brine"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/40/De-Lake.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈlaː<b>k</b>ə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Lake.ogg"
+     }
+    ]
+   },
+   "ɡ": {
+    "word": "Lage",
+    "pron": "Lage",
+    "glosses": [
+     "location, position"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/62/De-Lage.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈlaː<b>ɡ</b>ə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Lage.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "k": {
+    "word": "Laken",
+    "pron": "Laken",
+    "glosses": [
+     "sheet",
+     "form of Lake (brine)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/24/De-Laken.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈlaː<b>k</b>ən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Laken.ogg"
+     }
+    ]
+   },
+   "ɡ": {
+    "word": "Lagen",
+    "pron": "Lagen",
+    "glosses": [
+     "form of Lage (location, position)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/bb/De-Lagen.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈlaː<b>ɡ</b>ən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Lagen.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  }
+ ]
+}

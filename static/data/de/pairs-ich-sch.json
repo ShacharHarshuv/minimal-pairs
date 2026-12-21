@@ -1,0 +1,275 @@
+{
+ "drillId": "de-ich-sch",
+ "contrast": [
+  "ç",
+  "ʃ"
+ ],
+ "source": "Wiktionary via kaikki.org — CC BY-SA 4.0; recordings from Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ç": {
+    "word": "Chi",
+    "pron": "Chi",
+    "glosses": [
+     "chi"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/bc/De-Chi.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>ç</b>iː/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Chi.ogg"
+     }
+    ]
+   },
+   "ʃ": {
+    "word": "Ski",
+    "pron": "Ski",
+    "glosses": [
+     "ski"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/cd/De-Ski.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>ʃ</b>iː/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Ski.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "ç": {
+    "word": "Herrchen",
+    "pron": "Herrchen",
+    "glosses": [
+     "master, owner"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8e/De-Herrchen.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈhɛr<b>ç</b>ən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Herrchen.ogg"
+     }
+    ]
+   },
+   "ʃ": {
+    "word": "Herrschen",
+    "pron": "Herrschen",
+    "glosses": [
+     "form of herrschen (to rule, to reign)"
+    ],
+    "highlight": [
+     3,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/2f/De-herrschen2.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈhɛʁ<b>ʃ</b>ən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-herrschen2.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "ç": {
+    "word": "Kirche",
+    "pron": "Kirche",
+    "glosses": [
+     "church"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5c/De-Kirche2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈkɪʁ<b>ç</b>ə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Kirche2.ogg"
+     }
+    ]
+   },
+   "ʃ": {
+    "word": "Kirsche",
+    "pron": "Kirsche",
+    "glosses": [
+     "cherry"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a8/De-Kirsche.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈkɪr<b>ʃ</b>ə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Kirsche.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "ç": {
+    "word": "Kirchen",
+    "pron": "Kirchen",
+    "glosses": [
+     "form of Kirche (church)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/44/De-Kirchen2.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈkɪʁ<b>ç</b>n/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Kirchen2.ogg"
+     }
+    ]
+   },
+   "ʃ": {
+    "word": "Kirschen",
+    "pron": "Kirschen",
+    "glosses": [
+     "form of Kirsche (cherry)"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/40/De-Kirschen.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈkɪʁ<b>ʃ</b>n̩]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Kirschen.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ç": {
+    "word": "mich",
+    "pron": "mich",
+    "glosses": [
+     "form of ich (I pronoun))"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b7/De-mich2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/mɪ<b>ç</b>/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-mich2.ogg"
+     }
+    ]
+   },
+   "ʃ": {
+    "word": "misch",
+    "pron": "misch",
+    "glosses": [
+     "imperative of mischen (to mix)"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5b/De-misch.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/mɪ<b>ʃ</b>/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-misch.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  }
+ ]
+}

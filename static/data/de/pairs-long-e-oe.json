@@ -1,0 +1,381 @@
+{
+ "drillId": "de-long-e-oe",
+ "contrast": [
+  "eː",
+  "øː"
+ ],
+ "source": "Wiktionary via kaikki.org — CC BY-SA 4.0; recordings from Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 0,
+   "wordInitial": true,
+   "eː": {
+    "word": "Ale",
+    "pron": "Ale",
+    "glosses": [
+     "ale"
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/0e/De-Ale.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>eː</b>l/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Ale.ogg"
+     }
+    ]
+   },
+   "øː": {
+    "word": "Öl",
+    "pron": "Öl",
+    "glosses": [
+     "oil"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/dd/De-%C3%96l.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>øː</b>l/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-%C3%96l.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 6,
+   "wordInitial": false,
+   "eː": {
+    "word": "beschweren",
+    "pron": "beschweren",
+    "glosses": [
+     "to weight, to weight down"
+    ],
+    "highlight": [
+     6,
+     7
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/04/De-beschweren.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/bəˈʃv<b>eː</b>ʁən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-beschweren.ogg"
+     }
+    ]
+   },
+   "øː": {
+    "word": "Beschwören",
+    "pron": "Beschwören",
+    "glosses": [
+     "form of beschwören (to conjure)"
+    ],
+    "highlight": [
+     6,
+     7
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/05/De-Beschw%C3%B6ren.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/bəˈʃv<b>øː</b>ʁən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Beschw%C3%B6ren.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "eː": {
+    "word": "Heer",
+    "pron": "Heer",
+    "glosses": [
+     "army"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/62/De-Heer2.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/h<b>eː</b>r/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Heer2.ogg"
+     }
+    ]
+   },
+   "øː": {
+    "word": "hör",
+    "pron": "hör",
+    "glosses": [
+     "imperative of hören (to hear through the ear))"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/61/De-h%C3%B6r.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/h<b>øː</b>r/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-h%C3%B6r.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "eː": {
+    "word": "her",
+    "pron": "her",
+    "glosses": [
+     "hither, to this place"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/55/De-her.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/h<b>eː</b>r/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-her.ogg"
+     }
+    ]
+   },
+   "øː": {
+    "word": "hör",
+    "pron": "hör",
+    "glosses": [
+     "imperative of hören (to hear through the ear))"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/61/De-h%C3%B6r.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/h<b>øː</b>r/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-h%C3%B6r.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "eː": {
+    "word": "Lehne",
+    "pron": "Lehne",
+    "glosses": [
+     "arm, armrest"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/0f/De-Lehne.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈl<b>eː</b>nə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Lehne.ogg"
+     }
+    ]
+   },
+   "øː": {
+    "word": "Löhne",
+    "pron": "Löhne",
+    "glosses": [
+     "plural of Lohn (wage)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/34/De-L%C3%B6hne2.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈl<b>øː</b>nə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-L%C3%B6hne2.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "eː": {
+    "word": "lese",
+    "pron": "lese",
+    "glosses": [
+     "form of lesen (to read)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/ee/De-lese.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈl<b>eː</b>zə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-lese.ogg"
+     }
+    ]
+   },
+   "øː": {
+    "word": "löse",
+    "pron": "löse",
+    "glosses": [
+     "form of lösen (to loose)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/98/De-l%C3%B6se.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "[ˈl<b>øː</b>zə]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-l%C3%B6se.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 4,
+   "wordInitial": false,
+   "eː": {
+    "word": "schweren",
+    "pron": "schweren",
+    "glosses": [
+     "form of schwer (heavy, weighty)"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/fb/De-schweren.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈʃv<b>eː</b>rən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-schweren.ogg"
+     }
+    ]
+   },
+   "øː": {
+    "word": "schwören",
+    "pron": "schwören",
+    "glosses": [
+     "to swear"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/92/De-schw%C3%B6ren.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ʃv<b>øː</b>ʁən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-schw%C3%B6ren.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  }
+ ]
+}

@@ -1,0 +1,646 @@
+{
+ "drillId": "de-e-long-short",
+ "contrast": [
+  "eː",
+  "ɛ"
+ ],
+ "source": "Wiktionary via kaikki.org — CC BY-SA 4.0; recordings from Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 5,
+   "wordInitial": false,
+   "eː": {
+    "word": "bestehlen",
+    "pron": "bestehlen",
+    "glosses": [
+     "to steal from, to rob"
+    ],
+    "highlight": [
+     5,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/ee/De-bestehlen.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "[bəˈʃt<b>eː</b>lən]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-bestehlen.ogg"
+     }
+    ]
+   },
+   "ɛ": {
+    "word": "bestellen",
+    "pron": "bestellen",
+    "glosses": [
+     "to order"
+    ],
+    "highlight": [
+     5,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b3/De-bestellen2.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/bəˈʃt<b>ɛ</b>lən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-bestellen2.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "eː": {
+    "word": "bete",
+    "pron": "bete",
+    "glosses": [
+     "form of beten (to pray)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d9/De-bete.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "[ˈb<b>eː</b>tə]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-bete.ogg"
+     }
+    ]
+   },
+   "ɛ": {
+    "word": "bette",
+    "pron": "bette",
+    "glosses": [
+     "form of betten (to bed)"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/fe/De-bette.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈb<b>ɛ</b>.tə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-bette.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "eː": {
+    "word": "Fehl",
+    "pron": "Fehl",
+    "glosses": [
+     "fault"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b9/De-Fehl.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/f<b>eː</b>l/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Fehl.ogg"
+     }
+    ]
+   },
+   "ɛ": {
+    "word": "Fell",
+    "pron": "Fell",
+    "glosses": [
+     "fur, coat"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8d/De-Fell.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/f<b>ɛ</b>l/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Fell.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "eː": {
+    "word": "fehlen",
+    "pron": "fehlen",
+    "glosses": [
+     "for there to be a lack [with dative ‘to someone/something’ and an ‘of something’]"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/60/De-fehlen2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈf<b>eː</b>lən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-fehlen2.ogg"
+     }
+    ]
+   },
+   "ɛ": {
+    "word": "fällen",
+    "pron": "fällen",
+    "glosses": [
+     "to cut down, to chop down"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8d/De-f%C3%A4llen.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈf<b>ɛ</b>lən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-f%C3%A4llen.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "eː": {
+    "word": "Gel",
+    "pron": "Gel",
+    "glosses": [
+     "gel"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/96/De-Gel.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ɡ<b>eː</b>l/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Gel.ogg"
+     }
+    ]
+   },
+   "ɛ": {
+    "word": "gell",
+    "pron": "gell",
+    "glosses": [
+     "shrill"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/fb/De-gell.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ɡ<b>ɛ</b>l/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-gell.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "eː": {
+    "word": "Heer",
+    "pron": "Heer",
+    "glosses": [
+     "army"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/62/De-Heer2.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/h<b>eː</b>r/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Heer2.ogg"
+     }
+    ]
+   },
+   "ɛ": {
+    "word": "Herr",
+    "pron": "Herr",
+    "glosses": [
+     "man, gentleman"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/6f/De-Herr.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/h<b>ɛ</b>r/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Herr.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "eː": {
+    "word": "Hehler",
+    "pron": "Hehler",
+    "glosses": [
+     "form of hehlen"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/17/De-Hehler.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈh<b>eː</b>lɐ/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Hehler.ogg"
+     }
+    ]
+   },
+   "ɛ": {
+    "word": "Heller",
+    "pron": "Heller",
+    "glosses": [
+     "heller, a coin made of gold or silver used as currency in Germany during the Middle Ages."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/32/De-Heller.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈh<b>ɛ</b>lɐ/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Heller.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "eː": {
+    "word": "her",
+    "pron": "her",
+    "glosses": [
+     "hither, to this place"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/55/De-her.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/h<b>eː</b>r/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-her.ogg"
+     }
+    ]
+   },
+   "ɛ": {
+    "word": "Herr",
+    "pron": "Herr",
+    "glosses": [
+     "man, gentleman"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/6f/De-Herr.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/h<b>ɛ</b>r/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Herr.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "eː": {
+    "word": "leg",
+    "pron": "leg",
+    "glosses": [
+     "form of legen (to lie down)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/0b/De-leg.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/l<b>eː</b>k/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-leg.ogg"
+     }
+    ]
+   },
+   "ɛ": {
+    "word": "Leck",
+    "pron": "Leck",
+    "glosses": [
+     "leak"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8b/De-Leck.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/l<b>ɛ</b>k/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Leck.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "eː": {
+    "word": "stehle",
+    "pron": "stehle",
+    "glosses": [
+     "form of stehlen (to steal)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/bc/De-stehle.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈʃt<b>eː</b>lə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-stehle.ogg"
+     }
+    ]
+   },
+   "ɛ": {
+    "word": "Stelle",
+    "pron": "Stelle",
+    "glosses": [
+     "location, spot"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/ed/De-Stelle.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈʃt<b>ɛ</b>lə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Stelle.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "eː": {
+    "word": "stehle",
+    "pron": "stehle",
+    "glosses": [
+     "form of stehlen (to steal)"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/bc/De-stehle.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈʃt<b>eː</b>lə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-stehle.ogg"
+     }
+    ]
+   },
+   "ɛ": {
+    "word": "Ställe",
+    "pron": "Ställe",
+    "glosses": [
+     "plural of Stall (stable, sty)"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/2c/De-St%C3%A4lle.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈʃt<b>ɛ</b>lə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-St%C3%A4lle.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "eː": {
+    "word": "wen",
+    "pron": "wen",
+    "glosses": [
+     "form of wer (who)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/9d/De-wen.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "[v<b>eː</b>n]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-wen.ogg"
+     }
+    ]
+   },
+   "ɛ": {
+    "word": "wenn",
+    "pron": "wenn",
+    "glosses": [
+     "when, whenever"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d4/De-wenn2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/v<b>ɛ</b>n/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-wenn2.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  }
+ ]
+}

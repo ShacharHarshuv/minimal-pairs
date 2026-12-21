@@ -1,0 +1,860 @@
+{
+ "drillId": "de-t-d",
+ "contrast": [
+  "t",
+  "d"
+ ],
+ "source": "Wiktionary via kaikki.org — CC BY-SA 4.0; recordings from Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 2,
+   "wordInitial": false,
+   "t": {
+    "word": "baten",
+    "pron": "baten",
+    "glosses": [
+     "past tense of bitten (to ask, to beg)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e8/De-baten.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/baː<b>t</b>ən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-baten.ogg"
+     }
+    ]
+   },
+   "d": {
+    "word": "Baden",
+    "pron": "Baden",
+    "glosses": [
+     "form of baden (to bathe, to give a bath to or have a bath.)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/05/De-Baden.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈbaː<b>d</b>ən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Baden.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "t": {
+    "word": "Booten",
+    "pron": "Booten",
+    "glosses": [
+     "dative plural of Boot (boat)"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/4d/De-Booten.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈboː<b>t</b>n̩]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Booten.ogg"
+     }
+    ]
+   },
+   "d": {
+    "word": "Boden",
+    "pron": "Boden",
+    "glosses": [
+     "ground, soil"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/73/De-Boden.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈboː<b>d</b>n̩/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Boden.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "t": {
+    "word": "Boten",
+    "pron": "Boten",
+    "glosses": [
+     "dative of Bote (messenger)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/ac/De-Boten.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "[ˈboː<b>t</b>n̩]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Boten.ogg"
+     }
+    ]
+   },
+   "d": {
+    "word": "Boden",
+    "pron": "Boden",
+    "glosses": [
+     "ground, soil"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/73/De-Boden.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈboː<b>d</b>n̩/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Boden.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "t": {
+    "word": "Ente",
+    "pron": "Ente",
+    "glosses": [
+     "duck"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/31/De-Ente.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈɛn<b>t</b>ə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Ente.ogg"
+     }
+    ]
+   },
+   "d": {
+    "word": "Ende",
+    "pron": "Ende",
+    "glosses": [
+     "end, finish"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/fe/De-Ende2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈɛn<b>d</b>ə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Ende2.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "t": {
+    "word": "Enten",
+    "pron": "Enten",
+    "glosses": [
+     "form of Ente (duck)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/9d/De-Enten.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈɛn<b>t</b>ən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Enten.ogg"
+     }
+    ]
+   },
+   "d": {
+    "word": "enden",
+    "pron": "enden",
+    "glosses": [
+     "to end"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/74/De-enden2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈɛn<b>d</b>ən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-enden2.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": false,
+   "t": {
+    "word": "entern",
+    "pron": "entern",
+    "glosses": [
+     "to board"
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b1/De-entern.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈɛn<b>t</b>ɐn/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-entern.ogg"
+     }
+    ]
+   },
+   "d": {
+    "word": "ändern",
+    "pron": "ändern",
+    "glosses": [
+     "to change, to alter"
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e2/De-%C3%A4ndern2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈʔɛn<b>d</b>ɐn/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-%C3%A4ndern2.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "t": {
+    "word": "Hintern",
+    "pron": "Hintern",
+    "glosses": [
+     "The backside, bottom"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7e/De-Hintern.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "[ˈhɪn<b>t</b>ɐn]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Hintern.ogg"
+     }
+    ]
+   },
+   "d": {
+    "word": "hindern",
+    "pron": "hindern",
+    "glosses": [
+     "to impede, hinder"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a3/De-hindern.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈhɪn<b>d</b>ɐn/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-hindern.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "t": {
+    "word": "leiten",
+    "pron": "leiten",
+    "glosses": [
+     "to lead"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/90/De-leiten2.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈlaɪ̯<b>t</b>ən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-leiten2.ogg"
+     }
+    ]
+   },
+   "d": {
+    "word": "leiden",
+    "pron": "leiden",
+    "glosses": [
+     "to suffer, to experience pain"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/23/De-leiden2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈlaɪ̯<b>d</b>ən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-leiden2.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "t": {
+    "word": "Motel",
+    "pron": "Motel",
+    "glosses": [
+     "motel"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7f/De-Motel.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/moˈ<b>t</b>ɛl/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Motel.ogg"
+     }
+    ]
+   },
+   "d": {
+    "word": "Modell",
+    "pron": "Modell",
+    "glosses": [
+     "A model of an object"
+    ],
+    "highlight": [
+     2,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7c/De-Modell.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/moˈ<b>d</b>ɛl/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Modell.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "t": {
+    "word": "rannte",
+    "pron": "rannte",
+    "glosses": [
+     "past tense of rennen (to run)"
+    ],
+    "highlight": [
+     3,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/24/De-rannte.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "[ˈʁan<b>t</b>ə]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-rannte.ogg"
+     }
+    ]
+   },
+   "d": {
+    "word": "Rande",
+    "pron": "Rande",
+    "glosses": [
+     "beetroot"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/23/De-Rande.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈʁan<b>d</b>ə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Rande.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "t": {
+    "word": "Tank",
+    "pron": "Tank",
+    "glosses": [
+     "tank"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/68/De-Tank.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>t</b>aŋk/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Tank.ogg"
+     }
+    ]
+   },
+   "d": {
+    "word": "Dank",
+    "pron": "Dank",
+    "glosses": [
+     "thanks, gratitude"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/37/De-Dank.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>d</b>aŋk/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Dank.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "t": {
+    "word": "Tick",
+    "pron": "Tick",
+    "glosses": [
+     "alternative form of Tic"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/32/De-Tick.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>t</b>ɪk/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Tick.ogg"
+     }
+    ]
+   },
+   "d": {
+    "word": "dick",
+    "pron": "dick",
+    "glosses": [
+     "thick"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/be/De-dick2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>d</b>ɪk/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-dick2.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "t": {
+    "word": "toll",
+    "pron": "toll",
+    "glosses": [
+     "great, nice"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/9a/De-toll2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>t</b>ɔl/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-toll2.ogg"
+     }
+    ]
+   },
+   "d": {
+    "word": "doll",
+    "pron": "doll",
+    "glosses": [
+     "firm, hard",
+     "firmly, hard"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/84/De-doll.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>d</b>ɔl/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-doll.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "t": {
+    "word": "trat",
+    "pron": "trat",
+    "glosses": [
+     "past tense of treten (to step, to walk)"
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/6d/De-trat.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>t</b>ʁaːt/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-trat.ogg"
+     }
+    ]
+   },
+   "d": {
+    "word": "Draht",
+    "pron": "Draht",
+    "glosses": [
+     "wire"
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/90/De-Draht.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>d</b>ʁaːt/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Draht.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "t": {
+    "word": "Weite",
+    "pron": "Weite",
+    "glosses": [
+     "width"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/0c/De-Weite.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈvaɪ̯<b>t</b>ə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Weite.ogg"
+     }
+    ]
+   },
+   "d": {
+    "word": "Weide",
+    "pron": "Weide",
+    "glosses": [
+     "pasture",
+     "willow"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/61/De-Weide.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈvaɪ̯<b>d</b>ə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Weide.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "t": {
+    "word": "werten",
+    "pron": "werten",
+    "glosses": [
+     "to rate"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e9/De-werten.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈveːr<b>t</b>ən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-werten.ogg"
+     }
+    ]
+   },
+   "d": {
+    "word": "werden",
+    "pron": "werden",
+    "glosses": [
+     "to become"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c1/De-werden3.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈveːʁ<b>d</b>ən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-werden3.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  }
+ ]
+}

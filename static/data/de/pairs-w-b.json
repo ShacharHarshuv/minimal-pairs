@@ -1,0 +1,1351 @@
+{
+ "drillId": "de-w-b",
+ "contrast": [
+  "v",
+  "b"
+ ],
+ "source": "Wiktionary via kaikki.org — CC BY-SA 4.0; recordings from Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 0,
+   "wordInitial": true,
+   "v": {
+    "word": "Vase",
+    "pron": "Vase",
+    "glosses": [
+     "vase"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/2b/De-Vase.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>v</b>aːzə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Vase.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "Base",
+    "pron": "Base",
+    "glosses": [
+     "base"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/2b/De-Base.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈ<b>b</b>aːzə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Base.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "v": {
+    "word": "verwandt",
+    "pron": "verwandt",
+    "glosses": [
+     "related",
+     "form of verwenden (to use, to employ)"
+    ],
+    "highlight": [
+     3,
+     7
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/0b/De-verwandt.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/fɛɐ̯ˈ<b>v</b>ant/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-verwandt.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "verbannt",
+    "pron": "verbannt",
+    "glosses": [
+     "banned, banished",
+     "form of verbannen (to banish, to exile)",
+     "ihr form of verbannen (to banish, to exile)"
+    ],
+    "highlight": [
+     3,
+     7
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/bf/De-verbannt.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/fɛɐ̯ˈ<b>b</b>ant/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-verbannt.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "v": {
+    "word": "Wahn",
+    "pron": "Wahn",
+    "glosses": [
+     "obsession, craze"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e0/De-Wahn.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>v</b>aːn/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Wahn.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "Bahn",
+    "pron": "Bahn",
+    "glosses": [
+     "route, trail"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/db/De-Bahn.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>b</b>aːn/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Bahn.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "v": {
+    "word": "Wald",
+    "pron": "Wald",
+    "glosses": [
+     "forest"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/30/De-Wald2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>v</b>alt/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Wald2.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "bald",
+    "pron": "bald",
+    "glosses": [
+     "soon"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/cf/De-bald2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>b</b>alt/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-bald2.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "v": {
+    "word": "Wall",
+    "pron": "Wall",
+    "glosses": [
+     "rampart, parapet"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5d/De-Wall.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>v</b>al/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Wall.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "Ball",
+    "pron": "Ball",
+    "glosses": [
+     "ball",
+     "ball, prom"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/16/De-Ball2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>b</b>al/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Ball2.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "v": {
+    "word": "Wand",
+    "pron": "Wand",
+    "glosses": [
+     "wall, partition"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5e/De-Wand2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>v</b>ant/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Wand2.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "band",
+    "pron": "band",
+    "glosses": [
+     "past tense of binden (to bind, to tie)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/89/De-band.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>b</b>ant/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-band.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "v": {
+    "word": "wann",
+    "pron": "wann",
+    "glosses": [
+     "when"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/58/De-wann.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>v</b>an/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-wann.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "bann",
+    "pron": "bann",
+    "glosses": [
+     "imperative of bannen"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/13/De-bann.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>b</b>an/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-bann.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "v": {
+    "word": "Want",
+    "pron": "Want",
+    "glosses": [
+     "shroud"
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/27/De-Want.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>v</b>ant/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Want.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "band",
+    "pron": "band",
+    "glosses": [
+     "past tense of binden (to bind, to tie)"
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/89/De-band.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>b</b>ant/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-band.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "v": {
+    "word": "war",
+    "pron": "war",
+    "glosses": [
+     "past tense of sein (forms the present perfect and past perfect tenses of certain verbs)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a0/De-war2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>v</b>aːɐ̯/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-war2.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "Bar",
+    "pron": "Bar",
+    "glosses": [
+     "bar",
+     "bar, a megadyne per square centimetre"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/00/De-Bar.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "[<b>b</b>aːɐ]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Bar.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "v": {
+    "word": "Wecker",
+    "pron": "Wecker",
+    "glosses": [
+     "alarm clock"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f0/De-Wecker.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>v</b>ɛkɐ/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Wecker.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "Bäcker",
+    "pron": "Bäcker",
+    "glosses": [
+     "form of backen (to bake)"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/dc/De-B%C3%A4cker2.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈ<b>b</b>ɛkɐ/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-B%C3%A4cker2.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "v": {
+    "word": "Wehren",
+    "pron": "Wehren",
+    "glosses": [
+     "form of Wehr (weir)",
+     "form of wehren (to defend oneself)"
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c6/De-Wehren.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>v</b>eːʁən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Wehren.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "Beeren",
+    "pron": "Beeren",
+    "glosses": [
+     "form of Beere"
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/62/De-Beeren.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈ<b>b</b>eːʁən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Beeren.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "v": {
+    "word": "Weide",
+    "pron": "Weide",
+    "glosses": [
+     "pasture",
+     "willow"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/61/De-Weide.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈ<b>v</b>aɪ̯də/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Weide.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "beide",
+    "pron": "beide",
+    "glosses": [
+     "both"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/90/De-beide.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈ<b>b</b>aɪ̯də/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-beide.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "v": {
+    "word": "Wein",
+    "pron": "Wein",
+    "glosses": [
+     "wine"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e5/De-Wein2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>v</b>aɪ̯n/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Wein2.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "Bein",
+    "pron": "Bein",
+    "glosses": [
+     "leg of a person, animal"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5e/De-Bein2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>b</b>aɪ̯n/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Bein2.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "v": {
+    "word": "weißen",
+    "pron": "weißen",
+    "glosses": [
+     "to whiten",
+     "form of weiß (white)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/6f/De-wei%C3%9Fen.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈ<b>v</b>aɪ̯sən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-wei%C3%9Fen.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "beißen",
+    "pron": "beißen",
+    "glosses": [
+     "to bite"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5a/De-bei%C3%9Fen.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>b</b>aɪ̯sən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-bei%C3%9Fen.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "v": {
+    "word": "Wellen",
+    "pron": "Wellen",
+    "glosses": [
+     "form of Welle (wave)",
+     "form of wellen (to wave)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/86/De-Wellen.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "[ˈ<b>v</b>ɛlən]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Wellen.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "Bellen",
+    "pron": "Bellen",
+    "glosses": [
+     "form of bellen (like a canine)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/83/De-bellen.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>b</b>ɛlən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-bellen.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "v": {
+    "word": "Wette",
+    "pron": "Wette",
+    "glosses": [
+     "bet"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/9d/De-Wette.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈ<b>v</b>ɛtə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Wette.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "bette",
+    "pron": "bette",
+    "glosses": [
+     "form of betten (to bed)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/fe/De-bette.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>b</b>ɛ.tə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-bette.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "v": {
+    "word": "wie",
+    "pron": "wie",
+    "glosses": [
+     "how",
+     "like"
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/fc/De-wie3.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>v</b>iː/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-wie3.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "bi",
+    "pron": "bi",
+    "glosses": [
+     "clipping of bisexuell"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/2f/De-bi2.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>b</b>iː]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-bi2.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "v": {
+    "word": "wiegen",
+    "pron": "wiegen",
+    "glosses": [
+     "to weigh",
+     "to move from side to side"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/0d/De-wiegen2.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈ<b>v</b>iːɡən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-wiegen2.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "biegen",
+    "pron": "biegen",
+    "glosses": [
+     "to bend something"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/78/De-biegen.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈ<b>b</b>iːɡən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-biegen.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "v": {
+    "word": "Wild",
+    "pron": "Wild",
+    "glosses": [
+     "game"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/43/De-Wild.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>v</b>ɪlt/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Wild.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "Bild",
+    "pron": "Bild",
+    "glosses": [
+     "digital photograph"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a6/De-Bild2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>b</b>ɪlt/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Bild2.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "v": {
+    "word": "Winde",
+    "pron": "Winde",
+    "glosses": [
+     "winch, windlass",
+     "plural of Wind (wind)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/45/De-Winde2.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈ<b>v</b>ɪndə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Winde2.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "Binde",
+    "pron": "Binde",
+    "glosses": [
+     "bandage"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/24/De-Binde.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>b</b>ɪndə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Binde.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "v": {
+    "word": "wo",
+    "pron": "wo",
+    "glosses": [
+     "where",
+     "when"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a5/De-wo2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>v</b>oː/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-wo2.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "Beau",
+    "pron": "Beau",
+    "glosses": [
+     "a good-looking man, especially a dandyish one"
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d3/De-Beau.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>b</b>oː/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Beau.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "v": {
+    "word": "Wort",
+    "pron": "Wort",
+    "glosses": [
+     "word as an isolated unit"
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7c/De-Wort2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>v</b>ɔrt/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Wort2.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "Bord",
+    "pron": "Bord",
+    "glosses": [
+     "shelf",
+     "board"
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b5/De-Bord.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>b</b>ɔʁt/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Bord.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "v": {
+    "word": "Wucht",
+    "pron": "Wucht",
+    "glosses": [
+     "massiveness, bulkiness"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/2a/De-Wucht.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>v</b>ʊxt/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Wucht.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "Bucht",
+    "pron": "Bucht",
+    "glosses": [
+     "bay"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/57/De-Bucht2.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>b</b>ʊxt/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Bucht2.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "v": {
+    "word": "wund",
+    "pron": "wund",
+    "glosses": [
+     "wounded, injured"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e7/De-wund.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>v</b>ʊnt/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-wund.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "Bund",
+    "pron": "Bund",
+    "glosses": [
+     "alliance, federation",
+     "bunch",
+     "the federal government of a federated nation"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/bd/De-Bund2.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>b</b>ʊnt/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Bund2.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "v": {
+    "word": "Würde",
+    "pron": "Würde",
+    "glosses": [
+     "dignity"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a0/De-W%C3%BCrde.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈ<b>v</b>ʏrdə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-W%C3%BCrde.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "Bürde",
+    "pron": "Bürde",
+    "glosses": [
+     "responsibility, obligation"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/ef/De-B%C3%BCrde.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈ<b>b</b>ʏrdə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-B%C3%BCrde.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  }
+ ]
+}

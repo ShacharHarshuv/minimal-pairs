@@ -1,0 +1,1023 @@
+{
+ "drillId": "de-p-b",
+ "contrast": [
+  "p",
+  "b"
+ ],
+ "source": "Wiktionary via kaikki.org — CC BY-SA 4.0; recordings from Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 2,
+   "wordInitial": false,
+   "p": {
+    "word": "Gepäck",
+    "pron": "Gepäck",
+    "glosses": [
+     "luggage, baggage"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/bf/De-Gep%C3%A4ck.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ɡəˈ<b>p</b>ɛk/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Gep%C3%A4ck.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "Gebäck",
+    "pron": "Gebäck",
+    "glosses": [
+     "pastry"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/eb/De-Geb%C3%A4ck.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ɡəˈ<b>b</b>ɛk/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Geb%C3%A4ck.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "Pack",
+    "pron": "Pack",
+    "glosses": [
+     "package, bundle"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a6/De-Pack.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>p</b>ak/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Pack.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "back",
+    "pron": "back",
+    "glosses": [
+     "imperative of backen (to bake)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/2d/De-back.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>b</b>ak/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-back.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "packen",
+    "pron": "packen",
+    "glosses": [
+     "to pack"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7d/De-packen3.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈ<b>p</b>akən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-packen3.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "backen",
+    "pron": "backen",
+    "glosses": [
+     "to bake"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/de/De-backen.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>b</b>akən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-backen.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "Palast",
+    "pron": "Palast",
+    "glosses": [
+     "palace"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/09/De-Palast.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>p</b>aˈlast/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Palast.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "Ballast",
+    "pron": "Ballast",
+    "glosses": [
+     "ballast"
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/1a/De-Ballast.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>b</b>aˈlast/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Ballast.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "Pass",
+    "pron": "Pass",
+    "glosses": [
+     "pass, mountain pass",
+     "pass"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/9e/De-Pass.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>p</b>as/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Pass.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "Bass",
+    "pron": "Bass",
+    "glosses": [
+     "bass"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/78/De-Bass.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>b</b>as/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Bass.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "Pasta",
+    "pron": "Pasta",
+    "glosses": [
+     "Italian-style pasta"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/06/De-Pasta2.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈ<b>p</b>asta/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Pasta2.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "basta",
+    "pron": "basta",
+    "glosses": [
+     "period, end of discussion"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/67/De-basta.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈ<b>b</b>asta/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-basta.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "Pein",
+    "pron": "Pein",
+    "glosses": [
+     "torment"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/38/De-Pein.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>p</b>aɪ̯n/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Pein.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "Bein",
+    "pron": "Bein",
+    "glosses": [
+     "leg of a person, animal"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5e/De-Bein2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>b</b>aɪ̯n/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Bein2.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "Pi",
+    "pron": "Pi",
+    "glosses": [
+     "pi"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a6/De-Pi.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>p</b>iː]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Pi.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "bi",
+    "pron": "bi",
+    "glosses": [
+     "clipping of bisexuell"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/2f/De-bi2.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>b</b>iː]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-bi2.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "Pier",
+    "pron": "Pier",
+    "glosses": [
+     "pier",
+     "lugworm, sandworm"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/77/De-Pier.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>p</b>iːr/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Pier.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "Bier",
+    "pron": "Bier",
+    "glosses": [
+     "beer"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/54/De-Bier2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>b</b>iːr/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Bier2.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "piss",
+    "pron": "piss",
+    "glosses": [
+     "imperative of pissen (to piss)"
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/89/De-piss.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>p</b>ɪs/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-piss.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "bis",
+    "pron": "bis",
+    "glosses": [
+     "until",
+     "until, to"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/85/De-bis3.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>b</b>ɪs/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-bis3.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "piss",
+    "pron": "piss",
+    "glosses": [
+     "imperative of pissen (to piss)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/89/De-piss.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>p</b>ɪs/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-piss.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "Biss",
+    "pron": "Biss",
+    "glosses": [
+     "bite"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c6/De-Biss.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>b</b>ɪs/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Biss.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "Platt",
+    "pron": "Platt",
+    "glosses": [
+     "Low German"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/78/De-Platt.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>p</b>lat/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Platt.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "Blatt",
+    "pron": "Blatt",
+    "glosses": [
+     "leaf"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f2/De-Blatt2.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>b</b>lat/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Blatt2.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "Po",
+    "pron": "Po",
+    "glosses": [
+     "buttocks"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/0b/De-Po.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>p</b>oː/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Po.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "Beau",
+    "pron": "Beau",
+    "glosses": [
+     "a good-looking man, especially a dandyish one"
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d3/De-Beau.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>b</b>oː/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Beau.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "polen",
+    "pron": "polen",
+    "glosses": [
+     "to polarize"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/84/De-polen.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>p</b>oːlən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-polen.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "bowlen",
+    "pron": "bowlen",
+    "glosses": [
+     "to bowl, to play bowling"
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/0d/De-bowlen.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈ<b>b</b>oːlən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-bowlen.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "Pop",
+    "pron": "Pop",
+    "glosses": [
+     "pop music"
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/62/De-Pop.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>p</b>ɔp/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Pop.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "Bob",
+    "pron": "Bob",
+    "glosses": [
+     "bobsleigh, bob"
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/2b/De-Bob.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>b</b>ɔp/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Bob.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "Port",
+    "pron": "Port",
+    "glosses": [
+     "short for Portwein",
+     "port"
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/64/De-Port.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>p</b>ɔrt/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Port.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "Bord",
+    "pron": "Bord",
+    "glosses": [
+     "shelf",
+     "board"
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b5/De-Bord.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>b</b>ɔʁt/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Bord.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "Prise",
+    "pron": "Prise",
+    "glosses": [
+     "pinch, dash"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c2/De-Prise.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈ<b>p</b>ʁiːzə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Prise.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "Brise",
+    "pron": "Brise",
+    "glosses": [
+     "breeze"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7d/De-Brise.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈ<b>b</b>ʁiːzə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Brise.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "Punk",
+    "pron": "Punk",
+    "glosses": [
+     "punk"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/05/De-Punk.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>p</b>aŋk/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Punk.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "Bank",
+    "pron": "Bank",
+    "glosses": [
+     "bench",
+     "bank"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/3b/De-Bank2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>b</b>aŋk/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Bank2.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
+    "word": "Putsch",
+    "pron": "Putsch",
+    "glosses": [
+     "coup d'état, armed uprising"
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e9/De-Putsch.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>p</b>ʊtʃ/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Putsch.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "Butch",
+    "pron": "Butch",
+    "glosses": [
+     "butch"
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/ee/De-butch.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "[<b>b</b>ʊtʃ]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-butch.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  }
+ ]
+}

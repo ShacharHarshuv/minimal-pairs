@@ -1,0 +1,170 @@
+{
+ "drillId": "de-short-e-oe",
+ "contrast": [
+  "ɛ",
+  "œ"
+ ],
+ "source": "Wiktionary via kaikki.org — CC BY-SA 4.0; recordings from Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɛ": {
+    "word": "Helle",
+    "pron": "Helle",
+    "glosses": [
+     "brightness",
+     "form of Helles (a kind of lager)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a8/De-Helle.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈh<b>ɛ</b>lə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Helle.ogg"
+     }
+    ]
+   },
+   "œ": {
+    "word": "Hölle",
+    "pron": "Hölle",
+    "glosses": [
+     "hell"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/cc/De-H%C3%B6lle.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈh<b>œ</b>lə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-H%C3%B6lle.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɛ": {
+    "word": "kennen",
+    "pron": "kennen",
+    "glosses": [
+     "to know"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b1/De-kennen2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈk<b>ɛ</b>nən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-kennen2.ogg"
+     }
+    ]
+   },
+   "œ": {
+    "word": "können",
+    "pron": "können",
+    "glosses": [
+     "to be able, to have the possibility of"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/dd/De-k%C3%B6nnen2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈk<b>œ</b>nən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-k%C3%B6nnen2.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɛ": {
+    "word": "Wärter",
+    "pron": "Wärter",
+    "glosses": [
+     "attendant"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/83/De-W%C3%A4rter.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈv<b>ɛ</b>ʁtɐ/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-W%C3%A4rter.ogg"
+     }
+    ]
+   },
+   "œ": {
+    "word": "Wörter",
+    "pron": "Wörter",
+    "glosses": [
+     "plural of Wort (word as an isolated unit)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/fc/De-W%C3%B6rter2.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈv<b>œ</b>ʁtɐ/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-W%C3%B6rter2.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  }
+ ]
+}

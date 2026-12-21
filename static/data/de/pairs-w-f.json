@@ -1,0 +1,1343 @@
+{
+ "drillId": "de-w-f",
+ "contrast": [
+  "v",
+  "f"
+ ],
+ "source": "Wiktionary via kaikki.org — CC BY-SA 4.0; recordings from Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 0,
+   "wordInitial": true,
+   "v": {
+    "word": "Vase",
+    "pron": "Vase",
+    "glosses": [
+     "vase"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/2b/De-Vase.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>v</b>aːzə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Vase.ogg"
+     }
+    ]
+   },
+   "f": {
+    "word": "Phase",
+    "pron": "Phase",
+    "glosses": [
+     "phase, stage"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/de/De-Phase.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>f</b>aːzə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Phase.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "v": {
+    "word": "wach",
+    "pron": "wach",
+    "glosses": [
+     "awake"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/23/De-wach2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>v</b>ax/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-wach2.ogg"
+     }
+    ]
+   },
+   "f": {
+    "word": "Fach",
+    "pron": "Fach",
+    "glosses": [
+     "compartment"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/40/De-Fach.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>f</b>ax/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Fach.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "v": {
+    "word": "wahren",
+    "pron": "wahren",
+    "glosses": [
+     "to protect, to safeguard",
+     "form of wahr (true, real)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/bc/De-wahren.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>v</b>aːrən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-wahren.ogg"
+     }
+    ]
+   },
+   "f": {
+    "word": "Fahren",
+    "pron": "Fahren",
+    "glosses": [
+     "form of fahren (to drive, to go)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/96/De-Fahren.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈ<b>f</b>aːʁən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Fahren.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "v": {
+    "word": "Wall",
+    "pron": "Wall",
+    "glosses": [
+     "rampart, parapet"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5d/De-Wall.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>v</b>al/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Wall.ogg"
+     }
+    ]
+   },
+   "f": {
+    "word": "Fall",
+    "pron": "Fall",
+    "glosses": [
+     "fall, drop",
+     "halyard"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/6c/De-Fall.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>f</b>al/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Fall.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "v": {
+    "word": "Wand",
+    "pron": "Wand",
+    "glosses": [
+     "wall, partition"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5e/De-Wand2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>v</b>ant/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Wand2.ogg"
+     }
+    ]
+   },
+   "f": {
+    "word": "fand",
+    "pron": "fand",
+    "glosses": [
+     "past tense of finden (to find)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a1/De-fand.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>f</b>ant/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-fand.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "v": {
+    "word": "Wände",
+    "pron": "Wände",
+    "glosses": [
+     "plural of Wand (wall, partition)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/85/De-W%C3%A4nde2.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>v</b>ɛndə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-W%C3%A4nde2.ogg"
+     }
+    ]
+   },
+   "f": {
+    "word": "fände",
+    "pron": "fände",
+    "glosses": [
+     "subjunctive II of finden (to find)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/25/De-f%C3%A4nde.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>f</b>ɛndə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-f%C3%A4nde.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "v": {
+    "word": "Want",
+    "pron": "Want",
+    "glosses": [
+     "shroud"
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/27/De-Want.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>v</b>ant/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Want.ogg"
+     }
+    ]
+   },
+   "f": {
+    "word": "fand",
+    "pron": "fand",
+    "glosses": [
+     "past tense of finden (to find)"
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a1/De-fand.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>f</b>ant/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-fand.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "v": {
+    "word": "Waren",
+    "pron": "Waren",
+    "glosses": [
+     "form of Ware (goods, merchandise)"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/30/De-Waren2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>v</b>aːrən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Waren2.ogg"
+     }
+    ]
+   },
+   "f": {
+    "word": "Fahren",
+    "pron": "Fahren",
+    "glosses": [
+     "form of fahren (to drive, to go)"
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/96/De-Fahren.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈ<b>f</b>aːʁən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Fahren.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "v": {
+    "word": "warm",
+    "pron": "warm",
+    "glosses": [
+     "warm"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/99/De-warm2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>v</b>arm/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-warm2.ogg"
+     }
+    ]
+   },
+   "f": {
+    "word": "Farm",
+    "pron": "Farm",
+    "glosses": [
+     "farm"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a7/De-Farm.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>f</b>arm/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Farm.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "v": {
+    "word": "weder",
+    "pron": "weder",
+    "glosses": [
+     "neither"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e2/De-weder.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈ<b>v</b>eːdər/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-weder.ogg"
+     }
+    ]
+   },
+   "f": {
+    "word": "Feder",
+    "pron": "Feder",
+    "glosses": [
+     "feather"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/9c/De-Feder.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>f</b>eːdər/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Feder.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "v": {
+    "word": "Weh",
+    "pron": "Weh",
+    "glosses": [
+     "psychological suffering"
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/fe/De-Weh.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>v</b>eː/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Weh.ogg"
+     }
+    ]
+   },
+   "f": {
+    "word": "Fee",
+    "pron": "Fee",
+    "glosses": [
+     "fairy"
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/db/De-Fee.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>f</b>eː/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Fee.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "v": {
+    "word": "wein",
+    "pron": "wein",
+    "glosses": [
+     "imperative of weinen (to weep, cry)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/89/De-wein.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>v</b>aɪ̯n/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-wein.ogg"
+     }
+    ]
+   },
+   "f": {
+    "word": "fein",
+    "pron": "fein",
+    "glosses": [
+     "fine"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/11/De-fein.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>f</b>aɪ̯n/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-fein.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "v": {
+    "word": "Welle",
+    "pron": "Welle",
+    "glosses": [
+     "wave"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/83/De-Welle.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>v</b>ɛlə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Welle.ogg"
+     }
+    ]
+   },
+   "f": {
+    "word": "Fälle",
+    "pron": "Fälle",
+    "glosses": [
+     "plural of Fall (fall, drop)"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/4e/De-F%C3%A4lle.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈ<b>f</b>ɛlə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-F%C3%A4lle.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "v": {
+    "word": "wellen",
+    "pron": "wellen",
+    "glosses": [
+     "to wave"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7f/De-wellen.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "[ˈ<b>v</b>ɛlən]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-wellen.ogg"
+     }
+    ]
+   },
+   "f": {
+    "word": "fällen",
+    "pron": "fällen",
+    "glosses": [
+     "to cut down, to chop down"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8d/De-f%C3%A4llen.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>f</b>ɛlən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-f%C3%A4llen.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "v": {
+    "word": "Welt",
+    "pron": "Welt",
+    "glosses": [
+     "world"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/2c/De-Welt2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>v</b>ɛlt/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Welt2.ogg"
+     }
+    ]
+   },
+   "f": {
+    "word": "fällt",
+    "pron": "fällt",
+    "glosses": [
+     "form of fallen (to fall, to drop)",
+     "form of fällen (to cut down, to chop down)"
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/48/De-f%C3%A4llt.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>f</b>ɛlt/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-f%C3%A4llt.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "v": {
+    "word": "Welt",
+    "pron": "Welt",
+    "glosses": [
+     "world"
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/2c/De-Welt2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>v</b>ɛlt/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Welt2.ogg"
+     }
+    ]
+   },
+   "f": {
+    "word": "Feld",
+    "pron": "Feld",
+    "glosses": [
+     "field"
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/4b/De-Feld2.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>f</b>ɛlt/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Feld2.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "v": {
+    "word": "Wende",
+    "pron": "Wende",
+    "glosses": [
+     "turn",
+     "a member or descendant of the Slavic tribes which had settled in those areas that were largely Germanized during the Middle Ages"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/2d/De-Wende.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>v</b>ɛndə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Wende.ogg"
+     }
+    ]
+   },
+   "f": {
+    "word": "fände",
+    "pron": "fände",
+    "glosses": [
+     "subjunctive II of finden (to find)"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/25/De-f%C3%A4nde.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>f</b>ɛndə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-f%C3%A4nde.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "v": {
+    "word": "Wenn",
+    "pron": "Wenn",
+    "glosses": [
+     "if"
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/38/De-Wenn.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "[<b>v</b>ɛn]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Wenn.ogg"
+     }
+    ]
+   },
+   "f": {
+    "word": "Fan",
+    "pron": "Fan",
+    "glosses": [
+     "fan, devotee"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/69/De-Fan.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "[<b>f</b>ɛn]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Fan.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "v": {
+    "word": "West",
+    "pron": "West",
+    "glosses": [
+     "the west"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/9d/De-West2.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>v</b>ɛst/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-West2.ogg"
+     }
+    ]
+   },
+   "f": {
+    "word": "Fest",
+    "pron": "Fest",
+    "glosses": [
+     "feast, celebration"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/fa/De-Fest.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>f</b>ɛst/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Fest.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "v": {
+    "word": "Weste",
+    "pron": "Weste",
+    "glosses": [
+     "waistcoat, vest"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/56/De-Weste.oga"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>v</b>ɛstə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Weste.oga"
+     }
+    ]
+   },
+   "f": {
+    "word": "Feste",
+    "pron": "Feste",
+    "glosses": [
+     "stronghold, fortress",
+     "plural of Fest (feast, celebration)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/ee/De-Feste.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>f</b>ɛstə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Feste.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "v": {
+    "word": "wetten",
+    "pron": "wetten",
+    "glosses": [
+     "to bet"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/57/De-wetten.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>v</b>ɛtən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-wetten.ogg"
+     }
+    ]
+   },
+   "f": {
+    "word": "fetten",
+    "pron": "fetten",
+    "glosses": [
+     "to grease, smear with fat",
+     "form of fett (fat)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b8/De-fetten.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>f</b>ɛ.tən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-fetten.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "v": {
+    "word": "wie",
+    "pron": "wie",
+    "glosses": [
+     "how",
+     "like"
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/fc/De-wie3.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>v</b>iː/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-wie3.ogg"
+     }
+    ]
+   },
+   "f": {
+    "word": "Vieh",
+    "pron": "Vieh",
+    "glosses": [
+     "livestock"
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b6/De-Vieh2.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>f</b>iː/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Vieh2.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "v": {
+    "word": "Winde",
+    "pron": "Winde",
+    "glosses": [
+     "winch, windlass",
+     "plural of Wind (wind)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/45/De-Winde2.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈ<b>v</b>ɪndə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Winde2.ogg"
+     }
+    ]
+   },
+   "f": {
+    "word": "finde",
+    "pron": "finde",
+    "glosses": [
+     "form of finden (to find)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a2/De-finde.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈ<b>f</b>ɪndə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-finde.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "v": {
+    "word": "wirst",
+    "pron": "wirst",
+    "glosses": [
+     "du form of werden (to become)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/1b/De-wirst.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>v</b>ɪʁst/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-wirst.ogg"
+     }
+    ]
+   },
+   "f": {
+    "word": "First",
+    "pron": "First",
+    "glosses": [
+     "ridge"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/35/De-First.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>f</b>ɪʁst/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-First.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "v": {
+    "word": "wolle",
+    "pron": "wolle",
+    "glosses": [
+     "form of wollen (wool)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e0/De-wolle.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>v</b>ɔlə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-wolle.ogg"
+     }
+    ]
+   },
+   "f": {
+    "word": "volle",
+    "pron": "volle",
+    "glosses": [
+     "form of voll (full)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/ec/De-volle.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "[ˈ<b>f</b>ɔlə]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-volle.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  }
+ ]
+}

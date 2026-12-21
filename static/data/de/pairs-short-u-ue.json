@@ -1,0 +1,594 @@
+{
+ "drillId": "de-short-u-ue",
+ "contrast": [
+  "ʊ",
+  "ʏ"
+ ],
+ "source": "Wiktionary via kaikki.org — CC BY-SA 4.0; recordings from Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 2,
+   "wordInitial": false,
+   "ʊ": {
+    "word": "drucken",
+    "pron": "drucken",
+    "glosses": [
+     "to print"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a3/De-drucken2.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈdr<b>ʊ</b>kən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-drucken2.ogg"
+     }
+    ]
+   },
+   "ʏ": {
+    "word": "drücken",
+    "pron": "drücken",
+    "glosses": [
+     "to press, to push"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/69/De-dr%C3%BCcken2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈdʁ<b>ʏ</b>kən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-dr%C3%BCcken2.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "ʊ": {
+    "word": "Drucker",
+    "pron": "Drucker",
+    "glosses": [
+     "printer"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/3d/De-Drucker.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈdʁ<b>ʊ</b>kɐ/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Drucker.ogg"
+     }
+    ]
+   },
+   "ʏ": {
+    "word": "Drücker",
+    "pron": "Drücker",
+    "glosses": [
+     "door handle"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a1/De-Dr%C3%BCcker.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈdʁ<b>ʏ</b>kɐ/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Dr%C3%BCcker.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ʊ": {
+    "word": "futtern",
+    "pron": "futtern",
+    "glosses": [
+     "to eat a lot"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/6e/De-futtern.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈf<b>ʊ</b>tərn/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-futtern.ogg"
+     }
+    ]
+   },
+   "ʏ": {
+    "word": "füttern",
+    "pron": "füttern",
+    "glosses": [
+     "to feed",
+     "to line"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8a/De-f%C3%BCttern2.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈf<b>ʏ</b>tərn/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-f%C3%BCttern2.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "ʊ": {
+    "word": "gluck",
+    "pron": "gluck",
+    "glosses": [
+     "glug"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/61/De-gluck.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ɡl<b>ʊ</b>k/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-gluck.ogg"
+     }
+    ]
+   },
+   "ʏ": {
+    "word": "Glück",
+    "pron": "Glück",
+    "glosses": [
+     "happiness, joy"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c4/De-Gl%C3%BCck2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ɡl<b>ʏ</b>k/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Gl%C3%BCck2.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ʊ": {
+    "word": "Kuss",
+    "pron": "Kuss",
+    "glosses": [
+     "kiss"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/57/De-Kuss2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "[kʰ<b>ʊ</b>s]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Kuss2.ogg"
+     }
+    ]
+   },
+   "ʏ": {
+    "word": "küss",
+    "pron": "küss",
+    "glosses": [
+     "imperative of küssen (to kiss)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/30/De-k%C3%BCss.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/k<b>ʏ</b>s/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-k%C3%BCss.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ʊ": {
+    "word": "musst",
+    "pron": "musst",
+    "glosses": [
+     "du form of müssen (to have to)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/17/De-musst.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/m<b>ʊ</b>st/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-musst.ogg"
+     }
+    ]
+   },
+   "ʏ": {
+    "word": "müsst",
+    "pron": "müsst",
+    "glosses": [
+     "ihr form of müssen (to have to)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/86/De-m%C3%BCsst.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/m<b>ʏ</b>st/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-m%C3%BCsst.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ʊ": {
+    "word": "musste",
+    "pron": "musste",
+    "glosses": [
+     "past tense of müssen (to have to)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8f/De-musste.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈm<b>ʊ</b>stə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-musste.ogg"
+     }
+    ]
+   },
+   "ʏ": {
+    "word": "müsste",
+    "pron": "müsste",
+    "glosses": [
+     "subjunctive II of müssen (to have to)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/6b/De-m%C3%BCsste.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈm<b>ʏ</b>stə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-m%C3%BCsste.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ʊ": {
+    "word": "musstest",
+    "pron": "musstest",
+    "glosses": [
+     "past tense of müssen (to have to)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/4b/De-musstest.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈm<b>ʊ</b>stəst/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-musstest.ogg"
+     }
+    ]
+   },
+   "ʏ": {
+    "word": "müsstest",
+    "pron": "müsstest",
+    "glosses": [
+     "subjunctive II of müssen (to have to)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/27/De-m%C3%BCsstest.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈm<b>ʏ</b>stəst/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-m%C3%BCsstest.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ʊ": {
+    "word": "musstet",
+    "pron": "musstet",
+    "glosses": [
+     "past tense of müssen (to have to)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/3e/De-musstet.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈm<b>ʊ</b>stət/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-musstet.ogg"
+     }
+    ]
+   },
+   "ʏ": {
+    "word": "müsstet",
+    "pron": "müsstet",
+    "glosses": [
+     "subjunctive II of müssen (to have to)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5a/De-m%C3%BCsstet.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈm<b>ʏ</b>stət/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-m%C3%BCsstet.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ʊ": {
+    "word": "nutzen",
+    "pron": "nutzen",
+    "glosses": [
+     "to make use of"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/fe/De-nutzen2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈn<b>ʊ</b>tsən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-nutzen2.ogg"
+     }
+    ]
+   },
+   "ʏ": {
+    "word": "nützen",
+    "pron": "nützen",
+    "glosses": [
+     "alternative form of nutzen"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/18/De-n%C3%BCtzen.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈn<b>ʏ</b>tsən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-n%C3%BCtzen.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ʊ": {
+    "word": "wurde",
+    "pron": "wurde",
+    "glosses": [
+     "past tense of werden (to become)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/85/De-wurde2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈv<b>ʊ</b>ʁdə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-wurde2.ogg"
+     }
+    ]
+   },
+   "ʏ": {
+    "word": "Würde",
+    "pron": "Würde",
+    "glosses": [
+     "dignity"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a0/De-W%C3%BCrde.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈv<b>ʏ</b>rdə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-W%C3%BCrde.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  }
+ ]
+}

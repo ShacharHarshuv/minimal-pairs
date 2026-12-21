@@ -1,0 +1,1344 @@
+{
+ "drillId": "de-m-n",
+ "contrast": [
+  "m",
+  "n"
+ ],
+ "source": "Wiktionary via kaikki.org — CC BY-SA 4.0; recordings from Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 4,
+   "wordInitial": false,
+   "m": {
+    "word": "allem",
+    "pron": "allem",
+    "glosses": [
+     "Dative singular masculine and neutral gender forms of alles."
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a0/De-allem.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈalə<b>m</b>/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-allem.ogg"
+     }
+    ]
+   },
+   "n": {
+    "word": "allen",
+    "pron": "allen",
+    "glosses": [
+     "form of alles (everything)"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/cb/De-allen2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈalə<b>n</b>/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-allen2.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "m": {
+    "word": "am",
+    "pron": "am",
+    "glosses": [
+     "Precedes the superlative in adverbial and predicate use."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/19/De-am3.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/a<b>m</b>/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-am3.ogg"
+     }
+    ]
+   },
+   "n": {
+    "word": "an",
+    "pron": "an",
+    "glosses": [
+     "on, upon",
+     "on, onto",
+     "of, on"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f7/De-an2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/a<b>n</b>/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-an2.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 6,
+   "wordInitial": false,
+   "m": {
+    "word": "anderem",
+    "pron": "anderem",
+    "glosses": [
+     "dative of anderer (other, different)"
+    ],
+    "highlight": [
+     6,
+     7
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/bf/De-anderem.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "[ˈʔandəʁə<b>m</b>]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-anderem.ogg"
+     }
+    ]
+   },
+   "n": {
+    "word": "anderen",
+    "pron": "anderen",
+    "glosses": [
+     "form of anderer (other, different)"
+    ],
+    "highlight": [
+     6,
+     7
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/3d/De-anderen2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "[ˈʔandəʁə<b>n</b>]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-anderen2.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "m": {
+    "word": "brummen",
+    "pron": "brummen",
+    "glosses": [
+     "to growl"
+    ],
+    "highlight": [
+     3,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f0/De-brummen.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈbʁʊ<b>m</b>ən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-brummen.ogg"
+     }
+    ]
+   },
+   "n": {
+    "word": "Brunnen",
+    "pron": "Brunnen",
+    "glosses": [
+     "well, fountain"
+    ],
+    "highlight": [
+     3,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/cc/De-Brunnen.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈbʁʊ<b>n</b>ən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Brunnen.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "m": {
+    "word": "Damm",
+    "pron": "Damm",
+    "glosses": [
+     "embankment"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/0d/De-Damm.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/da<b>m</b>/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Damm.ogg"
+     }
+    ]
+   },
+   "n": {
+    "word": "dann",
+    "pron": "dann",
+    "glosses": [
+     "then, after that"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e5/De-dann3.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/da<b>n</b>/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-dann3.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "m": {
+    "word": "dümmer",
+    "pron": "dümmer",
+    "glosses": [
+     "form of dumm (dumb, stupid)"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/df/De-d%C3%BCmmer.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈdʏ<b>m</b>ɐ/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-d%C3%BCmmer.ogg"
+     }
+    ]
+   },
+   "n": {
+    "word": "dünner",
+    "pron": "dünner",
+    "glosses": [
+     "form of dünn (thin, slender)"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/ed/De-d%C3%BCnner.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈdʏ<b>n</b>ɐ/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-d%C3%BCnner.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 5,
+   "wordInitial": false,
+   "m": {
+    "word": "großem",
+    "pron": "großem",
+    "glosses": [
+     "dative of groß (big, large)"
+    ],
+    "highlight": [
+     5,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/4e/De-gro%C3%9Fem.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈɡʁoːs<b>m̩</b>/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-gro%C3%9Fem.ogg"
+     }
+    ]
+   },
+   "n": {
+    "word": "großen",
+    "pron": "großen",
+    "glosses": [
+     "form of groß (big, large)"
+    ],
+    "highlight": [
+     5,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/85/De-gro%C3%9Fen2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈɡʁoːs<b>n̩</b>/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-gro%C3%9Fen2.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 7,
+   "wordInitial": false,
+   "m": {
+    "word": "jemandem",
+    "pron": "jemandem",
+    "glosses": [
+     "form of jemand (someone, somebody)"
+    ],
+    "highlight": [
+     7,
+     8
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/83/De-jemandem.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈjeːmandə<b>m</b>/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-jemandem.ogg"
+     }
+    ]
+   },
+   "n": {
+    "word": "jemanden",
+    "pron": "jemanden",
+    "glosses": [
+     "form of jemand (someone, somebody)"
+    ],
+    "highlight": [
+     7,
+     8
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d9/De-jemanden.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈjeːmandə<b>n</b>/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-jemanden.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "m": {
+    "word": "kam",
+    "pron": "kam",
+    "glosses": [
+     "past tense of kommen (to come)"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/ee/De-kam.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "[kaː<b>m</b>]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-kam.ogg"
+     }
+    ]
+   },
+   "n": {
+    "word": "Khan",
+    "pron": "Khan",
+    "glosses": [
+     "khan"
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/76/De-Khan.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/kaː<b>n</b>/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Khan.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "m": {
+    "word": "kam",
+    "pron": "kam",
+    "glosses": [
+     "past tense of kommen (to come)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/ee/De-kam.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "[kaː<b>m</b>]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-kam.ogg"
+     }
+    ]
+   },
+   "n": {
+    "word": "Kahn",
+    "pron": "Kahn",
+    "glosses": [
+     "a small flat-bottomed boat such as a punt, used on inland waters"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/70/De-Kahn.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/kaː<b>n</b>/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Kahn.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "m": {
+    "word": "Kamm",
+    "pron": "Kamm",
+    "glosses": [
+     "comb"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b8/De-Kamm.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ka<b>m</b>/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Kamm.ogg"
+     }
+    ]
+   },
+   "n": {
+    "word": "kann",
+    "pron": "kann",
+    "glosses": [
+     "form of können (to be able, to have the possibility of)"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/16/De-kann2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ka<b>n</b>/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-kann2.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": false,
+   "m": {
+    "word": "M",
+    "pron": "M",
+    "glosses": [
+     "The thirteenth letter of the German alphabet, written in the Latin script.",
+     "M",
+     "abbreviation of Mark der DDR"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c0/De-M31.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ʔɛ<b>m</b>/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-M31.ogg"
+     }
+    ]
+   },
+   "n": {
+    "word": "N",
+    "pron": "N",
+    "glosses": [
+     "The fourteenth letter of the German alphabet, written in the Latin script.",
+     "N",
+     "abbreviation of Nord"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/15/De-N.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ʔɛ<b>n</b>/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-N.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "m": {
+    "word": "Mächte",
+    "pron": "Mächte",
+    "glosses": [
+     "plural of Macht (power, authority)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/38/De-M%C3%A4chte.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈ<b>m</b>ɛçtə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-M%C3%A4chte.ogg"
+     }
+    ]
+   },
+   "n": {
+    "word": "Nächte",
+    "pron": "Nächte",
+    "glosses": [
+     "plural of Nacht (night)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/ea/De-N%C3%A4chte2.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>n</b>ɛçtə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-N%C3%A4chte2.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "m": {
+    "word": "Mais",
+    "pron": "Mais",
+    "glosses": [
+     "maize",
+     "form of Mai (May)"
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/29/De-Mais.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>m</b>aɪ̯s/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Mais.ogg"
+     }
+    ]
+   },
+   "n": {
+    "word": "nice",
+    "pron": "nice",
+    "glosses": [
+     "good, nice"
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a5/De-nice.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>n</b>aɪ̯s/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-nice.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "m": {
+    "word": "mein",
+    "pron": "mein",
+    "glosses": [
+     "my"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7d/De-mein2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>m</b>aɪ̯n/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-mein2.ogg"
+     }
+    ]
+   },
+   "n": {
+    "word": "nein",
+    "pron": "nein",
+    "glosses": [
+     "no"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/fe/De-nein2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>n</b>aɪ̯n/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-nein2.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "m": {
+    "word": "Miete",
+    "pron": "Miete",
+    "glosses": [
+     "rent",
+     "clamp"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/34/De-Miete.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>m</b>iːtə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Miete.ogg"
+     }
+    ]
+   },
+   "n": {
+    "word": "Niete",
+    "pron": "Niete",
+    "glosses": [
+     "blank, dud",
+     "rivet"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8b/De-Niete.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈ<b>n</b>iːtə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Niete.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "m": {
+    "word": "Mix",
+    "pron": "Mix",
+    "glosses": [
+     "mix"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/60/De-Mix.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>m</b>ɪks/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Mix.ogg"
+     }
+    ]
+   },
+   "n": {
+    "word": "Nix",
+    "pron": "Nix",
+    "glosses": [
+     "nix"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/09/De-Nix.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>n</b>ɪks/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Nix.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "m": {
+    "word": "Mord",
+    "pron": "Mord",
+    "glosses": [
+     "murder"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/66/De-Mord.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>m</b>ɔrt/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Mord.ogg"
+     }
+    ]
+   },
+   "n": {
+    "word": "Nord",
+    "pron": "Nord",
+    "glosses": [
+     "the north"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/42/De-Nord2.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>n</b>ɔʁt/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Nord2.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "m": {
+    "word": "morden",
+    "pron": "morden",
+    "glosses": [
+     "to commit murder"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/02/De-morden.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>m</b>ɔrdən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-morden.ogg"
+     }
+    ]
+   },
+   "n": {
+    "word": "Norden",
+    "pron": "Norden",
+    "glosses": [
+     "north"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/0d/De-Norden2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈ<b>n</b>ɔrdən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Norden2.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "m": {
+    "word": "müsse",
+    "pron": "müsse",
+    "glosses": [
+     "form of müssen (to have to)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e3/De-m%C3%BCsse.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>m</b>ʏsə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-m%C3%BCsse.ogg"
+     }
+    ]
+   },
+   "n": {
+    "word": "Nüsse",
+    "pron": "Nüsse",
+    "glosses": [
+     "plural of Nuss (nut)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5a/De-N%C3%BCsse.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>n</b>ʏsə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-N%C3%BCsse.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "m": {
+    "word": "RAM",
+    "pron": "RAM",
+    "glosses": [
+     "RAM"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8d/De-RAM.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ʁa<b>m</b>/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-RAM.ogg"
+     }
+    ]
+   },
+   "n": {
+    "word": "ran",
+    "pron": "ran",
+    "glosses": [
+     "near, close to"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/cd/De-ran.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "[ʁa<b>n</b>]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-ran.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "m": {
+    "word": "RAM",
+    "pron": "RAM",
+    "glosses": [
+     "RAM"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8d/De-RAM.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ʁa<b>m</b>/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-RAM.ogg"
+     }
+    ]
+   },
+   "n": {
+    "word": "Run",
+    "pron": "Run",
+    "glosses": [
+     "run"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/3c/De-Run2.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ʁa<b>n</b>/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Run2.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "m": {
+    "word": "Samt",
+    "pron": "Samt",
+    "glosses": [
+     "velvet"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/44/De-Samt.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/za<b>m</b>t/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Samt.ogg"
+     }
+    ]
+   },
+   "n": {
+    "word": "Sand",
+    "pron": "Sand",
+    "glosses": [
+     "sand"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b0/De-Sand.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/za<b>n</b>t/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Sand.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "m": {
+    "word": "wem",
+    "pron": "wem",
+    "glosses": [
+     "form of wer (who)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/ff/De-wem.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/veː<b>m</b>/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-wem.ogg"
+     }
+    ]
+   },
+   "n": {
+    "word": "wen",
+    "pron": "wen",
+    "glosses": [
+     "form of wer (who)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/9d/De-wen.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "[veː<b>n</b>]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-wen.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "m": {
+    "word": "Zaum",
+    "pron": "Zaum",
+    "glosses": [
+     "bridle"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/ab/De-Zaum.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈtsaʊ̯<b>m</b>/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Zaum.ogg"
+     }
+    ]
+   },
+   "n": {
+    "word": "Zaun",
+    "pron": "Zaun",
+    "glosses": [
+     "fence"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e5/De-Zaun.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/tsaʊ̯<b>n</b>/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Zaun.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  }
+ ]
+}

@@ -1,0 +1,648 @@
+{
+ "drillId": "de-ei-eu",
+ "contrast": [
+  "aɪ̯",
+  "ɔʏ̯"
+ ],
+ "source": "Wiktionary via kaikki.org — CC BY-SA 4.0; recordings from Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 1,
+   "wordInitial": true,
+   "aɪ̯": {
+    "word": "eier",
+    "pron": "eier",
+    "glosses": [
+     "form of eiern (to wobble)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e5/De-eier.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "[ˈ<b>aɪ̯</b>ɐ]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-eier.ogg"
+     }
+    ]
+   },
+   "ɔʏ̯": {
+    "word": "euer",
+    "pron": "euer",
+    "glosses": [
+     "your",
+     "form of ihr (you, ye)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/03/De-euer2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈ<b>ɔʏ̯</b>ɐ/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-euer2.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "aɪ̯": {
+    "word": "feiern",
+    "pron": "feiern",
+    "glosses": [
+     "to celebrate"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d5/De-feiern2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈf<b>aɪ̯</b>ɐn/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-feiern2.ogg"
+     }
+    ]
+   },
+   "ɔʏ̯": {
+    "word": "feuern",
+    "pron": "feuern",
+    "glosses": [
+     "to fire"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/88/De-feuern.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈf<b>ɔʏ̯</b>ɐn/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-feuern.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "aɪ̯": {
+    "word": "freien",
+    "pron": "freien",
+    "glosses": [
+     "Synonym of befreien",
+     "form of frei (free)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/88/De-freien.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈfʁ<b>aɪ̯</b>ən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-freien.ogg"
+     }
+    ]
+   },
+   "ɔʏ̯": {
+    "word": "freuen",
+    "pron": "freuen",
+    "glosses": [
+     "to gladden, to make glad"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a8/De-freuen2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈfʁ<b>ɔʏ̯</b>ən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-freuen2.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "aɪ̯": {
+    "word": "Hai",
+    "pron": "Hai",
+    "glosses": [
+     "shark"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e7/De-Hai.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/h<b>aɪ̯</b>/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Hai.ogg"
+     }
+    ]
+   },
+   "ɔʏ̯": {
+    "word": "hoi",
+    "pron": "hoi",
+    "glosses": [
+     "hi! an informal greeting acknowledging someone’s arrival or presence"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/2b/De-hoi.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/h<b>ɔʏ̯</b>/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-hoi.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "aɪ̯": {
+    "word": "heilen",
+    "pron": "heilen",
+    "glosses": [
+     "to heal"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5e/De-heilen2.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈh<b>aɪ̯</b>lən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-heilen2.ogg"
+     }
+    ]
+   },
+   "ɔʏ̯": {
+    "word": "heulen",
+    "pron": "heulen",
+    "glosses": [
+     "to howl, to whine"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8c/De-heulen.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈh<b>ɔʏ̯</b>lən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-heulen.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "aɪ̯": {
+    "word": "heiser",
+    "pron": "heiser",
+    "glosses": [
+     "hoarse"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a7/De-heiser.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈh<b>aɪ̯</b>zɐ/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-heiser.ogg"
+     }
+    ]
+   },
+   "ɔʏ̯": {
+    "word": "Häuser",
+    "pron": "Häuser",
+    "glosses": [
+     "plural of Haus (house, building)"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/9b/De-H%C3%A4user2.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈh<b>ɔʏ̯</b>zɐ/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-H%C3%A4user2.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": false,
+   "aɪ̯": {
+    "word": "hi",
+    "pron": "hi",
+    "glosses": [
+     "hi"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/16/De-hi.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈh<b>aɪ̯</b>/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-hi.ogg"
+     }
+    ]
+   },
+   "ɔʏ̯": {
+    "word": "hoi",
+    "pron": "hoi",
+    "glosses": [
+     "hi! an informal greeting acknowledging someone’s arrival or presence"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/2b/De-hoi.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/h<b>ɔʏ̯</b>/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-hoi.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "aɪ̯": {
+    "word": "high",
+    "pron": "high",
+    "glosses": [
+     "high"
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/00/De-high.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/h<b>aɪ̯</b>/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-high.ogg"
+     }
+    ]
+   },
+   "ɔʏ̯": {
+    "word": "hoi",
+    "pron": "hoi",
+    "glosses": [
+     "hi! an informal greeting acknowledging someone’s arrival or presence"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/2b/De-hoi.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/h<b>ɔʏ̯</b>/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-hoi.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "aɪ̯": {
+    "word": "leiten",
+    "pron": "leiten",
+    "glosses": [
+     "to lead"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/90/De-leiten2.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈl<b>aɪ̯</b>tən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-leiten2.ogg"
+     }
+    ]
+   },
+   "ɔʏ̯": {
+    "word": "läuten",
+    "pron": "läuten",
+    "glosses": [
+     "to ring, toll"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/af/De-l%C3%A4uten2.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/l<b>ɔʏ̯</b>tən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-l%C3%A4uten2.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "aɪ̯": {
+    "word": "nein",
+    "pron": "nein",
+    "glosses": [
+     "no"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/fe/De-nein2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/n<b>aɪ̯</b>n/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-nein2.ogg"
+     }
+    ]
+   },
+   "ɔʏ̯": {
+    "word": "neun",
+    "pron": "neun",
+    "glosses": [
+     "nine"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/2f/De-neun2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/n<b>ɔʏ̯</b>n/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-neun2.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "aɪ̯": {
+    "word": "Seile",
+    "pron": "Seile",
+    "glosses": [
+     "plural of Seil (rope, line)"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/df/De-Seile.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈz<b>aɪ̯</b>lə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Seile.ogg"
+     }
+    ]
+   },
+   "ɔʏ̯": {
+    "word": "Säule",
+    "pron": "Säule",
+    "glosses": [
+     "column, pillar"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/87/De-S%C3%A4ule.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈz<b>ɔʏ̯</b>lə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-S%C3%A4ule.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "aɪ̯": {
+    "word": "zeigen",
+    "pron": "zeigen",
+    "glosses": [
+     "to point"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/89/De-zeigen2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈts<b>aɪ̯</b>ɡən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-zeigen2.ogg"
+     }
+    ]
+   },
+   "ɔʏ̯": {
+    "word": "zeugen",
+    "pron": "zeugen",
+    "glosses": [
+     "to beget, father"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/94/De-zeugen.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈts<b>ɔʏ̯</b>ɡən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-zeugen.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  }
+ ]
+}

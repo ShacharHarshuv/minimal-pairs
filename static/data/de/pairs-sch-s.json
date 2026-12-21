@@ -1,0 +1,595 @@
+{
+ "drillId": "de-sch-s",
+ "contrast": [
+  "ʃ",
+  "s"
+ ],
+ "source": "Wiktionary via kaikki.org — CC BY-SA 4.0; recordings from Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 2,
+   "wordInitial": false,
+   "ʃ": {
+    "word": "Busch",
+    "pron": "Busch",
+    "glosses": [
+     "bush, shrub"
+    ],
+    "highlight": [
+     2,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/cf/De-Busch.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/bʊ<b>ʃ</b>/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Busch.ogg"
+     }
+    ]
+   },
+   "s": {
+    "word": "Bus",
+    "pron": "Bus",
+    "glosses": [
+     "bus"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/83/De-Bus2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/bʊ<b>s</b>/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Bus2.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "ʃ": {
+    "word": "falsch",
+    "pron": "falsch",
+    "glosses": [
+     "false, unfactual"
+    ],
+    "highlight": [
+     3,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/ee/De-falsch2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/fal<b>ʃ</b>/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-falsch2.ogg"
+     }
+    ]
+   },
+   "s": {
+    "word": "falls",
+    "pron": "falls",
+    "glosses": [
+     "if, in the event that"
+    ],
+    "highlight": [
+     3,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/bf/De-falls.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/fal<b>s</b>/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-falls.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 4,
+   "wordInitial": false,
+   "ʃ": {
+    "word": "Fleisch",
+    "pron": "Fleisch",
+    "glosses": [
+     "flesh"
+    ],
+    "highlight": [
+     4,
+     7
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/07/De-Fleisch2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/flaɪ̯<b>ʃ</b>/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Fleisch2.ogg"
+     }
+    ]
+   },
+   "s": {
+    "word": "Fleiß",
+    "pron": "Fleiß",
+    "glosses": [
+     "diligence, industriousness"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/42/De-Flei%C3%9F.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/flaɪ̯<b>s</b>/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Flei%C3%9F.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 4,
+   "wordInitial": false,
+   "ʃ": {
+    "word": "frisch",
+    "pron": "frisch",
+    "glosses": [
+     "fresh",
+     "freshly"
+    ],
+    "highlight": [
+     4,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/0d/De-frisch2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/fʁɪ<b>ʃ</b>/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-frisch2.ogg"
+     }
+    ]
+   },
+   "s": {
+    "word": "friss",
+    "pron": "friss",
+    "glosses": [
+     "imperative of fressen (to eat)"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/82/De-friss.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/fʁɪ<b>s</b>/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-friss.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "ʃ": {
+    "word": "Hasch",
+    "pron": "Hasch",
+    "glosses": [
+     "clipping of Haschisch"
+    ],
+    "highlight": [
+     3,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/04/De-Hasch.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ha<b>ʃ</b>/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Hasch.ogg"
+     }
+    ]
+   },
+   "s": {
+    "word": "Hass",
+    "pron": "Hass",
+    "glosses": [
+     "hatred, hate"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/61/De-Hass2.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "[ha<b>s</b>]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Hass2.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "ʃ": {
+    "word": "misch",
+    "pron": "misch",
+    "glosses": [
+     "imperative of mischen (to mix)"
+    ],
+    "highlight": [
+     3,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5b/De-misch.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/mɪ<b>ʃ</b>/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-misch.ogg"
+     }
+    ]
+   },
+   "s": {
+    "word": "miss",
+    "pron": "miss",
+    "glosses": [
+     "imperative of messen (to measure)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/18/De-miss.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/mɪ<b>s</b>/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-miss.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "ʃ": {
+    "word": "Rascheln",
+    "pron": "Rascheln",
+    "glosses": [
+     "rustle"
+    ],
+    "highlight": [
+     3,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/43/De-Rascheln.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈʁa<b>ʃ</b>l̩n]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Rascheln.ogg"
+     }
+    ]
+   },
+   "s": {
+    "word": "Rasseln",
+    "pron": "Rasseln",
+    "glosses": [
+     "form of rasseln (to rattle)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/3b/De-rasseln.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈʁa<b>s</b>l̩n]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-rasseln.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "ʃ": {
+    "word": "Rausch",
+    "pron": "Rausch",
+    "glosses": [
+     "high, flush"
+    ],
+    "highlight": [
+     3,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d5/De-Rausch.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ʁaʊ̯<b>ʃ</b>/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Rausch.ogg"
+     }
+    ]
+   },
+   "s": {
+    "word": "raus",
+    "pron": "raus",
+    "glosses": [
+     "out, out of there",
+     "get out!"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8f/De-raus.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ʁaʊ̯<b>s</b>/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-raus.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": true,
+   "ʃ": {
+    "word": "Stand",
+    "pron": "Stand",
+    "glosses": [
+     "standing, state"
+    ],
+    "highlight": [
+     2,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f3/De-Stand.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ʃ</b>tant/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Stand.ogg"
+     }
+    ]
+   },
+   "s": {
+    "word": "Stunt",
+    "pron": "Stunt",
+    "glosses": [
+     "stunt"
+    ],
+    "highlight": [
+     2,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8a/De-Stunt.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "[<b>s</b>tant]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Stunt.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "ʃ": {
+    "word": "Tasche",
+    "pron": "Tasche",
+    "glosses": [
+     "bag"
+    ],
+    "highlight": [
+     3,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a7/De-Tasche.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈta<b>ʃ</b>ə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/3.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Tasche.ogg"
+     }
+    ]
+   },
+   "s": {
+    "word": "Tasse",
+    "pron": "Tasse",
+    "glosses": [
+     "cup, mug"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/52/De-Tasse2.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈta<b>s</b>ə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Tasse2.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 6,
+   "wordInitial": false,
+   "ʃ": {
+    "word": "vermischen",
+    "pron": "vermischen",
+    "glosses": [
+     "to mix together"
+    ],
+    "highlight": [
+     6,
+     8
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/84/De-vermischen2.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "[fɛɐ̯ˈmɪ<b>ʃ</b>n̩]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-vermischen2.ogg"
+     }
+    ]
+   },
+   "s": {
+    "word": "vermissen",
+    "pron": "vermissen",
+    "glosses": [
+     "to miss"
+    ],
+    "highlight": [
+     6,
+     7
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/15/De-vermissen.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/fɛɐ̯ˈmɪ<b>s</b>n̩/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-vermissen.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  }
+ ]
+}

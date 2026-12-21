@@ -1,0 +1,278 @@
+{
+ "drillId": "de-short-i-ue",
+ "contrast": [
+  "ɪ",
+  "ʏ"
+ ],
+ "source": "Wiktionary via kaikki.org — CC BY-SA 4.0; recordings from Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 3,
+   "wordInitial": false,
+   "ɪ": {
+    "word": "Gericht",
+    "pron": "Gericht",
+    "glosses": [
+     "court",
+     "dish"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b9/De-Gericht2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ɡəˈʁ<b>ɪ</b>çt/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Gericht2.ogg"
+     }
+    ]
+   },
+   "ʏ": {
+    "word": "Gerücht",
+    "pron": "Gerücht",
+    "glosses": [
+     "rumor / rumour"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f8/De-Ger%C3%BCcht.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ɡəˈʁ<b>ʏ</b>çt/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Ger%C3%BCcht.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɪ": {
+    "word": "Kissen",
+    "pron": "Kissen",
+    "glosses": [
+     "cushion"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8e/De-Kissen.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈk<b>ɪ</b>sən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Kissen.ogg"
+     }
+    ]
+   },
+   "ʏ": {
+    "word": "Küssen",
+    "pron": "Küssen",
+    "glosses": [
+     "form of küssen (to kiss)",
+     "dative plural of Kuss (kiss)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/9c/De-K%C3%BCssen.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈk<b>ʏ</b>sən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-K%C3%BCssen.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɪ": {
+    "word": "Kiste",
+    "pron": "Kiste",
+    "glosses": [
+     "chest, box"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e9/De-Kiste.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈk<b>ɪ</b>stə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Kiste.ogg"
+     }
+    ]
+   },
+   "ʏ": {
+    "word": "Küste",
+    "pron": "Küste",
+    "glosses": [
+     "coast"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/ad/De-K%C3%BCste.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈk<b>ʏ</b>stə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-K%C3%BCste.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɪ": {
+    "word": "Mist",
+    "pron": "Mist",
+    "glosses": [
+     "manure",
+     "crap! darn!"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e2/De-Mist.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈm<b>ɪ</b>st/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Mist.ogg"
+     }
+    ]
+   },
+   "ʏ": {
+    "word": "müsst",
+    "pron": "müsst",
+    "glosses": [
+     "ihr form of müssen (to have to)"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/86/De-m%C3%BCsst.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/m<b>ʏ</b>st/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-m%C3%BCsst.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "ɪ": {
+    "word": "stick",
+    "pron": "stick",
+    "glosses": [
+     "imperative of sticken"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/2b/De-stick.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ʃt<b>ɪ</b>k/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-stick.ogg"
+     }
+    ]
+   },
+   "ʏ": {
+    "word": "Stück",
+    "pron": "Stück",
+    "glosses": [
+     "piece"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/01/De-St%C3%BCck.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ʃt<b>ʏ</b>k/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-St%C3%BCck.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  }
+ ]
+}

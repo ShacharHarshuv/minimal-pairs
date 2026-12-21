@@ -1,0 +1,1340 @@
+{
+ "drillId": "de-r-l",
+ "contrast": [
+  "ʁ",
+  "l"
+ ],
+ "source": "Wiktionary via kaikki.org — CC BY-SA 4.0; recordings from Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 2,
+   "wordInitial": false,
+   "ʁ": {
+    "word": "firmen",
+    "pron": "firmen",
+    "glosses": [
+     "to confirm"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/1d/De-firmen.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈfɪ<b>ʁ</b>mən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-firmen.ogg"
+     }
+    ]
+   },
+   "l": {
+    "word": "filmen",
+    "pron": "filmen",
+    "glosses": [
+     "to film, to shoot"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/ca/De-filmen.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈfɪ<b>l</b>mən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-filmen.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ʁ": {
+    "word": "froh",
+    "pron": "froh",
+    "glosses": [
+     "glad"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/51/De-froh2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/f<b>ʁ</b>oː/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-froh2.ogg"
+     }
+    ]
+   },
+   "l": {
+    "word": "Floh",
+    "pron": "Floh",
+    "glosses": [
+     "flea"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f3/De-Floh.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/f<b>l</b>oː/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Floh.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "ʁ": {
+    "word": "hart",
+    "pron": "hart",
+    "glosses": [
+     "hard"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/ee/De-hart2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ha<b>r</b>t/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-hart2.ogg"
+     }
+    ]
+   },
+   "l": {
+    "word": "halt",
+    "pron": "halt",
+    "glosses": [
+     "stop!, wait!",
+     "Indicating that something is generally known, or cannot be changed",
+     "imperative of halten (to hold)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/29/De-halt.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ha<b>l</b>t/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-halt.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "ʁ": {
+    "word": "harte",
+    "pron": "harte",
+    "glosses": [
+     "form of hart (hard)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/97/De-harrte.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈha<b>r</b>tə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-harrte.ogg"
+     }
+    ]
+   },
+   "l": {
+    "word": "halte",
+    "pron": "halte",
+    "glosses": [
+     "form of halten (to hold)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d2/De-halte.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈha<b>l</b>.tə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-halte.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "ʁ": {
+    "word": "Herr",
+    "pron": "Herr",
+    "glosses": [
+     "man, gentleman"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/6f/De-Herr.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/hɛ<b>r</b>/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Herr.ogg"
+     }
+    ]
+   },
+   "l": {
+    "word": "hell",
+    "pron": "hell",
+    "glosses": [
+     "clear, bright"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/1e/De-hell2.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/hɛ<b>l</b>/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-hell2.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "ʁ": {
+    "word": "Kehre",
+    "pron": "Kehre",
+    "glosses": [
+     "U-turn",
+     "form of Kehr (tour, rounds)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/42/De-Kehre.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈkeː<b>ʁ</b>ə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Kehre.ogg"
+     }
+    ]
+   },
+   "l": {
+    "word": "Kehle",
+    "pron": "Kehle",
+    "glosses": [
+     "throat"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/93/De-Kehle.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈkeː<b>l</b>ə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Kehle.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ʁ": {
+    "word": "Kragen",
+    "pron": "Kragen",
+    "glosses": [
+     "collar"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8a/De-Kragen.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈk<b>r</b>aːɡən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Kragen.ogg"
+     }
+    ]
+   },
+   "l": {
+    "word": "Klagen",
+    "pron": "Klagen",
+    "glosses": [
+     "form of klagen (to complain)",
+     "form of Klage (complaint)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/ee/De-Klagen.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈk<b>l</b>aːɡən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Klagen.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ʁ": {
+    "word": "Rasse",
+    "pron": "Rasse",
+    "glosses": [
+     "race, breed"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b7/De-Rasse.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>ʁ</b>asə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/3.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Rasse.ogg"
+     }
+    ]
+   },
+   "l": {
+    "word": "lasse",
+    "pron": "lasse",
+    "glosses": [
+     "form of lassen (to allow)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/19/De-lasse.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈ<b>l</b>asə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-lasse.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ʁ": {
+    "word": "reg",
+    "pron": "reg",
+    "glosses": [
+     "imperative of regen (to move)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/86/De-reg.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>ʁ</b>eːk/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-reg.ogg"
+     }
+    ]
+   },
+   "l": {
+    "word": "leg",
+    "pron": "leg",
+    "glosses": [
+     "form of legen (to lie down)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/0b/De-leg.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>l</b>eːk/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-leg.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ʁ": {
+    "word": "Regen",
+    "pron": "Regen",
+    "glosses": [
+     "rain"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/26/De-Regen2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈ<b>ʁ</b>eːɡən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Regen2.ogg"
+     }
+    ]
+   },
+   "l": {
+    "word": "legen",
+    "pron": "legen",
+    "glosses": [
+     "form of liegen (to lie)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/12/De-legen2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈ<b>l</b>eːɡən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-legen2.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ʁ": {
+    "word": "reif",
+    "pron": "reif",
+    "glosses": [
+     "ripe"
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c4/De-reif.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>ʁ</b>aɪ̯f/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-reif.ogg"
+     }
+    ]
+   },
+   "l": {
+    "word": "live",
+    "pron": "live",
+    "glosses": [
+     "live"
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7f/De-live.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>l</b>aɪ̯f/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-live.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ʁ": {
+    "word": "Reihen",
+    "pron": "Reihen",
+    "glosses": [
+     "form of Reihe (row)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/09/De-Reihen.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>ʁ</b>aɪ̯ən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Reihen.ogg"
+     }
+    ]
+   },
+   "l": {
+    "word": "leihen",
+    "pron": "leihen",
+    "glosses": [
+     "to borrow"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/38/De-leihen2.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>l</b>aɪ̯ən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-leihen2.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ʁ": {
+    "word": "reiten",
+    "pron": "reiten",
+    "glosses": [
+     "to ride"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/86/De-reiten2.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>ʁ</b>aɪ̯tən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-reiten2.ogg"
+     }
+    ]
+   },
+   "l": {
+    "word": "leiten",
+    "pron": "leiten",
+    "glosses": [
+     "to lead"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/90/De-leiten2.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>l</b>aɪ̯tən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-leiten2.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ʁ": {
+    "word": "rief",
+    "pron": "rief",
+    "glosses": [
+     "past tense of rufen (to call out, to shout)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e9/De-rief.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ʁ</b>iːf/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-rief.ogg"
+     }
+    ]
+   },
+   "l": {
+    "word": "lief",
+    "pron": "lief",
+    "glosses": [
+     "past tense of laufen (to walk)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/13/De-lief.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "[<b>l</b>iːf]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-lief.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "ʁ": {
+    "word": "Sorte",
+    "pron": "Sorte",
+    "glosses": [
+     "a sort, variety"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e8/De-Sorte.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈzɔ<b>r</b>tə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Sorte.ogg"
+     }
+    ]
+   },
+   "l": {
+    "word": "sollte",
+    "pron": "sollte",
+    "glosses": [
+     "past tense of sollen (should)"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/20/De-sollte2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈzɔ<b>l</b>tə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-sollte2.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "ʁ": {
+    "word": "stur",
+    "pron": "stur",
+    "glosses": [
+     "stubborn"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a1/De-stur.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ʃtuː<b>r</b>/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-stur.ogg"
+     }
+    ]
+   },
+   "l": {
+    "word": "Stuhl",
+    "pron": "Stuhl",
+    "glosses": [
+     "a chair"
+    ],
+    "highlight": [
+     3,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8c/De-Stuhl2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ʃtuː<b>l</b>/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Stuhl2.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "ʁ": {
+    "word": "vier",
+    "pron": "vier",
+    "glosses": [
+     "four"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/ad/De-vier2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/fiː<b>r</b>/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-vier2.ogg"
+     }
+    ]
+   },
+   "l": {
+    "word": "viel",
+    "pron": "viel",
+    "glosses": [
+     "much, a lot",
+     "much, many"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/01/De-viel2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/fiː<b>l</b>/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-viel2.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": false,
+   "ʁ": {
+    "word": "vier",
+    "pron": "vier",
+    "glosses": [
+     "four"
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/ad/De-vier2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/fiː<b>r</b>/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-vier2.ogg"
+     }
+    ]
+   },
+   "l": {
+    "word": "fiel",
+    "pron": "fiel",
+    "glosses": [
+     "past tense of fallen (to fall, to drop)"
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/59/De-fiel.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/fiː<b>l</b>/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-fiel.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "ʁ": {
+    "word": "wahr",
+    "pron": "wahr",
+    "glosses": [
+     "true, real"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7a/De-wahr2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/vaː<b>r</b>/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-wahr2.ogg"
+     }
+    ]
+   },
+   "l": {
+    "word": "Wahl",
+    "pron": "Wahl",
+    "glosses": [
+     "choice, selection"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/39/De-Wahl.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/vaː<b>l</b>/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Wahl.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "ʁ": {
+    "word": "wahr",
+    "pron": "wahr",
+    "glosses": [
+     "true, real"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7a/De-wahr2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/vaː<b>r</b>/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-wahr2.ogg"
+     }
+    ]
+   },
+   "l": {
+    "word": "Wal",
+    "pron": "Wal",
+    "glosses": [
+     "whale"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/83/De-Wal2.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/vaː<b>l</b>/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Wal2.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "ʁ": {
+    "word": "Wart",
+    "pron": "Wart",
+    "glosses": [
+     "keeper, guard"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/97/De-Wart.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/va<b>r</b>t/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Wart.ogg"
+     }
+    ]
+   },
+   "l": {
+    "word": "Wald",
+    "pron": "Wald",
+    "glosses": [
+     "forest"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/30/De-Wald2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/va<b>l</b>t/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Wald2.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "ʁ": {
+    "word": "wird",
+    "pron": "wird",
+    "glosses": [
+     "form of werden (to become)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f1/De-wird2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/vɪ<b>r</b>t/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-wird2.ogg"
+     }
+    ]
+   },
+   "l": {
+    "word": "wild",
+    "pron": "wild",
+    "glosses": [
+     "wild"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a7/De-wild.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/vɪ<b>l</b>t/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-wild.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "ʁ": {
+    "word": "wirst",
+    "pron": "wirst",
+    "glosses": [
+     "du form of werden (to become)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/1b/De-wirst.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/vɪ<b>ʁ</b>st/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-wirst.ogg"
+     }
+    ]
+   },
+   "l": {
+    "word": "willst",
+    "pron": "willst",
+    "glosses": [
+     "du form of wollen (wool)"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/bb/LL-Q188_%28deu%29-Jeuwre-willst.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/vɪ<b>l</b>st/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q188_(deu)-Jeuwre-willst.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "ʁ": {
+    "word": "Wirt",
+    "pron": "Wirt",
+    "glosses": [
+     "pubkeeper"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d7/De-Wirt2.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/vɪ<b>ʁ</b>t/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Wirt2.ogg"
+     }
+    ]
+   },
+   "l": {
+    "word": "Wild",
+    "pron": "Wild",
+    "glosses": [
+     "game"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/43/De-Wild.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/vɪ<b>l</b>t/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Wild.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "ʁ": {
+    "word": "Wort",
+    "pron": "Wort",
+    "glosses": [
+     "word as an isolated unit"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7c/De-Wort2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/vɔ<b>r</b>t/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Wort2.ogg"
+     }
+    ]
+   },
+   "l": {
+    "word": "wollt",
+    "pron": "wollt",
+    "glosses": [
+     "ihr form of wollen (wool)"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/2c/De-wollt.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/vɔ<b>l</b>t/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-wollt.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  }
+ ]
+}

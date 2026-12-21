@@ -1,0 +1,918 @@
+{
+ "drillId": "de-z-s",
+ "contrast": [
+  "ts",
+  "z"
+ ],
+ "source": "Wiktionary via kaikki.org — CC BY-SA 4.0; recordings from Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ts": {
+    "word": "C",
+    "pron": "C",
+    "glosses": [
+     "The third letter of the German alphabet, called ce and written in the Latin script.",
+     "C"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/34/De-C4.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>ts</b>eː/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-C4.ogg"
+     }
+    ]
+   },
+   "z": {
+    "word": "See",
+    "pron": "See",
+    "glosses": [
+     "lake",
+     "sea, ocean"
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/48/De-See2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>z</b>eː/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-See2.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "ts": {
+    "word": "Mieze",
+    "pron": "Mieze",
+    "glosses": [
+     "pussy"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/60/De-Mieze.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈmiː<b>ts</b>ə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Mieze.ogg"
+     }
+    ]
+   },
+   "z": {
+    "word": "Miese",
+    "pron": "Miese",
+    "glosses": [
+     "debt, deficit",
+     "nominalization of mies"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/24/De-Miese.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈmiː<b>z</b>ə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Miese.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ts": {
+    "word": "zack",
+    "pron": "zack",
+    "glosses": [
+     "Onomatopoeia expressing that something happens quickly or suddenly.",
+     "imperative of zacken"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/98/De-zack.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>ts</b>ak/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-zack.ogg"
+     }
+    ]
+   },
+   "z": {
+    "word": "Sack",
+    "pron": "Sack",
+    "glosses": [
+     "sack"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/4d/De-Sack.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>z</b>ak/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Sack.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ts": {
+    "word": "Zahl",
+    "pron": "Zahl",
+    "glosses": [
+     "number, numeral"
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/63/De-Zahl2.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>ts</b>aːl/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Zahl2.ogg"
+     }
+    ]
+   },
+   "z": {
+    "word": "Saal",
+    "pron": "Saal",
+    "glosses": [
+     "hall or large room"
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/12/De-Saal.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>z</b>aːl/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Saal.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ts": {
+    "word": "Zeh",
+    "pron": "Zeh",
+    "glosses": [
+     "toe"
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b7/De-Zeh.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>ts</b>eː/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Zeh.ogg"
+     }
+    ]
+   },
+   "z": {
+    "word": "See",
+    "pron": "See",
+    "glosses": [
+     "lake",
+     "sea, ocean"
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/48/De-See2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>z</b>eː/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-See2.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ts": {
+    "word": "Zehen",
+    "pron": "Zehen",
+    "glosses": [
+     "form of Zeh (toe)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/44/De-Zehen2.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>ts</b>eːən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Zehen2.ogg"
+     }
+    ]
+   },
+   "z": {
+    "word": "Sehen",
+    "pron": "Sehen",
+    "glosses": [
+     "form of sehen (to see)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/42/De-Sehen.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈ<b>z</b>eːən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Sehen.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ts": {
+    "word": "Zehen",
+    "pron": "Zehen",
+    "glosses": [
+     "form of Zeh (toe)"
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/44/De-Zehen2.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>ts</b>eːən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Zehen2.ogg"
+     }
+    ]
+   },
+   "z": {
+    "word": "Seen",
+    "pron": "Seen",
+    "glosses": [
+     "form of See (lake)"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/38/De-Seen2.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈ<b>z</b>eː.ən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Seen2.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ts": {
+    "word": "Zeile",
+    "pron": "Zeile",
+    "glosses": [
+     "in a text or table"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8b/De-Zeile.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>ts</b>aɪ̯lə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Zeile.ogg"
+     }
+    ]
+   },
+   "z": {
+    "word": "Seile",
+    "pron": "Seile",
+    "glosses": [
+     "plural of Seil (rope, line)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/df/De-Seile.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈ<b>z</b>aɪ̯lə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Seile.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ts": {
+    "word": "zeit",
+    "pron": "zeit",
+    "glosses": [
+     "for the entire time of, during"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e7/De-Zeit.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ts</b>aɪ̯t/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Zeit.ogg"
+     }
+    ]
+   },
+   "z": {
+    "word": "seit",
+    "pron": "seit",
+    "glosses": [
+     "since"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/af/De-seit.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>z</b>aɪ̯t/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-seit.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ts": {
+    "word": "zeit",
+    "pron": "zeit",
+    "glosses": [
+     "for the entire time of, during"
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e7/De-Zeit.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ts</b>aɪ̯t/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Zeit.ogg"
+     }
+    ]
+   },
+   "z": {
+    "word": "seid",
+    "pron": "seid",
+    "glosses": [
+     "ihr form of sein (forms the present perfect and past perfect tenses of certain verbs)"
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/41/De-seid2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>z</b>aɪ̯t/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-seid2.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ts": {
+    "word": "Ziege",
+    "pron": "Ziege",
+    "glosses": [
+     "goat"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/73/De-Ziege2.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>ts</b>iːɡə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Ziege2.ogg"
+     }
+    ]
+   },
+   "z": {
+    "word": "siege",
+    "pron": "siege",
+    "glosses": [
+     "form of siegen (to be victorious, to win)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/91/De-siege.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈ<b>z</b>iːɡə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-siege.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ts": {
+    "word": "ziehst",
+    "pron": "ziehst",
+    "glosses": [
+     "du form of ziehen (to pull)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8c/De-ziehst.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>ts</b>iːst/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-ziehst.ogg"
+     }
+    ]
+   },
+   "z": {
+    "word": "siehst",
+    "pron": "siehst",
+    "glosses": [
+     "du form of sehen (to see)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a6/De-siehst.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>z</b>iːst/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-siehst.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ts": {
+    "word": "zieht",
+    "pron": "zieht",
+    "glosses": [
+     "form of ziehen (to pull)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e0/De-zieht.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "[<b>ts</b>iːt]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-zieht.ogg"
+     }
+    ]
+   },
+   "z": {
+    "word": "sieht",
+    "pron": "sieht",
+    "glosses": [
+     "form of sehen (to see)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7b/De-sieht.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "[<b>z</b>iːt]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-sieht.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ts": {
+    "word": "Zoll",
+    "pron": "Zoll",
+    "glosses": [
+     "custom",
+     "inch"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/64/De-Zoll.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>ts</b>ɔl/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Zoll.ogg"
+     }
+    ]
+   },
+   "z": {
+    "word": "Soll",
+    "pron": "Soll",
+    "glosses": [
+     "debit",
+     "kettle lake"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/ea/De-Soll.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>z</b>ɔl/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Soll.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ts": {
+    "word": "Zucht",
+    "pron": "Zucht",
+    "glosses": [
+     "breeding"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f0/De-Zucht.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>ts</b>ʊxt/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Zucht.ogg"
+     }
+    ]
+   },
+   "z": {
+    "word": "Sucht",
+    "pron": "Sucht",
+    "glosses": [
+     "addiction"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/51/De-Sucht.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>z</b>ʊxt/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Sucht.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ts": {
+    "word": "zünde",
+    "pron": "zünde",
+    "glosses": [
+     "form of zünden (to kindle)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b9/De-z%C3%BCnde.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈ<b>ts</b>ʏndə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-z%C3%BCnde.ogg"
+     }
+    ]
+   },
+   "z": {
+    "word": "Sünde",
+    "pron": "Sünde",
+    "glosses": [
+     "sin"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/ca/De-S%C3%BCnde.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>z</b>ʏndə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-S%C3%BCnde.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ts": {
+    "word": "Zünder",
+    "pron": "Zünder",
+    "glosses": [
+     "fuze in an explosive, pyrotechnic device or military munition"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/02/De-Z%C3%BCnder.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈ<b>ts</b>ʏndɐ/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Z%C3%BCnder.ogg"
+     }
+    ]
+   },
+   "z": {
+    "word": "Sünder",
+    "pron": "Sünder",
+    "glosses": [
+     "sinner"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a9/De-S%C3%BCnder.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>z</b>ʏndɐ/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-S%C3%BCnder.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  }
+ ]
+}

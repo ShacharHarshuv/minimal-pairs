@@ -1,0 +1,169 @@
+{
+ "drillId": "de-ue-long-short",
+ "contrast": [
+  "yː",
+  "ʏ"
+ ],
+ "source": "Wiktionary via kaikki.org — CC BY-SA 4.0; recordings from Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 2,
+   "wordInitial": false,
+   "yː": {
+    "word": "fühlen",
+    "pron": "fühlen",
+    "glosses": [
+     "to feel"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d6/De-f%C3%BChlen2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈf<b>yː</b>lən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-f%C3%BChlen2.ogg"
+     }
+    ]
+   },
+   "ʏ": {
+    "word": "füllen",
+    "pron": "füllen",
+    "glosses": [
+     "to fill"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/64/De-f%C3%BCllen2.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈf<b>ʏ</b>lən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-f%C3%BCllen2.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "yː": {
+    "word": "Fühler",
+    "pron": "Fühler",
+    "glosses": [
+     "antenna"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/9f/De-F%C3%BChler.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈf<b>yː</b>lɐ/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-F%C3%BChler.ogg"
+     }
+    ]
+   },
+   "ʏ": {
+    "word": "Füller",
+    "pron": "Füller",
+    "glosses": [
+     "fountain pen"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d2/De-F%C3%BCller.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈf<b>ʏ</b>lɐ/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-F%C3%BCller.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "yː": {
+    "word": "Hüte",
+    "pron": "Hüte",
+    "glosses": [
+     "plural of Hut (hat)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f7/De-H%C3%BCte2.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈh<b>yː</b>tə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-H%C3%BCte2.ogg"
+     }
+    ]
+   },
+   "ʏ": {
+    "word": "Hütte",
+    "pron": "Hütte",
+    "glosses": [
+     "hut, cabin"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/79/De-H%C3%BCtte.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈh<b>ʏ</b>tə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-H%C3%BCtte.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "drillId": "de-pf-f",
+ "contrast": [
+  "pf",
+  "f"
+ ],
+ "source": "Wiktionary via kaikki.org — CC BY-SA 4.0; recordings from Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 2,
+   "wordInitial": false,
+   "pf": {
+    "word": "Zopf",
+    "pron": "Zopf",
+    "glosses": [
+     "plait"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/59/De-Zopf2.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/tsɔ<b>pf</b>/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Zopf2.ogg"
+     }
+    ]
+   },
+   "f": {
+    "word": "Zoff",
+    "pron": "Zoff",
+    "glosses": [
+     "trouble, beef"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/70/De-Zoff.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "[tsɔ<b>f</b>]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Zoff.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  }
+ ]
+}

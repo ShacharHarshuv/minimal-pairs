@@ -1,0 +1,438 @@
+{
+ "drillId": "de-long-o-oe",
+ "contrast": [
+  "oː",
+  "øː"
+ ],
+ "source": "Wiktionary via kaikki.org — CC BY-SA 4.0; recordings from Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 3,
+   "wordInitial": false,
+   "oː": {
+    "word": "gewohnt",
+    "pron": "gewohnt",
+    "glosses": [
+     "usual, customary",
+     "form of wohnen (to live, reside)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/0b/De-gewohnt.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "[ɡəˈv<b>oː</b>nt]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-gewohnt.ogg"
+     }
+    ]
+   },
+   "øː": {
+    "word": "gewöhnt",
+    "pron": "gewöhnt",
+    "glosses": [
+     "form of gewöhnen (to accustom, inure)",
+     "ihr form of gewöhnen (to accustom, inure)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f3/De-gew%C3%B6hnt.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ɡəˈv<b>øː</b>nt/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-gew%C3%B6hnt.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "oː": {
+    "word": "große",
+    "pron": "große",
+    "glosses": [
+     "form of groß (big, large)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/50/De-gro%C3%9Fe2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈɡʁ<b>oː</b>sə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-gro%C3%9Fe2.ogg"
+     }
+    ]
+   },
+   "øː": {
+    "word": "Größe",
+    "pron": "Größe",
+    "glosses": [
+     "size, height"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/fd/De-Gr%C3%B6%C3%9Fe.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈɡʁ<b>øː</b>sə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Gr%C3%B6%C3%9Fe.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "oː": {
+    "word": "großer",
+    "pron": "großer",
+    "glosses": [
+     "form of groß (big, large)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/74/De-gro%C3%9Fer.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈɡʁ<b>oː</b>sɐ/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-gro%C3%9Fer.ogg"
+     }
+    ]
+   },
+   "øː": {
+    "word": "größer",
+    "pron": "größer",
+    "glosses": [
+     "form of groß (big, large)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a9/De-gr%C3%B6%C3%9Fer2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈɡʁ<b>øː</b>sɐ/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-gr%C3%B6%C3%9Fer2.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "oː": {
+    "word": "hohe",
+    "pron": "hohe",
+    "glosses": [
+     "form of hoch (high, tall)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a0/De-hohe.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈh<b>oː</b>ə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-hohe.ogg"
+     }
+    ]
+   },
+   "øː": {
+    "word": "Höhe",
+    "pron": "Höhe",
+    "glosses": [
+     "height, altitude"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f4/De-H%C3%B6he2.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈh<b>øː</b>ə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-H%C3%B6he2.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "oː": {
+    "word": "hoher",
+    "pron": "hoher",
+    "glosses": [
+     "form of hoch (high, tall)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/3b/De-hoher.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈh<b>oː</b>ɐ/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-hoher.ogg"
+     }
+    ]
+   },
+   "øː": {
+    "word": "höher",
+    "pron": "höher",
+    "glosses": [
+     "form of hoch (high, tall)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a2/De-h%C3%B6her2.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈh<b>øː</b>ɐ/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-h%C3%B6her2.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "oː": {
+    "word": "hole",
+    "pron": "hole",
+    "glosses": [
+     "form of holen (to get, to fetch)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7f/De-hole.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈh<b>oː</b>lə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-hole.ogg"
+     }
+    ]
+   },
+   "øː": {
+    "word": "Höhle",
+    "pron": "Höhle",
+    "glosses": [
+     "cave"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/45/De-H%C3%B6hle.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈh<b>øː</b>lə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-H%C3%B6hle.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "oː": {
+    "word": "holen",
+    "pron": "holen",
+    "glosses": [
+     "to get, to fetch"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b3/De-holen2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈh<b>oː</b>lən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-holen2.ogg"
+     }
+    ]
+   },
+   "øː": {
+    "word": "Höhlen",
+    "pron": "Höhlen",
+    "glosses": [
+     "form of höhlen",
+     "form of Höhle (cave)"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d5/De-h%C3%B6hlen.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈh<b>øː</b>lən]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-h%C3%B6hlen.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "oː": {
+    "word": "lose",
+    "pron": "lose",
+    "glosses": [
+     "loose, slack",
+     "form of losen (to draw lots)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f7/De-lose.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈl<b>oː</b>zə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-lose.ogg"
+     }
+    ]
+   },
+   "øː": {
+    "word": "löse",
+    "pron": "löse",
+    "glosses": [
+     "form of lösen (to loose)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/98/De-l%C3%B6se.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "[ˈl<b>øː</b>zə]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-l%C3%B6se.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  }
+ ]
+}

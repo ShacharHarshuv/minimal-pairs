@@ -1,0 +1,1339 @@
+{
+ "drillId": "de-a-long-short",
+ "contrast": [
+  "aː",
+  "a"
+ ],
+ "source": "Wiktionary via kaikki.org — CC BY-SA 4.0; recordings from Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 1,
+   "wordInitial": true,
+   "aː": {
+    "word": "Aal",
+    "pron": "Aal",
+    "glosses": [
+     "eel"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/01/De-Aal2.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>aː</b>l/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Aal2.ogg"
+     }
+    ]
+   },
+   "a": {
+    "word": "All",
+    "pron": "All",
+    "glosses": [
+     "cosmos"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/be/De-All.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>a</b>l/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-All.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": true,
+   "aː": {
+    "word": "Aas",
+    "pron": "Aas",
+    "glosses": [
+     "carrion"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a2/De-Aas2.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>aː</b>s/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Aas2.ogg"
+     }
+    ]
+   },
+   "a": {
+    "word": "Ass",
+    "pron": "Ass",
+    "glosses": [
+     "ace"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b4/De-Ass.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>a</b>s/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Ass.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": true,
+   "aː": {
+    "word": "aß",
+    "pron": "aß",
+    "glosses": [
+     "past tense of essen (to eat)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c4/De-a%C3%9F.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "[ʔ<b>aː</b>s]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-a%C3%9F.ogg"
+     }
+    ]
+   },
+   "a": {
+    "word": "Ass",
+    "pron": "Ass",
+    "glosses": [
+     "ace"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b4/De-Ass.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>a</b>s/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Ass.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "aː": {
+    "word": "Bahn",
+    "pron": "Bahn",
+    "glosses": [
+     "route, trail"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/db/De-Bahn.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/b<b>aː</b>n/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Bahn.ogg"
+     }
+    ]
+   },
+   "a": {
+    "word": "Bann",
+    "pron": "Bann",
+    "glosses": [
+     "jurisdiction"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/bb/De-Bann.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/b<b>a</b>n/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Bann.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "aː": {
+    "word": "blas",
+    "pron": "blas",
+    "glosses": [
+     "imperative of blasen (to blow)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/34/De-blas.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "[bl<b>aː</b>s]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-blas.ogg"
+     }
+    ]
+   },
+   "a": {
+    "word": "blass",
+    "pron": "blass",
+    "glosses": [
+     "pale"
+    ],
+    "highlight": [
+     3,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/01/De-blass.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/bl<b>a</b>s/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-blass.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "aː": {
+    "word": "frag",
+    "pron": "frag",
+    "glosses": [
+     "imperative of fragen (to ask)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/eb/De-frag.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/fʁ<b>aː</b>k/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-frag.ogg"
+     }
+    ]
+   },
+   "a": {
+    "word": "Frack",
+    "pron": "Frack",
+    "glosses": [
+     "tailcoat"
+    ],
+    "highlight": [
+     3,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/39/De-Frack.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/fʁ<b>a</b>k/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Frack.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "aː": {
+    "word": "Kahn",
+    "pron": "Kahn",
+    "glosses": [
+     "a small flat-bottomed boat such as a punt, used on inland waters"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/70/De-Kahn.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/k<b>aː</b>n/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Kahn.ogg"
+     }
+    ]
+   },
+   "a": {
+    "word": "kann",
+    "pron": "kann",
+    "glosses": [
+     "form of können (to be able, to have the possibility of)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/16/De-kann2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/k<b>a</b>n/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-kann2.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "aː": {
+    "word": "kam",
+    "pron": "kam",
+    "glosses": [
+     "past tense of kommen (to come)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/ee/De-kam.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "[k<b>aː</b>m]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-kam.ogg"
+     }
+    ]
+   },
+   "a": {
+    "word": "Kamm",
+    "pron": "Kamm",
+    "glosses": [
+     "comb"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b8/De-Kamm.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/k<b>a</b>m/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Kamm.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": false,
+   "aː": {
+    "word": "Kater",
+    "pron": "Kater",
+    "glosses": [
+     "tomcat, tom",
+     "hangover"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/38/De-Kater.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈk<b>aː</b>.tɐ/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Kater.ogg"
+     }
+    ]
+   },
+   "a": {
+    "word": "Cutter",
+    "pron": "Cutter",
+    "glosses": [
+     "film editor"
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/88/De-Cutter.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈk<b>a</b>tɐ/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Cutter.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "aː": {
+    "word": "Khan",
+    "pron": "Khan",
+    "glosses": [
+     "khan"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/76/De-Khan.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/k<b>aː</b>n/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Khan.ogg"
+     }
+    ]
+   },
+   "a": {
+    "word": "kann",
+    "pron": "kann",
+    "glosses": [
+     "form of können (to be able, to have the possibility of)"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/16/De-kann2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/k<b>a</b>n/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-kann2.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "aː": {
+    "word": "lag",
+    "pron": "lag",
+    "glosses": [
+     "past tense of liegen (to lie)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/bf/De-lag.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/l<b>aː</b>k/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-lag.ogg"
+     }
+    ]
+   },
+   "a": {
+    "word": "Lack",
+    "pron": "Lack",
+    "glosses": [
+     "varnish, finish"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f0/De-Lack.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/l<b>a</b>k/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Lack.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "aː": {
+    "word": "lahm",
+    "pron": "lahm",
+    "glosses": [
+     "lame"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a6/De-lahm2.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/l<b>aː</b>m/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-lahm2.ogg"
+     }
+    ]
+   },
+   "a": {
+    "word": "Lamm",
+    "pron": "Lamm",
+    "glosses": [
+     "lamb"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/6e/De-Lamm.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/l<b>a</b>m/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Lamm.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "aː": {
+    "word": "las",
+    "pron": "las",
+    "glosses": [
+     "past tense of lesen (to read)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/09/De-las.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/l<b>aː</b>s/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-las.ogg"
+     }
+    ]
+   },
+   "a": {
+    "word": "lass",
+    "pron": "lass",
+    "glosses": [
+     "powerless, tired",
+     "imperative of lassen (to allow)"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/58/De-lass.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/l<b>a</b>s/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-lass.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 4,
+   "wordInitial": false,
+   "aː": {
+    "word": "Nachtisch",
+    "pron": "Nachtisch",
+    "glosses": [
+     "dessert, pudding"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/23/De-Nachtisch.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "[ˈn<b>aː</b>χˌtɪʃ]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Nachtisch.ogg"
+     }
+    ]
+   },
+   "a": {
+    "word": "Nachttisch",
+    "pron": "Nachttisch",
+    "glosses": [
+     "nightstand, bedside table"
+    ],
+    "highlight": [
+     4,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5b/De-Nachttisch.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈn<b>a</b>χtɪʃ/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Nachttisch.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "aː": {
+    "word": "rahmen",
+    "pron": "rahmen",
+    "glosses": [
+     "to frame",
+     "to cream"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/23/De-rahmen.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈʁ<b>aː</b>mən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-rahmen.ogg"
+     }
+    ]
+   },
+   "a": {
+    "word": "rammen",
+    "pron": "rammen",
+    "glosses": [
+     "to ram"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a7/De-rammen.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈʁ<b>a</b>mən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-rammen.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "aː": {
+    "word": "Rate",
+    "pron": "Rate",
+    "glosses": [
+     "rate"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/05/De-Rate.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈʁ<b>aː</b>tə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Rate.ogg"
+     }
+    ]
+   },
+   "a": {
+    "word": "Ratte",
+    "pron": "Ratte",
+    "glosses": [
+     "rat"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7c/De-Ratte.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈʁ<b>a</b>tə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Ratte.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 4,
+   "wordInitial": false,
+   "aː": {
+    "word": "Schaf",
+    "pron": "Schaf",
+    "glosses": [
+     "sheep"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/67/De-Schaf2.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ʃ<b>aː</b>f/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Schaf2.ogg"
+     }
+    ]
+   },
+   "a": {
+    "word": "Schaff",
+    "pron": "Schaff",
+    "glosses": [
+     "wooden container, tub"
+    ],
+    "highlight": [
+     4,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f4/De-Schaff.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ʃ<b>a</b>f/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Schaff.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 4,
+   "wordInitial": false,
+   "aː": {
+    "word": "Schal",
+    "pron": "Schal",
+    "glosses": [
+     "scarf"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/ff/De-Schal.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ʃ<b>aː</b>l/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Schal.ogg"
+     }
+    ]
+   },
+   "a": {
+    "word": "Schall",
+    "pron": "Schall",
+    "glosses": [
+     "sound"
+    ],
+    "highlight": [
+     4,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/2b/De-Schall.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ʃ<b>a</b>l/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Schall.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 5,
+   "wordInitial": false,
+   "aː": {
+    "word": "schlaf",
+    "pron": "schlaf",
+    "glosses": [
+     "imperative of schlafen (to sleep)"
+    ],
+    "highlight": [
+     5,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/2f/De-schlaf.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ʃl<b>aː</b>f/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-schlaf.ogg"
+     }
+    ]
+   },
+   "a": {
+    "word": "schlaff",
+    "pron": "schlaff",
+    "glosses": [
+     "slack, limp"
+    ],
+    "highlight": [
+     5,
+     7
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/ed/De-schlaff.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ʃl<b>a</b>f/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-schlaff.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "aː": {
+    "word": "Staat",
+    "pron": "Staat",
+    "glosses": [
+     "country, state"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/37/De-Staat2.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ʃt<b>aː</b>t/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Staat2.ogg"
+     }
+    ]
+   },
+   "a": {
+    "word": "Stadt",
+    "pron": "Stadt",
+    "glosses": [
+     "city"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/96/De-Stadt2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ʃt<b>a</b>t/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Stadt2.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "aː": {
+    "word": "Staat",
+    "pron": "Staat",
+    "glosses": [
+     "country, state"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/37/De-Staat2.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ʃt<b>aː</b>t/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Staat2.ogg"
+     }
+    ]
+   },
+   "a": {
+    "word": "statt",
+    "pron": "statt",
+    "glosses": [
+     "instead of",
+     "instead of, in one's stead"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f4/De-statt2.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ʃt<b>a</b>t/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-statt2.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "aː": {
+    "word": "Stahl",
+    "pron": "Stahl",
+    "glosses": [
+     "steel"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/80/De-Stahl.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ʃt<b>aː</b>l/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Stahl.ogg"
+     }
+    ]
+   },
+   "a": {
+    "word": "Stall",
+    "pron": "Stall",
+    "glosses": [
+     "stable, sty"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/fb/De-Stall.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ʃt<b>a</b>l/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Stall.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "aː": {
+    "word": "Wahl",
+    "pron": "Wahl",
+    "glosses": [
+     "choice, selection"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/39/De-Wahl.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/v<b>aː</b>l/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Wahl.ogg"
+     }
+    ]
+   },
+   "a": {
+    "word": "Wall",
+    "pron": "Wall",
+    "glosses": [
+     "rampart, parapet"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5d/De-Wall.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/v<b>a</b>l/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Wall.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "aː": {
+    "word": "Wahn",
+    "pron": "Wahn",
+    "glosses": [
+     "obsession, craze"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e0/De-Wahn.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/v<b>aː</b>n/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Wahn.ogg"
+     }
+    ]
+   },
+   "a": {
+    "word": "wann",
+    "pron": "wann",
+    "glosses": [
+     "when"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/58/De-wann.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/v<b>a</b>n/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-wann.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "aː": {
+    "word": "Wal",
+    "pron": "Wal",
+    "glosses": [
+     "whale"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/83/De-Wal2.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/v<b>aː</b>l/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Wal2.ogg"
+     }
+    ]
+   },
+   "a": {
+    "word": "Wall",
+    "pron": "Wall",
+    "glosses": [
+     "rampart, parapet"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5d/De-Wall.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/v<b>a</b>l/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Wall.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  }
+ ]
+}

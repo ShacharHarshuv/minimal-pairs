@@ -1,0 +1,275 @@
+{
+ "drillId": "de-short-o-oe",
+ "contrast": [
+  "ɔ",
+  "œ"
+ ],
+ "source": "Wiktionary via kaikki.org — CC BY-SA 4.0; recordings from Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɔ": {
+    "word": "fordern",
+    "pron": "fordern",
+    "glosses": [
+     "to demand, ask"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/bb/De-fordern2.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈf<b>ɔ</b>ʁdəʁn/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-fordern2.ogg"
+     }
+    ]
+   },
+   "œ": {
+    "word": "fördern",
+    "pron": "fördern",
+    "glosses": [
+     "to further, foster"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a6/De-f%C3%B6rdern2.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈf<b>œ</b>rdərn/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-f%C3%B6rdern2.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɔ": {
+    "word": "Forderung",
+    "pron": "Forderung",
+    "glosses": [
+     "a demand, a claim"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/ec/De-Forderung.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈf<b>ɔ</b>ʁdəʁʊŋ/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Forderung.ogg"
+     }
+    ]
+   },
+   "œ": {
+    "word": "Förderung",
+    "pron": "Förderung",
+    "glosses": [
+     "support, promotion"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/58/De-F%C3%B6rderung.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈf<b>œ</b>ʁdəʁʊŋ/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-F%C3%B6rderung.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɔ": {
+    "word": "konnte",
+    "pron": "konnte",
+    "glosses": [
+     "past tense of können (to be able, to have the possibility of)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b9/De-konnte3.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈk<b>ɔ</b>ntə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-konnte3.ogg"
+     }
+    ]
+   },
+   "œ": {
+    "word": "könnte",
+    "pron": "könnte",
+    "glosses": [
+     "subjunctive II of können (to be able, to have the possibility of)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b7/De-k%C3%B6nnte.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈk<b>œ</b>ntə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-k%C3%B6nnte.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɔ": {
+    "word": "konntest",
+    "pron": "konntest",
+    "glosses": [
+     "past tense of können (to be able, to have the possibility of)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/81/De-konntest.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈk<b>ɔ</b>ntəst/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-konntest.ogg"
+     }
+    ]
+   },
+   "œ": {
+    "word": "könntest",
+    "pron": "könntest",
+    "glosses": [
+     "subjunctive II of können (to be able, to have the possibility of)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/21/De-k%C3%B6nntest.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈk<b>œ</b>ntəst/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-k%C3%B6nntest.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɔ": {
+    "word": "konntet",
+    "pron": "konntet",
+    "glosses": [
+     "past tense of können (to be able, to have the possibility of)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/14/De-konntet.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈk<b>ɔ</b>ntət/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-konntet.ogg"
+     }
+    ]
+   },
+   "œ": {
+    "word": "könntet",
+    "pron": "könntet",
+    "glosses": [
+     "subjunctive II of können (to be able, to have the possibility of)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/dc/De-k%C3%B6nntet.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈk<b>œ</b>ntət/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-k%C3%B6nntet.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  }
+ ]
+}

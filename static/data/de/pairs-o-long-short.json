@@ -1,0 +1,438 @@
+{
+ "drillId": "de-o-long-short",
+ "contrast": [
+  "oː",
+  "ɔ"
+ ],
+ "source": "Wiktionary via kaikki.org — CC BY-SA 4.0; recordings from Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 0,
+   "wordInitial": false,
+   "oː": {
+    "word": "Jod",
+    "pron": "Jod",
+    "glosses": [
+     "iodine",
+     "yod, yodh"
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5b/De-Jod.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈj<b>oː</b>t/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Jod.ogg"
+     }
+    ]
+   },
+   "ɔ": {
+    "word": "J",
+    "pron": "J",
+    "glosses": [
+     "The tenth letter of the German alphabet, called Jot and written in the Latin script.",
+     "J",
+     "The chemical symbol of iodine."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e2/De-J.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/j<b>ɔ</b>t/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-J.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": false,
+   "oː": {
+    "word": "Kohl",
+    "pron": "Kohl",
+    "glosses": [
+     "cabbage"
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/9f/De-Kohl.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/k<b>oː</b>l/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Kohl.ogg"
+     }
+    ]
+   },
+   "ɔ": {
+    "word": "Call",
+    "pron": "Call",
+    "glosses": [
+     "call"
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/75/De-Call.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/k<b>ɔ</b>l/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Call.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": true,
+   "oː": {
+    "word": "Ofen",
+    "pron": "Ofen",
+    "glosses": [
+     "clipping of Backofen"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7b/De-Ofen.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>oː</b>fən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Ofen.ogg"
+     }
+    ]
+   },
+   "ɔ": {
+    "word": "offen",
+    "pron": "offen",
+    "glosses": [
+     "open",
+     "openly"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d7/De-offen.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈ<b>ɔ</b>fən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-offen.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "oː": {
+    "word": "Polen",
+    "pron": "Polen",
+    "glosses": [
+     "dative of Pole (Pole)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/4f/De-Polen2.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈp<b>oː</b>lən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Polen2.ogg"
+     }
+    ]
+   },
+   "ɔ": {
+    "word": "Pollen",
+    "pron": "Pollen",
+    "glosses": [
+     "pollen"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8b/De-Pollen.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈp<b>ɔ</b>lən/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Pollen.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "oː": {
+    "word": "schob",
+    "pron": "schob",
+    "glosses": [
+     "past tense of schieben (to push)"
+    ],
+    "highlight": [
+     1,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/76/De-schob.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ʃ<b>oː</b>p/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-schob.ogg"
+     }
+    ]
+   },
+   "ɔ": {
+    "word": "Shop",
+    "pron": "Shop",
+    "glosses": [
+     "shop, store"
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/6c/De-Shop.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈʃ<b>ɔ</b>p]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Shop.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 4,
+   "wordInitial": false,
+   "oː": {
+    "word": "Schoß",
+    "pron": "Schoß",
+    "glosses": [
+     "lap"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/eb/De-Scho%C3%9F.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ʃ<b>oː</b>s/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Scho%C3%9F.ogg"
+     }
+    ]
+   },
+   "ɔ": {
+    "word": "schoss",
+    "pron": "schoss",
+    "glosses": [
+     "past tense of schießen (to shoot)"
+    ],
+    "highlight": [
+     4,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d9/De-schoss.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "[ʃ<b>ɔ</b>s]",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-schoss.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "oː": {
+    "word": "Sohle",
+    "pron": "Sohle",
+    "glosses": [
+     "sole"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/4e/De-Sohle.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈz<b>oː</b>lə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Sohle.ogg"
+     }
+    ]
+   },
+   "ɔ": {
+    "word": "solle",
+    "pron": "solle",
+    "glosses": [
+     "form of sollen (should)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a6/De-solle.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈz<b>ɔ</b>lə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-solle.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "oː": {
+    "word": "Tone",
+    "pron": "Tone",
+    "glosses": [
+     "plural of Ton (clay)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/26/De-Tone.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈt<b>oː</b>nə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Tone.ogg"
+     }
+    ]
+   },
+   "ɔ": {
+    "word": "Tonne",
+    "pron": "Tonne",
+    "glosses": [
+     "for collecting waste or surplus, such as a bin"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/ef/De-Tonne.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈt<b>ɔ</b>nə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-Tonne.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "drillId": "de-oe-long-short",
+ "contrast": [
+  "øː",
+  "œ"
+ ],
+ "source": "Wiktionary via kaikki.org — CC BY-SA 4.0; recordings from Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 2,
+   "wordInitial": false,
+   "øː": {
+    "word": "Höhle",
+    "pron": "Höhle",
+    "glosses": [
+     "cave"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/45/De-H%C3%B6hle.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈh<b>øː</b>lə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-H%C3%B6hle.ogg"
+     }
+    ]
+   },
+   "œ": {
+    "word": "Hölle",
+    "pron": "Hölle",
+    "glosses": [
+     "hell"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/cc/De-H%C3%B6lle.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈh<b>œ</b>lə/",
+    "credits": [
+     {
+      "author": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:De-H%C3%B6lle.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  }
+ ]
+}
