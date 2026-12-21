@@ -9,6 +9,7 @@
   {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɾ": {
     "word": "amara",
     "pron": "amara",
@@ -65,6 +66,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɾ": {
     "word": "coral",
     "pron": "coral",
@@ -120,6 +122,62 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": false,
+   "ɾ": {
+    "word": "coro",
+    "pron": "coro",
+    "glosses": [
+     "choir"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/66/LL-Q1321_%28spa%29-Marreromarco-coro.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[ˈko.<b>ɾ</b>o]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-coro.wav"
+     }
+    ]
+   },
+   "r": {
+    "word": "corro",
+    "pron": "corro",
+    "glosses": [
+     "ring, circle",
+     "yo form of correr (to run, to jog)"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/6e/LL-Q1321_%28spa%29-Emanuelps27-corro.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈko.<b>r</b>o]",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-corro.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "sameSpeaker": true,
    "ɾ": {
     "word": "derivar",
     "pron": "derivar",
@@ -171,8 +229,119 @@
    "level": "advanced"
   },
   {
+   "position": 4,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "ɾ": {
+    "word": "encerar",
+    "pron": "encerar",
+    "glosses": [
+     "to wax, polish"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/10/LL-Q1321_%28spa%29-Emanuelps27-encerar.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ẽn.seˈ<b>ɾ</b>aɾ]",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-encerar.wav"
+     }
+    ]
+   },
+   "r": {
+    "word": "encerrar",
+    "pron": "encerrar",
+    "glosses": [
+     "to lock up, to coop up"
+    ],
+    "highlight": [
+     4,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/6f/LL-Q1321_%28spa%29-Marreromarco-encerrar.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ẽn.seˈ<b>r</b>aɾ]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-encerrar.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": false,
+   "ɾ": {
+    "word": "para",
+    "pron": "para",
+    "glosses": [
+     "for, to",
+     "he/she form of parar (to stop, halt)",
+     "yo form of parir (to think up)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/26/LL-Q1321_%28spa%29-Txtdgtl-para.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[ˈpa.<b>ɾ</b>a]",
+    "credits": [
+     {
+      "author": "Txtdgtl",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Txtdgtl-para.wav"
+     }
+    ]
+   },
+   "r": {
+    "word": "parra",
+    "pron": "parra",
+    "glosses": [
+     "grapevine"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/de/LL-Q1321_%28spa%29-Marreromarco-parra.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈpa.<b>r</b>a]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-parra.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "sameSpeaker": true,
    "ɾ": {
     "word": "vara",
     "pron": "vara",

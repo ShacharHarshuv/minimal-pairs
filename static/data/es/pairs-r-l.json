@@ -7,8 +7,63 @@
  "source": "Wiktionary via kaikki.org — CC BY-SA 4.0 (phonetic IPA, Latin American seseo variant); recordings from Lingua Libre on Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
  "pairs": [
   {
+   "position": 2,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "ɾ": {
+    "word": "abro",
+    "pron": "abro",
+    "glosses": [
+     "yo form of abrir (to open, open up)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a2/LL-Q1321_%28spa%29-Marreromarco-abro.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[ˈa.β̞<b>ɾ</b>o]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-abro.wav"
+     }
+    ]
+   },
+   "l": {
+    "word": "hablo",
+    "pron": "hablo",
+    "glosses": [
+     "yo form of hablar (to talk)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/1c/LL-Q1321_%28spa%29-Emanuelps27-hablo.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[ˈa.β̞<b>l</b>o]",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-hablo.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
    "position": 8,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɾ": {
     "word": "adicionar",
     "pron": "adicionar",
@@ -62,6 +117,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɾ": {
     "word": "arado",
     "pron": "arado",
@@ -114,8 +170,65 @@
    "level": "advanced"
   },
   {
+   "position": 1,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "ɾ": {
+    "word": "armas",
+    "pron": "armas",
+    "glosses": [
+     "feminine plural of arma (weapon, arm)",
+     "tú form of armar (to arm)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b8/LL-Q1321_%28spa%29-Marreromarco-armas.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[ˈa<b>ɾ</b>.mas]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-armas.wav"
+     }
+    ]
+   },
+   "l": {
+    "word": "almas",
+    "pron": "almas",
+    "glosses": [
+     "feminine plural of alma (soul)",
+     "feminine plural of almo"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/cd/LL-Q1321_%28spa%29-Emanuelps27-almas.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[ˈa<b>l</b>.mas]",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-almas.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɾ": {
     "word": "barón",
     "pron": "barón",
@@ -169,6 +282,7 @@
   {
    "position": 6,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɾ": {
     "word": "centrar",
     "pron": "centrar",
@@ -224,6 +338,7 @@
   {
    "position": 8,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɾ": {
     "word": "comerciar",
     "pron": "comerciar",
@@ -279,6 +394,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɾ": {
     "word": "dirigente",
     "pron": "dirigente",
@@ -333,6 +449,7 @@
   {
    "position": 9,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɾ": {
     "word": "documentar",
     "pron": "documentar",
@@ -386,6 +503,7 @@
   {
    "position": 8,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɾ": {
     "word": "emocionar",
     "pron": "emocionar",
@@ -437,8 +555,282 @@
    "level": "advanced"
   },
   {
+   "position": 8,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "ɾ": {
+    "word": "funcionar",
+    "pron": "funcionar",
+    "glosses": [
+     "to work, to function"
+    ],
+    "highlight": [
+     8,
+     9
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f9/LL-Q1321_%28spa%29-Marreromarco-funcionar.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[fũn.sjoˈna<b>ɾ</b>]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-funcionar.wav"
+     }
+    ]
+   },
+   "l": {
+    "word": "funcional",
+    "pron": "funcional",
+    "glosses": [
+     "functional"
+    ],
+    "highlight": [
+     8,
+     9
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/40/LL-Q1321_%28spa%29-Emanuelps27-funcional.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[fũn.sjoˈna<b>l</b>]",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-funcional.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 6,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "ɾ": {
+    "word": "graduar",
+    "pron": "graduar",
+    "glosses": [
+     "to graduate"
+    ],
+    "highlight": [
+     6,
+     7
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e4/LL-Q1321_%28spa%29-Marreromarco-graduar.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ɡɾaˈð̞wa<b>ɾ</b>]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-graduar.wav"
+     }
+    ]
+   },
+   "l": {
+    "word": "gradual",
+    "pron": "gradual",
+    "glosses": [
+     "gradual"
+    ],
+    "highlight": [
+     6,
+     7
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/94/LL-Q1321_%28spa%29-Emanuelps27-gradual.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ɡɾaˈð̞wa<b>l</b>]",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-gradual.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": false,
+   "ɾ": {
+    "word": "herejía",
+    "pron": "herejía",
+    "glosses": [
+     "heresy"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e4/LL-Q1321_%28spa%29-Marreromarco-herej%C3%ADa.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[e.<b>ɾ</b>eˈxi.a]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-herej%C3%ADa.wav"
+     }
+    ]
+   },
+   "l": {
+    "word": "elegía",
+    "pron": "elegía",
+    "glosses": [
+     "elegy",
+     "yo form of elegir (to choose)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/1a/LL-Q1321_%28spa%29-Emanuelps27-eleg%C3%ADa.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[e.<b>l</b>eˈxi.a]",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-eleg%C3%ADa.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 7,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "ɾ": {
+    "word": "informar",
+    "pron": "informar",
+    "glosses": [
+     "to inform"
+    ],
+    "highlight": [
+     7,
+     8
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/74/LL-Q1321_%28spa%29-Marreromarco-informar.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[ĩɱ.foɾˈma<b>ɾ</b>]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-informar.wav"
+     }
+    ]
+   },
+   "l": {
+    "word": "informal",
+    "pron": "informal",
+    "glosses": [
+     "informal"
+    ],
+    "highlight": [
+     7,
+     8
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/43/LL-Q1321_%28spa%29-Emanuelps27-informal.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ĩɱ.foɾˈma<b>l</b>]",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-informal.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "ɾ": {
+    "word": "lira",
+    "pron": "lira",
+    "glosses": [
+     "lyre",
+     "lira"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/aa/LL-Q1321_%28spa%29-Emanuelps27-lira.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈli.<b>ɾ</b>a]",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-lira.wav"
+     }
+    ]
+   },
+   "l": {
+    "word": "lila",
+    "pron": "lila",
+    "glosses": [
+     "lilac",
+     "lilac, purple"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/33/LL-Q1321_%28spa%29-Marreromarco-lila.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[ˈli.<b>l</b>a]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-lila.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "sameSpeaker": true,
    "ɾ": {
     "word": "marta",
     "pron": "marta",
@@ -492,6 +884,7 @@
   {
    "position": 5,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɾ": {
     "word": "mentar",
     "pron": "mentar",
@@ -545,6 +938,7 @@
   {
    "position": 4,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɾ": {
     "word": "morar",
     "pron": "morar",
@@ -600,6 +994,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɾ": {
     "word": "morar",
     "pron": "morar",
@@ -652,8 +1047,64 @@
    "level": "advanced"
   },
   {
+   "position": 2,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "ɾ": {
+    "word": "muro",
+    "pron": "muro",
+    "glosses": [
+     "wall",
+     "yo form of murar (to surround with a wall)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/2b/LL-Q1321_%28spa%29-Rodrigo5260-muro.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[ˈmu.<b>ɾ</b>o]",
+    "credits": [
+     {
+      "author": "Rodrigo5260",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-muro.wav"
+     }
+    ]
+   },
+   "l": {
+    "word": "mulo",
+    "pron": "mulo",
+    "glosses": [
+     "mule"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/9b/LL-Q1321_%28spa%29-Marreromarco-mulo.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈmu.<b>l</b>o]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-mulo.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɾ": {
     "word": "orar",
     "pron": "orar",
@@ -705,8 +1156,117 @@
    "level": "advanced"
   },
   {
+   "position": 5,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "ɾ": {
+    "word": "orinar",
+    "pron": "orinar",
+    "glosses": [
+     "to urinate, to pee"
+    ],
+    "highlight": [
+     5,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/39/LL-Q1321_%28spa%29-Marreromarco-orinar.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[o.ɾiˈna<b>ɾ</b>]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-orinar.wav"
+     }
+    ]
+   },
+   "l": {
+    "word": "orinal",
+    "pron": "orinal",
+    "glosses": [
+     "chamber pot"
+    ],
+    "highlight": [
+     5,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/9c/LL-Q1321_%28spa%29-Emanuelps27-orinal.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[o.ɾiˈna<b>l</b>]",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-orinal.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": false,
+   "ɾ": {
+    "word": "parco",
+    "pron": "parco",
+    "glosses": [
+     "frugal"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/08/LL-Q1321_%28spa%29-Emanuelps27-parco.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈpa<b>ɾ</b>.ko]",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-parco.wav"
+     }
+    ]
+   },
+   "l": {
+    "word": "palco",
+    "pron": "palco",
+    "glosses": [
+     "box, loge"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/db/LL-Q1321_%28spa%29-Marreromarco-palco.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈpa<b>l</b>.ko]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-palco.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "sameSpeaker": true,
    "ɾ": {
     "word": "pira",
     "pron": "pira",
@@ -764,6 +1324,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɾ": {
     "word": "tiro",
     "pron": "tiro",

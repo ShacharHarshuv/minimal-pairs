@@ -9,6 +9,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɾ": {
     "word": "ara",
     "pron": "ara",
@@ -64,6 +65,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɾ": {
     "word": "aro",
     "pron": "aro",
@@ -119,6 +121,7 @@
   {
    "position": 9,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɾ": {
     "word": "dificultar",
     "pron": "dificultar",
@@ -173,6 +176,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɾ": {
     "word": "peral",
     "pron": "peral",

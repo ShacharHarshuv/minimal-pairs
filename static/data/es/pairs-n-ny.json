@@ -9,6 +9,7 @@
   {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "n": {
     "word": "acunar",
     "pron": "acunar",
@@ -62,6 +63,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "n": {
     "word": "panal",
     "pron": "panal",

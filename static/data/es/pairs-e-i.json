@@ -9,6 +9,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "e": {
     "word": "apelar",
     "pron": "apelar",
@@ -62,6 +63,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "e": {
     "word": "be",
     "pron": "be",
@@ -116,6 +118,119 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": false,
+   "e": {
+    "word": "celo",
+    "pron": "celo",
+    "glosses": [
+     "zeal",
+     "sellotape, sticky tape",
+     "yo form of celar (to watch over)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/ef/LL-Q1321_%28spa%29-Marreromarco-celo.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈs<b>e</b>.lo]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-celo.wav"
+     }
+    ]
+   },
+   "i": {
+    "word": "silo",
+    "pron": "silo",
+    "glosses": [
+     "silo"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f1/LL-Q1321_%28spa%29-Emanuelps27-silo.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈs<b>i</b>.lo]",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-silo.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "e": {
+    "word": "dé",
+    "pron": "dé",
+    "glosses": [
+     "yo form of dar (to give, to give out)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/61/LL-Q1321_%28spa%29-Rodrigo5260-d%C3%A9.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[ˈd̪<b>e</b>]",
+    "credits": [
+     {
+      "author": "Rodrigo5260",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-d%C3%A9.wav"
+     }
+    ]
+   },
+   "i": {
+    "word": "di",
+    "pron": "di",
+    "glosses": [
+     "Used as a friendly particle.",
+     "yo form of dar (to give, to give out)",
+     "tú form of decir (to say, to tell)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/30/LL-Q1321_%28spa%29-Marreromarco-di.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[ˈd̪<b>i</b>]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-di.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "sameSpeaker": true,
    "e": {
     "word": "delatar",
     "pron": "delatar",
@@ -169,6 +284,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "e": {
     "word": "desertar",
     "pron": "desertar",
@@ -222,6 +338,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "e": {
     "word": "ego",
     "pron": "ego",
@@ -275,6 +392,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "e": {
     "word": "enojo",
     "pron": "enojo",
@@ -330,6 +448,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "e": {
     "word": "fue",
     "pron": "fue",
@@ -381,8 +500,118 @@
    "level": "beginner"
   },
   {
+   "position": 3,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "e": {
+    "word": "hacer",
+    "pron": "hacer",
+    "glosses": [
+     "to do, perform",
+     "task, action"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/0e/LL-Q1321_%28spa%29-Rodrigo5260-hacer.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[aˈs<b>e</b>ɾ]",
+    "credits": [
+     {
+      "author": "Rodrigo5260",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-hacer.wav"
+     }
+    ]
+   },
+   "i": {
+    "word": "asir",
+    "pron": "asir",
+    "glosses": [
+     "to grab"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e5/LL-Q1321_%28spa%29-Marreromarco-asir.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[aˈs<b>i</b>ɾ]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-asir.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": false,
+   "e": {
+    "word": "me",
+    "pron": "me",
+    "glosses": [
+     "form of yo (first-person singular pronoun in the nominative case)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/26/LL-Q1321_%28spa%29-Rodrigo5260-me.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[m<b>e</b>]",
+    "credits": [
+     {
+      "author": "Rodrigo5260",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-me.wav"
+     }
+    ]
+   },
+   "i": {
+    "word": "mí",
+    "pron": "mí",
+    "glosses": [
+     "me"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f8/LL-Q1321_%28spa%29-Marreromarco-m%C3%AD.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[ˈm<b>i</b>]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-m%C3%AD.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "sameSpeaker": true,
    "e": {
     "word": "peca",
     "pron": "peca",
@@ -439,6 +668,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "e": {
     "word": "pecar",
     "pron": "pecar",
@@ -490,8 +720,119 @@
    "level": "advanced"
   },
   {
+   "position": 1,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "e": {
+    "word": "penar",
+    "pron": "penar",
+    "glosses": [
+     "to punish"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/85/LL-Q1321_%28spa%29-Marreromarco-penar.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[p<b>e</b>ˈnaɾ]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-penar.wav"
+     }
+    ]
+   },
+   "i": {
+    "word": "pinar",
+    "pron": "pinar",
+    "glosses": [
+     "pine grove"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/2f/LL-Q1321_%28spa%29-Emanuelps27-pinar.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[p<b>i</b>ˈnaɾ]",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-pinar.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "e": {
+    "word": "pera",
+    "pron": "pera",
+    "glosses": [
+     "pear"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/60/LL-Q1321_%28spa%29-Txtdgtl-pera.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈp<b>e</b>.ɾa]",
+    "credits": [
+     {
+      "author": "Txtdgtl",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Txtdgtl-pera.wav"
+     }
+    ]
+   },
+   "i": {
+    "word": "pira",
+    "pron": "pira",
+    "glosses": [
+     "pyre",
+     "escape, flight",
+     "he/she form of pirar (to be uncouth, to lack class)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/53/LL-Q1321_%28spa%29-Marreromarco-pira.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈp<b>i</b>.ɾa]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-pira.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "e": {
     "word": "presa",
     "pron": "presa",
@@ -546,6 +887,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "e": {
     "word": "presión",
     "pron": "presión",
@@ -599,6 +941,119 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": false,
+   "e": {
+    "word": "reto",
+    "pron": "reto",
+    "glosses": [
+     "challenge",
+     "yo form of retar (to defy, challenge)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/bc/LL-Q1321_%28spa%29-Marreromarco-reto.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[ˈr<b>e</b>.t̪o]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-reto.wav"
+     }
+    ]
+   },
+   "i": {
+    "word": "rito",
+    "pron": "rito",
+    "glosses": [
+     "rite"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/1f/LL-Q1321_%28spa%29-Emanuelps27-rito.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈr<b>i</b>.t̪o]",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-rito.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "e": {
+    "word": "rezo",
+    "pron": "rezo",
+    "glosses": [
+     "prayer, especially a memorized prayer such as the Lord's Prayer",
+     "yo form of rezar (to pray, especially to repeat or recite a memorized prayer such as the Lord's Prayer)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/84/LL-Q1321_%28spa%29-Marreromarco-rezo.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[ˈr<b>e</b>.so]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-rezo.wav"
+     }
+    ]
+   },
+   "i": {
+    "word": "rizo",
+    "pron": "rizo",
+    "glosses": [
+     "curly, kinky",
+     "curl, lock",
+     "yo form of rizar (to curl, crinkle)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/56/LL-Q1321_%28spa%29-Emanuelps27-rizo.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈr<b>i</b>.so]",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-rizo.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "sameSpeaker": true,
    "e": {
     "word": "serio",
     "pron": "serio",
@@ -653,6 +1108,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "e": {
     "word": "ve",
     "pron": "ve",

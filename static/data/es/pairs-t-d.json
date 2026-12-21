@@ -9,6 +9,62 @@
   {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": false,
+   "t": {
+    "word": "celta",
+    "pron": "celta",
+    "glosses": [
+     "Celtic",
+     "Celt"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d0/LL-Q1321_%28spa%29-Emanuelps27-celta.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈsel̪.<b>t̪</b>a]",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-celta.wav"
+     }
+    ]
+   },
+   "d": {
+    "word": "celda",
+    "pron": "celda",
+    "glosses": [
+     "prison cell"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/03/LL-Q1321_%28spa%29-Marreromarco-celda.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[ˈsel̪.<b>d̪</b>a]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-celda.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "sameSpeaker": true,
    "t": {
     "word": "manto",
     "pron": "manto",
@@ -63,6 +119,61 @@
   {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": false,
+   "t": {
+    "word": "montar",
+    "pron": "montar",
+    "glosses": [
+     "to mount"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/3d/LL-Q1321_%28spa%29-Emanuelps27-montar.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[mõn̪ˈ<b>t̪</b>aɾ]",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-montar.wav"
+     }
+    ]
+   },
+   "d": {
+    "word": "mondar",
+    "pron": "mondar",
+    "glosses": [
+     "to peel"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/69/LL-Q1321_%28spa%29-Marreromarco-mondar.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[mõn̪ˈ<b>d̪</b>aɾ]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-mondar.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "sameSpeaker": true,
    "t": {
     "word": "soltar",
     "pron": "soltar",
@@ -116,6 +227,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "t": {
     "word": "tan",
     "pron": "tan",
@@ -171,6 +283,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "t": {
     "word": "ti",
     "pron": "ti",
@@ -226,6 +339,63 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": false,
+   "t": {
+    "word": "tos",
+    "pron": "tos",
+    "glosses": [
+     "cough"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/3b/LL-Q1321_%28spa%29-Marreromarco-tos.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[ˈ<b>t̪</b>os]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-tos.wav"
+     }
+    ]
+   },
+   "d": {
+    "word": "dos",
+    "pron": "dos",
+    "glosses": [
+     "two",
+     "dung, excrement",
+     "plural of do (do)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b2/LL-Q1321_%28spa%29-Txtdgtl-dos.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[ˈ<b>d̪</b>os]",
+    "credits": [
+     {
+      "author": "Txtdgtl",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Txtdgtl-dos.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": true,
    "t": {
     "word": "tragar",
     "pron": "tragar",

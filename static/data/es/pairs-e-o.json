@@ -9,6 +9,7 @@
   {
    "position": 7,
    "wordInitial": false,
+   "sameSpeaker": true,
    "e": {
     "word": "abandoné",
     "pron": "abandoné",
@@ -62,6 +63,7 @@
   {
    "position": 7,
    "wordInitial": false,
+   "sameSpeaker": true,
    "e": {
     "word": "abandones",
     "pron": "abandones",
@@ -113,8 +115,63 @@
    "level": "advanced"
   },
   {
+   "position": 4,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "e": {
+    "word": "abate",
+    "pron": "abate",
+    "glosses": [
+     "he/she form of abatir (to bring down, to shoot down)"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/98/LL-Q1321_%28spa%29-Emanuelps27-abate.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[aˈβ̞a.t̪<b>e</b>]",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-abate.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "abato",
+    "pron": "abato",
+    "glosses": [
+     "yo form of abatir (to bring down, to shoot down)"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/ec/LL-Q1321_%28spa%29-Marreromarco-abato.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[aˈβ̞a.t̪<b>o</b>]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-abato.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "e": {
     "word": "abre",
     "pron": "abre",
@@ -168,6 +225,7 @@
   {
    "position": 7,
    "wordInitial": false,
+   "sameSpeaker": true,
    "e": {
     "word": "adelante",
     "pron": "adelante",
@@ -224,6 +282,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "e": {
     "word": "alejar",
     "pron": "alejar",
@@ -275,8 +334,65 @@
    "level": "advanced"
   },
   {
+   "position": 4,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "e": {
+    "word": "anime",
+    "pron": "anime",
+    "glosses": [
+     "anime",
+     "animé",
+     "yo form of animar (to inspire)"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/32/LL-Q1321_%28spa%29-Marreromarco-anime.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[aˈni.m<b>e</b>]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-anime.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "animo",
+    "pron": "animo",
+    "glosses": [
+     "yo form of animar (to inspire)"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/ef/LL-Q1321_%28spa%29-Emanuelps27-animo.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[aˈni.m<b>o</b>]",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-animo.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "e": {
     "word": "apestar",
     "pron": "apestar",
@@ -331,6 +447,63 @@
   {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": false,
+   "e": {
+    "word": "arte",
+    "pron": "arte",
+    "glosses": [
+     "art"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b0/LL-Q1321_%28spa%29-Rodrigo5260-arte.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[ˈaɾ.t̪<b>e</b>]",
+    "credits": [
+     {
+      "author": "Rodrigo5260",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-arte.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "harto",
+    "pron": "harto",
+    "glosses": [
+     "tired, fed up",
+     "extremely, aplenty",
+     "yo form of hartar (to bore, tire)"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e6/LL-Q1321_%28spa%29-Marreromarco-harto.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[ˈaɾ.t̪<b>o</b>]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-harto.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "sameSpeaker": true,
    "e": {
     "word": "bebe",
     "pron": "bebe",
@@ -384,8 +557,64 @@
    "level": "intermediate"
   },
   {
+   "position": 2,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "e": {
+    "word": "brete",
+    "pron": "brete",
+    "glosses": [
+     "an unavoidable and inescapable predicament"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/96/LL-Q1321_%28spa%29-Rub%C3%BD%C3%B1-brete.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈbɾ<b>e</b>.t̪e]",
+    "credits": [
+     {
+      "author": "Rubýñ",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rub%C3%BD%C3%B1-brete.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "brote",
+    "pron": "brote",
+    "glosses": [
+     "sprout, bud",
+     "yo form of brotar (to bud or sprout, to spring)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d4/LL-Q1321_%28spa%29-Marreromarco-brote.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈbɾ<b>o</b>.t̪e]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-brote.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
    "position": 4,
    "wordInitial": false,
+   "sameSpeaker": true,
    "e": {
     "word": "canté",
     "pron": "canté",
@@ -439,6 +668,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "e": {
     "word": "decena",
     "pron": "decena",
@@ -492,8 +722,120 @@
    "level": "advanced"
   },
   {
+   "position": 1,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "e": {
+    "word": "des",
+    "pron": "des",
+    "glosses": [
+     "feminine plural of de (The name of the Latin script letter D/d.)",
+     "tú form of dar (to give, to give out)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d4/LL-Q1321_%28spa%29-Marreromarco-des.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[ˈd̪<b>e</b>s]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-des.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "dos",
+    "pron": "dos",
+    "glosses": [
+     "two",
+     "dung, excrement",
+     "plural of do (do)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b2/LL-Q1321_%28spa%29-Txtdgtl-dos.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[ˈd̪<b>o</b>s]",
+    "credits": [
+     {
+      "author": "Txtdgtl",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Txtdgtl-dos.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 4,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "e": {
+    "word": "despejar",
+    "pron": "despejar",
+    "glosses": [
+     "to clear, to remove"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/67/LL-Q1321_%28spa%29-Marreromarco-despejar.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[d̪es.p<b>e</b>ˈxaɾ]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-despejar.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "despojar",
+    "pron": "despojar",
+    "glosses": [
+     "to strip, clear"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/21/LL-Q1321_%28spa%29-Emanuelps27-despojar.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[d̪es.p<b>o</b>ˈxaɾ]",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-despojar.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "e": {
     "word": "eras",
     "pron": "eras",
@@ -548,6 +890,7 @@
   {
    "position": 6,
    "wordInitial": false,
+   "sameSpeaker": true,
    "e": {
     "word": "estable",
     "pron": "estable",
@@ -603,6 +946,7 @@
   {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "e": {
     "word": "este",
     "pron": "este",
@@ -656,8 +1000,117 @@
    "level": "beginner"
   },
   {
+   "position": 3,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "e": {
+    "word": "éste",
+    "pron": "éste",
+    "glosses": [
+     "this one"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/aa/LL-Q1321_%28spa%29-Marreromarco-%C3%A9ste.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[ˈes.t̪<b>e</b>]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-%C3%A9ste.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "esto",
+    "pron": "esto",
+    "glosses": [
+     "form of éste (this one)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/08/LL-Q1321_%28spa%29-Rodrigo5260-esto.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[ˈes.t̪<b>o</b>]",
+    "credits": [
+     {
+      "author": "Rodrigo5260",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-esto.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "e": {
+    "word": "guerra",
+    "pron": "guerra",
+    "glosses": [
+     "war, warfare"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/61/LL-Q1321_%28spa%29-Rodrigo5260-guerra.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[ˈɡ<b>e</b>.ra]",
+    "credits": [
+     {
+      "author": "Rodrigo5260",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-guerra.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "gorra",
+    "pron": "gorra",
+    "glosses": [
+     "cap, baseball cap"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/be/LL-Q1321_%28spa%29-Marreromarco-gorra.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[ˈɡ<b>o</b>.ra]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-gorra.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
    "position": 4,
    "wordInitial": false,
+   "sameSpeaker": true,
    "e": {
     "word": "hablé",
     "pron": "hablé",
@@ -709,8 +1162,344 @@
    "level": "beginner"
   },
   {
+   "position": 3,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "e": {
+    "word": "hace",
+    "pron": "hace",
+    "glosses": [
+     "ago",
+     "he/she form of hacer (to do, perform)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/03/LL-Q1321_%28spa%29-Rodrigo5260-hace.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[ˈa.s<b>e</b>]",
+    "credits": [
+     {
+      "author": "Rodrigo5260",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-hace.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "aso",
+    "pron": "aso",
+    "glosses": [
+     "yo form of asar (to roast)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/3b/LL-Q1321_%28spa%29-Marreromarco-aso.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈa.s<b>o</b>]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-aso.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": true,
+   "sameSpeaker": false,
+   "e": {
+    "word": "he",
+    "pron": "he",
+    "glosses": [
+     "here is",
+     "he",
+     "yo form of haber (to have)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/af/LL-Q1321_%28spa%29-Marreromarco-he.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[ˈ<b>e</b>]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-he.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "o",
+    "pron": "o",
+    "glosses": [
+     "The sixteenth letter of the Spanish alphabet, called o and written in the Latin script.",
+     "Name of the letter O",
+     "or"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b7/LL-Q1321_%28spa%29-Rodrigo5260-o.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[<b>o</b>]",
+    "credits": [
+     {
+      "author": "Rodrigo5260",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-o.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": true,
+   "sameSpeaker": false,
+   "e": {
+    "word": "hebra",
+    "pron": "hebra",
+    "glosses": [
+     "thread, strand"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d4/LL-Q1321_%28spa%29-Rodrigo5260-hebra.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈ<b>e</b>.β̞ɾa]",
+    "credits": [
+     {
+      "author": "Rodrigo5260",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-hebra.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "obra",
+    "pron": "obra",
+    "glosses": [
+     "work",
+     "he/she form of obrar (to act, to behave)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f9/LL-Q1321_%28spa%29-Marreromarco-obra.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[ˈ<b>o</b>.β̞ɾa]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-obra.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 6,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "e": {
+    "word": "interpelar",
+    "pron": "interpelar",
+    "glosses": [
+     "to question"
+    ],
+    "highlight": [
+     6,
+     7
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/bb/LL-Q1321_%28spa%29-Emanuelps27-interpelar.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ĩn̪.t̪eɾ.p<b>e</b>ˈlaɾ]",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-interpelar.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "interpolar",
+    "pron": "interpolar",
+    "glosses": [
+     "to interpolate"
+    ],
+    "highlight": [
+     6,
+     7
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f2/LL-Q1321_%28spa%29-Marreromarco-interpolar.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ĩn̪.t̪eɾ.p<b>o</b>ˈlaɾ]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-interpolar.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": false,
+   "e": {
+    "word": "jeta",
+    "pron": "jeta",
+    "glosses": [
+     "snout",
+     "face, mush"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/1d/LL-Q1321_%28spa%29-Rub%C3%BD%C3%B1-jeta.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈx<b>e</b>.t̪a]",
+    "credits": [
+     {
+      "author": "Rubýñ",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rub%C3%BD%C3%B1-jeta.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "jota",
+    "pron": "jota",
+    "glosses": [
+     "jot",
+     "jota"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/45/LL-Q1321_%28spa%29-Emanuelps27-jota.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈx<b>o</b>.t̪a]",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-jota.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "e": {
+    "word": "lego",
+    "pron": "lego",
+    "glosses": [
+     "ignorant, lay",
+     "layman",
+     "Lego"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f4/LL-Q1321_%28spa%29-Emanuelps27-lego.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈl<b>e</b>.ɣ̞o]",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-lego.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "logo",
+    "pron": "logo",
+    "glosses": [
+     "clipping of logotipo, logo",
+     "yo form of logar"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b9/LL-Q1321_%28spa%29-Rub%C3%BD%C3%B1-logo.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈl<b>o</b>.ɣ̞o]",
+    "credits": [
+     {
+      "author": "Rubýñ",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rub%C3%BD%C3%B1-logo.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "sameSpeaker": true,
    "e": {
     "word": "lema",
     "pron": "lema",
@@ -764,6 +1553,7 @@
   {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "e": {
     "word": "manejo",
     "pron": "manejo",
@@ -818,6 +1608,7 @@
   {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "e": {
     "word": "pare",
     "pron": "pare",
@@ -873,8 +1664,121 @@
    "level": "intermediate"
   },
   {
+   "position": 5,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "e": {
+    "word": "parque",
+    "pron": "parque",
+    "glosses": [
+     "park"
+    ],
+    "highlight": [
+     5,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b5/LL-Q1321_%28spa%29-Txtdgtl-parque.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[ˈpaɾ.k<b>e</b>]",
+    "credits": [
+     {
+      "author": "Txtdgtl",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Txtdgtl-parque.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "parco",
+    "pron": "parco",
+    "glosses": [
+     "frugal"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/08/LL-Q1321_%28spa%29-Emanuelps27-parco.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈpaɾ.k<b>o</b>]",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-parco.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 4,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "e": {
+    "word": "parte",
+    "pron": "parte",
+    "glosses": [
+     "part",
+     "message",
+     "he/she form of partir (to divide, split)"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/db/LL-Q1321_%28spa%29-Rodrigo5260-parte.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[ˈpaɾ.t̪<b>e</b>]",
+    "credits": [
+     {
+      "author": "Rodrigo5260",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-parte.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "parto",
+    "pron": "parto",
+    "glosses": [
+     "childbirth, labor",
+     "Parthian",
+     "yo form of partir (to divide, split)"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/77/LL-Q1321_%28spa%29-Marreromarco-parto.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[ˈpaɾ.t̪<b>o</b>]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-parto.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "e": {
     "word": "pelar",
     "pron": "pelar",
@@ -930,6 +1834,64 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": false,
+   "e": {
+    "word": "perro",
+    "pron": "perro",
+    "glosses": [
+     "dog, domesticated for thousands of years and of highly variable appearance because of human breeding)",
+     "doggy or doggish"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f6/LL-Q1321_%28spa%29-Txtdgtl-perro.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[ˈp<b>e</b>.ro]",
+    "credits": [
+     {
+      "author": "Txtdgtl",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Txtdgtl-perro.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "porro",
+    "pron": "porro",
+    "glosses": [
+     "joint, spliff",
+     "stupid",
+     "a member of a criminal shock group, mainly targeting student protesters"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b7/LL-Q1321_%28spa%29-Marreromarco-porro.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈp<b>o</b>.ro]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-porro.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "sameSpeaker": true,
    "e": {
     "word": "peste",
     "pron": "peste",
@@ -983,6 +1945,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "e": {
     "word": "preceder",
     "pron": "preceder",
@@ -1037,6 +2000,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "e": {
     "word": "presa",
     "pron": "presa",
@@ -1089,8 +2053,227 @@
    "level": "advanced"
   },
   {
+   "position": 2,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "e": {
+    "word": "prescribir",
+    "pron": "prescribir",
+    "glosses": [
+     "to prescribe"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/84/LL-Q1321_%28spa%29-Marreromarco-prescribir.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[pɾ<b>e</b>s.kɾiˈβ̞iɾ]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-prescribir.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "proscribir",
+    "pron": "proscribir",
+    "glosses": [
+     "to ban"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/6d/LL-Q1321_%28spa%29-Emanuelps27-proscribir.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[pɾ<b>o</b>s.kɾiˈβ̞iɾ]",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-proscribir.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "e": {
+    "word": "prevenir",
+    "pron": "prevenir",
+    "glosses": [
+     "to prevent, to forestall"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f3/LL-Q1321_%28spa%29-Marreromarco-prevenir.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[pɾ<b>e</b>.β̞eˈniɾ]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-prevenir.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "provenir",
+    "pron": "provenir",
+    "glosses": [
+     "originate, arise"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/81/LL-Q1321_%28spa%29-Emanuelps27-provenir.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[pɾ<b>o</b>.β̞eˈniɾ]",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-provenir.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "e": {
+    "word": "puse",
+    "pron": "puse",
+    "glosses": [
+     "yo form of poner (to put, to place)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/6f/LL-Q1321_%28spa%29-Marreromarco-puse.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[ˈpu.s<b>e</b>]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-puse.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "puso",
+    "pron": "puso",
+    "glosses": [
+     "he/she form of poner (to put, to place)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/ef/LL-Q1321_%28spa%29-Rodrigo5260-puso.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[ˈpu.s<b>o</b>]",
+    "credits": [
+     {
+      "author": "Rodrigo5260",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-puso.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "e": {
+    "word": "queso",
+    "pron": "queso",
+    "glosses": [
+     "cheese"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b9/LL-Q1321_%28spa%29-Rodrigo5260-queso.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[ˈk<b>e</b>.so]",
+    "credits": [
+     {
+      "author": "Rodrigo5260",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-queso.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "coso",
+    "pron": "coso",
+    "glosses": [
+     "Honduran, Dominican",
+     "woodworm",
+     "yo form of coser (to sew)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/9a/LL-Q1321_%28spa%29-Rub%C3%BD%C3%B1-coso.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈk<b>o</b>.so]",
+    "credits": [
+     {
+      "author": "Rubýñ",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rub%C3%BD%C3%B1-coso.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "e": {
     "word": "regar",
     "pron": "regar",
@@ -1144,6 +2327,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "e": {
     "word": "reja",
     "pron": "reja",
@@ -1198,6 +2382,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "e": {
     "word": "reto",
     "pron": "reto",
@@ -1254,6 +2439,7 @@
   {
    "position": 4,
    "wordInitial": false,
+   "sameSpeaker": true,
    "e": {
     "word": "serie",
     "pron": "serie",
@@ -1307,8 +2493,178 @@
    "level": "beginner"
   },
   {
+   "position": 7,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "e": {
+    "word": "simiente",
+    "pron": "simiente",
+    "glosses": [
+     "germ"
+    ],
+    "highlight": [
+     7,
+     8
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/94/LL-Q1321_%28spa%29-Emanuelps27-simiente.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[siˈmjẽn̪.t̪<b>e</b>]",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-simiente.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "cimiento",
+    "pron": "cimiento",
+    "glosses": [
+     "foundation",
+     "yo form of cimentar (to lay the foundations of)"
+    ],
+    "highlight": [
+     7,
+     8
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/42/LL-Q1321_%28spa%29-Marreromarco-cimiento.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[siˈmjẽn̪.t̪<b>o</b>]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-cimiento.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 6,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "e": {
+    "word": "sorbete",
+    "pron": "sorbete",
+    "glosses": [
+     "sorbet",
+     "having difficulty hearing",
+     "drinking straw"
+    ],
+    "highlight": [
+     6,
+     7
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/09/LL-Q1321_%28spa%29-Marreromarco-sorbete.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[soɾˈβ̞e.t̪<b>e</b>]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-sorbete.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "sorbeto",
+    "pron": "sorbeto",
+    "glosses": [
+     "sorbet",
+     "drinking straw"
+    ],
+    "highlight": [
+     6,
+     7
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/1d/LL-Q1321_%28spa%29-Rub%C3%BD%C3%B1-sorbeto.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[soɾˈβ̞e.t̪<b>o</b>]",
+    "credits": [
+     {
+      "author": "Rubýñ",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rub%C3%BD%C3%B1-sorbeto.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 4,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "e": {
+    "word": "tinte",
+    "pron": "tinte",
+    "glosses": [
+     "dyeing",
+     "yo form of tintar (to dye)"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f6/LL-Q1321_%28spa%29-Emanuelps27-tinte.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈt̪ĩn̪.t̪<b>e</b>]",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-tinte.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "tinto",
+    "pron": "tinto",
+    "glosses": [
+     "dark red",
+     "red wine",
+     "yo form of tintar (to dye)"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/86/LL-Q1321_%28spa%29-Marreromarco-tinto.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈt̪ĩn̪.t̪<b>o</b>]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-tinto.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "e": {
     "word": "vecina",
     "pron": "vecina",

@@ -9,6 +9,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "p": {
     "word": "panal",
     "pron": "panal",
@@ -62,6 +63,65 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": false,
+   "p": {
+    "word": "para",
+    "pron": "para",
+    "glosses": [
+     "for, to",
+     "he/she form of parar (to stop, halt)",
+     "yo form of parir (to think up)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/26/LL-Q1321_%28spa%29-Txtdgtl-para.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[ˈ<b>p</b>a.ɾa]",
+    "credits": [
+     {
+      "author": "Txtdgtl",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Txtdgtl-para.wav"
+     }
+    ]
+   },
+   "b": {
+    "word": "vara",
+    "pron": "vara",
+    "glosses": [
+     "rod, pole",
+     "feminine of varo (varus)",
+     "he/she form of varar (to beach)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f5/LL-Q1321_%28spa%29-Marreromarco-vara.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈ<b>b</b>a.ɾa]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-vara.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": true,
    "p": {
     "word": "parra",
     "pron": "parra",
@@ -116,6 +176,122 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": false,
+   "p": {
+    "word": "pasa",
+    "pron": "pasa",
+    "glosses": [
+     "raisin",
+     "feminine of paso (step, footstep)",
+     "he/she form of pasar (to pass, to hand)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/03/LL-Q1321_%28spa%29-Marreromarco-pasa.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[ˈ<b>p</b>a.sa]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-pasa.wav"
+     }
+    ]
+   },
+   "b": {
+    "word": "basa",
+    "pron": "basa",
+    "glosses": [
+     "base",
+     "he/she form of basar (to base on)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/0b/LL-Q1321_%28spa%29-Emanuelps27-basa.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[ˈ<b>b</b>a.sa]",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-basa.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": false,
+   "p": {
+    "word": "pasto",
+    "pron": "pasto",
+    "glosses": [
+     "pasture",
+     "Pashto",
+     "yo form of pastar (to graze)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/65/LL-Q1321_%28spa%29-Marreromarco-pasto.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈ<b>p</b>as.t̪o]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-pasto.wav"
+     }
+    ]
+   },
+   "b": {
+    "word": "basto",
+    "pron": "basto",
+    "glosses": [
+     "packsaddle, saddle pad",
+     "rough, coarse",
+     "yo form of bastar (to be enough)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/36/LL-Q1321_%28spa%29-Emanuelps27-basto.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈ<b>b</b>as.t̪o]",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-basto.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": true,
    "p": {
     "word": "pavor",
     "pron": "pavor",
@@ -169,6 +345,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "p": {
     "word": "peca",
     "pron": "peca",
@@ -224,6 +401,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "p": {
     "word": "pelar",
     "pron": "pelar",
@@ -279,6 +457,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "p": {
     "word": "persa",
     "pron": "persa",
@@ -332,6 +511,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "p": {
     "word": "peso",
     "pron": "peso",
@@ -387,6 +567,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "p": {
     "word": "pino",
     "pron": "pino",
@@ -441,6 +622,63 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": false,
+   "p": {
+    "word": "preso",
+    "pron": "preso",
+    "glosses": [
+     "imprisoned",
+     "prisoner"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/4a/LL-Q1321_%28spa%29-Emanuelps27-preso.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[ˈ<b>p</b>ɾe.so]",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-preso.wav"
+     }
+    ]
+   },
+   "b": {
+    "word": "brezo",
+    "pron": "brezo",
+    "glosses": [
+     "heather",
+     "yo form of brezar"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e1/LL-Q1321_%28spa%29-Marreromarco-brezo.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈ<b>b</b>ɾe.so]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-brezo.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": true,
    "p": {
     "word": "prisa",
     "pron": "prisa",
@@ -492,8 +730,65 @@
    "level": "intermediate"
   },
   {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": false,
+   "p": {
+    "word": "puso",
+    "pron": "puso",
+    "glosses": [
+     "he/she form of poner (to put, to place)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/ef/LL-Q1321_%28spa%29-Rodrigo5260-puso.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[ˈ<b>p</b>u.so]",
+    "credits": [
+     {
+      "author": "Rodrigo5260",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-puso.wav"
+     }
+    ]
+   },
+   "b": {
+    "word": "buzo",
+    "pron": "buzo",
+    "glosses": [
+     "diver",
+     "witty, sharp.",
+     "yo form of buzar (to dip)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/3a/LL-Q1321_%28spa%29-Marreromarco-buzo.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈ<b>b</b>u.so]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-buzo.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "p": {
     "word": "templar",
     "pron": "templar",

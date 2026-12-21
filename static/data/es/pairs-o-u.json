@@ -9,6 +9,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "o": {
     "word": "bosón",
     "pron": "bosón",
@@ -60,8 +61,66 @@
    "level": "advanced"
   },
   {
+   "position": 1,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "o": {
+    "word": "corro",
+    "pron": "corro",
+    "glosses": [
+     "ring, circle",
+     "yo form of correr (to run, to jog)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/6e/LL-Q1321_%28spa%29-Emanuelps27-corro.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈk<b>o</b>.ro]",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-corro.wav"
+     }
+    ]
+   },
+   "u": {
+    "word": "curro",
+    "pron": "curro",
+    "glosses": [
+     "job, work",
+     "duck, drake",
+     "handsome, good looking"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/77/LL-Q1321_%28spa%29-Marreromarco-curro.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈk<b>u</b>.ro]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-curro.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
    "position": 6,
    "wordInitial": false,
+   "sameSpeaker": true,
    "o": {
     "word": "escritora",
     "pron": "escritora",
@@ -116,6 +175,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "o": {
     "word": "moda",
     "pron": "moda",
@@ -171,6 +231,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "o": {
     "word": "osado",
     "pron": "osado",
@@ -226,6 +287,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "o": {
     "word": "romano",
     "pron": "romano",
@@ -280,6 +342,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "o": {
     "word": "rota",
     "pron": "rota",
@@ -326,6 +389,60 @@
       "license": "CC BY-SA 4.0",
       "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
       "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-ruta.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "o": {
+    "word": "vos",
+    "pron": "vos",
+    "glosses": [
+     "you, familiar form of the second-person singular pronoun"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/77/LL-Q1321_%28spa%29-Marreromarco-vos.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[ˈb<b>o</b>s]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-vos.wav"
+     }
+    ]
+   },
+   "u": {
+    "word": "bus",
+    "pron": "bus",
+    "glosses": [
+     "clipping of autobús"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e6/LL-Q1321_%28spa%29-Rodrigo5260-bus.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[ˈb<b>u</b>s]",
+    "credits": [
+     {
+      "author": "Rodrigo5260",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-bus.wav"
      }
     ]
    },

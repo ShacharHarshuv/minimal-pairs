@@ -9,6 +9,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "a": {
     "word": "a",
     "pron": "a",
@@ -66,6 +67,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "a": {
     "word": "abra",
     "pron": "abra",
@@ -119,8 +121,65 @@
    "level": "intermediate"
   },
   {
+   "position": 6,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "a": {
+    "word": "adivina",
+    "pron": "adivina",
+    "glosses": [
+     "feminine of adivino (fortune teller, seer)",
+     "he/she form of adivinar (to guess)"
+    ],
+    "highlight": [
+     6,
+     7
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/20/LL-Q1321_%28spa%29-Emanuelps27-adivina.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[a.ð̞iˈβ̞i.n<b>a</b>]",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-adivina.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "adivino",
+    "pron": "adivino",
+    "glosses": [
+     "fortune teller, seer",
+     "yo form of adivinar (to guess)"
+    ],
+    "highlight": [
+     6,
+     7
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8e/LL-Q1321_%28spa%29-Marreromarco-adivino.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[a.ð̞iˈβ̞i.n<b>o</b>]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-adivino.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
    "position": 5,
    "wordInitial": false,
+   "sameSpeaker": true,
    "a": {
     "word": "armada",
     "pron": "armada",
@@ -176,6 +235,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "a": {
     "word": "as",
     "pron": "as",
@@ -228,8 +288,64 @@
    "level": "intermediate"
   },
   {
+   "position": 3,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "a": {
+    "word": "basa",
+    "pron": "basa",
+    "glosses": [
+     "base",
+     "he/she form of basar (to base on)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/0b/LL-Q1321_%28spa%29-Emanuelps27-basa.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[ˈba.s<b>a</b>]",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-basa.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "bazo",
+    "pron": "bazo",
+    "glosses": [
+     "spleen"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/bb/LL-Q1321_%28spa%29-Marreromarco-bazo.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈba.s<b>o</b>]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-bazo.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
    "position": 5,
    "wordInitial": false,
+   "sameSpeaker": true,
    "a": {
     "word": "blancas",
     "pron": "blancas",
@@ -281,8 +397,120 @@
    "level": "intermediate"
   },
   {
+   "position": 1,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "a": {
+    "word": "carro",
+    "pron": "carro",
+    "glosses": [
+     "cart"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/bc/LL-Q1321_%28spa%29-Rodrigo5260-carro.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[ˈk<b>a</b>.ro]",
+    "credits": [
+     {
+      "author": "Rodrigo5260",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-carro.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "corro",
+    "pron": "corro",
+    "glosses": [
+     "ring, circle",
+     "yo form of correr (to run, to jog)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/6e/LL-Q1321_%28spa%29-Emanuelps27-corro.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈk<b>o</b>.ro]",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-corro.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 6,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "a": {
+    "word": "clínica",
+    "pron": "clínica",
+    "glosses": [
+     "clinic",
+     "feminine of clínico (clinical)"
+    ],
+    "highlight": [
+     6,
+     7
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f1/LL-Q1321_%28spa%29-Marreromarco-cl%C3%ADnica.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[ˈkli.ni.k<b>a</b>]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-cl%C3%ADnica.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "clínico",
+    "pron": "clínico",
+    "glosses": [
+     "clinical",
+     "physician"
+    ],
+    "highlight": [
+     6,
+     7
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/05/LL-Q1321_%28spa%29-Emanuelps27-cl%C3%ADnico.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈkli.ni.k<b>o</b>]",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-cl%C3%ADnico.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
    "position": 5,
    "wordInitial": false,
+   "sameSpeaker": true,
    "a": {
     "word": "cómoda",
     "pron": "cómoda",
@@ -337,6 +565,7 @@
   {
    "position": 6,
    "wordInitial": false,
+   "sameSpeaker": true,
    "a": {
     "word": "crítica",
     "pron": "crítica",
@@ -390,8 +619,66 @@
    "level": "intermediate"
   },
   {
+   "position": 6,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "a": {
+    "word": "cruzada",
+    "pron": "cruzada",
+    "glosses": [
+     "crusade",
+     "feminine of cruzado (crossed)"
+    ],
+    "highlight": [
+     6,
+     7
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/24/LL-Q1321_%28spa%29-Rodrigo5260-cruzada.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[kɾuˈsa.ð̞<b>a</b>]",
+    "credits": [
+     {
+      "author": "Rodrigo5260",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-cruzada.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "cruzado",
+    "pron": "cruzado",
+    "glosses": [
+     "crossed",
+     "crusader",
+     "participle of cruzar (to cross)"
+    ],
+    "highlight": [
+     6,
+     7
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/71/LL-Q1321_%28spa%29-Marreromarco-cruzado.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[kɾuˈsa.ð̞<b>o</b>]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-cruzado.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "a": {
     "word": "cuba",
     "pron": "cuba",
@@ -444,8 +731,121 @@
    "level": "intermediate"
   },
   {
+   "position": 1,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "a": {
+    "word": "das",
+    "pron": "das",
+    "glosses": [
+     "tú form of dar (to give, to give out)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/80/LL-Q1321_%28spa%29-Marreromarco-das.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[ˈd̪<b>a</b>s]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-das.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "dos",
+    "pron": "dos",
+    "glosses": [
+     "two",
+     "dung, excrement",
+     "plural of do (do)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b2/LL-Q1321_%28spa%29-Txtdgtl-dos.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[ˈd̪<b>o</b>s]",
+    "credits": [
+     {
+      "author": "Txtdgtl",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Txtdgtl-dos.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": false,
+   "a": {
+    "word": "escasez",
+    "pron": "escasez",
+    "glosses": [
+     "shortage, scarcity"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f1/LL-Q1321_%28spa%29-Rodrigo5260-escasez.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[es.k<b>a</b>ˈses]",
+    "credits": [
+     {
+      "author": "Rodrigo5260",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-escasez.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "escocés",
+    "pron": "escocés",
+    "glosses": [
+     "Scottish",
+     "a Scotsman",
+     "Scots"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/dd/LL-Q1321_%28spa%29-Marreromarco-escoc%C3%A9s.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[es.k<b>o</b>ˈses]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-escoc%C3%A9s.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "sameSpeaker": true,
    "a": {
     "word": "estas",
     "pron": "estas",
@@ -501,6 +901,171 @@
   {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": false,
+   "a": {
+    "word": "foca",
+    "pron": "foca",
+    "glosses": [
+     "seal"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/91/LL-Q1321_%28spa%29-Rub%C3%BD%C3%B1-foca.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈfo.k<b>a</b>]",
+    "credits": [
+     {
+      "author": "Rubýñ",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rub%C3%BD%C3%B1-foca.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "foco",
+    "pron": "foco",
+    "glosses": [
+     "spotlight",
+     "very flamboyant"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/1d/LL-Q1321_%28spa%29-Emanuelps27-foco.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈfo.k<b>o</b>]",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-foco.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 7,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "a": {
+    "word": "genética",
+    "pron": "genética",
+    "glosses": [
+     "genetics",
+     "feminine of genético (genetic)"
+    ],
+    "highlight": [
+     7,
+     8
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d8/LL-Q1321_%28spa%29-Marreromarco-gen%C3%A9tica.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[xeˈne.t̪i.k<b>a</b>]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-gen%C3%A9tica.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "genético",
+    "pron": "genético",
+    "glosses": [
+     "genetic"
+    ],
+    "highlight": [
+     7,
+     8
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a3/LL-Q1321_%28spa%29-Emanuelps27-gen%C3%A9tico.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[xeˈne.t̪i.k<b>o</b>]",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-gen%C3%A9tico.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 7,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "a": {
+    "word": "gimnasia",
+    "pron": "gimnasia",
+    "glosses": [
+     "gymnastics"
+    ],
+    "highlight": [
+     7,
+     8
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/0c/LL-Q1321_%28spa%29-Emanuelps27-gimnasia.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[xĩmˈna.sj<b>a</b>]",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-gimnasia.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "gimnasio",
+    "pron": "gimnasio",
+    "glosses": [
+     "gym, gymnasium"
+    ],
+    "highlight": [
+     7,
+     8
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/78/LL-Q1321_%28spa%29-Marreromarco-gimnasio.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[xĩmˈna.sj<b>o</b>]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-gimnasio.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "sameSpeaker": true,
    "a": {
     "word": "gira",
     "pron": "gira",
@@ -556,6 +1121,7 @@
   {
    "position": 1,
    "wordInitial": true,
+   "sameSpeaker": true,
    "a": {
     "word": "has",
     "pron": "has",
@@ -610,6 +1176,7 @@
   {
    "position": 1,
    "wordInitial": true,
+   "sameSpeaker": true,
    "a": {
     "word": "haz",
     "pron": "haz",
@@ -663,8 +1230,120 @@
    "level": "beginner"
   },
   {
+   "position": 10,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "a": {
+    "word": "informática",
+    "pron": "informática",
+    "glosses": [
+     "computer science, informatics",
+     "feminine of informático (computer)"
+    ],
+    "highlight": [
+     10,
+     11
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/01/LL-Q1321_%28spa%29-Rodrigo5260-inform%C3%A1tica.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ĩɱ.foɾˈma.t̪i.k<b>a</b>]",
+    "credits": [
+     {
+      "author": "Rodrigo5260",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-inform%C3%A1tica.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "informático",
+    "pron": "informático",
+    "glosses": [
+     "computer",
+     "computer scientist"
+    ],
+    "highlight": [
+     10,
+     11
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/9f/LL-Q1321_%28spa%29-Emanuelps27-inform%C3%A1tico.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ĩɱ.foɾˈma.t̪i.k<b>o</b>]",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-inform%C3%A1tico.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 7,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "a": {
+    "word": "italianas",
+    "pron": "italianas",
+    "glosses": [
+     "feminine plural of italiano (Italian)",
+     "feminine plural of italiana"
+    ],
+    "highlight": [
+     7,
+     8
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/69/LL-Q1321_%28spa%29-Emanuelps27-italianas.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[i.t̪aˈlja.n<b>a</b>s]",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-italianas.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "italianos",
+    "pron": "italianos",
+    "glosses": [
+     "plural of italiano (Italian)"
+    ],
+    "highlight": [
+     7,
+     8
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/86/LL-Q1321_%28spa%29-Marreromarco-italianos.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[i.t̪aˈlja.n<b>o</b>s]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-italianos.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
    "position": 4,
    "wordInitial": false,
+   "sameSpeaker": true,
    "a": {
     "word": "junta",
     "pron": "junta",
@@ -722,6 +1401,7 @@
   {
    "position": 6,
    "wordInitial": false,
+   "sameSpeaker": true,
    "a": {
     "word": "llamada",
     "pron": "llamada",
@@ -778,6 +1458,7 @@
   {
    "position": 5,
    "wordInitial": false,
+   "sameSpeaker": true,
    "a": {
     "word": "lógica",
     "pron": "lógica",
@@ -833,6 +1514,7 @@
   {
    "position": 4,
    "wordInitial": false,
+   "sameSpeaker": true,
    "a": {
     "word": "marca",
     "pron": "marca",
@@ -890,6 +1572,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "a": {
     "word": "mato",
     "pron": "mato",
@@ -945,6 +1628,7 @@
   {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "a": {
     "word": "niñas",
     "pron": "niñas",
@@ -996,8 +1680,740 @@
    "level": "beginner"
   },
   {
+   "position": 5,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "a": {
+    "word": "octava",
+    "pron": "octava",
+    "glosses": [
+     "octave",
+     "feminine of octavo (eighth)"
+    ],
+    "highlight": [
+     5,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/75/LL-Q1321_%28spa%29-Emanuelps27-octava.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[oɣ̞ˈt̪a.β̞<b>a</b>]",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-octava.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "octavo",
+    "pron": "octavo",
+    "glosses": [
+     "eighth"
+    ],
+    "highlight": [
+     5,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e3/LL-Q1321_%28spa%29-Marreromarco-octavo.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[oɣ̞ˈt̪a.β̞<b>o</b>]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-octavo.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 7,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "a": {
+    "word": "ofensiva",
+    "pron": "ofensiva",
+    "glosses": [
+     "offensive",
+     "feminine of ofensivo (offensive)"
+    ],
+    "highlight": [
+     7,
+     8
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5c/LL-Q1321_%28spa%29-Marreromarco-ofensiva.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[o.fẽnˈsi.β̞<b>a</b>]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-ofensiva.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "ofensivo",
+    "pron": "ofensivo",
+    "glosses": [
+     "offensive"
+    ],
+    "highlight": [
+     7,
+     8
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/96/LL-Q1321_%28spa%29-Emanuelps27-ofensivo.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[o.fẽnˈsi.β̞<b>o</b>]",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-ofensivo.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "a": {
+    "word": "osa",
+    "pron": "osa",
+    "glosses": [
+     "feminine of oso (bear)",
+     "he/she form of osar (to dare)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/74/LL-Q1321_%28spa%29-Marreromarco-osa.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈo.s<b>a</b>]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-osa.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "oso",
+    "pron": "oso",
+    "glosses": [
+     "bear",
+     "yo form of osar (to dare)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/1d/LL-Q1321_%28spa%29-Txtdgtl-oso.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[ˈo.s<b>o</b>]",
+    "credits": [
+     {
+      "author": "Txtdgtl",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Txtdgtl-oso.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "a": {
+    "word": "paco",
+    "pron": "paco",
+    "glosses": [
+     "reddish",
+     "llama",
+     "cocaine paste"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c0/LL-Q1321_%28spa%29-Rub%C3%BD%C3%B1-paco.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈp<b>a</b>.ko]",
+    "credits": [
+     {
+      "author": "Rubýñ",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rub%C3%BD%C3%B1-paco.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "poco",
+    "pron": "poco",
+    "glosses": [
+     "little, not much",
+     "little"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b7/LL-Q1321_%28spa%29-Rodrigo5260-poco.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[ˈp<b>o</b>.ko]",
+    "credits": [
+     {
+      "author": "Rodrigo5260",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-poco.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 5,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "a": {
+    "word": "pálida",
+    "pron": "pálida",
+    "glosses": [
+     "a depressing subject",
+     "feminine of pálido (ashen, pale)"
+    ],
+    "highlight": [
+     5,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/95/LL-Q1321_%28spa%29-Rub%C3%BD%C3%B1-p%C3%A1lida.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈpa.li.ð̞<b>a</b>]",
+    "credits": [
+     {
+      "author": "Rubýñ",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rub%C3%BD%C3%B1-p%C3%A1lida.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "pálido",
+    "pron": "pálido",
+    "glosses": [
+     "ashen, pale"
+    ],
+    "highlight": [
+     5,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b7/LL-Q1321_%28spa%29-Marreromarco-p%C3%A1lido.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈpa.li.ð̞<b>o</b>]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-p%C3%A1lido.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": false,
+   "a": {
+    "word": "para",
+    "pron": "para",
+    "glosses": [
+     "for, to",
+     "he/she form of parar (to stop, halt)",
+     "yo form of parir (to think up)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/26/LL-Q1321_%28spa%29-Txtdgtl-para.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[ˈpa.ɾ<b>a</b>]",
+    "credits": [
+     {
+      "author": "Txtdgtl",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Txtdgtl-para.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "paro",
+    "pron": "paro",
+    "glosses": [
+     "stop, stagnation",
+     "yo form of parar (to stop, halt)",
+     "yo form of parir (to think up)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/88/LL-Q1321_%28spa%29-Marreromarco-paro.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[ˈpa.ɾ<b>o</b>]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-paro.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "a": {
+    "word": "pesa",
+    "pron": "pesa",
+    "glosses": [
+     "weight",
+     "he/she form of pesar (to weigh)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/6b/LL-Q1321_%28spa%29-Marreromarco-pesa.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[ˈpe.s<b>a</b>]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-pesa.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "peso",
+    "pron": "peso",
+    "glosses": [
+     "weight",
+     "yo form of pesar (to weigh)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f9/LL-Q1321_%28spa%29-Rodrigo5260-peso.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[ˈpe.s<b>o</b>]",
+    "credits": [
+     {
+      "author": "Rodrigo5260",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Rodrigo5260-peso.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 4,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "a": {
+    "word": "presa",
+    "pron": "presa",
+    "glosses": [
+     "reservoir, dam",
+     "feminine of preso (imprisoned)"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d6/LL-Q1321_%28spa%29-Marreromarco-presa.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[ˈpɾe.s<b>a</b>]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-presa.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "preso",
+    "pron": "preso",
+    "glosses": [
+     "imprisoned",
+     "prisoner"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/4a/LL-Q1321_%28spa%29-Emanuelps27-preso.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[ˈpɾe.s<b>o</b>]",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-preso.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 7,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "a": {
+    "word": "protesta",
+    "pron": "protesta",
+    "glosses": [
+     "protest",
+     "he/she form of protestar (to protest)"
+    ],
+    "highlight": [
+     7,
+     8
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/73/LL-Q1321_%28spa%29-Marreromarco-protesta.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[pɾoˈt̪es.t̪<b>a</b>]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-protesta.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "protesto",
+    "pron": "protesto",
+    "glosses": [
+     "protest",
+     "Objection!",
+     "yo form of protestar (to protest)"
+    ],
+    "highlight": [
+     7,
+     8
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e9/LL-Q1321_%28spa%29-Emanuelps27-protesto.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[pɾoˈt̪es.t̪<b>o</b>]",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-protesto.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 4,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "a": {
+    "word": "queda",
+    "pron": "queda",
+    "glosses": [
+     "curfew",
+     "feminine of quedo (quiet, still)",
+     "he/she form of quedar (to be, to end up)"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/04/LL-Q1321_%28spa%29-Marreromarco-queda.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[ˈke.ð̞<b>a</b>]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-queda.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "quedo",
+    "pron": "quedo",
+    "glosses": [
+     "quiet, still",
+     "quietly",
+     "yo form of quedar (to be, to end up)"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c4/LL-Q1321_%28spa%29-Emanuelps27-quedo.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[ˈke.ð̞<b>o</b>]",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-quedo.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "a": {
+    "word": "raja",
+    "pron": "raja",
+    "glosses": [
+     "a slit, crack",
+     "he/she form of rajar (to split, to rip)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/66/LL-Q1321_%28spa%29-Emanuelps27-raja.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈr<b>a</b>.xa]",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-raja.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "roja",
+    "pron": "roja",
+    "glosses": [
+     "feminine of rojo (red)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/9e/LL-Q1321_%28spa%29-Marreromarco-roja.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[ˈr<b>o</b>.xa]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-roja.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "a": {
+    "word": "raza",
+    "pron": "raza",
+    "glosses": [
+     "race, ethnicity",
+     "cleft, fissure"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8e/LL-Q1321_%28spa%29-Marreromarco-raza.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "[ˈra.s<b>a</b>]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-raza.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "raso",
+    "pron": "raso",
+    "glosses": [
+     "satin",
+     "flat, level",
+     "yo form of rasar (to skim)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/ed/LL-Q1321_%28spa%29-Emanuelps27-raso.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈra.s<b>o</b>]",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-raso.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 4,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "a": {
+    "word": "resta",
+    "pron": "resta",
+    "glosses": [
+     "subtraction",
+     "he/she form of restar (to subtract, to reduce)"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/35/LL-Q1321_%28spa%29-Emanuelps27-resta.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[ˈres.t̪<b>a</b>]",
+    "credits": [
+     {
+      "author": "Emanuelps27",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Emanuelps27-resta.wav"
+     }
+    ]
+   },
+   "o": {
+    "word": "resto",
+    "pron": "resto",
+    "glosses": [
+     "rest, remainder",
+     "yo form of restar (to subtract, to reduce)"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/fd/LL-Q1321_%28spa%29-Marreromarco-resto.wav"
+    ],
+    "level": "beginner",
+    "ipa": "[ˈres.t̪<b>o</b>]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-resto.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "sameSpeaker": true,
    "a": {
     "word": "rota",
     "pron": "rota",
@@ -1054,6 +2470,7 @@
   {
    "position": 4,
    "wordInitial": false,
+   "sameSpeaker": true,
    "a": {
     "word": "salva",
     "pron": "salva",
@@ -1111,6 +2528,7 @@
   {
    "position": 9,
    "wordInitial": false,
+   "sameSpeaker": true,
    "a": {
     "word": "secretaria",
     "pron": "secretaria",
@@ -1164,6 +2582,7 @@
   {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "a": {
     "word": "tira",
     "pron": "tira",
@@ -1220,6 +2639,7 @@
   {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "a": {
     "word": "todas",
     "pron": "todas",
@@ -1273,6 +2693,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "a": {
     "word": "unas",
     "pron": "unas",
@@ -1329,6 +2750,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "a": {
     "word": "vas",
     "pron": "vas",
