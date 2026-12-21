@@ -6,7 +6,7 @@ export const es = {
 	name: 'Latin American Spanish',
 	nativeName: 'Español latinoamericano',
 	audioDir: 'audio/es',
-	filters: ['level'],
+	filters: ['level', 'voice'],
 	description:
 		'Latin American Spanish minimal-pair listening drill with native-speaker recordings from Wikimedia Commons.',
 	attributions: [

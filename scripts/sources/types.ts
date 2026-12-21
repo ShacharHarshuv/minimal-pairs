@@ -11,7 +11,7 @@ export type ClipCredit = {
 export type Clip = {
   url: string;
   credit?: ClipCredit;
-  /** Who recorded it, when the source says. Both sides of a pair must use the same speaker. */
+  /** Who recorded it, when the source says. Pairs prefer one speaker for both sides; see `SourcePair.sameSpeaker`. */
   speaker?: string;
 };
 
@@ -35,6 +35,12 @@ export type SourcePair = {
   /** Index where the contrasting sound is written (see `highlight`). */
   position: number;
   wordInitial: boolean;
+  /**
+   * Whether one person read both words. Sources that know their speakers set it, and the app can
+   * filter on it; a pair read by two people is easier to tell apart by voice alone. Leave it out
+   * where the source does not say who recorded a clip.
+   */
+  sameSpeaker?: boolean;
   /** Same order as drill.contrast. */
   sides: [SourceSide, SourceSide];
 };

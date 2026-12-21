@@ -131,6 +131,9 @@ const isUpper = (w: string) => w[0] !== w[0]!.toLowerCase();
 
 type Candidate = Found & {
   highlight: [[number, number], [number, number]];
+  /** Allowed speakers who recorded each side (word a, word b). */
+  voices: [string[], string[]];
+  /** Speakers who recorded both; empty means the pair can only be read by two different people. */
   speakers: string[];
   rank: [number, number];
 };
@@ -138,9 +141,10 @@ type Candidate = Found & {
 function candidatesOf(o: PairingOptions): Candidate[] {
   // Keyed by lower-cased spelling: gute/Güte and Gute/Güte sound the same.
   const byKey = new Map<string, Candidate & { sameCase: boolean }>();
+  const score = (sameVoice: boolean, sameCase: boolean) => (sameVoice ? 2 : 0) + (sameCase ? 1 : 0);
   const all = contrasting(o.contrast, o.lexicon, o.prevocalic?.vowels);
   const aligner = alignerFor(o);
-  const stages = { all: all.length, ranked: 0, spelled: 0, recorded: 0 };
+  const stages = { all: all.length, ranked: 0, spelled: 0, recorded: 0, sameVoice: 0 };
   for (const f of all) {
     const [la, lb] = [f.a.word.toLowerCase(), f.b.word.toLowerCase()];
     if (la === lb || o.blocked?.has(la) || o.blocked?.has(lb)) continue;
@@ -152,18 +156,23 @@ function candidatesOf(o: PairingOptions): Candidate[] {
     stages.spelled++;
     const [byA, byB] = [o.recorded(f.a.word), o.recorded(f.b.word)];
     if (!byA || !byB) continue;
-    const speakers = o.speakers
-      .filter((s) => byA.has(s.id) && byB.has(s.id) && !s.avoid?.(o.contrast))
-      .map((s) => s.id);
-    if (!speakers.length) continue;
+    const usable = o.speakers.filter((s) => !s.avoid?.(o.contrast));
+    const voices: [string[], string[]] = [
+      usable.filter((s) => byA.has(s.id)).map((s) => s.id),
+      usable.filter((s) => byB.has(s.id)).map((s) => s.id),
+    ];
+    if (!voices[0].length || !voices[1].length) continue;
+    const speakers = voices[0].filter((s) => voices[1].includes(s));
     stages.recorded++;
+    if (speakers.length) stages.sameVoice++;
     const key = `${la}\0${lb}`;
     const sameCase = isUpper(f.a.word) === isUpper(f.b.word);
     const known = byKey.get(key);
-    if (known && (known.sameCase || !sameCase)) continue;
-    byKey.set(key, { ...f, highlight, speakers, rank: [ra, rb], sameCase });
+    if (known && score(known.speakers.length > 0, known.sameCase) >= score(speakers.length > 0, sameCase))
+      continue;
+    byKey.set(key, { ...f, highlight, voices, speakers, rank: [ra, rb], sameCase });
   }
-  console.error(`  pairs by sound: ${stages.all}, both ranked: ${stages.ranked}, spelling ok: ${stages.spelled}, one speaker for both: ${stages.recorded}`);
+  console.error(`  pairs by sound: ${stages.all}, both ranked: ${stages.ranked}, spelling ok: ${stages.spelled}, both recorded: ${stages.recorded}, by one speaker: ${stages.sameVoice}`);
   // Easiest first: common words teach more, and beginners see them.
   return [...byKey.values()].sort(
     (x, y) =>
@@ -174,37 +183,57 @@ function candidatesOf(o: PairingOptions): Candidate[] {
 }
 
 /**
- * The pairs for one drill: the easiest ones, each read by a single speaker who is free to use.
- * Voices take turns, so a drill is not one person's voice only.
+ * The pairs for one drill, easiest first. Pairs where one speaker read both words come first and
+ * are marked `sameSpeaker`; pairs only two different speakers can read follow, up to the same
+ * number again, so the app can offer them separately. Voices take turns, so a drill is not one
+ * person's voice only.
  */
 export async function selectPairs(o: PairingOptions): Promise<SourcePair[]> {
   const candidates = candidatesOf(o);
-  console.error(`  ${candidates.length} candidate pairs with a common speaker`);
+  const same = candidates.filter((c) => c.speakers.length);
+  const mixed = candidates.filter((c) => !c.speakers.length);
+  console.error(`  ${same.length} candidate pairs with a common speaker, ${mixed.length} without`);
   const uses = new Map<string, number>();
+  const leastUsed = (ids: string[]) =>
+    [...ids].sort((x, y) => (uses.get(x) ?? 0) - (uses.get(y) ?? 0))[0]!;
+  const out = [
+    ...(await take(o, same, (c) => {
+      const speaker = leastUsed(c.speakers);
+      return [speaker, speaker];
+    }, uses)),
+    ...(await take(o, mixed, (c) => [leastUsed(c.voices[0]), leastUsed(c.voices[1])], uses)),
+  ];
+  console.error(
+    `  voices: ${[...uses].map(([s, n]) => `${s} ${n}`).join(", ") || "none"}; ` +
+      `${out.filter((p) => !p.sameSpeaker).length} pairs with two different speakers`
+  );
+  return out.sort((x, y) => x.sides[0].word.localeCompare(y.sides[0].word));
+}
+
+/** The first `maxPairs` candidates whose clips exist and are licensed, with the voices `choose` picks. */
+async function take(
+  o: PairingOptions,
+  candidates: Candidate[],
+  choose: (c: Candidate) => [string, string],
+  uses: Map<string, number>
+): Promise<SourcePair[]> {
   const out: SourcePair[] = [];
   const CHUNK = 20;
-
   for (let i = 0; i < candidates.length && out.length < o.maxPairs; i += CHUNK) {
-    const chunk = candidates.slice(i, i + CHUNK);
-    const picks = chunk.map((c) => {
-      const ordered = [...c.speakers].sort(
-        (x, y) => (uses.get(x) ?? 0) - (uses.get(y) ?? 0)
-      );
-      return { c, speaker: ordered[0]! };
-    });
+    const picks = candidates.slice(i, i + CHUNK).map((c) => ({ c, speakers: choose(c) }));
     const first = (word: string, speaker: string) => o.recorded(word)!.get(speaker)![0]!;
     const licensed = await commonsFiles(
-      picks.flatMap(({ c, speaker }) => [first(c.a.word, speaker), first(c.b.word, speaker)])
+      picks.flatMap(({ c, speakers: [sa, sb] }) => [first(c.a.word, sa), first(c.b.word, sb)])
     );
-    for (const { c, speaker } of picks) {
+    for (const { c, speakers } of picks) {
       if (out.length >= o.maxPairs) break;
-      const files = [first(c.a.word, speaker), first(c.b.word, speaker)] as const;
+      const files = [first(c.a.word, speakers[0]), first(c.b.word, speakers[1])] as const;
       const infos = files.map((f) => licensed.get(f));
       if (!infos[0] || !infos[1]) continue;
-      uses.set(speaker, (uses.get(speaker) ?? 0) + 1);
+      for (const s of speakers) uses.set(s, (uses.get(s) ?? 0) + 1);
       const side = (w: LexWord, k: 0 | 1, [from, to]: [number, number]): SourceSide => {
         const info = infos[k]!;
-        const clip: Clip = { url: info.url, credit: info.credit, speaker };
+        const clip: Clip = { url: info.url, credit: info.credit, speaker: speakers[k] };
         return {
           word: w.word,
           pron: w.word,
@@ -218,12 +247,10 @@ export async function selectPairs(o: PairingOptions): Promise<SourcePair[]> {
       out.push({
         position: c.highlight[0][0],
         wordInitial: c.at === 0,
+        sameSpeaker: speakers[0] === speakers[1],
         sides: [side(c.a, 0, c.highlight[0]), side(c.b, 1, c.highlight[1])],
       });
     }
   }
-  console.error(
-    `  voices: ${[...uses].map(([s, n]) => `${s} ${n}`).join(", ") || "none"}`
-  );
-  return out.sort((x, y) => x.sides[0].word.localeCompare(y.sides[0].word));
+  return out;
 }

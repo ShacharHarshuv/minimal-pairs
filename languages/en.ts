@@ -6,7 +6,7 @@ export const en = {
 	name: 'American English',
 	nativeName: 'American English',
 	audioDir: 'audio/en',
-	filters: ['level'],
+	filters: ['level', 'voice'],
 	description:
 		'American English minimal-pair listening drill with native-speaker recordings from Wikimedia Commons.',
 	attributions: [

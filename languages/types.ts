@@ -34,8 +34,12 @@ export type IpaDrill = Drill & {
 	prevocalic?: boolean;
 };
 
-/** Pair filters a language supports. Filters left out are hidden and not applied. */
-export type PairFilter = 'level' | 'position';
+/**
+ * Pair filters a language supports. 'voice' is for languages whose clips say who recorded them:
+ * it lets learners keep only pairs where one person read both words.
+ * Filters left out are hidden and not applied.
+ */
+export type PairFilter = 'level' | 'position' | 'voice';
 
 /** A credited data source, shown in the footer. */
 export type Attribution = {

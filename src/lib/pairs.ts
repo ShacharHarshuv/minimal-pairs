@@ -23,8 +23,10 @@ export type WordSide = {
 export type Pair = {
   position: number;
   wordInitial: boolean;
+  /** False if two different people read the words. Missing: same speaker, or not known. */
+  sameSpeaker?: boolean;
   level: string;
-  [contrast: string]: string | number | boolean | WordSide;
+  [contrast: string]: string | number | boolean | WordSide | undefined;
 };
 
 export type PairsData = {
@@ -38,6 +40,7 @@ export type PairsData = {
 export type Prefs = {
   level?: "all" | "easy";
   where?: "any" | "initial";
+  voice?: "same" | "any";
 };
 
 export type Side = WordSide & { key: string; src: string; credit?: ClipCredit };

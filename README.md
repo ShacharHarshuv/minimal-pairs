@@ -38,8 +38,9 @@ Anyone can upload to Commons, so a clip is only used when its speaker is on the 
 the language's source (`scripts/sources/wiktionary-de.ts`, `cmudict-en.ts`, `wiktionary-es.ts`).
 Each entry says how the speaker was checked: a Lingua Libre profile with "native" language level and
 a place of residence in the right region, or a user page that says so. German also drops Austrian,
-Swiss and Bavarian files. **A pair is only built if both words were recorded by the same speaker**, and
-the voices of a drill take turns, so no drill is one person only.
+Swiss and Bavarian files. **A pair uses one speaker for both words whenever one recorded both.** If none did, the
+pair is kept with two different speakers and marked `sameSpeaker: false`; the app hides those unless
+the learner picks "Any voices". The voices of a drill take turns, so no drill is one person only.
 
 IPA comes from a dictionary, not from the audio. It shows the careful citation form: English from
 CMUdict (General American, converted by fixed rules, stress mark placed by rule), Spanish and German

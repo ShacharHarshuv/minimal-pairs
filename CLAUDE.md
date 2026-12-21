@@ -2,15 +2,17 @@
 
 These apply to every language and every new source.
 
-## Both sides of a pair must be the same speaker
+## Prefer the same speaker on both sides of a pair
 
 A minimal pair should differ only in the contrasting sound. If the two words are read by different
 people, the learner can tell them apart by voice, pitch, recording quality or accent, and the drill
-becomes too easy and teaches the wrong thing. So:
+becomes too easy and teaches the wrong thing. So the same-speaker pair is the default, and pairs
+read by two different people are kept only as a clearly marked, opt-in extra:
 
 - Set `Clip.speaker` ([scripts/sources/types.ts](scripts/sources/types.ts)) whenever the source says who recorded a clip.
-- In `findPairs`, choose one speaker who recorded **both** words, and keep only that speaker's clips on both sides. Drop the pair if no speaker covers both. See [scripts/sources/wiktionary-de.ts](scripts/sources/wiktionary-de.ts).
-- Never fall back to mixing speakers to keep a pair. Fewer pairs is fine.
+- In `findPairs`, use `selectPairs` ([scripts/sources/pairing.ts](scripts/sources/pairing.ts)). It picks one speaker who recorded **both** words whenever there is one. Only if no speaker covers both does it fall back to two different speakers, and it then sets `SourcePair.sameSpeaker = false`. Same-speaker pairs are always selected first and are never crowded out by mixed ones.
+- The app hides `sameSpeaker: false` pairs by default. Languages with `'voice'` in `filters` get a "Voices" dropdown to include them. Never present mixed pairs as same-speaker, and never leave `sameSpeaker` unset where the source knows its speakers.
+- A speaker's `avoid` rule still applies to mixed pairs.
 - If a source does not expose the speaker (the Korean NIKL dump does not: its URL folders are by initial letter and year, not by voice), say so in the source's comments. Do not claim same-speaker there. Check for a way to identify the voice before adding a new source.
 
 ## Standard accent, consistent voices

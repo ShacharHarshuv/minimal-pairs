@@ -9,7 +9,7 @@ export const de = {
 	name: 'German',
 	nativeName: 'Deutsch',
 	audioDir: 'audio/de',
-	filters: ['level'],
+	filters: ['level', 'voice'],
 	description:
 		'German minimal-pair listening drill with native-speaker recordings from Wikimedia Commons.',
 	attributions: [

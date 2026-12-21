@@ -37,7 +37,10 @@
 
 	let levelFilter = $state<'all' | 'easy'>('all');
 	let whereFilter = $state<'any' | 'initial'>('any');
-	const prefs = $derived<Prefs>({ level: levelFilter, where: whereFilter });
+	let voiceFilter = $state<'same' | 'any'>('same');
+	const prefs = $derived<Prefs>({ level: levelFilter, where: whereFilter, voice: voiceFilter });
+	// Only offer the choice where this drill has pairs read by two different people.
+	const hasMixedVoices = $derived(pairsData.pairs.some((p) => p.sameSpeaker === false));
 	let pool = $state<Pair[]>([]);
 	let deck = $state<Pair[]>([]);
 	let cur = $state<Round | null>(null);
@@ -79,6 +82,7 @@
 			const p = JSON.parse(readStored('mp-prefs') ?? '{}') as Prefs;
 			if (p.level) levelFilter = p.level;
 			if (p.where) whereFilter = p.where;
+			if (p.voice) voiceFilter = p.voice;
 		} catch {
 			/* ignore */
 		}
@@ -103,7 +107,7 @@
 	}
 
 	function savePrefs() {
-		writeStored('mp-prefs', JSON.stringify({ level: levelFilter, where: whereFilter }));
+		writeStored('mp-prefs', JSON.stringify({ level: levelFilter, where: whereFilter, voice: voiceFilter }));
 	}
 
 	function rebuildPool() {
@@ -301,6 +305,7 @@
 		pairsData;
 		levelFilter;
 		whereFilter;
+		voiceFilter;
 		untrack(() => {
 			try {
 				loadError = null;
@@ -387,6 +392,21 @@
 								value={whereFilter}
 								onchange={(v) => {
 									whereFilter = v as typeof whereFilter;
+									onPrefChange();
+								}}
+							/>
+							<span class="opacity-75" aria-hidden="true">·</span>
+						{/if}
+						{#if language.filters.includes('voice') && hasMixedVoices}
+							<HeaderPicker
+								label="Voices"
+								options={[
+									{ value: 'same', label: 'Same voice in each pair' },
+									{ value: 'any', label: 'Any voices' }
+								]}
+								value={voiceFilter}
+								onchange={(v) => {
+									voiceFilter = v as typeof voiceFilter;
 									onPrefChange();
 								}}
 							/>

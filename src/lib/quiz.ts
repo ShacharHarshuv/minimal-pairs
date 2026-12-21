@@ -20,7 +20,8 @@ export function buildPool(data: PairsData, prefs: Prefs, filters: PairFilter[]):
 	return data.pairs.filter(
 		(p) =>
 			(!filters.includes('level') || prefs.level !== 'easy' || p.level !== 'advanced') &&
-			(!filters.includes('position') || prefs.where !== 'initial' || p.wordInitial)
+			(!filters.includes('position') || prefs.where !== 'initial' || p.wordInitial) &&
+			(!filters.includes('voice') || prefs.voice === 'any' || p.sameSpeaker !== false)
 	);
 }
 

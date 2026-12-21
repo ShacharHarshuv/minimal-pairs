@@ -139,7 +139,7 @@ async function buildDrill(
     for (const p of found.slice(0, 40)) {
       const [a, b] = p.sides;
       console.error(
-        `  ${a.word} ${a.ipa.replace(/<\/?b>/g, "")} / ${b.word} ${b.ipa.replace(/<\/?b>/g, "")}  [${a.level}] ${a.clips[0]?.speaker}`
+        `  ${a.word} ${a.ipa.replace(/<\/?b>/g, "")} / ${b.word} ${b.ipa.replace(/<\/?b>/g, "")}  [${a.level}] ${a.clips[0]?.speaker}${p.sameSpeaker === false ? ` / ${b.clips[0]?.speaker}` : ""}`
       );
     }
     return;
@@ -170,6 +170,7 @@ async function buildDrill(
       {
         position: p.position,
         wordInitial: p.wordInitial,
+        ...(p.sameSpeaker !== undefined && { sameSpeaker: p.sameSpeaker }),
         [drill.contrast[0]]: sides[0],
         [drill.contrast[1]]: sides[1],
         level: harderLevel(p.sides[0].level, p.sides[1].level),
