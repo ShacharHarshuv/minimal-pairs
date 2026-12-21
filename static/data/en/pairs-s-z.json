@@ -9,6 +9,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "s": {
     "word": "bus",
     "pron": "bus",
@@ -63,8 +64,65 @@
    "level": "intermediate"
   },
   {
+   "position": 2,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "s": {
+    "word": "buses",
+    "pron": "buses",
+    "glosses": [
+     "plural of bus (A motor vehicle for transporting large numbers of people along roads.)",
+     "he/she/it form of bus (A motor vehicle for transporting large numbers of people along roads.)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/09/En-us-buses.oga"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈbʌ<b>s</b>ɪz/",
+    "credits": [
+     {
+      "author": "Paul2520",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-buses.oga"
+     }
+    ]
+   },
+   "z": {
+    "word": "buzzes",
+    "pron": "buzzes",
+    "glosses": [
+     "plural of buzz (A continuous humming noise, as of bees)",
+     "he/she/it form of buzz (A continuous humming noise, as of bees)"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c5/LL-Q1860_%28eng%29-Wodencafe-buzzes.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈbʌ<b>z</b>ɪz/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-buzzes.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "s": {
     "word": "cease",
     "pron": "cease",
@@ -119,6 +177,7 @@
   {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "s": {
     "word": "cease",
     "pron": "cease",
@@ -172,6 +231,7 @@
   {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "s": {
     "word": "cease",
     "pron": "cease",
@@ -225,6 +285,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "s": {
     "word": "dice",
     "pron": "dice",
@@ -281,6 +342,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "s": {
     "word": "face",
     "pron": "face",
@@ -338,6 +400,7 @@
   {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "s": {
     "word": "false",
     "pron": "false",
@@ -395,6 +458,7 @@
   {
    "position": 4,
    "wordInitial": false,
+   "sameSpeaker": true,
    "s": {
     "word": "fierce",
     "pron": "fierce",
@@ -448,8 +512,65 @@
    "level": "intermediate"
   },
   {
+   "position": 4,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "s": {
+    "word": "fleece",
+    "pron": "fleece",
+    "glosses": [
+     "Hair or wool of a sheep or similar animal.",
+     "To con or trick out of money."
+    ],
+    "highlight": [
+     4,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/99/En-us-fleece.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/fli<b>s</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-fleece.ogg"
+     }
+    ]
+   },
+   "z": {
+    "word": "fleas",
+    "pron": "fleas",
+    "glosses": [
+     "plural of flea (A small, wingless)",
+     "he/she/it form of flea (A small, wingless)"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/69/LL-Q1860_%28eng%29-Wodencafe-fleas.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/fli<b>z</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-fleas.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "s": {
     "word": "gross",
     "pron": "gross",
@@ -505,6 +626,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "s": {
     "word": "hiss",
     "pron": "hiss",
@@ -561,6 +683,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "s": {
     "word": "ice",
     "pron": "ice",
@@ -616,6 +739,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "s": {
     "word": "lace",
     "pron": "lace",
@@ -671,6 +795,7 @@
   {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "s": {
     "word": "loose",
     "pron": "loose",
@@ -727,6 +852,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "s": {
     "word": "loss",
     "pron": "loss",
@@ -782,6 +908,7 @@
   {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "s": {
     "word": "niece",
     "pron": "niece",
@@ -836,6 +963,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "s": {
     "word": "once",
     "pron": "once",
@@ -892,6 +1020,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "s": {
     "word": "pace",
     "pron": "pace",
@@ -948,6 +1077,7 @@
   {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "s": {
     "word": "peace",
     "pron": "peace",
@@ -1003,6 +1133,7 @@
   {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "s": {
     "word": "piece",
     "pron": "piece",
@@ -1057,6 +1188,7 @@
   {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "s": {
     "word": "place",
     "pron": "place",
@@ -1112,6 +1244,7 @@
   {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "s": {
     "word": "price",
     "pron": "price",
@@ -1168,6 +1301,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "s": {
     "word": "race",
     "pron": "race",
@@ -1225,6 +1359,63 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": false,
+   "s": {
+    "word": "racing",
+    "pron": "racing",
+    "glosses": [
+     "The sport of competing in races.",
+     "-ing form of race (A contest between people, animals)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b8/En-us-racing.oga"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈɹeɪ<b>s</b>ɪŋ/",
+    "credits": [
+     {
+      "author": "Paul2520",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-racing.oga"
+     }
+    ]
+   },
+   "z": {
+    "word": "raising",
+    "pron": "raising",
+    "glosses": [
+     "Elevation.",
+     "-ing form of raise (To cause to rise)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/82/En-us-raising.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈɹeɪ<b>z</b>ɪŋ/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-raising.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "sameSpeaker": true,
    "s": {
     "word": "rice",
     "pron": "rice",
@@ -1281,6 +1472,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "s": {
     "word": "sap",
     "pron": "sap",
@@ -1336,8 +1528,64 @@
    "level": "advanced"
   },
   {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": false,
+   "s": {
+    "word": "sewn",
+    "pron": "sewn",
+    "glosses": [
+     "past participle of sew (To use a needle to pass thread repeatedly through in order to join them together.)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/ab/LL-Q1860_%28eng%29-Wodencafe-sewn.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>s</b>oʊn/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-sewn.wav"
+     }
+    ]
+   },
+   "z": {
+    "word": "zone",
+    "pron": "zone",
+    "glosses": [
+     "Any given region or area of the world.",
+     "To divide into or assign to sections or areas."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/1c/En-us-zone.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>z</b>oʊn/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-zone.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "s": {
     "word": "since",
     "pron": "since",
@@ -1390,6 +1638,63 @@
     ]
    },
    "level": "intermediate"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "s": {
+    "word": "trace",
+    "pron": "trace",
+    "glosses": [
+     "An act of tracing.",
+     "Extremely small or insignificant.",
+     "To follow the trail of."
+    ],
+    "highlight": [
+     3,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/62/En-us-trace.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/tɹeɪ<b>s</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-trace.ogg"
+     }
+    ]
+   },
+   "z": {
+    "word": "trays",
+    "pron": "trays",
+    "glosses": [
+     "plural of tray (A small, typically rectangular or round)",
+     "he/she/it form of tray (A small, typically rectangular or round)"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/df/LL-Q1860_%28eng%29-Wodencafe-trays.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/tɹeɪ<b>z</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-trays.wav"
+     }
+    ]
+   },
+   "level": "advanced"
   }
  ]
 }

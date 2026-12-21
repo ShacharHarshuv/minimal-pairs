@@ -9,6 +9,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɑ": {
     "word": "adopt",
     "pron": "adopt",
@@ -64,6 +65,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɑ": {
     "word": "adopted",
     "pron": "adopted",
@@ -117,8 +119,122 @@
    "level": "advanced"
   },
   {
+   "position": 2,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "ɑ": {
+    "word": "bloc",
+    "pron": "bloc",
+    "glosses": [
+     "A group of voters or politicians who share common goals."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f1/En-us-bloc.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/bl<b>ɑ</b>k/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-bloc.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "black",
+    "pron": "black",
+    "glosses": [
+     "Absorbing all light and reflecting none",
+     "The colour/color perceived in the absence of light, but also when no light is reflected",
+     "To make black"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/3d/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-black.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/bl<b>æ</b>k/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-black.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "ɑ": {
+    "word": "block",
+    "pron": "block",
+    "glosses": [
+     "A substantial, often approximately cuboid",
+     "To fill or obstruct so that it is not possible to pass."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/02/En-us-block.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/bl<b>ɑ</b>k/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-block.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "black",
+    "pron": "black",
+    "glosses": [
+     "Absorbing all light and reflecting none",
+     "The colour/color perceived in the absence of light, but also when no light is reflected",
+     "To make black"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/3d/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-black.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/bl<b>æ</b>k/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-black.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɑ": {
     "word": "bond",
     "pron": "bond",
@@ -176,6 +292,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɑ": {
     "word": "bonds",
     "pron": "bonds",
@@ -232,6 +349,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɑ": {
     "word": "bottle",
     "pron": "bottle",
@@ -288,6 +406,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɑ": {
     "word": "box",
     "pron": "box",
@@ -344,6 +463,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɑ": {
     "word": "chop",
     "pron": "chop",
@@ -401,6 +521,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɑ": {
     "word": "cob",
     "pron": "cob",
@@ -458,6 +579,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɑ": {
     "word": "cot",
     "pron": "cot",
@@ -515,6 +637,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɑ": {
     "word": "don",
     "pron": "don",
@@ -572,6 +695,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɑ": {
     "word": "foster",
     "pron": "foster",
@@ -628,6 +752,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɑ": {
     "word": "fox",
     "pron": "fox",
@@ -684,6 +809,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɑ": {
     "word": "hot",
     "pron": "hot",
@@ -740,6 +866,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɑ": {
     "word": "lock",
     "pron": "lock",
@@ -796,6 +923,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɑ": {
     "word": "mop",
     "pron": "mop",
@@ -852,6 +980,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɑ": {
     "word": "non",
     "pron": "non",
@@ -906,6 +1035,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "ɑ": {
     "word": "odd",
     "pron": "odd",
@@ -961,6 +1091,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "ɑ": {
     "word": "odd",
     "pron": "odd",
@@ -1017,6 +1148,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "ɑ": {
     "word": "opt",
     "pron": "opt",
@@ -1071,6 +1203,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɑ": {
     "word": "pot",
     "pron": "pot",
@@ -1128,6 +1261,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɑ": {
     "word": "rock",
     "pron": "rock",
@@ -1185,6 +1319,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɑ": {
     "word": "rot",
     "pron": "rot",
@@ -1241,6 +1376,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɑ": {
     "word": "sock",
     "pron": "sock",
@@ -1298,6 +1434,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɑ": {
     "word": "sod",
     "pron": "sod",
@@ -1355,6 +1492,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɑ": {
     "word": "solid",
     "pron": "solid",

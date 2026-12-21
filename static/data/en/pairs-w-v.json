@@ -9,6 +9,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "w": {
     "word": "wail",
     "pron": "wail",
@@ -64,6 +65,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "w": {
     "word": "wail",
     "pron": "wail",
@@ -118,6 +120,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "w": {
     "word": "west",
     "pron": "west",
@@ -174,6 +177,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "w": {
     "word": "wicker",
     "pron": "wicker",
@@ -228,6 +232,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "w": {
     "word": "wine",
     "pron": "wine",
@@ -283,6 +288,62 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": false,
+   "w": {
+    "word": "wiser",
+    "pron": "wiser",
+    "glosses": [
+     "comparative of wise (Showing good judgement or the benefit of experience.)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/ab/En-us-wiser.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈ<b>w</b>aɪzɚ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-wiser.ogg"
+     }
+    ]
+   },
+   "v": {
+    "word": "visor",
+    "pron": "visor",
+    "glosses": [
+     "A part of a helmet, arranged so as to lift or open",
+     "To cover with, or as if with"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/65/LL-Q1860_%28eng%29-Wodencafe-visor.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈ<b>v</b>aɪzɚ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-visor.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": true,
    "w": {
     "word": "worse",
     "pron": "worse",
@@ -332,6 +393,63 @@
       "license": "CC BY-SA 3.0",
       "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
       "href": "https://commons.wikimedia.org/wiki/File:En-us-verse.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": false,
+   "w": {
+    "word": "wow",
+    "pron": "wow",
+    "glosses": [
+     "An indication of excitement, surprise",
+     "To amaze or awe.",
+     "Anything exceptionally surprising, unbelievable"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/93/LL-Q1860_%28eng%29-Wodencafe-wow.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>w</b>aʊ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-wow.wav"
+     }
+    ]
+   },
+   "v": {
+    "word": "vow",
+    "pron": "vow",
+    "glosses": [
+     "A solemn promise to perform some act, or behave in a specified manner",
+     "To make a vow"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7e/En-us-vow.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>v</b>aʊ/",
+    "credits": [
+     {
+      "author": "Paul2520",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-vow.ogg"
      }
     ]
    },

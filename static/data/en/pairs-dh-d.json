@@ -9,6 +9,7 @@
   {
    "position": 4,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ð": {
     "word": "breathe",
     "pron": "breathe",
@@ -63,6 +64,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ð": {
     "word": "father",
     "pron": "father",
@@ -115,8 +117,119 @@
    "level": "advanced"
   },
   {
+   "position": 2,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "ð": {
+    "word": "heather",
+    "pron": "heather",
+    "glosses": [
+     "An evergreen plant, Calluna vulgaris",
+     "Of a purple colour with a tint of pink and blue."
+    ],
+    "highlight": [
+     2,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d6/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-heather.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈhɛ<b>ð</b>ɚ/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-heather.wav"
+     }
+    ]
+   },
+   "d": {
+    "word": "header",
+    "pron": "header",
+    "glosses": [
+     "The upper portion of a page layout.",
+     "To strike with one's head."
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/91/En-us-header.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈhɛ<b>d</b>ɚ/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-header.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "ð": {
+    "word": "loathe",
+    "pron": "loathe",
+    "glosses": [
+     "To detest, hate"
+    ],
+    "highlight": [
+     2,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/aa/En-us-loathe.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/loʊ<b>ð</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-loathe.ogg"
+     }
+    ]
+   },
+   "d": {
+    "word": "lode",
+    "pron": "lode",
+    "glosses": [
+     "A vein of metallic ore that lies within definite boundaries, or within a fissure."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e6/LL-Q1860_%28eng%29-Wodencafe-lode.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/loʊ<b>d</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-lode.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "ð": {
     "word": "their",
     "pron": "their",
@@ -172,6 +285,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "ð": {
     "word": "then",
     "pron": "then",
@@ -229,6 +343,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "ð": {
     "word": "there",
     "pron": "there",
@@ -286,6 +401,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "ð": {
     "word": "they",
     "pron": "they",
@@ -340,6 +456,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "ð": {
     "word": "those",
     "pron": "those",
@@ -394,6 +511,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "ð": {
     "word": "though",
     "pron": "though",
@@ -444,6 +562,62 @@
     ]
    },
    "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": false,
+   "ð": {
+    "word": "though",
+    "pron": "though",
+    "glosses": [
+     "Despite that",
+     "Despite the fact that"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/9f/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-though.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ð</b>oʊ/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-though.wav"
+     }
+    ]
+   },
+   "d": {
+    "word": "doh",
+    "pron": "doh",
+    "glosses": [
+     "Alternative form of d'oh.",
+     "A syllable used in solfège to represent the first and eighth tonic of a major scale."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/15/En-us-doh.oga"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>d</b>oʊ/",
+    "credits": [
+     {
+      "author": "Paul2520",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-doh.oga"
+     }
+    ]
+   },
+   "level": "advanced"
   }
  ]
 }

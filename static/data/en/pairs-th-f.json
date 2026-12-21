@@ -9,6 +9,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "θ": {
     "word": "author",
     "pron": "author",
@@ -65,6 +66,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "θ": {
     "word": "authors",
     "pron": "authors",
@@ -120,6 +122,7 @@
   {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "θ": {
     "word": "death",
     "pron": "death",
@@ -173,6 +176,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "θ": {
     "word": "hath",
     "pron": "hath",
@@ -228,6 +232,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "θ": {
     "word": "thirst",
     "pron": "thirst",
@@ -284,6 +289,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "θ": {
     "word": "thought",
     "pron": "thought",
@@ -338,6 +344,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "θ": {
     "word": "three",
     "pron": "three",
@@ -394,6 +401,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "θ": {
     "word": "throws",
     "pron": "throws",
@@ -448,6 +456,7 @@
   {
    "position": 4,
    "wordInitial": false,
+   "sameSpeaker": true,
    "θ": {
     "word": "wreath",
     "pron": "wreath",

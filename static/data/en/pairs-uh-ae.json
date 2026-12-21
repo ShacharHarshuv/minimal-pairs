@@ -9,6 +9,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ʌ": {
     "word": "bud",
     "pron": "bud",
@@ -66,6 +67,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ʌ": {
     "word": "bug",
     "pron": "bug",
@@ -121,6 +123,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ʌ": {
     "word": "but",
     "pron": "but",
@@ -178,6 +181,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ʌ": {
     "word": "butt",
     "pron": "butt",
@@ -235,6 +239,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ʌ": {
     "word": "crush",
     "pron": "crush",
@@ -291,6 +296,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ʌ": {
     "word": "cup",
     "pron": "cup",
@@ -347,6 +353,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ʌ": {
     "word": "cut",
     "pron": "cut",
@@ -402,8 +409,63 @@
    "level": "beginner"
   },
   {
+   "position": 5,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "ʌ": {
+    "word": "destruction",
+    "pron": "destruction",
+    "glosses": [
+     "The act of destroying."
+    ],
+    "highlight": [
+     5,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/58/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-destruction.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/dɪˈstɹ<b>ʌ</b>kʃən/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-destruction.wav"
+     }
+    ]
+   },
+   "æ": {
+    "word": "distraction",
+    "pron": "distraction",
+    "glosses": [
+     "Something that distracts."
+    ],
+    "highlight": [
+     5,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/bd/En-us-distraction.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/dɪˈstɹ<b>æ</b>kʃən/",
+    "credits": [
+     {
+      "author": "Paul2520",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-distraction.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ʌ": {
     "word": "drug",
     "pron": "drug",
@@ -460,6 +522,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ʌ": {
     "word": "drunk",
     "pron": "drunk",
@@ -516,6 +579,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ʌ": {
     "word": "grunt",
     "pron": "grunt",
@@ -571,6 +635,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ʌ": {
     "word": "hum",
     "pron": "hum",
@@ -628,6 +693,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ʌ": {
     "word": "hut",
     "pron": "hut",
@@ -683,6 +749,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ʌ": {
     "word": "luck",
     "pron": "luck",
@@ -738,6 +805,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ʌ": {
     "word": "lump",
     "pron": "lump",
@@ -792,6 +860,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ʌ": {
     "word": "much",
     "pron": "much",
@@ -849,6 +918,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ʌ": {
     "word": "mud",
     "pron": "mud",
@@ -905,6 +975,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ʌ": {
     "word": "rum",
     "pron": "rum",
@@ -960,6 +1031,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ʌ": {
     "word": "run",
     "pron": "run",
@@ -1016,6 +1088,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ʌ": {
     "word": "rush",
     "pron": "rush",
@@ -1070,8 +1143,67 @@
    "level": "intermediate"
   },
   {
+   "position": 1,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "ʌ": {
+    "word": "rut",
+    "pron": "rut",
+    "glosses": [
+     "Sexual desire in any of many mammals, often specific to mating season",
+     "To be in the annual rut or mating season.",
+     "A furrow, groove"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c8/En-us-rut.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ɹ<b>ʌ</b>t/",
+    "credits": [
+     {
+      "author": "Paul2520",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-rut.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "rat",
+    "pron": "rat",
+    "glosses": [
+     "Any of the numerous members of several rodent families that usually have short limbs, a pointy snout",
+     "To hunt or kill rats.",
+     "Damn, drat"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/82/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-rat.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ɹ<b>æ</b>t/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-rat.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ʌ": {
     "word": "stuff",
     "pron": "stuff",
@@ -1127,6 +1259,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ʌ": {
     "word": "suck",
     "pron": "suck",
@@ -1183,6 +1316,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ʌ": {
     "word": "sum",
     "pron": "sum",
@@ -1239,6 +1373,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ʌ": {
     "word": "sun",
     "pron": "sun",
@@ -1294,6 +1429,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ʌ": {
     "word": "truck",
     "pron": "truck",
@@ -1349,6 +1485,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "ʌ": {
     "word": "uncle",
     "pron": "uncle",
@@ -1401,6 +1538,60 @@
     ]
    },
    "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": false,
+   "ʌ": {
+    "word": "usher",
+    "pron": "usher",
+    "glosses": [
+     "A person, in a church",
+     "To guide people to their seats."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/34/En-us-usher.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈ<b>ʌ</b>ʃɚ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "Public domain",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-usher.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "asher",
+    "pron": "asher",
+    "glosses": [
+     "A member of the alt.suicide.holiday newsgroup, which deals with the topics of suicide and depression."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/69/En-us-Asher.oga"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈ<b>æ</b>ʃɚ/",
+    "credits": [
+     {
+      "author": "Paul2520",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-Asher.oga"
+     }
+    ]
+   },
+   "level": "advanced"
   }
  ]
 }

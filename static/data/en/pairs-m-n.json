@@ -9,6 +9,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "m": {
     "word": "dumb",
     "pron": "dumb",
@@ -64,8 +65,65 @@
    "level": "beginner"
   },
   {
+   "position": 3,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "m": {
+    "word": "firm",
+    "pron": "firm",
+    "glosses": [
+     "A business partnership",
+     "Steadfast, secure",
+     "To make firm or strong"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c7/En-us-firm.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/fɝ<b>m</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-firm.ogg"
+     }
+    ]
+   },
+   "n": {
+    "word": "fern",
+    "pron": "fern",
+    "glosses": [
+     "Any of a group of some twenty thousand species of vascular plants classified in the division Pteridophyta that lack seeds and reproduce by shedding spores to initiate an alternation of generations."
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/61/LL-Q1860_%28eng%29-Wodencafe-fern.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/fɝ<b>n</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-fern.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "m": {
     "word": "game",
     "pron": "game",
@@ -123,6 +181,119 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": false,
+   "m": {
+    "word": "gaming",
+    "pron": "gaming",
+    "glosses": [
+     "The playing of a game.",
+     "-ing form of game (A playful activity that may be unstructured)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/86/LL-Q1860_%28eng%29-Wodencafe-gaming.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈɡeɪ<b>m</b>ɪŋ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-gaming.wav"
+     }
+    ]
+   },
+   "n": {
+    "word": "gaining",
+    "pron": "gaining",
+    "glosses": [
+     "Gain",
+     "-ing form of gain (To acquire possession of.)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c0/En-us-gaining.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈɡeɪ<b>n</b>ɪŋ/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-gaining.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "m": {
+    "word": "gram",
+    "pron": "gram",
+    "glosses": [
+     "A unit of mass equal to one-thousandth of a kilogram. Symbol",
+     "A leguminous plant grown for its seeds, especially the chickpea.",
+     "Grandmother."
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/61/En-us-gram.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ɡɹæ<b>m</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-gram.ogg"
+     }
+    ]
+   },
+   "n": {
+    "word": "gran",
+    "pron": "gran",
+    "glosses": [
+     "A grandmother."
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7c/LL-Q1860_%28eng%29-Wodencafe-gran.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ɡɹæ<b>n</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-gran.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "sameSpeaker": true,
    "m": {
     "word": "gum",
     "pron": "gum",
@@ -177,8 +348,65 @@
    "level": "intermediate"
   },
   {
+   "position": 2,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "m": {
+    "word": "lame",
+    "pron": "lame",
+    "glosses": [
+     "Unable to walk properly because of a problem with one's feet or legs.",
+     "To cause to become lame.",
+     "A stupid or undesirable person."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/0b/LL-Q1860_%28eng%29-Wodencafe-lame.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/leɪ<b>m</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-lame.wav"
+     }
+    ]
+   },
+   "n": {
+    "word": "lane",
+    "pron": "lane",
+    "glosses": [
+     "A road, street"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/02/En-us-lane.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/leɪ<b>n</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-lane.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "m": {
     "word": "ma",
     "pron": "ma",
@@ -235,6 +463,178 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": false,
+   "m": {
+    "word": "ma",
+    "pron": "ma",
+    "glosses": [
+     "Abbreviation of milli-arcsecond.",
+     "mother, mama",
+     "May."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a4/LL-Q1860_%28eng%29-Wodencafe-ma.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>m</b>ɑ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-ma.wav"
+     }
+    ]
+   },
+   "n": {
+    "word": "na",
+    "pron": "na",
+    "glosses": [
+     "No.",
+     "Abbreviation of noun animate.",
+     "Now"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/36/En-us-na.oga"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>n</b>ɑ/",
+    "credits": [
+     {
+      "author": "Paul2520",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-na.oga"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": false,
+   "m": {
+    "word": "mack",
+    "pron": "mack",
+    "glosses": [
+     "An individual skilled in the art of seduction using verbal skills",
+     "To act as pimp",
+     "A mackerel, used as food and currency in prison."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/df/LL-Q1860_%28eng%29-Wodencafe-mack.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>m</b>æk/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-mack.wav"
+     }
+    ]
+   },
+   "n": {
+    "word": "knack",
+    "pron": "knack",
+    "glosses": [
+     "A readiness in performance",
+     "To speak affectedly."
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/09/En-us-knack.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>n</b>æk/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-knack.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": false,
+   "m": {
+    "word": "mai",
+    "pron": "mai",
+    "glosses": [
+     "Alternative form of my."
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8a/LL-Q1860_%28eng%29-Flame%2C_not_lame-mai.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>m</b>aɪ/",
+    "credits": [
+     {
+      "author": "Flame, not lame",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Flame,_not_lame-mai.wav"
+     }
+    ]
+   },
+   "n": {
+    "word": "nigh",
+    "pron": "nigh",
+    "glosses": [
+     "Not remote in degree, kindred",
+     "to draw nigh",
+     "Almost, nearly."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/1c/En-us-nigh.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>n</b>aɪ/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-nigh.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": true,
    "m": {
     "word": "mail",
     "pron": "mail",
@@ -291,6 +691,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "m": {
     "word": "male",
     "pron": "male",
@@ -346,6 +747,63 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": false,
+   "m": {
+    "word": "males",
+    "pron": "males",
+    "glosses": [
+     "plural of male (Belonging to the sex which typically produces sperm, or to the gender which is typically associated with it.)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b3/LL-Q1860_%28eng%29-Wodencafe-males.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>m</b>eɪlz/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-males.wav"
+     }
+    ]
+   },
+   "n": {
+    "word": "nails",
+    "pron": "nails",
+    "glosses": [
+     "Ellipsis of hard as nails.",
+     "plural of nail (The horny plate or appendage at the ends of the digits of various animals, including most reptiles)",
+     "he/she/it form of nail (The horny plate or appendage at the ends of the digits of various animals, including most reptiles)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/29/En-us-nails.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>n</b>eɪlz/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-nails.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": true,
    "m": {
     "word": "me",
     "pron": "me",
@@ -402,6 +860,62 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": false,
+   "m": {
+    "word": "melt",
+    "pron": "melt",
+    "glosses": [
+     "To change from a solid state to a liquid state, usually by a gradual heat.",
+     "Molten material, the product of melting."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/eb/En-us-melt.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>m</b>ɛlt/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-melt.ogg"
+     }
+    ]
+   },
+   "n": {
+    "word": "knelt",
+    "pron": "knelt",
+    "glosses": [
+     "past participle of kneel (To rest on one's bent knees, sometimes only one)"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/4b/LL-Q1860_%28eng%29-Wodencafe-knelt.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>n</b>ɛlt/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-knelt.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": true,
    "m": {
     "word": "merely",
     "pron": "merely",
@@ -455,6 +969,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "m": {
     "word": "met",
     "pron": "met",
@@ -510,6 +1025,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "m": {
     "word": "mi",
     "pron": "mi",
@@ -565,6 +1081,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "m": {
     "word": "might",
     "pron": "might",
@@ -621,6 +1138,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "m": {
     "word": "might",
     "pron": "might",
@@ -676,6 +1194,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "m": {
     "word": "mine",
     "pron": "mine",
@@ -732,6 +1251,230 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": false,
+   "m": {
+    "word": "minnie",
+    "pron": "minnie",
+    "glosses": [
+     "Alternative form of minnow.",
+     "A minenwerfer trench mortar."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/4d/LL-Q1860_%28eng%29-Flame%2C_not_lame-minnie.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈ<b>m</b>ɪni/",
+    "credits": [
+     {
+      "author": "Flame, not lame",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Flame,_not_lame-minnie.wav"
+     }
+    ]
+   },
+   "n": {
+    "word": "ninny",
+    "pron": "ninny",
+    "glosses": [
+     "A silly or foolish person."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e0/LL-Q1860_%28eng%29-Wodencafe-ninny.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈ<b>n</b>ɪni/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-ninny.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": false,
+   "m": {
+    "word": "mix",
+    "pron": "mix",
+    "glosses": [
+     "To stir together.",
+     "The result of mixing two or more substances"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/15/En-us-mix.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>m</b>ɪks/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-mix.ogg"
+     }
+    ]
+   },
+   "n": {
+    "word": "knicks",
+    "pron": "knicks",
+    "glosses": [
+     "Knickers."
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/91/LL-Q1860_%28eng%29-Flame%2C_not_lame-knicks.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>n</b>ɪks/",
+    "credits": [
+     {
+      "author": "Flame, not lame",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Flame,_not_lame-knicks.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": false,
+   "m": {
+    "word": "mix",
+    "pron": "mix",
+    "glosses": [
+     "To stir together.",
+     "The result of mixing two or more substances"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/15/En-us-mix.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>m</b>ɪks/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-mix.ogg"
+     }
+    ]
+   },
+   "n": {
+    "word": "nicks",
+    "pron": "nicks",
+    "glosses": [
+     "plural of nick (A small deflection of the ball off the edge of the bat, often going to the wicket-keeper for a catch.)",
+     "he/she/it form of nick (A small deflection of the ball off the edge of the bat, often going to the wicket-keeper for a catch.)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/ce/LL-Q1860_%28eng%29-Wodencafe-nicks.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>n</b>ɪks/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-nicks.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "m": {
+    "word": "momma",
+    "pron": "momma",
+    "glosses": [
+     "Alternative spelling of mama.",
+     "A betel nut plus other ingredients to be chewed on."
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/37/En-us-momma.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈmɑ<b>m</b>ə/",
+    "credits": [
+     {
+      "author": "Paul2520",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-momma.ogg"
+     }
+    ]
+   },
+   "n": {
+    "word": "mana",
+    "pron": "mana",
+    "glosses": [
+     "Power, prestige",
+     "Alternative form of mina.",
+     "Alternative spelling of manna."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/70/LL-Q1860_%28eng%29-Wodencafe-mana.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈmɑ<b>n</b>ə/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-mana.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": true,
    "m": {
     "word": "moon",
     "pron": "moon",
@@ -788,6 +1531,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "m": {
     "word": "more",
     "pron": "more",
@@ -842,8 +1586,122 @@
    "level": "beginner"
   },
   {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": false,
+   "m": {
+    "word": "mousse",
+    "pron": "mousse",
+    "glosses": [
+     "An airy pudding served chilled, particularly chocolate mousse.",
+     "To apply mousse."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/58/LL-Q1860_%28eng%29-Wodencafe-mousse.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>m</b>us/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-mousse.wav"
+     }
+    ]
+   },
+   "n": {
+    "word": "nous",
+    "pron": "nous",
+    "glosses": [
+     "The mind or intellect, faculty for rationality or reason using the necessary common sense or awareness."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/28/En-us-nous.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>n</b>us/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-nous.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": false,
+   "m": {
+    "word": "mu",
+    "pron": "mu",
+    "glosses": [
+     "The 12th letter of the Modern Greek alphabet.",
+     "Neither yes nor no.",
+     "Nothingness"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8b/LL-Q1860_%28eng%29-Wodencafe-mu.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>m</b>u/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-mu.wav"
+     }
+    ]
+   },
+   "n": {
+    "word": "nu",
+    "pron": "nu",
+    "glosses": [
+     "The letter of the Greek alphabet Ν and ν.",
+     "An exclamation of surprise, emphasis",
+     "new"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/2b/En-us-nu.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>n</b>u/",
+    "credits": [
+     {
+      "author": "Paul2520",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-nu.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "m": {
     "word": "ram",
     "pron": "ram",
@@ -898,8 +1756,65 @@
    "level": "intermediate"
   },
   {
+   "position": 5,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "m": {
+    "word": "salaam",
+    "pron": "salaam",
+    "glosses": [
+     "A respectful ceremonial greeting used mostly by Muslims.",
+     "A low bow as a ceremonial act of deference.",
+     "To perform a salaam to."
+    ],
+    "highlight": [
+     5,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/59/LL-Q1860_%28eng%29-Wodencafe-salaam.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/səˈlɑ<b>m</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-salaam.wav"
+     }
+    ]
+   },
+   "n": {
+    "word": "salon",
+    "pron": "salon",
+    "glosses": [
+     "A large room, especially one used to receive and entertain guests."
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/90/En-us-salon.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/səˈlɑ<b>n</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-salon.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "m": {
     "word": "sam",
     "pron": "sam",
@@ -954,6 +1869,7 @@
   {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "m": {
     "word": "seem",
     "pron": "seem",
@@ -1009,6 +1925,7 @@
   {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "m": {
     "word": "seem",
     "pron": "seem",
@@ -1064,6 +1981,7 @@
   {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "m": {
     "word": "seems",
     "pron": "seems",
@@ -1118,6 +2036,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "m": {
     "word": "some",
     "pron": "some",
@@ -1175,6 +2094,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "m": {
     "word": "some",
     "pron": "some",
@@ -1232,6 +2152,7 @@
   {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "m": {
     "word": "term",
     "pron": "term",
@@ -1288,6 +2209,7 @@
   {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "m": {
     "word": "terms",
     "pron": "terms",
@@ -1341,8 +2263,64 @@
    "level": "beginner"
   },
   {
+   "position": 2,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "m": {
+    "word": "tome",
+    "pron": "tome",
+    "glosses": [
+     "One in a series of volumes."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/36/LL-Q1860_%28eng%29-Wodencafe-tome.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/toʊ<b>m</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-tome.wav"
+     }
+    ]
+   },
+   "n": {
+    "word": "tone",
+    "pron": "tone",
+    "glosses": [
+     "A specific pitch.",
+     "to give a particular tone to"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a4/En-us-tone.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/toʊ<b>n</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-tone.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "m": {
     "word": "warm",
     "pron": "warm",

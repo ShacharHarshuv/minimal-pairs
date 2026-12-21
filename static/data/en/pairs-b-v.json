@@ -9,6 +9,287 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": false,
+   "b": {
+    "word": "bae",
+    "pron": "bae",
+    "glosses": [
+     "Darling.",
+     "Asian pear.",
+     "To make the sound of a wild animal, to bay."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/81/LL-Q1860_%28eng%29-Wodencafe-bae.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>b</b>aɪ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-bae.wav"
+     }
+    ]
+   },
+   "v": {
+    "word": "vie",
+    "pron": "vie",
+    "glosses": [
+     "To fight for superiority"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/00/En-us-vie.oga"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>v</b>aɪ/",
+    "credits": [
+     {
+      "author": "Paul2520",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-vie.oga"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": false,
+   "b": {
+    "word": "bale",
+    "pron": "bale",
+    "glosses": [
+     "Evil, especially considered as an active force for destruction or death.",
+     "A rounded bundle or package of goods in a cloth cover, and corded for storage or transportation.",
+     "To wrap into a bale."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/20/LL-Q1860_%28eng%29-Wodencafe-bale.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>b</b>eɪl/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-bale.wav"
+     }
+    ]
+   },
+   "v": {
+    "word": "veil",
+    "pron": "veil",
+    "glosses": [
+     "Something hung up or spread out to hide or protect the face, or hide an object from view",
+     "To dress in, or decorate with"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/62/En-us-veil.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>v</b>eɪl/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-veil.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": false,
+   "b": {
+    "word": "bale",
+    "pron": "bale",
+    "glosses": [
+     "Evil, especially considered as an active force for destruction or death.",
+     "A rounded bundle or package of goods in a cloth cover, and corded for storage or transportation.",
+     "To wrap into a bale."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/20/LL-Q1860_%28eng%29-Wodencafe-bale.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>b</b>eɪl/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-bale.wav"
+     }
+    ]
+   },
+   "v": {
+    "word": "vale",
+    "pron": "vale",
+    "glosses": [
+     "Farewell."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b8/En-us-vale.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>v</b>eɪl/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-vale.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": false,
+   "b": {
+    "word": "bane",
+    "pron": "bane",
+    "glosses": [
+     "A cause of misery or ruin.",
+     "Alternative spelling of bone."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/20/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-bane.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>b</b>eɪn/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-bane.wav"
+     }
+    ]
+   },
+   "v": {
+    "word": "vain",
+    "pron": "vain",
+    "glosses": [
+     "Overly proud of oneself, especially concerning appearance"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b6/En-us-vain.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>v</b>eɪn/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-vain.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": false,
+   "b": {
+    "word": "bane",
+    "pron": "bane",
+    "glosses": [
+     "A cause of misery or ruin.",
+     "Alternative spelling of bone."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/20/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-bane.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>b</b>eɪn/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-bane.wav"
+     }
+    ]
+   },
+   "v": {
+    "word": "vein",
+    "pron": "vein",
+    "glosses": [
+     "A blood vessel that transports blood from the capillaries back to the heart.",
+     "To mark with veins or a vein-like pattern."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/1f/LL-Q1860_%28eng%29-Wodencafe-vein.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>v</b>eɪn/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-vein.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": true,
    "b": {
     "word": "banished",
     "pron": "banished",
@@ -64,6 +345,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "b": {
     "word": "bat",
     "pron": "bat",
@@ -121,6 +403,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "b": {
     "word": "berry",
     "pron": "berry",
@@ -177,6 +460,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "b": {
     "word": "berry",
     "pron": "berry",
@@ -232,6 +516,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "b": {
     "word": "best",
     "pron": "best",
@@ -288,6 +573,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "b": {
     "word": "bigger",
     "pron": "bigger",
@@ -341,6 +627,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "b": {
     "word": "boat",
     "pron": "boat",
@@ -396,6 +683,63 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": false,
+   "b": {
+    "word": "boats",
+    "pron": "boats",
+    "glosses": [
+     "plural of boat (A small, usually open craft used for travelling over water)",
+     "he/she/it form of boat (A small, usually open craft used for travelling over water)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/9c/En-us-boats.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>b</b>oʊts/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-boats.ogg"
+     }
+    ]
+   },
+   "v": {
+    "word": "votes",
+    "pron": "votes",
+    "glosses": [
+     "plural of vote (A formalized choice on legally relevant measures such as employment or appointment to office or a proceeding about a legal dispute.)",
+     "he/she/it form of vote (A formalized choice on legally relevant measures such as employment or appointment to office or a proceeding about a legal dispute.)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d0/LL-Q1860_%28eng%29-Wodencafe-votes.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>v</b>oʊts/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-votes.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": true,
    "b": {
     "word": "buried",
     "pron": "buried",
@@ -451,6 +795,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "b": {
     "word": "bury",
     "pron": "bury",
@@ -505,6 +850,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "b": {
     "word": "bury",
     "pron": "bury",
@@ -557,8 +903,176 @@
    "level": "advanced"
   },
   {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": false,
+   "b": {
+    "word": "buy",
+    "pron": "buy",
+    "glosses": [
+     "To obtain in exchange for money or goods.",
+     "Something which is bought"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/9e/LL-Q1860_%28eng%29-Wodencafe-buy.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>b</b>aɪ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-buy.wav"
+     }
+    ]
+   },
+   "v": {
+    "word": "vie",
+    "pron": "vie",
+    "glosses": [
+     "To fight for superiority"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/00/En-us-vie.oga"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>v</b>aɪ/",
+    "credits": [
+     {
+      "author": "Paul2520",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-vie.oga"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": false,
+   "b": {
+    "word": "by",
+    "pron": "by",
+    "glosses": [
+     "Near or next to.",
+     "Along a path which runs past someone or something.",
+     "Out of the way, off to one side."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/09/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-by.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>b</b>aɪ/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-by.wav"
+     }
+    ]
+   },
+   "v": {
+    "word": "vie",
+    "pron": "vie",
+    "glosses": [
+     "To fight for superiority"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/00/En-us-vie.oga"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>v</b>aɪ/",
+    "credits": [
+     {
+      "author": "Paul2520",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-vie.oga"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": false,
+   "b": {
+    "word": "bye",
+    "pron": "bye",
+    "glosses": [
+     "The position of a person or team in a tournament or competition who draws no opponent in a particular round so advances to the next round unopposed, or is awarded points for a win in a league table",
+     "Out of the way",
+     "Goodbye."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e7/LL-Q1860_%28eng%29-Wodencafe-bye.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>b</b>aɪ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-bye.wav"
+     }
+    ]
+   },
+   "v": {
+    "word": "vie",
+    "pron": "vie",
+    "glosses": [
+     "To fight for superiority"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/00/En-us-vie.oga"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>v</b>aɪ/",
+    "credits": [
+     {
+      "author": "Paul2520",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-vie.oga"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "b": {
     "word": "dribble",
     "pron": "dribble",
@@ -614,6 +1128,7 @@
   {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "b": {
     "word": "marble",
     "pron": "marble",

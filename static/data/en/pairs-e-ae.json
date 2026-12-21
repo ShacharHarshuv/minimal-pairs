@@ -9,6 +9,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɛ": {
     "word": "bed",
     "pron": "bed",
@@ -65,6 +66,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɛ": {
     "word": "beg",
     "pron": "beg",
@@ -121,6 +123,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɛ": {
     "word": "bet",
     "pron": "bet",
@@ -178,6 +181,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɛ": {
     "word": "dead",
     "pron": "dead",
@@ -235,6 +239,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɛ": {
     "word": "den",
     "pron": "den",
@@ -292,6 +297,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɛ": {
     "word": "dense",
     "pron": "dense",
@@ -348,6 +354,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "ɛ": {
     "word": "ex",
     "pron": "ex",
@@ -403,8 +410,65 @@
    "level": "intermediate"
   },
   {
+   "position": 1,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "ɛ": {
+    "word": "fest",
+    "pron": "fest",
+    "glosses": [
+     "A gathering for a specified reason or occasion."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/1a/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-fest.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/f<b>ɛ</b>st/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-fest.wav"
+     }
+    ]
+   },
+   "æ": {
+    "word": "fast",
+    "pron": "fast",
+    "glosses": [
+     "Firm against attack",
+     "A train that calls at only some stations it passes between its origin and destination, typically just the principal stations.",
+     "Ellipsis of stand fast, a warning not to pass between the arrow and the target."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e5/En-us-fast.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/f<b>æ</b>st/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-fast.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɛ": {
     "word": "flesh",
     "pron": "flesh",
@@ -461,6 +525,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɛ": {
     "word": "gem",
     "pron": "gem",
@@ -517,6 +582,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɛ": {
     "word": "head",
     "pron": "head",
@@ -572,6 +638,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɛ": {
     "word": "kettle",
     "pron": "kettle",
@@ -628,6 +695,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɛ": {
     "word": "led",
     "pron": "led",
@@ -682,6 +750,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɛ": {
     "word": "left",
     "pron": "left",
@@ -737,6 +806,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɛ": {
     "word": "lend",
     "pron": "lend",
@@ -792,6 +862,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɛ": {
     "word": "med",
     "pron": "med",
@@ -848,6 +919,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɛ": {
     "word": "men",
     "pron": "men",
@@ -903,6 +975,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɛ": {
     "word": "mess",
     "pron": "mess",
@@ -960,6 +1033,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɛ": {
     "word": "met",
     "pron": "met",
@@ -1015,6 +1089,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɛ": {
     "word": "pen",
     "pron": "pen",
@@ -1072,6 +1147,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɛ": {
     "word": "said",
     "pron": "said",
@@ -1128,6 +1204,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɛ": {
     "word": "send",
     "pron": "send",
@@ -1184,6 +1261,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɛ": {
     "word": "set",
     "pron": "set",
@@ -1241,6 +1319,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɛ": {
     "word": "shell",
     "pron": "shell",
@@ -1295,6 +1374,118 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": false,
+   "ɛ": {
+    "word": "tex",
+    "pron": "tex",
+    "glosses": [
+     "A milligram per meter, a unit of linear mass density for thread or fiber."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/0a/En-us-TeX.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/t<b>ɛ</b>ks/",
+    "credits": [
+     {
+      "author": "Paul2520",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-TeX.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "tax",
+    "pron": "tax",
+    "glosses": [
+     "Money or goods collected by a government to fund itself and its services, for example by levying a charge on income",
+     "To impose and collect a tax from."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/91/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-tax.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/t<b>æ</b>ks/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-tax.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "ɛ": {
+    "word": "trek",
+    "pron": "trek",
+    "glosses": [
+     "A journey by ox wagon.",
+     "To make a slow or arduous journey."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/17/En-us-trek.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/tɹ<b>ɛ</b>k/",
+    "credits": [
+     {
+      "author": "Paul2520",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-trek.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "track",
+    "pron": "track",
+    "glosses": [
+     "A mark left by something that has passed along.",
+     "To observe the state of a person or object over time."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/33/En-us-track.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/tɹ<b>æ</b>k/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-track.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "sameSpeaker": true,
    "ɛ": {
     "word": "vest",
     "pron": "vest",
@@ -1349,6 +1540,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɛ": {
     "word": "wreck",
     "pron": "wreck",

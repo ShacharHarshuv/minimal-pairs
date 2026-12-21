@@ -9,6 +9,63 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": false,
+   "l": {
+    "word": "bloke",
+    "pron": "bloke",
+    "glosses": [
+     "A fellow, a man"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/83/En-us-bloke.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/b<b>l</b>oʊk/",
+    "credits": [
+     {
+      "author": "Paul2520",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-bloke.ogg"
+     }
+    ]
+   },
+   "ɹ": {
+    "word": "broke",
+    "pron": "broke",
+    "glosses": [
+     "Financially ruined, bankrupt.",
+     "Paper or board that is discarded and repulped during the manufacturing process.",
+     "To act as a broker"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/65/LL-Q1860_%28eng%29-Wodencafe-broke.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/b<b>ɹ</b>oʊk/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-broke.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "sameSpeaker": true,
    "l": {
     "word": "blow",
     "pron": "blow",
@@ -64,6 +121,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "l": {
     "word": "climb",
     "pron": "climb",
@@ -119,6 +177,118 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": false,
+   "l": {
+    "word": "clipped",
+    "pron": "clipped",
+    "glosses": [
+     "Having an end cut off",
+     "past participle of clip (To grip tightly.)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d8/En-us-clipped.oga"
+    ],
+    "level": "advanced",
+    "ipa": "/k<b>l</b>ɪpt/",
+    "credits": [
+     {
+      "author": "Paul2520",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-clipped.oga"
+     }
+    ]
+   },
+   "ɹ": {
+    "word": "crypt",
+    "pron": "crypt",
+    "glosses": [
+     "An underground vault."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/08/LL-Q1860_%28eng%29-Wodencafe-crypt.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/k<b>ɹ</b>ɪpt/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-crypt.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "l": {
+    "word": "clique",
+    "pron": "clique",
+    "glosses": [
+     "A small, exclusive group of individuals",
+     "To form a clique"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/3c/En-us-clique.oga"
+    ],
+    "level": "advanced",
+    "ipa": "/k<b>l</b>ik/",
+    "credits": [
+     {
+      "author": "Paul2520",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-clique.oga"
+     }
+    ]
+   },
+   "ɹ": {
+    "word": "creak",
+    "pron": "creak",
+    "glosses": [
+     "The sound produced by anything that creaks",
+     "To make a prolonged sharp grating or squeaking sound, as by the friction of hard substances."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5c/LL-Q1860_%28eng%29-Wodencafe-creak.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/k<b>ɹ</b>ik/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-creak.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "sameSpeaker": true,
    "l": {
     "word": "cloud",
     "pron": "cloud",
@@ -174,6 +344,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "l": {
     "word": "flesh",
     "pron": "flesh",
@@ -230,6 +401,117 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": false,
+   "l": {
+    "word": "flows",
+    "pron": "flows",
+    "glosses": [
+     "plural of flow (Movement in people or things characterized with a continuous motion, involving either a non solid mass or a multitude.)",
+     "he/she/it form of flow (Movement in people or things characterized with a continuous motion, involving either a non solid mass or a multitude.)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f3/En-us-flows.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/f<b>l</b>oʊz/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-flows.ogg"
+     }
+    ]
+   },
+   "ɹ": {
+    "word": "froze",
+    "pron": "froze",
+    "glosses": [
+     "past tense of freeze (Especially of a liquid, to become solid due to low temperature.)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/16/LL-Q1860_%28eng%29-Wodencafe-froze.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/f<b>ɹ</b>oʊz/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-froze.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "l": {
+    "word": "glamour",
+    "pron": "glamour",
+    "glosses": [
+     "Originally, enchantment",
+     "To enchant"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f7/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-glamour.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈɡ<b>l</b>æmɚ/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-glamour.wav"
+     }
+    ]
+   },
+   "ɹ": {
+    "word": "grammar",
+    "pron": "grammar",
+    "glosses": [
+     "A system of rules and principles for the structure of a language, or of languages in general."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e1/En-us-grammar.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈɡ<b>ɹ</b>æmɚ/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-grammar.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "sameSpeaker": true,
    "l": {
     "word": "glass",
     "pron": "glass",
@@ -285,6 +567,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "l": {
     "word": "la",
     "pron": "la",
@@ -341,6 +624,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "l": {
     "word": "lamb",
     "pron": "lamb",
@@ -397,6 +681,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "l": {
     "word": "lane",
     "pron": "lane",
@@ -451,6 +736,232 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": false,
+   "l": {
+    "word": "lanes",
+    "pron": "lanes",
+    "glosses": [
+     "plural of lane (A road, street)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/22/LL-Q1860_%28eng%29-Flame%2C_not_lame-lanes.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>l</b>eɪnz/",
+    "credits": [
+     {
+      "author": "Flame, not lame",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Flame,_not_lame-lanes.wav"
+     }
+    ]
+   },
+   "ɹ": {
+    "word": "rains",
+    "pron": "rains",
+    "glosses": [
+     "A rainy season",
+     "plural of rain (Condensed water falling from a cloud.)",
+     "he/she/it form of rain (Condensed water falling from a cloud.)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/76/En-us-rains.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>ɹ</b>eɪnz/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-rains.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": false,
+   "l": {
+    "word": "lanes",
+    "pron": "lanes",
+    "glosses": [
+     "plural of lane (A road, street)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/22/LL-Q1860_%28eng%29-Flame%2C_not_lame-lanes.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>l</b>eɪnz/",
+    "credits": [
+     {
+      "author": "Flame, not lame",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Flame,_not_lame-lanes.wav"
+     }
+    ]
+   },
+   "ɹ": {
+    "word": "reins",
+    "pron": "reins",
+    "glosses": [
+     "plural of rein (A strap or rope attached to a bridle or bit, used to control a horse)",
+     "he/she/it form of rein (A strap or rope attached to a bridle or bit, used to control a horse)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/eb/En-us-reins.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>ɹ</b>eɪnz/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-reins.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": false,
+   "l": {
+    "word": "lap",
+    "pron": "lap",
+    "glosses": [
+     "The loose part of a coat",
+     "To enfold",
+     "To fold"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/60/En-us-lap.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>l</b>æp/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-lap.ogg"
+     }
+    ]
+   },
+   "ɹ": {
+    "word": "rap",
+    "pron": "rap",
+    "glosses": [
+     "A sharp blow with something hard.",
+     "To strike something sharply with one's knuckles",
+     "A lea or skein of yarn that forms the standard length taken from the reel, 80 yards of worsted or 120 yards of silk or cotton."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/66/LL-Q1860_%28eng%29-Wodencafe-rap.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>ɹ</b>æp/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-rap.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": false,
+   "l": {
+    "word": "lapse",
+    "pron": "lapse",
+    "glosses": [
+     "A temporary failure",
+     "To fall away gradually"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e2/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-lapse.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>l</b>æps/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-lapse.wav"
+     }
+    ]
+   },
+   "ɹ": {
+    "word": "raps",
+    "pron": "raps",
+    "glosses": [
+     "plural of rap (A sharp blow with something hard.)",
+     "he/she/it form of rap (A sharp blow with something hard.)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/09/LL-Q1860_%28eng%29-Wodencafe-raps.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>ɹ</b>æps/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-raps.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": true,
    "l": {
     "word": "late",
     "pron": "late",
@@ -507,6 +1018,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "l": {
     "word": "lay",
     "pron": "lay",
@@ -564,6 +1076,61 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": false,
+   "l": {
+    "word": "leader",
+    "pron": "leader",
+    "glosses": [
+     "Any person who leads or directs."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b8/LL-Q1860_%28eng%29-Wodencafe-leader.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈ<b>l</b>idɚ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-leader.wav"
+     }
+    ]
+   },
+   "ɹ": {
+    "word": "reader",
+    "pron": "reader",
+    "glosses": [
+     "A person who reads."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/76/En-us-reader.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>ɹ</b>idɚ/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-reader.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": true,
    "l": {
     "word": "led",
     "pron": "led",
@@ -620,6 +1187,62 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": false,
+   "l": {
+    "word": "lib",
+    "pron": "lib",
+    "glosses": [
+     "liberal"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/03/LL-Q1860_%28eng%29-Wodencafe-lib.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>l</b>ɪb/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-lib.wav"
+     }
+    ]
+   },
+   "ɹ": {
+    "word": "rib",
+    "pron": "rib",
+    "glosses": [
+     "Any of a series of long curved bones occurring in 12 pairs in humans and other animals and extending from the spine to or toward the sternum.",
+     "To shape, support",
+     "Hound's-tongue."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/0b/En-us-rib.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>ɹ</b>ɪb/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "Public domain",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-rib.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": true,
    "l": {
     "word": "lied",
     "pron": "lied",
@@ -675,6 +1298,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "l": {
     "word": "lies",
     "pron": "lies",
@@ -732,6 +1356,64 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": false,
+   "l": {
+    "word": "lift",
+    "pron": "lift",
+    "glosses": [
+     "To raise or rise.",
+     "An act of lifting or raising."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/cd/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-lift.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>l</b>ɪft/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-lift.wav"
+     }
+    ]
+   },
+   "ɹ": {
+    "word": "rift",
+    "pron": "rift",
+    "glosses": [
+     "A chasm or fissure.",
+     "To form a rift",
+     "To belch."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/bf/En-us-rift.oga"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>ɹ</b>ɪft/",
+    "credits": [
+     {
+      "author": "Paul2520",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-rift.oga"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": true,
    "l": {
     "word": "light",
     "pron": "light",
@@ -789,6 +1471,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "l": {
     "word": "light",
     "pron": "light",
@@ -845,6 +1528,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "l": {
     "word": "lighter",
     "pron": "lighter",
@@ -900,6 +1584,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "l": {
     "word": "lights",
     "pron": "lights",
@@ -956,6 +1641,121 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": false,
+   "l": {
+    "word": "lime",
+    "pron": "lime",
+    "glosses": [
+     "Any inorganic material containing calcium, usually calcium oxide or calcium hydroxide.",
+     "To treat with calcium hydroxide or calcium oxide.",
+     "A deciduous tree of the genus Tilia, especially Tilia × europaea"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/aa/LL-Q1860_%28eng%29-Wodencafe-lime.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>l</b>aɪm/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-lime.wav"
+     }
+    ]
+   },
+   "ɹ": {
+    "word": "rhyme",
+    "pron": "rhyme",
+    "glosses": [
+     "Rhyming verse.",
+     "To compose or treat in verse"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/91/En-us-rhyme.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>ɹ</b>aɪm/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-rhyme.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": false,
+   "l": {
+    "word": "lips",
+    "pron": "lips",
+    "glosses": [
+     "To kiss, to smooch.",
+     "plural of lip (Either of the two fleshy protrusions around the opening of the mouth.)",
+     "he/she/it form of lip (Either of the two fleshy protrusions around the opening of the mouth.)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/3f/En-us-lips.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>l</b>ɪps/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-lips.ogg"
+     }
+    ]
+   },
+   "ɹ": {
+    "word": "rips",
+    "pron": "rips",
+    "glosses": [
+     "plural of rip (To divide or separate the parts of, by cutting or tearing)",
+     "he/she/it form of rip (To divide or separate the parts of, by cutting or tearing)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/01/LL-Q1860_%28eng%29-Wodencafe-rips.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>ɹ</b>ɪps/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-rips.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": true,
    "l": {
     "word": "liver",
     "pron": "liver",
@@ -1013,6 +1813,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "l": {
     "word": "lo",
     "pron": "lo",
@@ -1070,6 +1871,62 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": false,
+   "l": {
+    "word": "lobe",
+    "pron": "lobe",
+    "glosses": [
+     "Any projection or division, especially one of a somewhat rounded form."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/1a/En-us-lobe.oga"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>l</b>oʊb/",
+    "credits": [
+     {
+      "author": "Paul2520",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-lobe.oga"
+     }
+    ]
+   },
+   "ɹ": {
+    "word": "robe",
+    "pron": "robe",
+    "glosses": [
+     "A long loose outer garment, often signifying honorary stature.",
+     "To clothe"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/ac/En-us-robe.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>ɹ</b>oʊb/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-robe.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": true,
    "l": {
     "word": "lock",
     "pron": "lock",
@@ -1127,6 +1984,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "l": {
     "word": "long",
     "pron": "long",
@@ -1184,6 +2042,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "l": {
     "word": "low",
     "pron": "low",
@@ -1239,8 +2098,120 @@
    "level": "beginner"
   },
   {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": false,
+   "l": {
+    "word": "lump",
+    "pron": "lump",
+    "glosses": [
+     "Something that protrudes, sticks out",
+     "To treat as a single unit"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7c/En-us-lump.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>l</b>ʌmp/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "Public domain",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-lump.ogg"
+     }
+    ]
+   },
+   "ɹ": {
+    "word": "rump",
+    "pron": "rump",
+    "glosses": [
+     "The hindquarters of a four-legged mammal, not including its legs",
+     "To turn one's back on, to show one's backside to"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/69/LL-Q1860_%28eng%29-Wodencafe-rump.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>ɹ</b>ʌmp/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-rump.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": false,
+   "l": {
+    "word": "lung",
+    "pron": "lung",
+    "glosses": [
+     "A biological organ of vertebrates that controls breathing and oxygenates the blood."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/4f/En-us-lung.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>l</b>ʌŋ/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-lung.ogg"
+     }
+    ]
+   },
+   "ɹ": {
+    "word": "rung",
+    "pron": "rung",
+    "glosses": [
+     "A crosspiece forming a step of a ladder",
+     "Of a pig",
+     "past participle of ring (A circumscribing object, circular and hollow)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b6/LL-Q1860_%28eng%29-Wodencafe-rung.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>ɹ</b>ʌŋ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-rung.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "l": {
     "word": "miller",
     "pron": "miller",
@@ -1295,6 +2266,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "l": {
     "word": "play",
     "pron": "play",
@@ -1350,6 +2322,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "l": {
     "word": "plays",
     "pron": "plays",
@@ -1401,6 +2374,63 @@
     ]
    },
    "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "l": {
+    "word": "plop",
+    "pron": "plop",
+    "glosses": [
+     "A sound or action like liquid hitting a hard surface, or an object falling into a body of water.",
+     "To make the sound of an object dropping into a body of liquid.",
+     "Indicating the sound of something plopping."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/da/En-us-plop.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/p<b>l</b>ɑp/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "Public domain",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-plop.ogg"
+     }
+    ]
+   },
+   "ɹ": {
+    "word": "prop",
+    "pron": "prop",
+    "glosses": [
+     "An object placed against or under another, to support it",
+     "To support or shore up something.",
+     "An item placed on a stage or set to create a scene or scenario in which actors perform."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/16/LL-Q1860_%28eng%29-Wodencafe-prop.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/p<b>ɹ</b>ɑp/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-prop.wav"
+     }
+    ]
+   },
+   "level": "advanced"
   }
  ]
 }

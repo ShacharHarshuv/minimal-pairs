@@ -9,6 +9,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɛ": {
     "word": "bear",
     "pron": "bear",
@@ -65,6 +66,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɛ": {
     "word": "beg",
     "pron": "beg",
@@ -122,6 +124,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɛ": {
     "word": "bell",
     "pron": "bell",
@@ -179,6 +182,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɛ": {
     "word": "bells",
     "pron": "bells",
@@ -235,6 +239,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɛ": {
     "word": "belly",
     "pron": "belly",
@@ -290,6 +295,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɛ": {
     "word": "belt",
     "pron": "belt",
@@ -345,6 +351,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɛ": {
     "word": "bet",
     "pron": "bet",
@@ -402,6 +409,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɛ": {
     "word": "better",
     "pron": "better",
@@ -459,6 +467,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɛ": {
     "word": "chair",
     "pron": "chair",
@@ -515,6 +524,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɛ": {
     "word": "check",
     "pron": "check",
@@ -572,6 +582,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɛ": {
     "word": "fair",
     "pron": "fair",
@@ -628,6 +639,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɛ": {
     "word": "fell",
     "pron": "fell",
@@ -685,6 +697,62 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": false,
+   "ɛ": {
+    "word": "fest",
+    "pron": "fest",
+    "glosses": [
+     "A gathering for a specified reason or occasion."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/1a/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-fest.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/f<b>ɛ</b>st/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-fest.wav"
+     }
+    ]
+   },
+   "ɪ": {
+    "word": "fist",
+    "pron": "fist",
+    "glosses": [
+     "A hand with the fingers clenched or curled inward.",
+     "To strike with the fist.",
+     "To break wind."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/2e/En-us-fist.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/f<b>ɪ</b>st/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "Public domain",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-fist.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "sameSpeaker": true,
    "ɛ": {
     "word": "head",
     "pron": "head",
@@ -740,6 +808,63 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": false,
+   "ɛ": {
+    "word": "heather",
+    "pron": "heather",
+    "glosses": [
+     "An evergreen plant, Calluna vulgaris",
+     "Of a purple colour with a tint of pink and blue."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d6/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-heather.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈh<b>ɛ</b>ðɚ/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-heather.wav"
+     }
+    ]
+   },
+   "ɪ": {
+    "word": "hither",
+    "pron": "hither",
+    "glosses": [
+     "over here",
+     "only used in the phrase hither and thither"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/1e/En-us-hither.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈh<b>ɪ</b>ðɚ/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-hither.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "sameSpeaker": true,
    "ɛ": {
     "word": "hell",
     "pron": "hell",
@@ -794,6 +919,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɛ": {
     "word": "left",
     "pron": "left",
@@ -850,6 +976,62 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": false,
+   "ɛ": {
+    "word": "lessen",
+    "pron": "lessen",
+    "glosses": [
+     "To make less"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d3/En-us-lessen.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈl<b>ɛ</b>sən/",
+    "credits": [
+     {
+      "author": "Paul2520",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-lessen.ogg"
+     }
+    ]
+   },
+   "ɪ": {
+    "word": "listen",
+    "pron": "listen",
+    "glosses": [
+     "To use one's sense of hearing and auditory cognition in an intentional way",
+     "An instance of listening."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b2/En-us-listen.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈl<b>ɪ</b>sən/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-listen.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "sameSpeaker": true,
    "ɛ": {
     "word": "lesson",
     "pron": "lesson",
@@ -905,6 +1087,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɛ": {
     "word": "mess",
     "pron": "mess",
@@ -962,6 +1145,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɛ": {
     "word": "neck",
     "pron": "neck",
@@ -1019,6 +1203,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɛ": {
     "word": "pen",
     "pron": "pen",
@@ -1076,6 +1261,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɛ": {
     "word": "red",
     "pron": "red",
@@ -1131,6 +1317,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɛ": {
     "word": "sense",
     "pron": "sense",
@@ -1187,6 +1374,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɛ": {
     "word": "set",
     "pron": "set",
@@ -1244,6 +1432,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɛ": {
     "word": "setting",
     "pron": "setting",
@@ -1301,6 +1490,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɛ": {
     "word": "slept",
     "pron": "slept",
@@ -1355,6 +1545,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ɛ": {
     "word": "tell",
     "pron": "tell",
@@ -1408,6 +1599,63 @@
     ]
    },
    "level": "beginner"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "ɛ": {
+    "word": "trek",
+    "pron": "trek",
+    "glosses": [
+     "A journey by ox wagon.",
+     "To make a slow or arduous journey."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/17/En-us-trek.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/tɹ<b>ɛ</b>k/",
+    "credits": [
+     {
+      "author": "Paul2520",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-trek.ogg"
+     }
+    ]
+   },
+   "ɪ": {
+    "word": "trick",
+    "pron": "trick",
+    "glosses": [
+     "Something designed to fool, dupe",
+     "To fool",
+     "Involving trickery or deception."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/ec/En-us-trick.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/tɹ<b>ɪ</b>k/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-trick.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
   }
  ]
 }

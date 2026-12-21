@@ -9,6 +9,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ʌ": {
     "word": "buddy",
     "pron": "buddy",
@@ -64,6 +65,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ʌ": {
     "word": "cub",
     "pron": "cub",
@@ -121,6 +123,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ʌ": {
     "word": "cut",
     "pron": "cut",
@@ -178,6 +181,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ʌ": {
     "word": "duck",
     "pron": "duck",
@@ -235,6 +239,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ʌ": {
     "word": "dull",
     "pron": "dull",
@@ -291,6 +296,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ʌ": {
     "word": "huh",
     "pron": "huh",
@@ -346,6 +352,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ʌ": {
     "word": "hut",
     "pron": "hut",
@@ -402,6 +409,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ʌ": {
     "word": "luck",
     "pron": "luck",
@@ -458,6 +466,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ʌ": {
     "word": "mum",
     "pron": "mum",
@@ -514,6 +523,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ʌ": {
     "word": "nut",
     "pron": "nut",
@@ -571,6 +581,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ʌ": {
     "word": "nut",
     "pron": "nut",
@@ -628,6 +639,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ʌ": {
     "word": "nuts",
     "pron": "nuts",
@@ -684,6 +696,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ʌ": {
     "word": "pup",
     "pron": "pup",
@@ -740,6 +753,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ʌ": {
     "word": "puppy",
     "pron": "puppy",
@@ -796,6 +810,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ʌ": {
     "word": "rub",
     "pron": "rub",
@@ -851,6 +866,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ʌ": {
     "word": "rubbed",
     "pron": "rubbed",
@@ -903,8 +919,66 @@
    "level": "advanced"
   },
   {
+   "position": 1,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "ʌ": {
+    "word": "rut",
+    "pron": "rut",
+    "glosses": [
+     "Sexual desire in any of many mammals, often specific to mating season",
+     "To be in the annual rut or mating season.",
+     "A furrow, groove"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c8/En-us-rut.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ɹ<b>ʌ</b>t/",
+    "credits": [
+     {
+      "author": "Paul2520",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-rut.ogg"
+     }
+    ]
+   },
+   "ɑ": {
+    "word": "rot",
+    "pron": "rot",
+    "glosses": [
+     "To suffer decomposition due to biological action, especially by fungi or bacteria.",
+     "The process of becoming rotten"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/04/En-us-rot.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ɹ<b>ɑ</b>t/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-rot.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ʌ": {
     "word": "shut",
     "pron": "shut",
@@ -962,6 +1036,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ʌ": {
     "word": "stuck",
     "pron": "stuck",
@@ -1018,6 +1093,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ʌ": {
     "word": "sub",
     "pron": "sub",
@@ -1075,6 +1151,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ʌ": {
     "word": "suck",
     "pron": "suck",
@@ -1131,6 +1208,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "ʌ": {
     "word": "uh",
     "pron": "uh",

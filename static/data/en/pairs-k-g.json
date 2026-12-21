@@ -9,6 +9,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "k": {
     "word": "back",
     "pron": "back",
@@ -63,8 +64,122 @@
    "level": "beginner"
   },
   {
+   "position": 3,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "k": {
+    "word": "burke",
+    "pron": "burke",
+    "glosses": [
+     "To murder by suffocation.",
+     "Alternative form of berk."
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/0b/En-us-burke.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/bɝ<b>k</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-burke.ogg"
+     }
+    ]
+   },
+   "ɡ": {
+    "word": "berg",
+    "pron": "berg",
+    "glosses": [
+     "An iceberg.",
+     "A mountain."
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/04/LL-Q1860_%28eng%29-Wodencafe-berg.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/bɝ<b>ɡ</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-berg.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": false,
+   "k": {
+    "word": "cab",
+    "pron": "cab",
+    "glosses": [
+     "A compartment at the front of a truck or train for the driver.",
+     "To travel by taxicab.",
+     "A former Hebrew unit of volume, about equal to 1.3 L as a dry measure or 1.25 L as a liquid measure."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/af/En-us-cab.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>k</b>æb/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-cab.ogg"
+     }
+    ]
+   },
+   "ɡ": {
+    "word": "gab",
+    "pron": "gab",
+    "glosses": [
+     "Idle chatter.",
+     "To talk or chatter a lot, usually on trivial subjects."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/ab/LL-Q1860_%28eng%29-Wodencafe-gab.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>ɡ</b>æb/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-gab.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": true,
    "k": {
     "word": "cage",
     "pron": "cage",
@@ -120,6 +235,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "k": {
     "word": "came",
     "pron": "came",
@@ -177,6 +293,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "k": {
     "word": "cane",
     "pron": "cane",
@@ -233,6 +350,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "k": {
     "word": "cap",
     "pron": "cap",
@@ -290,6 +408,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "k": {
     "word": "card",
     "pron": "card",
@@ -346,6 +465,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "k": {
     "word": "cave",
     "pron": "cave",
@@ -399,8 +519,67 @@
    "level": "intermediate"
   },
   {
+   "position": 3,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "k": {
+    "word": "chuck",
+    "pron": "chuck",
+    "glosses": [
+     "Meat from the shoulder of a cow or other animal.",
+     "To place in a chuck, or hold by means of a chuck",
+     "A clucking sound."
+    ],
+    "highlight": [
+     3,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/94/LL-Q1860_%28eng%29-Wodencafe-chuck.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/tʃʌ<b>k</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-chuck.wav"
+     }
+    ]
+   },
+   "ɡ": {
+    "word": "chug",
+    "pron": "chug",
+    "glosses": [
+     "A dull, fairly quick explosive or percussive sound",
+     "To make dull explosive sounds.",
+     "A dog that is a cross between a pug and a chihuahua."
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/6a/En-us-chug.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/tʃʌ<b>ɡ</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-chug.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "k": {
     "word": "class",
     "pron": "class",
@@ -457,6 +636,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "k": {
     "word": "coal",
     "pron": "coal",
@@ -513,6 +693,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "k": {
     "word": "coast",
     "pron": "coast",
@@ -569,6 +750,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "k": {
     "word": "coat",
     "pron": "coat",
@@ -625,6 +807,118 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": false,
+   "k": {
+    "word": "coats",
+    "pron": "coats",
+    "glosses": [
+     "plural of coat (An outer garment covering the upper torso and arms.)",
+     "he/she/it form of coat (An outer garment covering the upper torso and arms.)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/30/En-us-coats.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>k</b>oʊts/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-coats.ogg"
+     }
+    ]
+   },
+   "ɡ": {
+    "word": "goats",
+    "pron": "goats",
+    "glosses": [
+     "plural of goat (Any ruminant of the genus Capra.)",
+     "he/she/it form of goat (Any ruminant of the genus Capra.)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/9f/En-us-goats.oga"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>ɡ</b>oʊts/",
+    "credits": [
+     {
+      "author": "Paul2520",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-goats.oga"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": false,
+   "k": {
+    "word": "coin",
+    "pron": "coin",
+    "glosses": [
+     "A piece of currency, usually metallic and in the shape of a disc",
+     "To make of a definite fineness, and convert into coins"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b5/En-us-coin.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>k</b>ɔɪn/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-coin.ogg"
+     }
+    ]
+   },
+   "ɡ": {
+    "word": "goin",
+    "pron": "goin",
+    "glosses": [
+     "Pronunciation spelling of going."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d2/LL-Q1860_%28eng%29-Wodencafe-goin.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ɡ</b>ɔɪn/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-goin.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": true,
    "k": {
     "word": "cold",
     "pron": "cold",
@@ -682,6 +976,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "k": {
     "word": "come",
     "pron": "come",
@@ -738,6 +1033,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "k": {
     "word": "crab",
     "pron": "crab",
@@ -795,6 +1091,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "k": {
     "word": "crane",
     "pron": "crane",
@@ -852,6 +1149,119 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": false,
+   "k": {
+    "word": "creak",
+    "pron": "creak",
+    "glosses": [
+     "The sound produced by anything that creaks",
+     "To make a prolonged sharp grating or squeaking sound, as by the friction of hard substances."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5c/LL-Q1860_%28eng%29-Wodencafe-creak.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>k</b>ɹik/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-creak.wav"
+     }
+    ]
+   },
+   "ɡ": {
+    "word": "greek",
+    "pron": "greek",
+    "glosses": [
+     "Alternative letter-case form of Greek.",
+     "To display a placeholder, especially to optimize speed in displaying text that would be too small to read."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b2/LL-Q1860_%28eng%29-Flame%2C_not_lame-greek.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>ɡ</b>ɹik/",
+    "credits": [
+     {
+      "author": "Flame, not lame",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Flame,_not_lame-greek.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": false,
+   "k": {
+    "word": "crease",
+    "pron": "crease",
+    "glosses": [
+     "A line or mark made by folding or doubling any pliable substance",
+     "To make a crease in"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f2/LL-Q1860_%28eng%29-Wodencafe-crease.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>k</b>ɹis/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-crease.wav"
+     }
+    ]
+   },
+   "ɡ": {
+    "word": "grease",
+    "pron": "grease",
+    "glosses": [
+     "Animal fat in a melted or soft state.",
+     "To put grease or fat on something, especially in order to lubricate."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a3/En-us-grease.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>ɡ</b>ɹis/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-grease.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": true,
    "k": {
     "word": "crew",
     "pron": "crew",
@@ -907,6 +1317,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "k": {
     "word": "crow",
     "pron": "crow",
@@ -963,6 +1374,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "k": {
     "word": "crowned",
     "pron": "crowned",
@@ -1019,6 +1431,62 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": false,
+   "k": {
+    "word": "crypt",
+    "pron": "crypt",
+    "glosses": [
+     "An underground vault."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/08/LL-Q1860_%28eng%29-Wodencafe-crypt.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>k</b>ɹɪpt/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-crypt.wav"
+     }
+    ]
+   },
+   "ɡ": {
+    "word": "gripped",
+    "pron": "gripped",
+    "glosses": [
+     "excited",
+     "past participle of grip (To take hold, particularly with the hand.)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d3/En-us-gripped.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>ɡ</b>ɹɪpt/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-gripped.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": true,
    "k": {
     "word": "curl",
     "pron": "curl",
@@ -1074,6 +1542,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "k": {
     "word": "cut",
     "pron": "cut",
@@ -1129,8 +1598,123 @@
    "level": "intermediate"
   },
   {
+   "position": 2,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "k": {
+    "word": "duck",
+    "pron": "duck",
+    "glosses": [
+     "To quickly lower, often in order to prevent it from being struck by something.",
+     "A cave passage containing water with low, or no",
+     "Any of certain aquatic birds of the family Anatidae, having a flat bill and webbed feet"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5b/En-us-duck.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/dʌ<b>k</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-duck.ogg"
+     }
+    ]
+   },
+   "ɡ": {
+    "word": "dug",
+    "pron": "dug",
+    "glosses": [
+     "A mammary gland on a domestic mammal with more than two breasts, mostly used to refer to the nipples of non-ruminants and non-primates.",
+     "Pronunciation spelling of dog.",
+     "past participle of dig (To move hard-packed earth out of the way, especially downward to make a hole with a shovel. Or to drill)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/43/LL-Q1860_%28eng%29-Wodencafe-dug.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/dʌ<b>ɡ</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-dug.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": false,
+   "k": {
+    "word": "kai",
+    "pron": "kai",
+    "glosses": [
+     "Food."
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c5/En-us-Kai.oga"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>k</b>aɪ/",
+    "credits": [
+     {
+      "author": "Paul2520",
+      "license": "CC BY 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-Kai.oga"
+     }
+    ]
+   },
+   "ɡ": {
+    "word": "guy",
+    "pron": "guy",
+    "glosses": [
+     "An effigy of a man burned on a bonfire on the anniversary of the Gunpowder Plot.",
+     "To exhibit an effigy of Guy Fawkes around the 5th November.",
+     "A support rope or cable used to aid in hoisting or lowering."
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7b/LL-Q1860_%28eng%29-Wodencafe-guy.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ɡ</b>aɪ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-guy.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": true,
    "k": {
     "word": "kay",
     "pron": "kay",
@@ -1187,6 +1771,61 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": false,
+   "k": {
+    "word": "kiddie",
+    "pron": "kiddie",
+    "glosses": [
+     "A child."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5f/LL-Q1860_%28eng%29-Flame%2C_not_lame-kiddie.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈ<b>k</b>ɪdi/",
+    "credits": [
+     {
+      "author": "Flame, not lame",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Flame,_not_lame-kiddie.wav"
+     }
+    ]
+   },
+   "ɡ": {
+    "word": "giddy",
+    "pron": "giddy",
+    "glosses": [
+     "Feeling a sense of spinning in the head, causing a perception of unsteadiness and being about to fall down"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/05/En-us-giddy.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈ<b>ɡ</b>ɪdi/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-giddy.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": true,
    "k": {
     "word": "kit",
     "pron": "kit",
@@ -1244,6 +1883,121 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": false,
+   "k": {
+    "word": "peck",
+    "pron": "peck",
+    "glosses": [
+     "To strike or pierce with the beak or bill.",
+     "An act of striking with a beak.",
+     "One quarter of a bushel"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/64/LL-Q1860_%28eng%29-Wodencafe-peck.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/pɛ<b>k</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-peck.wav"
+     }
+    ]
+   },
+   "ɡ": {
+    "word": "peg",
+    "pron": "peg",
+    "glosses": [
+     "A cylindrical wooden or metal object used to fasten or as a bearing between objects.",
+     "To fasten using a peg."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/28/En-us-peg.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/pɛ<b>ɡ</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-peg.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "k": {
+    "word": "pic",
+    "pron": "pic",
+    "glosses": [
+     "A picture, especially a photographic image.",
+     "A Turkish cloth measure, varying from 18 to 28 inches."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8a/En-us-pic.oga"
+    ],
+    "level": "advanced",
+    "ipa": "/pɪ<b>k</b>/",
+    "credits": [
+     {
+      "author": "Paul2520",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-pic.oga"
+     }
+    ]
+   },
+   "ɡ": {
+    "word": "pig",
+    "pron": "pig",
+    "glosses": [
+     "Any of several mammalian species of the family Suidae, having cloven hooves",
+     "To give birth.",
+     "An earthenware pot or jar"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/4d/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-pig.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/pɪ<b>ɡ</b>/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-pig.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "sameSpeaker": true,
    "k": {
     "word": "pick",
     "pron": "pick",
@@ -1300,6 +2054,7 @@
   {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "k": {
     "word": "pluck",
     "pron": "pluck",
@@ -1355,6 +2110,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "k": {
     "word": "rack",
     "pron": "rack",
@@ -1407,6 +2163,176 @@
     ]
    },
    "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "k": {
+    "word": "sack",
+    "pron": "sack",
+    "glosses": [
+     "A bag",
+     "To put in a sack or sacks.",
+     "Alternative spelling of sac."
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/06/En-us-sack.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/sæ<b>k</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-sack.ogg"
+     }
+    ]
+   },
+   "ɡ": {
+    "word": "sag",
+    "pron": "sag",
+    "glosses": [
+     "The state of sinking or bending",
+     "To sink, in the middle",
+     "Alternative form of saag."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/56/LL-Q1860_%28eng%29-Wodencafe-sag.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/sæ<b>ɡ</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-sag.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "k": {
+    "word": "vicar",
+    "pron": "vicar",
+    "glosses": [
+     "In the Church of England, the priest of a parish"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/22/LL-Q1860_%28eng%29-Wodencafe-vicar.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈvɪ<b>k</b>ɚ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-vicar.wav"
+     }
+    ]
+   },
+   "ɡ": {
+    "word": "vigor",
+    "pron": "vigor",
+    "glosses": [
+     "Alternative form of vigour."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/82/En-us-vigor.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈvɪ<b>ɡ</b>ɚ/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-vigor.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "k": {
+    "word": "wick",
+    "pron": "wick",
+    "glosses": [
+     "A braid or bundle of fibre or other porous material in a candle, kerosene heater",
+     "Of a material",
+     "A hamlet or village"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/0e/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-wick.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/wɪ<b>k</b>/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-wick.wav"
+     }
+    ]
+   },
+   "ɡ": {
+    "word": "wig",
+    "pron": "wig",
+    "glosses": [
+     "A head of real or synthetic hair worn on the head to disguise baldness, for cultural or religious reasons",
+     "To put on a wig",
+     "An expression of shock."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/20/LL-Q1860_%28eng%29-Wodencafe-wig.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/wɪ<b>ɡ</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-wig.wav"
+     }
+    ]
+   },
+   "level": "advanced"
   }
  ]
 }

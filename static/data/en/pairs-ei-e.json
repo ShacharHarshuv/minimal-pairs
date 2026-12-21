@@ -9,6 +9,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "eɪ": {
     "word": "age",
     "pron": "age",
@@ -64,6 +65,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "eɪ": {
     "word": "aim",
     "pron": "aim",
@@ -121,6 +123,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "eɪ": {
     "word": "bailey",
     "pron": "bailey",
@@ -175,6 +178,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "eɪ": {
     "word": "bait",
     "pron": "bait",
@@ -232,6 +236,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "eɪ": {
     "word": "based",
     "pron": "based",
@@ -289,6 +294,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "eɪ": {
     "word": "date",
     "pron": "date",
@@ -344,6 +350,63 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": false,
+   "eɪ": {
+    "word": "faced",
+    "pron": "faced",
+    "glosses": [
+     "Having a specified type or number of faces.",
+     "drunk",
+     "past participle of face (The front part of the head of a human or other animal, featuring the eyes)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/ef/En-us-faced.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/f<b>eɪ</b>st/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-faced.ogg"
+     }
+    ]
+   },
+   "ɛ": {
+    "word": "fest",
+    "pron": "fest",
+    "glosses": [
+     "A gathering for a specified reason or occasion."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/1a/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-fest.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/f<b>ɛ</b>st/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-fest.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "sameSpeaker": true,
    "eɪ": {
     "word": "fail",
     "pron": "fail",
@@ -401,6 +464,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "eɪ": {
     "word": "hail",
     "pron": "hail",
@@ -456,6 +520,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "eɪ": {
     "word": "haven",
     "pron": "haven",
@@ -510,6 +575,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "eɪ": {
     "word": "hey",
     "pron": "hey",
@@ -565,6 +631,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "eɪ": {
     "word": "laid",
     "pron": "laid",
@@ -620,6 +687,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "eɪ": {
     "word": "late",
     "pron": "late",
@@ -677,6 +745,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "eɪ": {
     "word": "later",
     "pron": "later",
@@ -733,6 +802,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "eɪ": {
     "word": "main",
     "pron": "main",
@@ -788,6 +858,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "eɪ": {
     "word": "mate",
     "pron": "mate",
@@ -843,6 +914,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "eɪ": {
     "word": "pain",
     "pron": "pain",
@@ -899,6 +971,64 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": false,
+   "eɪ": {
+    "word": "papers",
+    "pron": "papers",
+    "glosses": [
+     "Official documents or identification, as a passport.",
+     "plural of paper (A sheet material typically used for writing on or printing on, usually made by draining cellulose fibres from a suspension in water.)",
+     "he/she/it form of paper (A sheet material typically used for writing on or printing on, usually made by draining cellulose fibres from a suspension in water.)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/18/En-us-papers.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈp<b>eɪ</b>pɚz/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-papers.ogg"
+     }
+    ]
+   },
+   "ɛ": {
+    "word": "peppers",
+    "pron": "peppers",
+    "glosses": [
+     "plural of pepper (A plant of the family Piperaceae.)",
+     "he/she/it form of pepper (A plant of the family Piperaceae.)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/40/En-us-peppers.oga"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈp<b>ɛ</b>pɚz/",
+    "credits": [
+     {
+      "author": "Paul2520",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-peppers.oga"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "sameSpeaker": true,
    "eɪ": {
     "word": "raid",
     "pron": "raid",
@@ -955,6 +1085,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "eɪ": {
     "word": "sail",
     "pron": "sail",
@@ -1010,6 +1141,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "eɪ": {
     "word": "saint",
     "pron": "saint",
@@ -1065,6 +1197,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "eɪ": {
     "word": "sale",
     "pron": "sale",
@@ -1119,6 +1252,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "eɪ": {
     "word": "tail",
     "pron": "tail",
@@ -1176,6 +1310,62 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": false,
+   "eɪ": {
+    "word": "takes",
+    "pron": "takes",
+    "glosses": [
+     "he/she/it form of take (To get into one's hands, possession)",
+     "plural of take (To get into one's hands, possession)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/36/En-us-takes.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/t<b>eɪ</b>ks/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-takes.ogg"
+     }
+    ]
+   },
+   "ɛ": {
+    "word": "tex",
+    "pron": "tex",
+    "glosses": [
+     "A milligram per meter, a unit of linear mass density for thread or fiber."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/0a/En-us-TeX.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/t<b>ɛ</b>ks/",
+    "credits": [
+     {
+      "author": "Paul2520",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-TeX.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "sameSpeaker": true,
    "eɪ": {
     "word": "taste",
     "pron": "taste",
@@ -1232,6 +1422,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "eɪ": {
     "word": "wait",
     "pron": "wait",
@@ -1289,6 +1480,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "eɪ": {
     "word": "waste",
     "pron": "waste",
@@ -1346,6 +1538,7 @@
   {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "eɪ": {
     "word": "weight",
     "pron": "weight",

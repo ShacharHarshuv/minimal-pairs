@@ -9,6 +9,7 @@
   {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "θ": {
     "word": "faith",
     "pron": "faith",
@@ -64,6 +65,7 @@
   {
    "position": 4,
    "wordInitial": false,
+   "sameSpeaker": true,
    "θ": {
     "word": "fourth",
     "pron": "fourth",
@@ -120,6 +122,7 @@
   {
    "position": 4,
    "wordInitial": false,
+   "sameSpeaker": true,
    "θ": {
     "word": "growth",
     "pron": "growth",
@@ -175,6 +178,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "θ": {
     "word": "math",
     "pron": "math",
@@ -232,6 +236,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "θ": {
     "word": "moth",
     "pron": "moth",
@@ -289,6 +294,7 @@
   {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "θ": {
     "word": "mouth",
     "pron": "mouth",
@@ -344,6 +350,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "θ": {
     "word": "myth",
     "pron": "myth",
@@ -399,6 +406,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "θ": {
     "word": "path",
     "pron": "path",
@@ -456,6 +464,7 @@
   {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "θ": {
     "word": "tenth",
     "pron": "tenth",
@@ -513,6 +522,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "θ": {
     "word": "thank",
     "pron": "thank",
@@ -566,6 +576,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "θ": {
     "word": "thaw",
     "pron": "thaw",
@@ -622,6 +633,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "θ": {
     "word": "theme",
     "pron": "theme",
@@ -676,6 +688,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "θ": {
     "word": "thick",
     "pron": "thick",
@@ -733,6 +746,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "θ": {
     "word": "thigh",
     "pron": "thigh",
@@ -788,6 +802,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "θ": {
     "word": "thighs",
     "pron": "thighs",
@@ -842,6 +857,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "θ": {
     "word": "thighs",
     "pron": "thighs",
@@ -897,6 +913,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "θ": {
     "word": "thing",
     "pron": "thing",
@@ -951,6 +968,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "θ": {
     "word": "things",
     "pron": "things",
@@ -1007,6 +1025,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "θ": {
     "word": "think",
     "pron": "think",
@@ -1063,6 +1082,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "θ": {
     "word": "thought",
     "pron": "thought",
@@ -1117,6 +1137,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "θ": {
     "word": "thumb",
     "pron": "thumb",
@@ -1173,6 +1194,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "θ": {
     "word": "thumb",
     "pron": "thumb",
@@ -1228,6 +1250,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "θ": {
     "word": "thumbs",
     "pron": "thumbs",
@@ -1283,6 +1306,7 @@
   {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "θ": {
     "word": "truth",
     "pron": "truth",
@@ -1338,6 +1362,7 @@
   {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "θ": {
     "word": "worth",
     "pron": "worth",

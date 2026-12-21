@@ -9,6 +9,7 @@
   {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ʃ": {
     "word": "clash",
     "pron": "clash",
@@ -63,8 +64,122 @@
    "level": "advanced"
   },
   {
+   "position": 2,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "ʃ": {
+    "word": "fashioned",
+    "pron": "fashioned",
+    "glosses": [
+     "Having a specified fashion or style",
+     "past participle of fashion (A current trend, favored for frivolous rather than practical)"
+    ],
+    "highlight": [
+     2,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/47/LL-Q1860_%28eng%29-Wodencafe-fashioned.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈfæ<b>ʃ</b>ənd/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-fashioned.wav"
+     }
+    ]
+   },
+   "s": {
+    "word": "fastened",
+    "pron": "fastened",
+    "glosses": [
+     "past participle of fasten (To attach or connect in a secure manner.)"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/3e/En-us-fastened.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈfæ<b>s</b>ənd/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-fastened.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "ʃ": {
+    "word": "gash",
+    "pron": "gash",
+    "glosses": [
+     "A deep cut.",
+     "To make a deep, long cut",
+     "Rubbish, particularly on board a ship or aircraft."
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/25/En-us-gash.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ɡæ<b>ʃ</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-gash.ogg"
+     }
+    ]
+   },
+   "s": {
+    "word": "gas",
+    "pron": "gas",
+    "glosses": [
+     "Matter in an intermediate state between liquid and plasma that can be contained only if it is fully surrounded by a solid",
+     "To attack or kill with poison gas.",
+     "Gasoline, a light derivative of petroleum used as fuel."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/13/LL-Q1860_%28eng%29-Wodencafe-gas.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ɡæ<b>s</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-gas.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ʃ": {
     "word": "leash",
     "pron": "leash",
@@ -118,8 +233,66 @@
    "level": "intermediate"
   },
   {
+   "position": 3,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "ʃ": {
+    "word": "partial",
+    "pron": "partial",
+    "glosses": [
+     "Existing as a part or portion",
+     "A partial derivative",
+     "To take the partial regression coefficient."
+    ],
+    "highlight": [
+     3,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b9/LL-Q1860_%28eng%29-NaomiAmethyst-partial.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈpɑɹ<b>ʃ</b>əl/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-NaomiAmethyst-partial.wav"
+     }
+    ]
+   },
+   "s": {
+    "word": "parcel",
+    "pron": "parcel",
+    "glosses": [
+     "A package wrapped, as for shipment or transport.",
+     "To wrap something up into the form of a package."
+    ],
+    "highlight": [
+     3,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/19/En-us-parcel.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈpɑɹ<b>s</b>əl/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-parcel.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ʃ": {
     "word": "rushed",
     "pron": "rushed",
@@ -175,6 +348,65 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": false,
+   "ʃ": {
+    "word": "shack",
+    "pron": "shack",
+    "glosses": [
+     "A crude, roughly built hut or cabin.",
+     "To live",
+     "Bait that can be picked up at sea."
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/96/LL-Q1860_%28eng%29-Wodencafe-shack.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>ʃ</b>æk/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-shack.wav"
+     }
+    ]
+   },
+   "s": {
+    "word": "sack",
+    "pron": "sack",
+    "glosses": [
+     "A bag",
+     "To put in a sack or sacks.",
+     "Alternative spelling of sac."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/06/En-us-sack.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>s</b>æk/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-sack.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": true,
    "ʃ": {
     "word": "shake",
     "pron": "shake",
@@ -230,6 +462,119 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": false,
+   "ʃ": {
+    "word": "shale",
+    "pron": "shale",
+    "glosses": [
+     "A shell, scale or husk",
+     "To take off the shell or coat of."
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/3c/LL-Q1860_%28eng%29-Wodencafe-shale.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>ʃ</b>eɪl/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-shale.wav"
+     }
+    ]
+   },
+   "s": {
+    "word": "sale",
+    "pron": "sale",
+    "glosses": [
+     "An exchange of goods or services for currency or credit."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5b/En-us-sale.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>s</b>eɪl/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-sale.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": false,
+   "ʃ": {
+    "word": "sham",
+    "pron": "sham",
+    "glosses": [
+     "Intended to deceive",
+     "A fake",
+     "To deceive, cheat"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a7/En-us-sham.oga"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>ʃ</b>æm/",
+    "credits": [
+     {
+      "author": "Paul2520",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-sham.oga"
+     }
+    ]
+   },
+   "s": {
+    "word": "sam",
+    "pron": "sam",
+    "glosses": [
+     "Half-heated.",
+     "Federal narcotics agent."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/ec/LL-Q1860_%28eng%29-Wodencafe-sam.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>s</b>æm/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-sam.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": true,
    "ʃ": {
     "word": "shame",
     "pron": "shame",
@@ -287,6 +632,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "ʃ": {
     "word": "shave",
     "pron": "shave",
@@ -343,6 +689,64 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": false,
+   "ʃ": {
+    "word": "shaw",
+    "pron": "shaw",
+    "glosses": [
+     "The leaves and tops of vegetables, especially potatoes and turnips.",
+     "A kind of battle cry or warning."
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/63/LL-Q1860_%28eng%29-Flame%2C_not_lame-shaw.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>ʃ</b>ɔ/",
+    "credits": [
+     {
+      "author": "Flame, not lame",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Flame,_not_lame-shaw.wav"
+     }
+    ]
+   },
+   "s": {
+    "word": "saw",
+    "pron": "saw",
+    "glosses": [
+     "Such a tool with a toothed blade.",
+     "To cut with a saw.",
+     "past tense of see (To perceive or detect someone or something with the eyes, or as if by sight.)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/54/LL-Q1860_%28eng%29-Wodencafe-saw.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>s</b>ɔ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-saw.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": true,
    "ʃ": {
     "word": "she",
     "pron": "she",
@@ -400,6 +804,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "ʃ": {
     "word": "she",
     "pron": "she",
@@ -455,6 +860,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "ʃ": {
     "word": "shed",
     "pron": "shed",
@@ -511,6 +917,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "ʃ": {
     "word": "sheet",
     "pron": "sheet",
@@ -567,6 +974,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "ʃ": {
     "word": "sheets",
     "pron": "sheets",
@@ -623,6 +1031,62 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": false,
+   "ʃ": {
+    "word": "sheik",
+    "pron": "sheik",
+    "glosses": [
+     "Alternative form of sheikh."
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/21/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-sheik.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>ʃ</b>ik/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-sheik.wav"
+     }
+    ]
+   },
+   "s": {
+    "word": "seek",
+    "pron": "seek",
+    "glosses": [
+     "To try to find",
+     "The operation of navigating through a stream."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/6f/En-us-seek.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>s</b>ik/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-seek.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": true,
    "ʃ": {
     "word": "shelf",
     "pron": "shelf",
@@ -680,6 +1144,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "ʃ": {
     "word": "shell",
     "pron": "shell",
@@ -735,6 +1200,118 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": false,
+   "ʃ": {
+    "word": "shell",
+    "pron": "shell",
+    "glosses": [
+     "The calcareous or chitinous external covering of mollusks, crustaceans",
+     "To remove the outer covering or shell of something."
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/73/En-us-shell.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>ʃ</b>ɛl/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-shell.ogg"
+     }
+    ]
+   },
+   "s": {
+    "word": "cell",
+    "pron": "cell",
+    "glosses": [
+     "A single-room dwelling for a hermit.",
+     "To place or enclose in a cell.",
+     "A cellular phone."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/70/LL-Q1860_%28eng%29-Wodencafe-cell.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>s</b>ɛl/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-cell.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": false,
+   "ʃ": {
+    "word": "shellfish",
+    "pron": "shellfish",
+    "glosses": [
+     "A fisheries and colloquial term for an aquatic invertebrate having an inner or outer shell, such as a mollusc or crustacean"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c3/LL-Q1860_%28eng%29-Wodencafe-shellfish.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈ<b>ʃ</b>ɛlfɪʃ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-shellfish.wav"
+     }
+    ]
+   },
+   "s": {
+    "word": "selfish",
+    "pron": "selfish",
+    "glosses": [
+     "Holding one's own self-interest as the standard for decision making."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/cc/En-us-selfish.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>s</b>ɛlfɪʃ/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-selfish.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": true,
    "ʃ": {
     "word": "shine",
     "pron": "shine",
@@ -791,6 +1368,63 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": false,
+   "ʃ": {
+    "word": "shines",
+    "pron": "shines",
+    "glosses": [
+     "he/she/it form of shine (To emit or reflect light so as to glow.)",
+     "plural of shine (To emit or reflect light so as to glow.)"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/78/LL-Q1860_%28eng%29-Wodencafe-shines.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>ʃ</b>aɪnz/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-shines.wav"
+     }
+    ]
+   },
+   "s": {
+    "word": "signs",
+    "pron": "signs",
+    "glosses": [
+     "plural of sign (A visible fact that shows that something exists or may happen.)",
+     "he/she/it form of sign (A visible fact that shows that something exists or may happen.)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/ab/En-us-signs.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>s</b>aɪnz/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-signs.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": true,
    "ʃ": {
     "word": "shining",
     "pron": "shining",
@@ -847,6 +1481,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "ʃ": {
     "word": "shock",
     "pron": "shock",
@@ -904,6 +1539,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "ʃ": {
     "word": "shoe",
     "pron": "shoe",
@@ -958,6 +1594,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "ʃ": {
     "word": "shoot",
     "pron": "shoot",
@@ -1014,6 +1651,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "ʃ": {
     "word": "shoots",
     "pron": "shoots",
@@ -1070,6 +1708,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "ʃ": {
     "word": "shore",
     "pron": "shore",
@@ -1127,6 +1766,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "ʃ": {
     "word": "short",
     "pron": "short",
@@ -1183,6 +1823,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "ʃ": {
     "word": "show",
     "pron": "show",
@@ -1240,6 +1881,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "ʃ": {
     "word": "show",
     "pron": "show",
@@ -1296,6 +1938,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "ʃ": {
     "word": "showing",
     "pron": "showing",
@@ -1351,6 +1994,64 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": false,
+   "ʃ": {
+    "word": "shuttle",
+    "pron": "shuttle",
+    "glosses": [
+     "A tool used to carry the woof back and forth between the warp threads on a loom.",
+     "To go or send back and forth between two places."
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a1/LL-Q1860_%28eng%29-Wodencafe-shuttle.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>ʃ</b>ʌtəl/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-shuttle.wav"
+     }
+    ]
+   },
+   "s": {
+    "word": "subtle",
+    "pron": "subtle",
+    "glosses": [
+     "Of an action or movement",
+     "People or things that are subtle as a class.",
+     "To make subtle."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/20/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-subtle.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>s</b>ʌtəl/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-subtle.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": true,
    "ʃ": {
     "word": "shy",
     "pron": "shy",

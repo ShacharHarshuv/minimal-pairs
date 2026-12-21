@@ -9,6 +9,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "θ": {
     "word": "bath",
     "pron": "bath",
@@ -64,8 +65,121 @@
    "level": "intermediate"
   },
   {
+   "position": 3,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "θ": {
+    "word": "booth",
+    "pron": "booth",
+    "glosses": [
+     "A small stall for the display and sale of goods."
+    ],
+    "highlight": [
+     3,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/57/LL-Q1860_%28eng%29-Wodencafe-booth.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/bu<b>θ</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-booth.wav"
+     }
+    ]
+   },
+   "t": {
+    "word": "boot",
+    "pron": "boot",
+    "glosses": [
+     "A heavy shoe that covers part of the leg.",
+     "To kick.",
+     "Profit, plunder."
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/80/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-boot.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/bu<b>t</b>/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-boot.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "θ": {
+    "word": "booths",
+    "pron": "booths",
+    "glosses": [
+     "plural of booth (A small stall for the display and sale of goods.)"
+    ],
+    "highlight": [
+     3,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b3/LL-Q1860_%28eng%29-Wodencafe-booths.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/bu<b>θ</b>s/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-booths.wav"
+     }
+    ]
+   },
+   "t": {
+    "word": "boots",
+    "pron": "boots",
+    "glosses": [
+     "A condom.",
+     "The ship in a fleet having the most junior captain.",
+     "Used as an intensifier"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/2e/En-us-boots.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/bu<b>t</b>s/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-boots.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "θ": {
     "word": "both",
     "pron": "both",
@@ -122,6 +236,7 @@
   {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "θ": {
     "word": "broth",
     "pron": "broth",
@@ -175,6 +290,7 @@
   {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "θ": {
     "word": "death",
     "pron": "death",
@@ -228,6 +344,7 @@
   {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "θ": {
     "word": "faith",
     "pron": "faith",
@@ -282,6 +399,7 @@
   {
    "position": 4,
    "wordInitial": false,
+   "sameSpeaker": true,
    "θ": {
     "word": "fourth",
     "pron": "fourth",
@@ -337,6 +455,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "θ": {
     "word": "hath",
     "pron": "hath",
@@ -391,6 +510,7 @@
   {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "θ": {
     "word": "heath",
     "pron": "heath",
@@ -445,6 +565,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "θ": {
     "word": "math",
     "pron": "math",
@@ -502,6 +623,64 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": false,
+   "θ": {
+    "word": "math",
+    "pron": "math",
+    "glosses": [
+     "Clipping of mathematics.",
+     "To perform mathematical calculations or mathematical analysis",
+     "Clipping of matha."
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d8/En-us-math.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/mæ<b>θ</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-math.ogg"
+     }
+    ]
+   },
+   "t": {
+    "word": "matt",
+    "pron": "matt",
+    "glosses": [
+     "Alternative spelling of matte.",
+     "Alternative form of matte."
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d5/LL-Q1860_%28eng%29-Wodencafe-matt.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/mæ<b>t</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-matt.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "sameSpeaker": true,
    "θ": {
     "word": "path",
     "pron": "path",
@@ -559,6 +738,7 @@
   {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "θ": {
     "word": "tenth",
     "pron": "tenth",
@@ -616,6 +796,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "θ": {
     "word": "thank",
     "pron": "thank",
@@ -671,6 +852,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "θ": {
     "word": "thanks",
     "pron": "thanks",
@@ -728,6 +910,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "θ": {
     "word": "theme",
     "pron": "theme",
@@ -784,6 +967,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "θ": {
     "word": "thick",
     "pron": "thick",
@@ -841,6 +1025,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "θ": {
     "word": "thigh",
     "pron": "thigh",
@@ -895,6 +1080,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "θ": {
     "word": "thin",
     "pron": "thin",
@@ -952,6 +1138,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "θ": {
     "word": "thorn",
     "pron": "thorn",
@@ -1007,6 +1194,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "θ": {
     "word": "thought",
     "pron": "thought",
@@ -1061,6 +1249,120 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": false,
+   "θ": {
+    "word": "thread",
+    "pron": "thread",
+    "glosses": [
+     "A cord formed by spinning or twisting together textile fibers or filaments into one or more continuous strands, typically used in needlework.",
+     "To pass a thread through the eye of a needle."
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/dd/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-thread.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>θ</b>ɹɛd/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-thread.wav"
+     }
+    ]
+   },
+   "t": {
+    "word": "tread",
+    "pron": "tread",
+    "glosses": [
+     "To step or walk",
+     "A step taken with the foot."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/4f/LL-Q1860_%28eng%29-Wodencafe-tread.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>t</b>ɹɛd/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-tread.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": false,
+   "θ": {
+    "word": "threads",
+    "pron": "threads",
+    "glosses": [
+     "Clothes, clothing.",
+     "plural of thread (A cord formed by spinning or twisting together textile fibers or filaments into one or more continuous strands, typically used in needlework.)",
+     "he/she/it form of thread (A cord formed by spinning or twisting together textile fibers or filaments into one or more continuous strands, typically used in needlework.)"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/00/En-us-threads.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>θ</b>ɹɛdz/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-threads.ogg"
+     }
+    ]
+   },
+   "t": {
+    "word": "treads",
+    "pron": "treads",
+    "glosses": [
+     "plural of tread (To step or walk)",
+     "he/she/it form of tread (To step or walk)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b8/LL-Q1860_%28eng%29-Wodencafe-treads.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>t</b>ɹɛdz/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-treads.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": true,
    "θ": {
     "word": "three",
     "pron": "three",
@@ -1117,6 +1419,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "θ": {
     "word": "threw",
     "pron": "threw",
@@ -1172,6 +1475,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "θ": {
     "word": "through",
     "pron": "through",
@@ -1229,6 +1533,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "θ": {
     "word": "thrust",
     "pron": "thrust",
@@ -1285,6 +1590,7 @@
   {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "θ": {
     "word": "tooth",
     "pron": "tooth",
@@ -1341,6 +1647,7 @@
   {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "θ": {
     "word": "wrath",
     "pron": "wrath",

@@ -9,6 +9,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "p": {
     "word": "cap",
     "pron": "cap",
@@ -64,8 +65,290 @@
    "level": "intermediate"
   },
   {
+   "position": 3,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "p": {
+    "word": "crap",
+    "pron": "crap",
+    "glosses": [
+     "A losing throw of 2, 3"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/4a/LL-Q1860_%28eng%29-Wodencafe-crap.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/kɹæ<b>p</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-crap.wav"
+     }
+    ]
+   },
+   "b": {
+    "word": "crab",
+    "pron": "crab",
+    "glosses": [
+     "Any crustacean of the infraorder Brachyura, having five pairs of legs",
+     "To fish for crabs.",
+     "A crab apple or wild apple."
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/4f/En-us-crab.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/kɹæ<b>b</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-crab.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "p": {
+    "word": "gap",
+    "pron": "gap",
+    "glosses": [
+     "An opening in anything, made by breaking or parting.",
+     "To notch, as a sword or knife.",
+     "Alternative form of gup."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/ae/En-us-gap.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ɡæ<b>p</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-gap.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "gab",
+    "pron": "gab",
+    "glosses": [
+     "Idle chatter.",
+     "To talk or chatter a lot, usually on trivial subjects."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/ab/LL-Q1860_%28eng%29-Wodencafe-gab.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ɡæ<b>b</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-gab.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "p": {
+    "word": "harper",
+    "pron": "harper",
+    "glosses": [
+     "A harpist, especially one who plays a traditional harp without pedals."
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d7/LL-Q1860_%28eng%29-Flame%2C_not_lame-harper.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈhɑɹ<b>p</b>ɚ/",
+    "credits": [
+     {
+      "author": "Flame, not lame",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Flame,_not_lame-harper.wav"
+     }
+    ]
+   },
+   "b": {
+    "word": "harbor",
+    "pron": "harbor",
+    "glosses": [
+     "Any place of shelter.",
+     "To provide a harbor or safe place for."
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/ee/En-us-harbor.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈhɑɹ<b>b</b>ɚ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-harbor.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "p": {
+    "word": "lap",
+    "pron": "lap",
+    "glosses": [
+     "The loose part of a coat",
+     "To enfold",
+     "To fold"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/60/En-us-lap.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/læ<b>p</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-lap.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "lab",
+    "pron": "lab",
+    "glosses": [
+     "A laboratory.",
+     "To practise experimentally outside of competitive play.",
+     "A Labrador retriever."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/45/LL-Q1860_%28eng%29-Wodencafe-lab.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/læ<b>b</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-lab.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "p": {
+    "word": "lip",
+    "pron": "lip",
+    "glosses": [
+     "Either of the two fleshy protrusions around the opening of the mouth.",
+     "To touch or grasp with the lips"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/44/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-lip.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/lɪ<b>p</b>/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-lip.wav"
+     }
+    ]
+   },
+   "b": {
+    "word": "lib",
+    "pron": "lib",
+    "glosses": [
+     "liberal"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/03/LL-Q1860_%28eng%29-Wodencafe-lib.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/lɪ<b>b</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-lib.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "p": {
     "word": "pace",
     "pron": "pace",
@@ -123,6 +406,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "p": {
     "word": "pack",
     "pron": "pack",
@@ -179,6 +463,176 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": false,
+   "p": {
+    "word": "packing",
+    "pron": "packing",
+    "glosses": [
+     "The action of putting things together, especially of putting clothes into a suitcase for a journey.",
+     "-ing form of pack (A bundle made up and prepared to be carried)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/3c/LL-Q1860_%28eng%29-Flame%2C_not_lame-packing.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>p</b>ækɪŋ/",
+    "credits": [
+     {
+      "author": "Flame, not lame",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Flame,_not_lame-packing.wav"
+     }
+    ]
+   },
+   "b": {
+    "word": "backing",
+    "pron": "backing",
+    "glosses": [
+     "Support, especially financial.",
+     "Providing support for the main performer.",
+     "-ing form of back (At or near the rear.)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b4/En-us-backing.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>b</b>ækɪŋ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-backing.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": false,
+   "p": {
+    "word": "pact",
+    "pron": "pact",
+    "glosses": [
+     "An agreement",
+     "To form a pact"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/39/LL-Q1860_%28eng%29-Wodencafe-pact.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>p</b>ækt/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-pact.wav"
+     }
+    ]
+   },
+   "b": {
+    "word": "backed",
+    "pron": "backed",
+    "glosses": [
+     "Having specified type of back.",
+     "past participle of back (At or near the rear.)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f0/En-us-backed.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>b</b>ækt/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-backed.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": false,
+   "p": {
+    "word": "pail",
+    "pron": "pail",
+    "glosses": [
+     "A vessel of wood, tin"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/29/En-us-pail.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>p</b>eɪl/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-pail.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "bale",
+    "pron": "bale",
+    "glosses": [
+     "Evil, especially considered as an active force for destruction or death.",
+     "A rounded bundle or package of goods in a cloth cover, and corded for storage or transportation.",
+     "To wrap into a bale."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/20/LL-Q1860_%28eng%29-Wodencafe-bale.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>b</b>eɪl/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-bale.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": true,
    "p": {
     "word": "pair",
     "pron": "pair",
@@ -235,6 +689,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "p": {
     "word": "pair",
     "pron": "pair",
@@ -291,6 +746,235 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": false,
+   "p": {
+    "word": "pale",
+    "pron": "pale",
+    "glosses": [
+     "Light in color.",
+     "To turn pale",
+     "A wooden stake"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e2/En-us-pale.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>p</b>eɪl/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-pale.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "bale",
+    "pron": "bale",
+    "glosses": [
+     "Evil, especially considered as an active force for destruction or death.",
+     "A rounded bundle or package of goods in a cloth cover, and corded for storage or transportation.",
+     "To wrap into a bale."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/20/LL-Q1860_%28eng%29-Wodencafe-bale.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>b</b>eɪl/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-bale.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": false,
+   "p": {
+    "word": "pane",
+    "pron": "pane",
+    "glosses": [
+     "An individual sheet of glass or other transparent material in a window, door",
+     "To fit with panes.",
+     "Alternative spelling of peen."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7c/En-us-pane.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>p</b>eɪn/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-pane.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "bane",
+    "pron": "bane",
+    "glosses": [
+     "A cause of misery or ruin.",
+     "Alternative spelling of bone."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/20/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-bane.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>b</b>eɪn/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-bane.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": false,
+   "p": {
+    "word": "parry",
+    "pron": "parry",
+    "glosses": [
+     "To avoid, deflect",
+     "A defensive or deflective action"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8c/LL-Q1860_%28eng%29-Wodencafe-parry.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈ<b>p</b>ɛɹi/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-parry.wav"
+     }
+    ]
+   },
+   "b": {
+    "word": "bury",
+    "pron": "bury",
+    "glosses": [
+     "To kill or murder.",
+     "A borough"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/4a/En-us-bury.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>b</b>ɛɹi/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-bury.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": false,
+   "p": {
+    "word": "parry",
+    "pron": "parry",
+    "glosses": [
+     "To avoid, deflect",
+     "A defensive or deflective action"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8c/LL-Q1860_%28eng%29-Wodencafe-parry.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈ<b>p</b>ɛɹi/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-parry.wav"
+     }
+    ]
+   },
+   "b": {
+    "word": "berry",
+    "pron": "berry",
+    "glosses": [
+     "A small succulent fruit, of any one of many varieties.",
+     "To pick berries.",
+     "An excavation"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/08/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-berry.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>b</b>ɛɹi/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-berry.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": true,
    "p": {
     "word": "pat",
     "pron": "pat",
@@ -348,6 +1032,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "p": {
     "word": "path",
     "pron": "path",
@@ -405,6 +1090,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "p": {
     "word": "paul",
     "pron": "paul",
@@ -461,6 +1147,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "p": {
     "word": "pay",
     "pron": "pay",
@@ -518,6 +1205,233 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": false,
+   "p": {
+    "word": "peas",
+    "pron": "peas",
+    "glosses": [
+     "plural of pea (Any of certain plants of the family Fabaceae)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/bc/LL-Q1860_%28eng%29-Wodencafe-peas.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>p</b>iz/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-peas.wav"
+     }
+    ]
+   },
+   "b": {
+    "word": "bees",
+    "pron": "bees",
+    "glosses": [
+     "plural of bee (A flying insect, of the clade Anthophila within the hymenopteran superfamily Apoidea)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/6b/En-us-bees.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>b</b>iz/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-bees.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": false,
+   "p": {
+    "word": "peep",
+    "pron": "peep",
+    "glosses": [
+     "A feeble utterance or complaint.",
+     "To make a soft, shrill noise like a baby bird.",
+     "To look forth from concealment, especially through a narrow opening"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/1d/En-us-peep.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>p</b>ip/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-peep.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "beep",
+    "pron": "beep",
+    "glosses": [
+     "The sound produced by the horn of a car, or any similar sound.",
+     "To produce a beep sound."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/91/LL-Q1860_%28eng%29-Wodencafe-beep.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>b</b>ip/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-beep.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": false,
+   "p": {
+    "word": "pelt",
+    "pron": "pelt",
+    "glosses": [
+     "The skin of an animal with the hair or wool on",
+     "To remove the skin from",
+     "To bombard with missiles."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/3b/LL-Q1860_%28eng%29-Wodencafe-pelt.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>p</b>ɛlt/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-pelt.wav"
+     }
+    ]
+   },
+   "b": {
+    "word": "belt",
+    "pron": "belt",
+    "glosses": [
+     "A band worn around the waist to hold clothing to one's body, hold weapons",
+     "To fasten a belt on"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e0/En-us-belt.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>b</b>ɛlt/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-belt.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": false,
+   "p": {
+    "word": "pen",
+    "pron": "pen",
+    "glosses": [
+     "An enclosure used to contain domesticated animals, especially sheep or cattle.",
+     "To enclose in a pen.",
+     "A tool, originally made from a feather but now usually a small tubular instrument"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c2/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-pen.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>p</b>ɛn/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-pen.wav"
+     }
+    ]
+   },
+   "b": {
+    "word": "ben",
+    "pron": "ben",
+    "glosses": [
+     "In, into.",
+     "Inside.",
+     "Inner, interior."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/0f/LL-Q1860_%28eng%29-Wodencafe-ben.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>b</b>ɛn/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-ben.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": true,
    "p": {
     "word": "pete",
     "pron": "pete",
@@ -573,6 +1487,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "p": {
     "word": "pie",
     "pron": "pie",
@@ -630,6 +1545,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "p": {
     "word": "pie",
     "pron": "pie",
@@ -687,6 +1603,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "p": {
     "word": "pie",
     "pron": "pie",
@@ -743,6 +1660,65 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": false,
+   "p": {
+    "word": "pie",
+    "pron": "pie",
+    "glosses": [
+     "A type of pastry that consists of an outer crust and a filling.",
+     "To hit in the face with a pie, either for comic effect or as a means of protest.",
+     "A former low-denomination coin of northern India."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/61/En-us-pie.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>p</b>aɪ/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-pie.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "bae",
+    "pron": "bae",
+    "glosses": [
+     "Darling.",
+     "Asian pear.",
+     "To make the sound of a wild animal, to bay."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/81/LL-Q1860_%28eng%29-Wodencafe-bae.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>b</b>aɪ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-bae.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": true,
    "p": {
     "word": "pig",
     "pron": "pig",
@@ -800,6 +1776,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "p": {
     "word": "pill",
     "pron": "pill",
@@ -857,6 +1834,63 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": false,
+   "p": {
+    "word": "pills",
+    "pron": "pills",
+    "glosses": [
+     "plural of pill (A small, usually round or cylindrical object designed for easy swallowing)",
+     "he/she/it form of pill (A small, usually round or cylindrical object designed for easy swallowing)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/98/LL-Q1860_%28eng%29-Wodencafe-pills.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>p</b>ɪlz/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-pills.wav"
+     }
+    ]
+   },
+   "b": {
+    "word": "bills",
+    "pron": "bills",
+    "glosses": [
+     "plural of bill (A written list or inventory.)",
+     "he/she/it form of bill (A written list or inventory.)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/fa/En-us-bills.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>b</b>ɪlz/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-bills.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": true,
    "p": {
     "word": "pit",
     "pron": "pit",
@@ -914,6 +1948,62 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": false,
+   "p": {
+    "word": "plaque",
+    "pron": "plaque",
+    "glosses": [
+     "Any flat, thin piece of clay"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f2/En-us-plaque.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>p</b>læk/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "Public domain",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-plaque.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "black",
+    "pron": "black",
+    "glosses": [
+     "Absorbing all light and reflecting none",
+     "The colour/color perceived in the absence of light, but also when no light is reflected",
+     "To make black"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/3d/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-black.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>b</b>læk/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-black.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": true,
    "p": {
     "word": "played",
     "pron": "played",
@@ -968,6 +2058,63 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": false,
+   "p": {
+    "word": "plight",
+    "pron": "plight",
+    "glosses": [
+     "A dire or unfortunate situation.",
+     "Specifically, to pledge as part of a marriage ceremony."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/40/En-us-plight.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>p</b>laɪt/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-plight.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "blight",
+    "pron": "blight",
+    "glosses": [
+     "A diseased condition suffered by a plant",
+     "To affect the fertility or growth of with a blight, especially one caused by a fungus"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c9/LL-Q1860_%28eng%29-Wodencafe-blight.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>b</b>laɪt/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-blight.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": true,
    "p": {
     "word": "pole",
     "pron": "pole",
@@ -1025,6 +2172,63 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": false,
+   "p": {
+    "word": "ponds",
+    "pron": "ponds",
+    "glosses": [
+     "plural of pond (An inland body of standing water, either natural or man-made)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d6/LL-Q1860_%28eng%29-Wodencafe-ponds.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>p</b>ɑndz/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-ponds.wav"
+     }
+    ]
+   },
+   "b": {
+    "word": "bonds",
+    "pron": "bonds",
+    "glosses": [
+     "imprisonment, captivity",
+     "plural of bond (A document constituting evidence of a long-term debt, by which the bond issuer is obliged to pay interest when due)",
+     "he/she/it form of bond (A document constituting evidence of a long-term debt, by which the bond issuer is obliged to pay interest when due)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/72/En-us-bonds.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>b</b>ɑndz/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-bonds.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": true,
    "p": {
     "word": "pound",
     "pron": "pound",
@@ -1082,6 +2286,118 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": false,
+   "p": {
+    "word": "poured",
+    "pron": "poured",
+    "glosses": [
+     "past participle of pour (To cause to flow in a stream, either out of a container or into it.)"
+    ],
+    "highlight": [
+     0,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/ed/En-us-poured.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>p</b>ɔɹd/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-poured.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "bored",
+    "pron": "bored",
+    "glosses": [
+     "Suffering from boredom",
+     "past participle of bore (To inspire boredom in somebody.)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d0/LL-Q1860_%28eng%29-Wodencafe-bored.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>b</b>ɔɹd/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-bored.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": false,
+   "p": {
+    "word": "pre",
+    "pron": "pre",
+    "glosses": [
+     "Before.",
+     "Clipping of predrinks.",
+     "Clipping of pre-drink."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a8/LL-Q1860_%28eng%29-Wodencafe-pre.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>p</b>ɹi/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-pre.wav"
+     }
+    ]
+   },
+   "b": {
+    "word": "brie",
+    "pron": "brie",
+    "glosses": [
+     "An originally French variety of soft cheese made from cow's milk."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/4e/En-us-brie.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>b</b>ɹi/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-brie.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": true,
    "p": {
     "word": "pride",
     "pron": "pride",
@@ -1138,6 +2454,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "p": {
     "word": "pro",
     "pron": "pro",
@@ -1193,6 +2510,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "p": {
     "word": "pull",
     "pron": "pull",
@@ -1249,6 +2567,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "p": {
     "word": "punch",
     "pron": "punch",
@@ -1305,6 +2624,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "p": {
     "word": "push",
     "pron": "push",
@@ -1359,8 +2679,67 @@
    "level": "intermediate"
   },
   {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": false,
+   "p": {
+    "word": "putt",
+    "pron": "putt",
+    "glosses": [
+     "The act of tapping a golf ball lightly on a putting green.",
+     "To lightly strike a golf ball with a putter.",
+     "A regular sound characterized by the sound of \"putt putt putt putt...\", such as made by some slowly stroking internal combustion engines."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/ab/LL-Q1860_%28eng%29-Wodencafe-putt.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>p</b>ʌt/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-putt.wav"
+     }
+    ]
+   },
+   "b": {
+    "word": "butt",
+    "pron": "butt",
+    "glosses": [
+     "The buttocks or anus.",
+     "To join at the butt, end",
+     "To strike bluntly, particularly with the head."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/43/En-us-butt.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>b</b>ʌt/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-butt.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "p": {
     "word": "simple",
     "pron": "simple",
@@ -1408,6 +2787,63 @@
       "license": "CC BY-SA 3.0",
       "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
       "href": "https://commons.wikimedia.org/wiki/File:En-us-symbol.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "p": {
+    "word": "tap",
+    "pron": "tap",
+    "glosses": [
+     "A conical peg or pin used to close and open the hole or vent in a container.",
+     "To furnish with a tap so that liquid can be drawn.",
+     "To strike, chiefly lightly with a clear sound"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/9b/En-us-tap.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/tæ<b>p</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "Public domain",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-tap.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "tab",
+    "pron": "tab",
+    "glosses": [
+     "A small flap or strip of material attached to or inserted into something, for holding",
+     "To affix with tabs",
+     "A restaurant bill."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/17/LL-Q1860_%28eng%29-Wodencafe-tab.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/tæ<b>b</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-tab.wav"
      }
     ]
    },

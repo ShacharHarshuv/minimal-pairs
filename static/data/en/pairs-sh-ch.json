@@ -9,6 +9,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ʃ": {
     "word": "cash",
     "pron": "cash",
@@ -65,6 +66,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ʃ": {
     "word": "dish",
     "pron": "dish",
@@ -120,6 +122,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ʃ": {
     "word": "lash",
     "pron": "lash",
@@ -176,6 +179,7 @@
   {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ʃ": {
     "word": "marsh",
     "pron": "marsh",
@@ -231,6 +235,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ʃ": {
     "word": "mush",
     "pron": "mush",
@@ -288,6 +293,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ʃ": {
     "word": "racial",
     "pron": "racial",
@@ -342,6 +348,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "ʃ": {
     "word": "share",
     "pron": "share",
@@ -398,6 +405,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "ʃ": {
     "word": "sheep",
     "pron": "sheep",
@@ -452,6 +460,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "ʃ": {
     "word": "sheer",
     "pron": "sheer",
@@ -509,6 +518,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "ʃ": {
     "word": "sheet",
     "pron": "sheet",
@@ -565,6 +575,119 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": false,
+   "ʃ": {
+    "word": "sheets",
+    "pron": "sheets",
+    "glosses": [
+     "Great amounts, coming or moving in intense waves.",
+     "plural of sheet (Bedsheet)",
+     "he/she/it form of sheet (Bedsheet)"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b5/En-us-sheets.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>ʃ</b>its/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-sheets.ogg"
+     }
+    ]
+   },
+   "tʃ": {
+    "word": "cheats",
+    "pron": "cheats",
+    "glosses": [
+     "plural of cheat (To violate rules in order to gain, or attempt to gain)",
+     "he/she/it form of cheat (To violate rules in order to gain, or attempt to gain)"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/ed/LL-Q1860_%28eng%29-Wodencafe-cheats.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>tʃ</b>its/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-cheats.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": false,
+   "ʃ": {
+    "word": "sheik",
+    "pron": "sheik",
+    "glosses": [
+     "Alternative form of sheikh."
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/21/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-sheik.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>ʃ</b>ik/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-sheik.wav"
+     }
+    ]
+   },
+   "tʃ": {
+    "word": "cheek",
+    "pron": "cheek",
+    "glosses": [
+     "The soft skin on each side of the face, below the eyes",
+     "To be impudent towards."
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c5/En-us-cheek.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>tʃ</b>ik/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-cheek.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": true,
    "ʃ": {
     "word": "sherry",
     "pron": "sherry",
@@ -619,6 +742,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "ʃ": {
     "word": "ship",
     "pron": "ship",
@@ -676,6 +800,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "ʃ": {
     "word": "shoe",
     "pron": "shoe",
@@ -731,6 +856,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "ʃ": {
     "word": "shoes",
     "pron": "shoes",
@@ -786,6 +912,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "ʃ": {
     "word": "shop",
     "pron": "shop",
@@ -842,6 +969,63 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": false,
+   "ʃ": {
+    "word": "shopper",
+    "pron": "shopper",
+    "glosses": [
+     "A person who shops."
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/48/LL-Q1860_%28eng%29-Wodencafe-shopper.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈ<b>ʃ</b>ɑpɚ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-shopper.wav"
+     }
+    ]
+   },
+   "tʃ": {
+    "word": "chopper",
+    "pron": "chopper",
+    "glosses": [
+     "A tool for chopping wood",
+     "A helicopter.",
+     "To travel or transport by helicopter."
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/79/En-us-chopper.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>tʃ</b>ɑpɚ/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-chopper.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": true,
    "ʃ": {
     "word": "shows",
     "pron": "shows",
@@ -897,6 +1081,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "ʃ": {
     "word": "wish",
     "pron": "wish",

@@ -7,8 +7,65 @@
  "source": "IPA from CMUdict (Carnegie Mellon University, BSD licence), converted to IPA by rule; definitions from Wiktionary via kaikki.org — CC BY-SA 4.0; recordings from Wikimedia Commons (Lingua Libre and Wiktionary contributors), credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
  "pairs": [
   {
+   "position": 2,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "t": {
+    "word": "ante",
+    "pron": "ante",
+    "glosses": [
+     "Synonym of before, earlier in time",
+     "A price or cost, as in up the ante.",
+     "To pay the ante in poker. Often used as ante up."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/57/En-us-ante.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈæn<b>t</b>i/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-ante.ogg"
+     }
+    ]
+   },
+   "d": {
+    "word": "andy",
+    "pron": "andy",
+    "glosses": [
+     "android"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/73/LL-Q1860_%28eng%29-Wodencafe-andy.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈæn<b>d</b>i/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-andy.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
    "position": 1,
    "wordInitial": false,
+   "sameSpeaker": true,
    "t": {
     "word": "at",
     "pron": "at",
@@ -63,8 +120,120 @@
    "level": "beginner"
   },
   {
+   "position": 1,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "t": {
+    "word": "ate",
+    "pron": "ate",
+    "glosses": [
+     "An elder sister",
+     "past tense of eat (To consume by putting it into the mouth and swallowing it.)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/af/En-us-ate.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/eɪ<b>t</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-ate.ogg"
+     }
+    ]
+   },
+   "d": {
+    "word": "ade",
+    "pron": "ade",
+    "glosses": [
+     "A drink made from a fruit, especially a fizzy one."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/88/LL-Q1860_%28eng%29-Flame%2C_not_lame-ade.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/eɪ<b>d</b>/",
+    "credits": [
+     {
+      "author": "Flame, not lame",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Flame,_not_lame-ade.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 5,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "t": {
+    "word": "ballot",
+    "pron": "ballot",
+    "glosses": [
+     "A small ball placed in a container to cast a vote",
+     "To vote or decide by ballot."
+    ],
+    "highlight": [
+     5,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/df/LL-Q1860_%28eng%29-Wodencafe-ballot.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈbælə<b>t</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-ballot.wav"
+     }
+    ]
+   },
+   "d": {
+    "word": "ballad",
+    "pron": "ballad",
+    "glosses": [
+     "A kind of narrative poem, adapted for recitation or singing",
+     "To compose or sing ballads."
+    ],
+    "highlight": [
+     5,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/60/En-us-ballad.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈbælə<b>d</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-ballad.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "t": {
     "word": "bet",
     "pron": "bet",
@@ -121,6 +290,7 @@
   {
    "position": 4,
    "wordInitial": false,
+   "sameSpeaker": true,
    "t": {
     "word": "built",
     "pron": "built",
@@ -176,6 +346,7 @@
   {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "t": {
     "word": "coat",
     "pron": "coat",
@@ -230,8 +401,122 @@
    "level": "beginner"
   },
   {
+   "position": 4,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "t": {
+    "word": "eight",
+    "pron": "eight",
+    "glosses": [
+     "A numerical value equal to 8",
+     "The digit/figure 8.",
+     "Alternative spelling of ait"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/10/LL-Q1860_%28eng%29-Wodencafe-eight.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/eɪ<b>t</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-eight.wav"
+     }
+    ]
+   },
+   "d": {
+    "word": "aid",
+    "pron": "aid",
+    "glosses": [
+     "Help",
+     "To provide support to"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/29/En-us-aid.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/eɪ<b>d</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-aid.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 4,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "t": {
+    "word": "eight",
+    "pron": "eight",
+    "glosses": [
+     "A numerical value equal to 8",
+     "The digit/figure 8.",
+     "Alternative spelling of ait"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/10/LL-Q1860_%28eng%29-Wodencafe-eight.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/eɪ<b>t</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-eight.wav"
+     }
+    ]
+   },
+   "d": {
+    "word": "ade",
+    "pron": "ade",
+    "glosses": [
+     "A drink made from a fruit, especially a fizzy one."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/88/LL-Q1860_%28eng%29-Flame%2C_not_lame-ade.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/eɪ<b>d</b>/",
+    "credits": [
+     {
+      "author": "Flame, not lame",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Flame,_not_lame-ade.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "t": {
     "word": "feet",
     "pron": "feet",
@@ -287,6 +572,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "t": {
     "word": "got",
     "pron": "got",
@@ -343,6 +629,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "t": {
     "word": "hat",
     "pron": "hat",
@@ -397,6 +684,7 @@
   {
    "position": 4,
    "wordInitial": false,
+   "sameSpeaker": true,
    "t": {
     "word": "heart",
     "pron": "heart",
@@ -453,6 +741,7 @@
   {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "t": {
     "word": "hurt",
     "pron": "hurt",
@@ -508,8 +797,64 @@
    "level": "beginner"
   },
   {
+   "position": 3,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "t": {
+    "word": "lent",
+    "pron": "lent",
+    "glosses": [
+     "Alternative letter-case form of Lent.",
+     "past participle of lend (To allow to be used by someone temporarily, on condition that it or its equivalent will be returned.)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c0/LL-Q1860_%28eng%29-Wodencafe-lent.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/lɛn<b>t</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-lent.wav"
+     }
+    ]
+   },
+   "d": {
+    "word": "lend",
+    "pron": "lend",
+    "glosses": [
+     "To allow to be used by someone temporarily, on condition that it or its equivalent will be returned."
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/99/En-us-lend.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/lɛn<b>d</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-lend.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
    "position": 4,
    "wordInitial": false,
+   "sameSpeaker": true,
    "t": {
     "word": "light",
     "pron": "light",
@@ -566,6 +911,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "t": {
     "word": "mate",
     "pron": "mate",
@@ -621,6 +967,178 @@
   {
    "position": 4,
    "wordInitial": false,
+   "sameSpeaker": false,
+   "t": {
+    "word": "mount",
+    "pron": "mount",
+    "glosses": [
+     "A hill or mountain.",
+     "An animal, usually a horse",
+     "To get upon"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/98/En-us-mount.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/maʊn<b>t</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-mount.ogg"
+     }
+    ]
+   },
+   "d": {
+    "word": "mound",
+    "pron": "mound",
+    "glosses": [
+     "An artificial hill or elevation of earth",
+     "To fortify with a mound"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/71/LL-Q1860_%28eng%29-Wodencafe-mound.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/maʊn<b>d</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-mound.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 4,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "t": {
+    "word": "paint",
+    "pron": "paint",
+    "glosses": [
+     "A substance that is applied as a liquid or paste, and dries into a solid coating that protects or adds colour to an object or surface to which it has been applied.",
+     "To apply paint to."
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/0f/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-paint.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/peɪn<b>t</b>/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-paint.wav"
+     }
+    ]
+   },
+   "d": {
+    "word": "pained",
+    "pron": "pained",
+    "glosses": [
+     "In pain, especially in an emotional sense.",
+     "past participle of pain (An ache or bodily suffering, or an instance of this)"
+    ],
+    "highlight": [
+     5,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/66/LL-Q1860_%28eng%29-Flame%2C_not_lame-pained.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/peɪn<b>d</b>/",
+    "credits": [
+     {
+      "author": "Flame, not lame",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Flame,_not_lame-pained.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "t": {
+    "word": "pat",
+    "pron": "pat",
+    "glosses": [
+     "The sound of a light slap or tap with a soft flat object, especially of a footstep.",
+     "To tap the flat of one's hand on a person or thing.",
+     "Exactly suitable, fitting"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5b/En-us-pat.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/pæ<b>t</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-pat.ogg"
+     }
+    ]
+   },
+   "d": {
+    "word": "pad",
+    "pron": "pad",
+    "glosses": [
+     "A flattened mass of anything soft, to sit or lie on.",
+     "To stuff.",
+     "An easy-paced horse"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/0d/LL-Q1860_%28eng%29-Wodencafe-pad.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/pæ<b>d</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-pad.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 4,
+   "wordInitial": false,
+   "sameSpeaker": true,
    "t": {
     "word": "right",
     "pron": "right",
@@ -677,6 +1195,7 @@
   {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "t": {
     "word": "sent",
     "pron": "sent",
@@ -732,6 +1251,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "t": {
     "word": "set",
     "pron": "set",
@@ -788,6 +1308,7 @@
   {
    "position": 4,
    "wordInitial": false,
+   "sameSpeaker": true,
    "t": {
     "word": "sight",
     "pron": "sight",
@@ -844,6 +1365,7 @@
   {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "t": {
     "word": "sort",
     "pron": "sort",
@@ -896,8 +1418,63 @@
    "level": "beginner"
   },
   {
+   "position": 5,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "t": {
+    "word": "sought",
+    "pron": "sought",
+    "glosses": [
+     "past participle of seek (To try to find)"
+    ],
+    "highlight": [
+     5,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/0f/En-us-sought.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/sɔ<b>t</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-sought.ogg"
+     }
+    ]
+   },
+   "d": {
+    "word": "sawed",
+    "pron": "sawed",
+    "glosses": [
+     "past participle of saw (Such a tool with a toothed blade.)"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/35/LL-Q1860_%28eng%29-Flame%2C_not_lame-sawed.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/sɔ<b>d</b>/",
+    "credits": [
+     {
+      "author": "Flame, not lame",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Flame,_not_lame-sawed.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
    "position": 4,
    "wordInitial": false,
+   "sameSpeaker": true,
    "t": {
     "word": "spent",
     "pron": "spent",
@@ -953,6 +1530,7 @@
   {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "t": {
     "word": "state",
     "pron": "state",
@@ -1007,6 +1585,119 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": false,
+   "t": {
+    "word": "ten",
+    "pron": "ten",
+    "glosses": [
+     "The number occurring after nine and before eleven, represented in Arabic numerals as 10 and in Roman numerals as X.",
+     "A set or group with ten elements."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/34/LL-Q1860_%28eng%29-Wodencafe-ten.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>t</b>ɛn/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-ten.wav"
+     }
+    ]
+   },
+   "d": {
+    "word": "den",
+    "pron": "den",
+    "glosses": [
+     "A small cavern or hollow place in the side of a hill, or among rocks",
+     "To ensconce or hide oneself in a den.",
+     "Abbreviation of denier."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/09/En-us-den.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>d</b>ɛn/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-den.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": false,
+   "t": {
+    "word": "tide",
+    "pron": "tide",
+    "glosses": [
+     "The daily fluctuation in the level of the sea caused by the gravitational influence of the moon and the sun.",
+     "To cause to float with the tide"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c2/En-us-tide.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>t</b>aɪd/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-tide.ogg"
+     }
+    ]
+   },
+   "d": {
+    "word": "died",
+    "pron": "died",
+    "glosses": [
+     "past participle of die (To stop living)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c0/LL-Q1860_%28eng%29-Wodencafe-died.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>d</b>aɪd/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-died.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": true,
    "t": {
     "word": "tie",
     "pron": "tie",
@@ -1063,6 +1754,118 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": false,
+   "t": {
+    "word": "tied",
+    "pron": "tied",
+    "glosses": [
+     "Closely associated or connected.",
+     "past participle of tie (A knot)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/2d/En-us-tied.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>t</b>aɪd/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-tied.ogg"
+     }
+    ]
+   },
+   "d": {
+    "word": "died",
+    "pron": "died",
+    "glosses": [
+     "past participle of die (To stop living)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c0/LL-Q1860_%28eng%29-Wodencafe-died.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>d</b>aɪd/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-died.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": false,
+   "t": {
+    "word": "toe",
+    "pron": "toe",
+    "glosses": [
+     "Each of the five digits on the end of the human foot.",
+     "To furnish with a toe."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/ad/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-toe.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>t</b>oʊ/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-toe.wav"
+     }
+    ]
+   },
+   "d": {
+    "word": "doh",
+    "pron": "doh",
+    "glosses": [
+     "Alternative form of d'oh.",
+     "A syllable used in solfège to represent the first and eighth tonic of a major scale."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/15/En-us-doh.oga"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>d</b>oʊ/",
+    "credits": [
+     {
+      "author": "Paul2520",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-doh.oga"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": true,
    "t": {
     "word": "too",
     "pron": "too",
@@ -1118,6 +1921,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "t": {
     "word": "town",
     "pron": "town",
@@ -1173,6 +1977,62 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": false,
+   "t": {
+    "word": "trout",
+    "pron": "trout",
+    "glosses": [
+     "Any of several species of fish in Salmonidae, closely related to salmon",
+     "To fish for trout."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/70/En-us-trout.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>t</b>ɹaʊt/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-trout.ogg"
+     }
+    ]
+   },
+   "d": {
+    "word": "drought",
+    "pron": "drought",
+    "glosses": [
+     "A period of unusually low rainfall, longer and more severe than a dry spell."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/ad/LL-Q1860_%28eng%29-Wodencafe-drought.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>d</b>ɹaʊt/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-drought.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": true,
    "t": {
     "word": "try",
     "pron": "try",
@@ -1229,6 +2089,7 @@
   {
    "position": 0,
    "wordInitial": true,
+   "sameSpeaker": true,
    "t": {
     "word": "two",
     "pron": "two",
@@ -1285,6 +2146,7 @@
   {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "t": {
     "word": "write",
     "pron": "write",
@@ -1340,6 +2202,7 @@
   {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "t": {
     "word": "wrote",
     "pron": "wrote",

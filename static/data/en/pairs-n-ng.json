@@ -7,8 +7,123 @@
  "source": "IPA from CMUdict (Carnegie Mellon University, BSD licence), converted to IPA by rule; definitions from Wiktionary via kaikki.org — CC BY-SA 4.0; recordings from Wikimedia Commons (Lingua Libre and Wiktionary contributors), credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
  "pairs": [
   {
+   "position": 3,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "n": {
+    "word": "banner",
+    "pron": "banner",
+    "glosses": [
+     "A flag or standard used by a military commander, monarch or nation.",
+     "Exceptional",
+     "To adorn with a banner."
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c5/En-us-banner.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈbæ<b>n</b>ɚ/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-banner.ogg"
+     }
+    ]
+   },
+   "ŋ": {
+    "word": "banger",
+    "pron": "banger",
+    "glosses": [
+     "A firework that makes a bang."
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/02/LL-Q1860_%28eng%29-Wodencafe-banger.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈbæ<b>ŋ</b>ɚ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-banger.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": false,
+   "n": {
+    "word": "done",
+    "pron": "done",
+    "glosses": [
+     "Having completed or finished an activity.",
+     "Expresses that a task has been completed.",
+     "Clipping of methadone."
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/ab/LL-Q1860_%28eng%29-Wodencafe-done.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/dʌ<b>n</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-done.wav"
+     }
+    ]
+   },
+   "ŋ": {
+    "word": "dung",
+    "pron": "dung",
+    "glosses": [
+     "Manure",
+     "To fertilize with dung.",
+     "To discard"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/dc/En-us-dung.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/dʌ<b>ŋ</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-dung.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "sameSpeaker": true,
    "n": {
     "word": "hand",
     "pron": "hand",
@@ -64,6 +179,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "n": {
     "word": "kin",
     "pron": "kin",
@@ -119,8 +235,67 @@
    "level": "intermediate"
   },
   {
+   "position": 3,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "n": {
+    "word": "lawn",
+    "pron": "lawn",
+    "glosses": [
+     "Ground covered with grass kept closely mown.",
+     "To furnish with a lawn.",
+     "A type of thin linen or cotton fabric tightly woven of fine threads."
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/2d/En-us-lawn.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/lɔ<b>n</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-lawn.ogg"
+     }
+    ]
+   },
+   "ŋ": {
+    "word": "long",
+    "pron": "long",
+    "glosses": [
+     "Having much distance in space from one end to the other.",
+     "A long vowel.",
+     "To take a long position in."
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7c/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-long.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/lɔ<b>ŋ</b>/",
+    "credits": [
+     {
+      "author": "NaomiAmethyst",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Naomi_Persephone_Amethyst_(NaomiAmethyst)-long.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
    "position": 5,
    "wordInitial": false,
+   "sameSpeaker": true,
    "n": {
     "word": "raisin",
     "pron": "raisin",
@@ -176,6 +351,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "n": {
     "word": "ran",
     "pron": "ran",
@@ -231,6 +407,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "n": {
     "word": "run",
     "pron": "run",
@@ -288,6 +465,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "n": {
     "word": "san",
     "pron": "san",
@@ -343,6 +521,7 @@
   {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "n": {
     "word": "sinner",
     "pron": "sinner",
@@ -397,6 +576,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "n": {
     "word": "sins",
     "pron": "sins",
@@ -452,6 +632,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "n": {
     "word": "son",
     "pron": "son",
@@ -507,6 +688,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "n": {
     "word": "sun",
     "pron": "sun",
@@ -562,6 +744,7 @@
   {
    "position": 3,
    "wordInitial": false,
+   "sameSpeaker": true,
    "n": {
     "word": "thin",
     "pron": "thin",
@@ -617,6 +800,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "n": {
     "word": "ton",
     "pron": "ton",
@@ -673,6 +857,7 @@
   {
    "position": 2,
    "wordInitial": false,
+   "sameSpeaker": true,
    "n": {
     "word": "win",
     "pron": "win",
@@ -721,6 +906,63 @@
       "license": "CC0",
       "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-wing.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "n": {
+    "word": "wins",
+    "pron": "wins",
+    "glosses": [
+     "plural of win (To reach some destination or object, despite difficulty or toil.)",
+     "he/she/it form of win (To reach some destination or object, despite difficulty or toil.)"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/15/LL-Q1860_%28eng%29-Wodencafe-wins.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/wɪ<b>n</b>z/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-wins.wav"
+     }
+    ]
+   },
+   "ŋ": {
+    "word": "wings",
+    "pron": "wings",
+    "glosses": [
+     "A type of scuba harness with an attached buoyancy compensation device",
+     "plural of wing (An appendage of an animal's body that enables it to fly.)",
+     "he/she/it form of wing (An appendage of an animal's body that enables it to fly.)"
+    ],
+    "highlight": [
+     2,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/12/En-us-wings.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/wɪ<b>ŋ</b>z/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-wings.ogg"
      }
     ]
    },
