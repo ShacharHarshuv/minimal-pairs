@@ -15,6 +15,8 @@ const CACHE_DIR = path.resolve(
 );
 /** The API answers "too many requests" to anything faster; stay well below. */
 const MIN_INTERVAL_MS = 1200;
+/** Without this a dropped connection would hang the build silently. */
+const TIMEOUT_MS = 30_000;
 
 export type CommonsFile = {
   uploader: string;
@@ -26,10 +28,18 @@ export type CommonsFile = {
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 let lastCall = 0;
 
+type ApiResponse = {
+  query?: Record<string, any>;
+  continue?: Record<string, string>;
+  error?: { code: string; info: string };
+};
+
 /** One API call, paced, retried with growing waits while Wikimedia asks us to slow down. */
-async function api(params: Record<string, string>) {
+async function api(params: Record<string, string>): Promise<ApiResponse> {
   const body = new URLSearchParams({ format: "json", formatversion: "2", ...params });
-  for (let attempt = 0; ; attempt++) {
+  let busy = 0;
+  let failed = 0;
+  for (;;) {
     const wait = lastCall + MIN_INTERVAL_MS - Date.now();
     if (wait > 0) await sleep(wait);
     lastCall = Date.now();
@@ -38,26 +48,33 @@ async function api(params: Record<string, string>) {
         method: "POST",
         body,
         headers: { "User-Agent": USER_AGENT },
+        signal: AbortSignal.timeout(TIMEOUT_MS),
       });
       const text = await res.text();
-      if (res.status === 429 || /too many requests/i.test(text)) {
+      if (res.status !== 429 && !/^\s*\{/.test(text) && !/too many requests/i.test(text))
+        throw new Error(`HTTP ${res.status}, not JSON`);
+      const json = /^\s*\{/.test(text) ? (JSON.parse(text) as ApiResponse) : undefined;
+      if (res.status === 429 || !json || json.error?.code === "ratelimited") {
+        if (++busy > 8) break;
         const asked = Number(res.headers.get("retry-after")) || 0;
-        const delay = Math.max(asked, 30 * (attempt + 1)) * 1000;
-        console.error(`commons API busy, waiting ${Math.round(delay / 1000)}s`);
-        await sleep(delay);
-        if (attempt >= 8) throw new Error("Commons API keeps refusing");
+        const delay = Math.max(asked, 30 * busy);
+        console.error(`commons API busy (${busy}/8), waiting ${delay}s`);
+        await sleep(delay * 1000);
         continue;
       }
-      if (!res.ok) throw new Error(`Commons API: ${res.status}`);
-      return JSON.parse(text) as {
-        query?: Record<string, any>;
-        continue?: Record<string, string>;
-      };
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      // Errors come with status 200; taken as an answer they would look like the end of a list.
+      if (json.error) throw new Error(`${json.error.code}: ${json.error.info}`);
+      return json;
     } catch (e) {
-      if (attempt >= 4) throw e;
-      await sleep(3000 * (attempt + 1));
+      if (++failed > 4) throw e;
+      console.error(`commons API call failed (${failed}/4), retrying: ${e}`);
+      await sleep(3000 * failed);
     }
   }
+  throw new Error(
+    "Commons API keeps refusing. Is WIKIMEDIA_CONTACT set? Progress is saved; run again later."
+  );
 }
 
 function readCache<T>(name: string): T | undefined {
@@ -67,61 +84,70 @@ function readCache<T>(name: string): T | undefined {
 
 function writeCache(name: string, value: unknown) {
   fs.mkdirSync(CACHE_DIR, { recursive: true });
-  fs.writeFileSync(path.join(CACHE_DIR, name), JSON.stringify(value), "utf-8");
+  // Written aside and renamed, so a killed build can't leave half a file.
+  const file = path.join(CACHE_DIR, name);
+  const tmp = `${file}.${process.pid}.tmp`;
+  fs.writeFileSync(tmp, JSON.stringify(value), "utf-8");
+  fs.renameSync(tmp, file);
 }
+
+type Listing = { names: string[]; cont: Record<string, string> };
+
+/**
+ * Every page of a file listing. What has been read is saved after each page, so a build that was
+ * stopped goes on from there.
+ */
+async function listAll(
+  cache: string,
+  label: string,
+  params: Record<string, string>,
+  namesOf: (query: Record<string, any>) => string[]
+): Promise<string[]> {
+  const known = readCache<string[]>(cache);
+  if (known) return known;
+  const partFile = `partial-${cache}`;
+  const { names, cont } = readCache<Listing>(partFile) ?? { names: [], cont: {} };
+  if (names.length) console.error(`commons: ${label}: resuming after ${names.length} files`);
+  let next: Record<string, string> | undefined = cont;
+  while (next) {
+    const res: ApiResponse = await api({ action: "query", ...params, ...next });
+    names.push(...namesOf(res.query ?? {}));
+    next = res.continue;
+    if (next) {
+      writeCache(partFile, { names, cont: next });
+      if (names.length % 5000 < 500) console.error(`commons: ${label}: ${names.length} files so far`);
+    }
+  }
+  console.error(`commons: ${label}: ${names.length} files`);
+  writeCache(cache, names);
+  fs.rmSync(path.join(CACHE_DIR, partFile), { force: true });
+  return names;
+}
+
+const cacheName = (kind: string, key: string) =>
+  `${kind}-${createHash("sha1").update(key).digest("hex").slice(0, 12)}.json`;
 
 /**
  * Names of all files whose title starts with `prefix` (without "File:"). Cached: delete
  * data/commons/ to refresh.
  */
-export async function filesByPrefix(prefix: string): Promise<string[]> {
-  const cache = `prefix-${createHash("sha1").update(prefix).digest("hex").slice(0, 12)}.json`;
-  const known = readCache<string[]>(cache);
-  if (known) return known;
-  const names: string[] = [];
-  let cont: Record<string, string> = {};
-  for (;;) {
-    const res = await api({
-      action: "query",
-      list: "allpages",
-      apnamespace: "6",
-      apprefix: prefix,
-      aplimit: "500",
-      ...cont,
-    });
-    for (const p of res.query?.allpages ?? [])
-      names.push((p.title as string).replace(/^File:/, ""));
-    if (!res.continue) break;
-    cont = res.continue;
-  }
-  console.error(`commons: ${names.length} files start with "${prefix}"`);
-  writeCache(cache, names);
-  return names;
+export function filesByPrefix(prefix: string): Promise<string[]> {
+  return listAll(
+    cacheName("prefix", prefix),
+    `names starting with "${prefix}"`,
+    { list: "allpages", apnamespace: "6", apprefix: prefix, aplimit: "500" },
+    (q) => (q.allpages ?? []).map((p: { title: string }) => p.title.replace(/^File:/, ""))
+  );
 }
 
 /** Names of all files a user uploaded. Cached like filesByPrefix. */
-export async function filesByUploader(user: string): Promise<string[]> {
-  const cache = `user-${createHash("sha1").update(user).digest("hex").slice(0, 12)}.json`;
-  const known = readCache<string[]>(cache);
-  if (known) return known;
-  const names: string[] = [];
-  let cont: Record<string, string> = {};
-  for (;;) {
-    const res = await api({
-      action: "query",
-      list: "allimages",
-      aiuser: user,
-      aisort: "timestamp",
-      ailimit: "500",
-      ...cont,
-    });
-    for (const p of res.query?.allimages ?? []) names.push(p.name as string);
-    if (!res.continue) break;
-    cont = res.continue;
-  }
-  console.error(`commons: ${names.length} files uploaded by ${user}`);
-  writeCache(cache, names);
-  return names;
+export function filesByUploader(user: string): Promise<string[]> {
+  return listAll(
+    cacheName("user", user),
+    `uploads of ${user}`,
+    { list: "allimages", aiuser: user, aisort: "timestamp", ailimit: "500" },
+    (q) => (q.allimages ?? []).map((p: { name: string }) => p.name)
+  );
 }
 
 /** How the API spells a file title: no "File:", spaces for underscores, first letter capital. */

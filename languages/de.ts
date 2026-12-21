@@ -7,7 +7,6 @@ export type GermanDrill = IpaDrill;
 export const de = {
 	id: 'de',
 	name: 'German',
-	nativeName: 'Deutsch',
 	audioDir: 'audio/de',
 	filters: ['level', 'voice'],
 	description:

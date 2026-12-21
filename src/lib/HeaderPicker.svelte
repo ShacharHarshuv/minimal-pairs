@@ -23,6 +23,7 @@
 	let trigger = $state<HTMLButtonElement | null>(null);
 	let menuMinWidth = $state(0);
 	let menuMaxWidth = $state<number | undefined>(undefined);
+	let menuTop = $state(0);
 
 	const current = $derived(options.find((o) => o.value === value));
 
@@ -38,8 +39,9 @@
 		if (trigger) {
 			menuMinWidth = trigger.offsetWidth;
 			// Keep the menu inside the viewport; long labels wrap instead of overflowing.
-			const left = trigger.getBoundingClientRect().left;
+			const { left, bottom } = trigger.getBoundingClientRect();
 			menuMaxWidth = Math.max(menuMinWidth, document.documentElement.clientWidth - left - 12);
+			menuTop = bottom + 6;
 		}
 		open = true;
 		await tick();
@@ -139,9 +141,10 @@
 		<ul
 			role="listbox"
 			aria-label={label}
-			class="picker-menu absolute top-[calc(100%+6px)] left-0 z-50 m-0 list-none overflow-hidden rounded-xl border border-[color-mix(in_srgb,var(--stage-ink)_22%,transparent)] bg-[var(--picker-surface)] p-1 shadow-[0_14px_40px_rgba(0,0,0,0.35)]"
+			class="picker-menu absolute w-max top-[calc(100%+6px)] left-0 z-50 m-0 list-none overflow-x-hidden overflow-y-auto overscroll-contain rounded-xl border border-[color-mix(in_srgb,var(--stage-ink)_22%,transparent)] bg-[var(--picker-surface)] p-1 shadow-[0_14px_40px_rgba(0,0,0,0.35)]"
 			style:min-width="{menuMinWidth}px"
 			style:max-width={menuMaxWidth ? `${menuMaxWidth}px` : undefined}
+			style:max-height="max(160px, calc(100dvh - {menuTop + 12}px))"
 			onkeydown={onMenuKey}
 		>
 			{#each options as o (o.value)}
@@ -211,6 +214,8 @@
 
 	.picker-menu {
 		color: var(--ink);
+		scrollbar-width: thin;
+		scrollbar-color: color-mix(in srgb, var(--ink) 35%, transparent) transparent;
 	}
 
 	.picker-option {

@@ -8,7 +8,6 @@ export type KoreanDrill = Drill & {
 export const ko = {
 	id: 'ko',
 	name: 'Korean',
-	nativeName: '한국어',
 	audioDir: 'audio',
 	filters: ['level', 'position'],
 	description:

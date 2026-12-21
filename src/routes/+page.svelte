@@ -25,7 +25,7 @@
 	const drill = $derived(data.drill);
 	const languageOptions = languages.map((l) => ({
 		value: l.id,
-		label: l.name === l.nativeName ? l.name : `${l.name} · ${l.nativeName}`,
+		label: l.name,
 		icon: flagUrl(l.id)
 	}));
 	const drillOptions = $derived(

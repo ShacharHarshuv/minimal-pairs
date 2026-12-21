@@ -55,7 +55,6 @@ export type Language<D extends Drill = Drill> = {
 	/** BCP 47 code: ?lang=…, the `lang` attribute of words, and the R2 key prefix. */
 	id: string;
 	name: string;
-	nativeName: string;
 	/** Where this language's MP3s sit under static/ (R2 always uses {id}/audio/). */
 	audioDir: string;
 	filters: PairFilter[];

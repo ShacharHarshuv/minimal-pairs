@@ -4,7 +4,6 @@ import type { Language } from './types.ts';
 export const en = {
 	id: 'en',
 	name: 'American English',
-	nativeName: 'American English',
 	audioDir: 'audio/en',
 	filters: ['level', 'voice'],
 	description:
