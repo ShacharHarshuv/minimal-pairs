@@ -18,6 +18,7 @@
 	import { goto } from '$app/navigation';
 	import { page } from '$app/state';
 	import HeaderPicker from '#lib/HeaderPicker.svelte';
+	import { belowBaseline } from '#lib/below-baseline.ts';
 	import type { PageProps } from './$types';
 
 	let { data }: PageProps = $props();
@@ -480,6 +481,7 @@
 			{#if cur}
 				<div class="grid grid-cols-2 gap-[clamp(12px,3vw,24px)]">
 					{#each cur.sides as side, i (side.key + side.word)}
+						{@const chars = syllableChars(side.word, side.highlight ?? [cur.pair.position, cur.pair.position + 1])}
 						{@const cls =
 							!done ? '' : side.key === cur.target ? 'ok' : i === cur.answer ? 'bad' : ''}
 						<button
@@ -496,14 +498,22 @@
 						>
 							<span class="absolute top-2.5 left-3.5 text-[13px] text-[var(--mute)]">{i + 1}</span>
 							<span
-								class="font-[family-name:var(--font-display)] leading-[1.1] font-extrabold tracking-wide"
+								class="relative font-[family-name:var(--font-display)] leading-[1.1] font-extrabold tracking-wide whitespace-nowrap"
 								style:font-size={fitText('clamp(40px, 9vw, 68px)', side.word)}
 								lang={language.id}
 								dir="auto"
 							>
-								{#each syllableChars(side.word, side.highlight ?? [cur.pair.position, cur.pair.position + 1]) as { ch, highlight }, j (j)}
-									{#if highlight}<em class="not-italic text-[var(--accent)]">{ch}</em>{:else}{ch}{/if}
+								{#each chars as { ch, color }, j (j)}
+									{#if color === 'all'}<em class="not-italic text-[var(--accent)]">{ch}</em>{:else}{ch}{/if}
 								{/each}
+								{#if chars.some((c) => c.color === 'below')}
+									<!-- Same word on top, only the points under highlighted letters visible. -->
+									<span aria-hidden="true" class="pointer-events-none absolute inset-0" use:belowBaseline>
+										{#each chars as { ch, color }, j (j)}
+											<span class={color === 'below' ? 'text-[var(--accent)]' : 'text-transparent'}>{ch}</span>
+										{/each}
+									</span>
+								{/if}
 							</span>
 							<span
 								class="font-semibold tracking-wide text-[var(--mute)] leading-snug [&_b]:font-extrabold [&_b]:text-[var(--accent)]"

@@ -42,18 +42,34 @@ export function chanceCorrected(right: number, total: number) {
 
 const graphemes = new Intl.Segmenter(undefined, { granularity: 'grapheme' });
 
+/** Hebrew points drawn below the letter (all vowels but holam, plus shva and meteg). */
+const BELOW = /^[\u05B0-\u05B8\u05BB\u05BD\u05C7]+$/;
+
 /**
- * The word as user-perceived characters, each colored if any of its code points falls in
- * [start, end). A combining mark must stay with its letter: Hebrew vowel points colored on
- * their own would be drawn apart from it (or on a dotted circle).
+ * How a user-perceived character is colored:
+ * - 'all': the whole character (all its code points are in the range, or no finer way works);
+ * - 'below': only the points under the letter, as when [start, end) starts at a hiriq or qamats
+ *   and leaves out the consonant it sits under. Browsers draw a point in its letter's color
+ *   whatever element it is in, so the page colors these with a clipped overlay (see +page.svelte);
+ * - 'none'.
  */
+export type Coloring = 'all' | 'below' | 'none';
+
 export function syllableChars(word: string, [start, end]: [number, number]) {
 	let at = 0;
 	return [...graphemes.segment(word)].map(({ segment: ch }) => {
-		const n = [...ch].length;
-		const highlight = at < end && at + n > start;
-		at += n;
-		return { ch, highlight };
+		const cps = [...ch];
+		const inRange = cps.filter((_, k) => at + k >= start && at + k < end).join('');
+		const color: Coloring =
+			inRange === ''
+				? 'none'
+				: inRange.length === ch.length
+					? 'all'
+					: !(at >= start && at < end) && BELOW.test(inRange)
+						? 'below'
+						: 'all';
+		at += cps.length;
+		return { ch, color };
 	});
 }
 
