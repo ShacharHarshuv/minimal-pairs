@@ -22,6 +22,7 @@
 	let root = $state<HTMLDivElement | null>(null);
 	let trigger = $state<HTMLButtonElement | null>(null);
 	let menuMinWidth = $state(0);
+	let menuMaxWidth = $state<number | undefined>(undefined);
 
 	const current = $derived(options.find((o) => o.value === value));
 
@@ -34,7 +35,12 @@
 	);
 
 	async function openMenu() {
-		if (trigger) menuMinWidth = trigger.offsetWidth;
+		if (trigger) {
+			menuMinWidth = trigger.offsetWidth;
+			// Keep the menu inside the viewport; long labels wrap instead of overflowing.
+			const left = trigger.getBoundingClientRect().left;
+			menuMaxWidth = Math.max(menuMinWidth, document.documentElement.clientWidth - left - 12);
+		}
 		open = true;
 		await tick();
 		const selected = root?.querySelector<HTMLElement>('[data-picker-option][aria-selected="true"]');
@@ -113,7 +119,7 @@
 		{/if}
 		<svg
 			class="header-chevron shrink-0 transition-opacity duration-150 {variant === 'title'
-				? 'size-[0.45em] min-w-3 opacity-0'
+				? 'size-[0.45em] min-w-3 opacity-60'
 				: 'size-3.5 opacity-50'}"
 			viewBox="0 0 24 24"
 			fill="none"
@@ -135,6 +141,7 @@
 			aria-label={label}
 			class="picker-menu absolute top-[calc(100%+6px)] left-0 z-50 m-0 list-none overflow-hidden rounded-xl border border-[color-mix(in_srgb,var(--stage-ink)_22%,transparent)] bg-[var(--picker-surface)] p-1 shadow-[0_14px_40px_rgba(0,0,0,0.35)]"
 			style:min-width="{menuMinWidth}px"
+			style:max-width={menuMaxWidth ? `${menuMaxWidth}px` : undefined}
 			onkeydown={onMenuKey}
 		>
 			{#each options as o (o.value)}
@@ -144,7 +151,7 @@
 						role="option"
 						data-picker-option
 						aria-selected={o.value === value}
-						class="picker-option flex w-full items-center gap-2.5 whitespace-nowrap cursor-pointer rounded-lg border-0 px-3 py-2 text-left transition-colors {variant ===
+						class="picker-option flex w-full items-center gap-2.5 cursor-pointer rounded-lg border-0 px-3 py-2 text-left transition-colors {variant ===
 						'title'
 							? 'font-[family-name:var(--font-display)] text-lg font-extrabold'
 							: variant === 'icon'
@@ -154,9 +161,11 @@
 							: 'bg-transparent font-medium hover:bg-[color-mix(in_srgb,var(--stage)_10%,var(--picker-surface))]'}"
 						onclick={() => pick(o.value)}
 					>
-						{#if o.icon}<img src={o.icon} alt="" class="flag h-[18px] w-auto max-w-none" />{/if}
-						{o.label}
-						{#if o.detail}<span class="font-sans text-[14px] font-medium opacity-70">{o.detail}</span>{/if}
+						{#if o.icon}<img src={o.icon} alt="" class="flag h-[18px] w-auto max-w-none shrink-0" />{/if}
+						<span class="min-w-0">
+							{o.label}
+							{#if o.detail}<span class="font-sans text-[14px] font-medium opacity-70">{o.detail}</span>{/if}
+						</span>
 					</button>
 				</li>
 			{/each}
