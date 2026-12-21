@@ -49,11 +49,23 @@
 	let audioEl = $state<HTMLAudioElement | null>(null);
 	let playingCard = $state<number | null>(null);
 	let playPulsing = $state(false);
-	let lastDigitPick = 0;
 
 	const pct = $derived(score.total ? Math.round((score.right / score.total) * 100) : null);
 	const adj = $derived(chanceCorrected(score.right, score.total));
 	const done = $derived(cur?.answer != null);
+	// Group sides that share the same author and license so the credit is written once.
+	const creditGroups = $derived.by(() => {
+		const groups: { credit: NonNullable<Round['sides'][number]['credit']>; sides: any[] }[] = [];
+		for (const side of cur?.sides ?? []) {
+			if (!side.credit) continue;
+			const g = groups.find(
+				(x) => x.credit.author === side.credit!.author && x.credit.license === side.credit!.license
+			);
+			if (g) g.sides.push(side);
+			else groups.push({ credit: side.credit, sides: [side] });
+		}
+		return groups;
+	});
 	const verdict = $derived(
 		cur?.answer != null
 			? cur.sides[cur.answer]!.key === cur.target
@@ -233,23 +245,11 @@
 		select(id, savedDrill(id));
 	}
 
+	/** Card for the 1/2 keys (top row or numpad), judged by physical key so any layout or IME works. */
 	function digitCardIndex(e: KeyboardEvent): number | null {
-		if (/^(?:Digit|Numpad)[12]$/.test(e.code)) return e.code.endsWith('1') ? 0 : 1;
-		if (e.keyCode === 49 || e.keyCode === 97) return 0;
-		if (e.keyCode === 50 || e.keyCode === 98) return 1;
-		if (e.key === '1' || e.key === '2') return (e.key === '1' ? 0 : 1);
+		if (e.code === 'Digit1' || e.code === 'Numpad1' || e.key === '1') return 0;
+		if (e.code === 'Digit2' || e.code === 'Numpad2' || e.key === '2') return 1;
 		return null;
-	}
-
-	function tryDigitPick(e: KeyboardEvent) {
-		const ci = digitCardIndex(e);
-		if (ci === null || !cur) return;
-		const now = performance.now();
-		if (now - lastDigitPick < 80) return;
-		lastDigitPick = now;
-		e.preventDefault();
-		e.stopImmediatePropagation();
-		choose(ci);
 	}
 
 	function keyChordBlocked(e: KeyboardEvent, target: EventTarget | null) {
@@ -277,7 +277,13 @@
 			choose(1);
 			return;
 		}
-		tryDigitPick(e);
+		const ci = digitCardIndex(e);
+		if (ci !== null) {
+			if (!cur) return;
+			e.preventDefault();
+			if (!e.repeat) choose(ci);
+			return;
+		}
 		if (e.key === ' ' || e.key === 'r') {
 			e.preventDefault();
 			cur ? playTarget() : newRound();
@@ -312,16 +318,8 @@
 		readPrefs();
 
 		const keydown = (e: KeyboardEvent) => onKeydown(e);
-		const keyup = (e: KeyboardEvent) => {
-			if (keyChordBlocked(e, e.target)) return;
-			tryDigitPick(e);
-		};
 		window.addEventListener('keydown', keydown, true);
-		window.addEventListener('keyup', keyup, true);
-		return () => {
-			window.removeEventListener('keydown', keydown, true);
-			window.removeEventListener('keyup', keyup, true);
-		};
+		return () => window.removeEventListener('keydown', keydown, true);
 	});
 </script>
 
@@ -340,7 +338,9 @@
 ></audio>
 
 <div class="flex min-h-full flex-col">
-	<header class="bg-[var(--stage)] px-[max(5vw,16px)] pb-9 pt-[18px] text-[var(--stage-ink)]">
+	<header
+		class="bg-[var(--stage)] px-[max(5vw,16px)] pb-9 pt-[18px] text-[var(--stage-ink)] max-[520px]:pb-5 max-[520px]:pt-3.5"
+	>
 		<div class="mx-auto max-w-[860px]">
 			<div class="flex flex-wrap items-baseline justify-between gap-2 gap-x-5">
 				<div class="min-w-0 flex-1 basis-[280px]">
@@ -395,28 +395,33 @@
 						<span class="font-medium opacity-80">{pool.length} pairs</span>
 					</div>
 				</div>
-				<div class="flex gap-[18px] text-[15px] opacity-95" aria-live="polite">
+				<div
+					class="flex gap-[18px] text-[15px] opacity-95 max-[520px]:w-full max-[520px]:gap-3 max-[520px]:text-[13px] max-[520px]:opacity-80"
+					aria-live="polite"
+				>
 					<div>
-						<b class="block font-[family-name:var(--font-display)] text-[22px] leading-none font-extrabold"
+						<b class="block font-[family-name:var(--font-display)] text-[22px] leading-none font-extrabold max-[520px]:inline max-[520px]:text-[14px]"
 							>{score.right}/{score.total}</b
 						>
 					</div>
 					<div>
-						<b class="block font-[family-name:var(--font-display)] text-[22px] leading-none font-extrabold"
+						<b class="block font-[family-name:var(--font-display)] text-[22px] leading-none font-extrabold max-[520px]:inline max-[520px]:text-[14px]"
 							>{pct ?? '—'}</b
 						>%
 					</div>
 					<div>
-						<b class="block font-[family-name:var(--font-display)] text-[22px] leading-none font-extrabold"
+						<b class="block font-[family-name:var(--font-display)] text-[22px] leading-none font-extrabold max-[520px]:inline max-[520px]:text-[14px]"
 							>{adj ?? '—'}</b
-						>corrected
+						> corrected
 					</div>
 				</div>
 			</div>
-			<div class="mt-[22px] flex flex-col items-center gap-2.5">
+			<div
+					class="mt-[22px] flex flex-col items-center gap-2.5 max-[520px]:mt-3.5 max-[520px]:flex-row max-[520px]:gap-4"
+				>
 				<button
 					type="button"
-					class="grid aspect-square w-[clamp(110px,22vw,148px)] cursor-pointer place-items-center rounded-full border-0 bg-[var(--accent)] text-white shadow-[0_10px_0_rgba(0,0,0,0.22)] transition-transform active:translate-y-1 active:shadow-[0_6px_0_rgba(0,0,0,0.22)] {playPulsing
+					class="grid aspect-square w-[clamp(110px,22vw,148px)] shrink-0 cursor-pointer place-items-center rounded-full border-0 bg-[var(--accent)] text-white shadow-[0_10px_0_rgba(0,0,0,0.22)] transition-transform active:translate-y-1 active:shadow-[0_6px_0_rgba(0,0,0,0.22)] max-[520px]:w-[68px] max-[520px]:shadow-[0_5px_0_rgba(0,0,0,0.22)] max-[520px]:active:shadow-[0_2px_0_rgba(0,0,0,0.22)] {playPulsing
 						? 'animate-pulse'
 						: ''}"
 					aria-label="Play the word again"
@@ -440,7 +445,11 @@
 						/>
 					</svg>
 				</button>
-				<p class="m-0 text-center text-[15px] opacity-90">{hint}</p>
+				<p
+					class="m-0 text-center text-[15px] opacity-90 max-[520px]:text-left max-[520px]:text-[18px] max-[520px]:leading-snug max-[520px]:font-semibold"
+				>
+					{hint}
+				</p>
 			</div>
 		</div>
 	</header>
@@ -504,21 +513,22 @@
 				{#if done && cur.sides.some((s) => s.credit)}
 					<p class="m-0 mt-2.5 text-center text-[13px] text-[var(--mute)]">
 						Recordings:
-						{#each cur.sides as side, i (side.key)}
-							{#if side.credit}{i ? ' · ' : ''}<a class="text-inherit" href={side.credit.href}
-									>{side.word}</a
-								>
-								by {side.credit.author},
-								{#if side.credit.licenseHref}<a class="text-inherit" href={side.credit.licenseHref}
-										>{side.credit.license}</a
-									>{:else}{side.credit.license}{/if}{/if}
+						{#each creditGroups as group, g (g)}
+							{g ? ' · ' : ''}{#each group.sides as side, i (side.key)}{i
+									? ', '
+									: ''}<a class="text-inherit" href={side.credit.href}>{side.word}</a
+								>{/each}
+							by {group.credit.author},
+							{#if group.credit.licenseHref}<a class="text-inherit" href={group.credit.licenseHref}
+									>{group.credit.license}</a
+								>{:else}{group.credit.license}{/if}
 						{/each}
 					</p>
 				{/if}
 			{/if}
 
 			<div
-				class="mt-5 flex min-h-24 flex-wrap items-center justify-between gap-3 gap-x-5 rounded-[18px] p-4 px-5 {verdict
+				class="mt-5 flex min-h-24 flex-nowrap items-center justify-between gap-3 rounded-[18px] p-4 px-5 max-[520px]:min-h-20 max-[520px]:px-4 {verdict
 					? ''
 					: 'border-[3px] border-dashed border-(--line)'} {verdict ===
 				'ok'
@@ -528,7 +538,7 @@
 					: ''} {fbPop ? '' : ''}"
 				style:animation={verdict && fbPop ? undefined : verdict ? 'none' : undefined}
 			>
-				<div class="min-w-[280px] flex-1" aria-live="polite">
+				<div class="min-w-0 flex-1" aria-live="polite">
 					{#if verdict === 'ok'}
 						<div
 							class="flex items-center gap-2.5 font-[family-name:var(--font-display)] text-[clamp(28px,5vw,38px)] leading-tight font-extrabold"
@@ -554,7 +564,7 @@
 				</div>
 				<button
 					type="button"
-					class="min-h-[52px] cursor-pointer rounded-xl border-0 px-7 font-semibold disabled:cursor-default disabled:opacity-35 {verdict
+					class="min-h-[52px] shrink-0 cursor-pointer whitespace-nowrap rounded-xl border-0 px-7 font-semibold max-[520px]:px-4 disabled:cursor-default disabled:opacity-35 {verdict
 						? 'bg-white text-[#121624]'
 						: 'bg-[var(--stage)] text-white'}"
 					disabled={!done}
