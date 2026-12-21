@@ -35,8 +35,9 @@ export const es = {
 		// —— Consonants ——
 		['r-rr', ['ɾ', 'r'], 'pero / perro'],
 		['r-l', ['ɾ', 'l'], 'caro / calo'],
-		['r-d', ['ɾ', 'd'], 'cara / cada'],
+		['r-dh', ['ɾ', 'ð'], 'cara / cada'],
 		['p-b', ['p', 'b'], 'pata / bata'],
-		['t-d', ['t', 'd'], 'tos / dos']
+		['t-d', ['t', 'd'], 'tos / dos'],
+		['n-ny', ['n', 'ɲ'], 'cana / caña', { spellings: [['n'], ['ñ']] }]
 	])
 } satisfies Language;

@@ -176,7 +176,7 @@
    "level": "intermediate"
   },
   {
-   "position": 0,
+   "position": 1,
    "wordInitial": false,
    "ɛ": {
     "word": "dead",
@@ -187,8 +187,8 @@
      "Time when coldness, darkness"
     ],
     "highlight": [
-     0,
-     2
+     1,
+     3
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/5/58/En-us-dead.ogg"
@@ -213,8 +213,8 @@
      "A lump or piece."
     ],
     "highlight": [
-     0,
-     1
+     1,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/5/56/En-us-dad.ogg"
@@ -301,7 +301,7 @@
     ],
     "highlight": [
      1,
-     4
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/d/de/En-us-dense.ogg"
@@ -327,7 +327,7 @@
     ],
     "highlight": [
      1,
-     4
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/a/a6/En-us-dance.ogg"
@@ -358,7 +358,7 @@
     ],
     "highlight": [
      0,
-     2
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/e/e4/En-us-ex.ogg"
@@ -384,7 +384,7 @@
     ],
     "highlight": [
      0,
-     3
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/b/b4/En-us-axe.ogg"
@@ -459,7 +459,7 @@
    "level": "intermediate"
   },
   {
-   "position": 0,
+   "position": 1,
    "wordInitial": false,
    "ɛ": {
     "word": "gem",
@@ -469,7 +469,7 @@
      "To adorn with, or as if with"
     ],
     "highlight": [
-     0,
+     1,
      2
     ],
     "audio": [
@@ -495,7 +495,7 @@
      "Alternative form of jamb."
     ],
     "highlight": [
-     0,
+     1,
      2
     ],
     "audio": [
@@ -515,7 +515,7 @@
    "level": "intermediate"
   },
   {
-   "position": 0,
+   "position": 1,
    "wordInitial": false,
    "ɛ": {
     "word": "head",
@@ -526,8 +526,8 @@
      "To be in command of."
     ],
     "highlight": [
-     0,
-     2
+     1,
+     3
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/5/5c/En-us-head.ogg"
@@ -550,8 +550,8 @@
      "past participle of have (To possess, own.)"
     ],
     "highlight": [
-     0,
-     1
+     1,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/6/68/En-us-had.ogg"
@@ -570,7 +570,7 @@
    "level": "beginner"
   },
   {
-   "position": 0,
+   "position": 1,
    "wordInitial": false,
    "ɛ": {
     "word": "kettle",
@@ -581,7 +581,7 @@
      "Alternative form of kiddle."
     ],
     "highlight": [
-     0,
+     1,
      2
     ],
     "audio": [
@@ -606,8 +606,8 @@
      "Ellipsis of cattle truck."
     ],
     "highlight": [
-     0,
-     2
+     1,
+     3
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/0/0e/En-us-cattle.ogg"
@@ -674,6 +674,61 @@
       "license": "CC BY-SA 3.0",
       "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
       "href": "https://commons.wikimedia.org/wiki/File:En-us-lad.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": false,
+   "ɛ": {
+    "word": "left",
+    "pron": "left",
+    "glosses": [
+     "Designating the side of the body toward the west when one is facing north",
+     "On the left side.",
+     "The left side or direction."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/fb/En-us-left.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/l<b>ɛ</b>ft/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-left.ogg"
+     }
+    ]
+   },
+   "æ": {
+    "word": "laughed",
+    "pron": "laughed",
+    "glosses": [
+     "past participle of laugh (An expression of mirth particular to the human species)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/20/En-us-laughed.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/l<b>æ</b>ft/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-laughed.ogg"
      }
     ]
    },
@@ -1018,62 +1073,6 @@
    "position": 1,
    "wordInitial": false,
    "ɛ": {
-    "word": "ren",
-    "pron": "ren",
-    "glosses": [
-     "A kidney.",
-     "One’s name, as part of the soul in ancient Egyptian mythology.",
-     "A non-binary parent."
-    ],
-    "highlight": [
-     1,
-     2
-    ],
-    "audio": [
-     "https://upload.wikimedia.org/wikipedia/commons/9/9d/En-us-ren.ogg"
-    ],
-    "level": "advanced",
-    "ipa": "/ɹ<b>ɛ</b>n/",
-    "credits": [
-     {
-      "author": "Dvortybot",
-      "license": "CC BY-SA 3.0",
-      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
-      "href": "https://commons.wikimedia.org/wiki/File:En-us-ren.ogg"
-     }
-    ]
-   },
-   "æ": {
-    "word": "ran",
-    "pron": "ran",
-    "glosses": [
-     "Yarns coiled on a spun-yarn winch.",
-     "past tense of run (To move forward quickly upon two feet by alternately making a short jump off either foot.)"
-    ],
-    "highlight": [
-     1,
-     2
-    ],
-    "audio": [
-     "https://upload.wikimedia.org/wikipedia/commons/c/c1/En-us-ran.ogg"
-    ],
-    "level": "beginner",
-    "ipa": "/ɹ<b>æ</b>n/",
-    "credits": [
-     {
-      "author": "Dvortygirl",
-      "license": "CC BY-SA 3.0",
-      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
-      "href": "https://commons.wikimedia.org/wiki/File:En-us-ran.ogg"
-     }
-    ]
-   },
-   "level": "advanced"
-  },
-  {
-   "position": 1,
-   "wordInitial": false,
-   "ɛ": {
     "word": "said",
     "pron": "said",
     "glosses": [
@@ -1348,7 +1347,7 @@
    "level": "intermediate"
   },
   {
-   "position": 0,
+   "position": 2,
    "wordInitial": false,
    "ɛ": {
     "word": "wreck",
@@ -1358,7 +1357,7 @@
      "To destroy violently"
     ],
     "highlight": [
-     0,
+     2,
      3
     ],
     "audio": [
@@ -1384,7 +1383,7 @@
      "To drive"
     ],
     "highlight": [
-     0,
+     1,
      2
     ],
     "audio": [

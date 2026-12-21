@@ -17,7 +17,7 @@
     ],
     "highlight": [
      0,
-     4
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/f/fc/LL-Q1860_%28eng%29-Wodencafe-cheap.wav"
@@ -43,7 +43,7 @@
     ],
     "highlight": [
      0,
-     3
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/e/e1/LL-Q1860_%28eng%29-Wodencafe-jeep.wav"
@@ -173,7 +173,7 @@
    "level": "intermediate"
   },
   {
-   "position": 1,
+   "position": 3,
    "wordInitial": false,
    "tʃ": {
     "word": "perch",
@@ -184,7 +184,7 @@
      "To rest on a perch"
     ],
     "highlight": [
-     1,
+     3,
      5
     ],
     "audio": [
@@ -209,7 +209,7 @@
      "An act or instance of purging."
     ],
     "highlight": [
-     1,
+     3,
      5
     ],
     "audio": [
@@ -265,7 +265,7 @@
     ],
     "highlight": [
      2,
-     5
+     4
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/0/09/En-us-ridge.ogg"
@@ -282,6 +282,61 @@
     ]
    },
    "level": "intermediate"
+  },
+  {
+   "position": 4,
+   "wordInitial": false,
+   "tʃ": {
+    "word": "search",
+    "pron": "search",
+    "glosses": [
+     "An attempt to find something.",
+     "To look in for something."
+    ],
+    "highlight": [
+     4,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/46/LL-Q1860_%28eng%29-Wodencafe-search.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/sɝ<b>tʃ</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-search.wav"
+     }
+    ]
+   },
+   "dʒ": {
+    "word": "surge",
+    "pron": "surge",
+    "glosses": [
+     "A sudden transient rush, flood or increase.",
+     "To rush, flood"
+    ],
+    "highlight": [
+     3,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/54/LL-Q1860_%28eng%29-Wodencafe-surge.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/sɝ<b>dʒ</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-surge.wav"
+     }
+    ]
+   },
+   "level": "advanced"
   }
  ]
 }

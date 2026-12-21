@@ -19,7 +19,7 @@
     ],
     "highlight": [
      2,
-     3
+     4
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/d/d8/LL-Q1860_%28eng%29-Wodencafe-cash.wav"
@@ -44,7 +44,7 @@
     ],
     "highlight": [
      2,
-     4
+     5
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/b/b0/LL-Q1860_%28eng%29-Wodencafe-catch.wav"
@@ -74,7 +74,7 @@
     ],
     "highlight": [
      2,
-     3
+     4
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/5/56/En-us-dish.ogg"
@@ -100,7 +100,7 @@
     ],
     "highlight": [
      2,
-     4
+     5
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/6/6b/En-us-ditch.ogg"
@@ -130,7 +130,7 @@
     ],
     "highlight": [
      2,
-     3
+     4
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/d/d5/En-us-lash.ogg"
@@ -155,7 +155,7 @@
     ],
     "highlight": [
      2,
-     4
+     5
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/8/86/En-us-latch.ogg"
@@ -184,7 +184,7 @@
     ],
     "highlight": [
      3,
-     4
+     5
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/0/08/En-us-marsh.ogg"
@@ -210,7 +210,7 @@
     ],
     "highlight": [
      3,
-     4
+     5
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/6/6a/En-us-March.ogg"
@@ -241,7 +241,7 @@
     ],
     "highlight": [
      2,
-     3
+     4
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/d/dd/En-us-mush.ogg"
@@ -267,7 +267,7 @@
     ],
     "highlight": [
      2,
-     3
+     4
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/9/99/En-us-much.ogg"
@@ -286,7 +286,7 @@
    "level": "advanced"
   },
   {
-   "position": 3,
+   "position": 2,
    "wordInitial": false,
    "ʃ": {
     "word": "racial",
@@ -296,7 +296,7 @@
      "A skill possessed by all characters of a certain race."
     ],
     "highlight": [
-     3,
+     2,
      5
     ],
     "audio": [
@@ -320,8 +320,8 @@
      "A light tan colour, chiefly with reference to cosmetic powder."
     ],
     "highlight": [
-     3,
-     5
+     2,
+     4
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/d/d7/LL-Q1860_%28eng%29-Wodencafe-rachel.wav"
@@ -343,6 +343,62 @@
    "position": 0,
    "wordInitial": true,
    "ʃ": {
+    "word": "share",
+    "pron": "share",
+    "glosses": [
+     "A portion of something, especially a portion given or allotted to someone.",
+     "To give part of what one has to somebody else to use or consume.",
+     "The cutting blade of an agricultural machine like a plough, a cultivator or a seeding-machine."
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c0/LL-Q1860_%28eng%29-Wodencafe-share.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ʃ</b>ɛɹ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-share.wav"
+     }
+    ]
+   },
+   "tʃ": {
+    "word": "chair",
+    "pron": "chair",
+    "glosses": [
+     "An item of furniture used to sit on or in, comprising a seat",
+     "To act as chairperson at"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/42/LL-Q1860_%28eng%29-Wodencafe-chair.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>tʃ</b>ɛɹ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-chair.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ʃ": {
     "word": "sheep",
     "pron": "sheep",
     "glosses": [
@@ -351,7 +407,7 @@
     ],
     "highlight": [
      0,
-     4
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/0/05/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-sheep.wav"
@@ -375,7 +431,7 @@
     ],
     "highlight": [
      0,
-     4
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/d/d4/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-cheap.wav"
@@ -406,7 +462,7 @@
     ],
     "highlight": [
      0,
-     1
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/a/a3/En-us-sheer.ogg"
@@ -432,7 +488,7 @@
     ],
     "highlight": [
      0,
-     1
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/e/e4/En-us-cheer.ogg"
@@ -463,7 +519,7 @@
     ],
     "highlight": [
      0,
-     4
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/5/5c/En-us-sheet.ogg"
@@ -488,7 +544,7 @@
     ],
     "highlight": [
      0,
-     4
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/f/f1/En-us-cheat.ogg"
@@ -517,7 +573,7 @@
     ],
     "highlight": [
      0,
-     1
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/c/ce/En-us-sherry.ogg"
@@ -542,7 +598,7 @@
     ],
     "highlight": [
      0,
-     1
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/9/9b/En-us-cherry.ogg"
@@ -573,7 +629,7 @@
     ],
     "highlight": [
      0,
-     1
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/a/a9/En-us-ship.ogg"
@@ -599,7 +655,7 @@
     ],
     "highlight": [
      0,
-     1
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/6/6d/En-us-chip.ogg"
@@ -629,7 +685,7 @@
     ],
     "highlight": [
      0,
-     4
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/4/44/En-us-shoe.ogg"
@@ -654,7 +710,7 @@
     ],
     "highlight": [
      0,
-     4
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/f/f1/En-us-chew.ogg"
@@ -676,6 +732,61 @@
    "position": 0,
    "wordInitial": true,
    "ʃ": {
+    "word": "shoes",
+    "pron": "shoes",
+    "glosses": [
+     "plural of shoe (A protective covering for the foot, with a bottom part composed of thick leather or plastic sole and often a thicker heel)",
+     "he/she/it form of shoe (A protective covering for the foot, with a bottom part composed of thick leather or plastic sole and often a thicker heel)"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/23/LL-Q1860_%28eng%29-Wodencafe-shoes.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ʃ</b>uz/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-shoes.wav"
+     }
+    ]
+   },
+   "tʃ": {
+    "word": "choose",
+    "pron": "choose",
+    "glosses": [
+     "To pick",
+     "The binomial coefficient of the previous and following number."
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/da/LL-Q1860_%28eng%29-Wodencafe-choose.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>tʃ</b>uz/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-choose.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ʃ": {
     "word": "shop",
     "pron": "shop",
     "glosses": [
@@ -684,7 +795,7 @@
     ],
     "highlight": [
      0,
-     1
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/8/83/LL-Q1860_%28eng%29-Wodencafe-shop.wav"
@@ -710,7 +821,7 @@
     ],
     "highlight": [
      0,
-     1
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/f/ff/LL-Q1860_%28eng%29-Wodencafe-chop.wav"
@@ -729,6 +840,61 @@
    "level": "intermediate"
   },
   {
+   "position": 0,
+   "wordInitial": true,
+   "ʃ": {
+    "word": "shows",
+    "pron": "shows",
+    "glosses": [
+     "plural of show (To display, convey or exhibit)",
+     "he/she/it form of show (To display, convey or exhibit)"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/1/1e/LL-Q1860_%28eng%29-Wodencafe-shows.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ʃ</b>oʊz/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-shows.wav"
+     }
+    ]
+   },
+   "tʃ": {
+    "word": "chose",
+    "pron": "chose",
+    "glosses": [
+     "A thing",
+     "past tense of choose and"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a3/LL-Q1860_%28eng%29-Wodencafe-chose.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>tʃ</b>oʊz/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-chose.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
    "position": 2,
    "wordInitial": false,
    "ʃ": {
@@ -740,7 +906,7 @@
     ],
     "highlight": [
      2,
-     3
+     4
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/7/7e/En-us-wish.ogg"
@@ -766,7 +932,7 @@
     ],
     "highlight": [
      2,
-     4
+     5
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/c/cc/En-us-witch.ogg"

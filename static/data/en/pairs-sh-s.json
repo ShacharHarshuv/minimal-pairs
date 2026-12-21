@@ -7,7 +7,7 @@
  "source": "IPA from CMUdict (Carnegie Mellon University, BSD licence), converted to IPA by rule; definitions from Wiktionary via kaikki.org — CC BY-SA 4.0; recordings from Wikimedia Commons (Lingua Libre and Wiktionary contributors), credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
  "pairs": [
   {
-   "position": 4,
+   "position": 3,
    "wordInitial": false,
    "ʃ": {
     "word": "clash",
@@ -17,7 +17,7 @@
      "To make a clashing sound."
     ],
     "highlight": [
-     4,
+     3,
      5
     ],
     "audio": [
@@ -43,7 +43,7 @@
      "great"
     ],
     "highlight": [
-     4,
+     3,
      5
     ],
     "audio": [
@@ -63,7 +63,7 @@
    "level": "advanced"
   },
   {
-   "position": 4,
+   "position": 3,
    "wordInitial": false,
    "ʃ": {
     "word": "leash",
@@ -73,7 +73,7 @@
      "To fasten or secure with a leash."
     ],
     "highlight": [
-     4,
+     3,
      5
     ],
     "audio": [
@@ -98,8 +98,8 @@
      "To grant a lease as a landlord"
     ],
     "highlight": [
-     4,
-     5
+     3,
+     4
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/e/ef/En-us-lease.ogg"
@@ -118,7 +118,7 @@
    "level": "intermediate"
   },
   {
-   "position": 3,
+   "position": 2,
    "wordInitial": false,
    "ʃ": {
     "word": "rushed",
@@ -128,8 +128,8 @@
      "past participle of rush (A sudden forward motion.)"
     ],
     "highlight": [
-     3,
-     6
+     2,
+     4
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/f/f5/En-us-rushed.ogg"
@@ -153,8 +153,8 @@
      "To oxidize, especially of iron or steel."
     ],
     "highlight": [
-     3,
-     4
+     2,
+     3
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/1/12/En-us-rust.ogg"
@@ -341,7 +341,7 @@
    "level": "intermediate"
   },
   {
-   "position": 1,
+   "position": 0,
    "wordInitial": true,
    "ʃ": {
     "word": "she",
@@ -352,7 +352,7 @@
      "To refer to using she/her pronouns."
     ],
     "highlight": [
-     1,
+     0,
      2
     ],
     "audio": [
@@ -378,8 +378,8 @@
      "A diocese or archdiocese"
     ],
     "highlight": [
-     1,
-     2
+     0,
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/3/3a/LL-Q1860_%28eng%29-Wodencafe-see.wav"
@@ -398,7 +398,7 @@
    "level": "beginner"
   },
   {
-   "position": 1,
+   "position": 0,
    "wordInitial": true,
    "ʃ": {
     "word": "she",
@@ -409,8 +409,8 @@
      "To refer to using she/her pronouns."
     ],
     "highlight": [
-     1,
-     3
+     0,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/a/ae/LL-Q1860_%28eng%29-Wodencafe-she.wav"
@@ -433,8 +433,8 @@
      "A large body of salt water."
     ],
     "highlight": [
-     1,
-     3
+     0,
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/4/41/LL-Q1860_%28eng%29-Wodencafe-sea.wav"
@@ -453,7 +453,7 @@
    "level": "beginner"
   },
   {
-   "position": 1,
+   "position": 0,
    "wordInitial": true,
    "ʃ": {
     "word": "shed",
@@ -464,8 +464,8 @@
      "A slight or temporary structure built to shade or shelter something"
     ],
     "highlight": [
-     1,
-     3
+     0,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/9/92/En-us-shed.ogg"
@@ -489,8 +489,8 @@
      "past participle of say (To pronounce.)"
     ],
     "highlight": [
-     1,
-     3
+     0,
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/d/dc/En-us-said.ogg"
@@ -509,7 +509,7 @@
    "level": "intermediate"
   },
   {
-   "position": 1,
+   "position": 0,
    "wordInitial": true,
    "ʃ": {
     "word": "sheet",
@@ -520,8 +520,8 @@
      "form of shit"
     ],
     "highlight": [
-     1,
-     4
+     0,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/5/5c/En-us-sheet.ogg"
@@ -545,8 +545,8 @@
      "To put an object into a place where it will rest"
     ],
     "highlight": [
-     1,
-     3
+     0,
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/2/21/En-us-seat.ogg"
@@ -565,7 +565,7 @@
    "level": "intermediate"
   },
   {
-   "position": 1,
+   "position": 0,
    "wordInitial": true,
    "ʃ": {
     "word": "sheets",
@@ -576,8 +576,8 @@
      "he/she/it form of sheet (Bedsheet)"
     ],
     "highlight": [
-     1,
-     4
+     0,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/b/b5/En-us-sheets.ogg"
@@ -601,8 +601,8 @@
      "he/she/it form of seat (A place in which to sit.)"
     ],
     "highlight": [
-     1,
-     3
+     0,
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/f/f0/En-us-seats.ogg"
@@ -733,7 +733,7 @@
    "level": "intermediate"
   },
   {
-   "position": 1,
+   "position": 0,
    "wordInitial": true,
    "ʃ": {
     "word": "shine",
@@ -744,8 +744,8 @@
      "To cause to be smooth and shiny by rubbing"
     ],
     "highlight": [
-     1,
-     5
+     0,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/3/3a/LL-Q1860_%28eng%29-Wodencafe-shine.wav"
@@ -769,8 +769,8 @@
      "To mark, to put or leave a mark on."
     ],
     "highlight": [
-     1,
-     4
+     0,
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/3/3c/LL-Q1860_%28eng%29-Wodencafe-sign.wav"
@@ -789,7 +789,7 @@
    "level": "intermediate"
   },
   {
-   "position": 1,
+   "position": 0,
    "wordInitial": true,
    "ʃ": {
     "word": "shining",
@@ -800,8 +800,8 @@
      "-ing form of shine (To emit or reflect light so as to glow.)"
     ],
     "highlight": [
-     1,
-     3
+     0,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/7/71/LL-Q1860_%28eng%29-Wodencafe-shining.wav"
@@ -825,8 +825,8 @@
      "-ing form of sign (A visible fact that shows that something exists or may happen.)"
     ],
     "highlight": [
-     1,
-     3
+     0,
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/6/6a/LL-Q1860_%28eng%29-Wodencafe-signing.wav"
@@ -902,7 +902,7 @@
    "level": "intermediate"
   },
   {
-   "position": 1,
+   "position": 0,
    "wordInitial": true,
    "ʃ": {
     "word": "shoe",
@@ -912,8 +912,8 @@
      "To put shoes on one's own feet."
     ],
     "highlight": [
-     1,
-     3
+     0,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/4/44/En-us-shoe.ogg"
@@ -936,8 +936,8 @@
      "To file a legal action against someone, generally a non-criminal action."
     ],
     "highlight": [
-     1,
-     2
+     0,
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/8/86/En-us-sue.ogg"
@@ -956,7 +956,7 @@
    "level": "intermediate"
   },
   {
-   "position": 1,
+   "position": 0,
    "wordInitial": true,
    "ʃ": {
     "word": "shoot",
@@ -967,8 +967,8 @@
      "A mild expletive, expressing disbelief or dismay"
     ],
     "highlight": [
-     1,
-     4
+     0,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/8/88/LL-Q1860_%28eng%29-Wodencafe-shoot.wav"
@@ -992,8 +992,8 @@
      "To make proper or suitable"
     ],
     "highlight": [
-     1,
-     3
+     0,
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/7/7a/LL-Q1860_%28eng%29-Wodencafe-suit.wav"
@@ -1012,7 +1012,7 @@
    "level": "beginner"
   },
   {
-   "position": 1,
+   "position": 0,
    "wordInitial": true,
    "ʃ": {
     "word": "shoots",
@@ -1023,8 +1023,8 @@
      "plural of shoot (To fire.)"
     ],
     "highlight": [
-     1,
-     4
+     0,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/3/33/En-us-shoots.ogg"
@@ -1048,8 +1048,8 @@
      "he/she/it form of suit (A set of clothes to be worn together, now especially a man's matching jacket and trousers)"
     ],
     "highlight": [
-     1,
-     3
+     0,
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/0/03/En-us-suits.ogg"
@@ -1181,7 +1181,7 @@
    "level": "beginner"
   },
   {
-   "position": 1,
+   "position": 0,
    "wordInitial": true,
    "ʃ": {
     "word": "show",
@@ -1192,8 +1192,8 @@
      "Synonym of shive."
     ],
     "highlight": [
-     1,
-     4
+     0,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/f/f0/LL-Q1860_%28eng%29-Wodencafe-show.wav"
@@ -1218,8 +1218,8 @@
      "Used after a pause for thought to introduce a new topic, question or story"
     ],
     "highlight": [
-     1,
-     2
+     0,
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/f/f7/LL-Q1860_%28eng%29-Wodencafe-so.wav"
@@ -1238,7 +1238,7 @@
    "level": "beginner"
   },
   {
-   "position": 1,
+   "position": 0,
    "wordInitial": true,
    "ʃ": {
     "word": "show",
@@ -1249,8 +1249,8 @@
      "Synonym of shive."
     ],
     "highlight": [
-     1,
-     3
+     0,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/4/43/En-us-show.ogg"
@@ -1274,8 +1274,8 @@
      "Of a ship, to be grounded."
     ],
     "highlight": [
-     1,
-     2
+     0,
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/8/88/En-us-sew.ogg"
@@ -1294,7 +1294,7 @@
    "level": "intermediate"
   },
   {
-   "position": 1,
+   "position": 0,
    "wordInitial": true,
    "ʃ": {
     "word": "showing",
@@ -1304,8 +1304,8 @@
      "-ing form of show (To display, convey or exhibit)"
     ],
     "highlight": [
-     1,
-     3
+     0,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/a/a4/LL-Q1860_%28eng%29-Wodencafe-showing.wav"
@@ -1329,8 +1329,8 @@
      "-ing form of sew (To use a needle to pass thread repeatedly through in order to join them together.)"
     ],
     "highlight": [
-     1,
-     2
+     0,
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/4/41/LL-Q1860_%28eng%29-Wodencafe-sewing.wav"
@@ -1349,7 +1349,7 @@
    "level": "intermediate"
   },
   {
-   "position": 1,
+   "position": 0,
    "wordInitial": true,
    "ʃ": {
     "word": "shy",
@@ -1360,8 +1360,8 @@
      "An act of throwing."
     ],
     "highlight": [
-     1,
-     3
+     0,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/8/8a/En-us-shy.ogg"
@@ -1386,8 +1386,8 @@
      "An expression of fatigue, exhaustion"
     ],
     "highlight": [
-     1,
-     4
+     0,
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/6/62/En-us-sigh.ogg"

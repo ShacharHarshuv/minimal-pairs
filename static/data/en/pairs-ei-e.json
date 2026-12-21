@@ -43,7 +43,7 @@
     ],
     "highlight": [
      0,
-     2
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/2/25/En-us-edge.ogg"
@@ -129,7 +129,7 @@
     ],
     "highlight": [
      1,
-     5
+     3
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/5/59/En-us-bailey.ogg"
@@ -154,7 +154,7 @@
     ],
     "highlight": [
      1,
-     4
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/6/69/En-us-belly.ogg"
@@ -242,7 +242,7 @@
     ],
     "highlight": [
      1,
-     5
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/8/80/En-us-based.ogg"
@@ -268,7 +268,7 @@
     ],
     "highlight": [
      1,
-     4
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/3/3a/En-us-best.ogg"
@@ -299,7 +299,7 @@
     ],
     "highlight": [
      1,
-     4
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/4/4a/En-us-date.ogg"
@@ -323,7 +323,7 @@
     ],
     "highlight": [
      1,
-     4
+     3
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/c/c1/En-us-debt.ogg"
@@ -380,7 +380,7 @@
     ],
     "highlight": [
      1,
-     3
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/4/47/En-us-fell.ogg"
@@ -435,7 +435,7 @@
     ],
     "highlight": [
      1,
-     3
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/c/c3/En-us-hell.ogg"
@@ -454,7 +454,7 @@
    "level": "intermediate"
   },
   {
-   "position": 0,
+   "position": 1,
    "wordInitial": false,
    "eɪ": {
     "word": "haven",
@@ -464,8 +464,8 @@
      "To put into, or provide with a haven."
     ],
     "highlight": [
-     0,
-     1
+     1,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/b/b8/En-us-haven.ogg"
@@ -488,8 +488,8 @@
      "The abode of God and of the angels and saints in His presence."
     ],
     "highlight": [
-     0,
-     2
+     1,
+     3
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/8/8c/En-us-heaven.ogg"
@@ -508,7 +508,7 @@
    "level": "beginner"
   },
   {
-   "position": 2,
+   "position": 1,
    "wordInitial": false,
    "eɪ": {
     "word": "hey",
@@ -519,7 +519,7 @@
      "A choreographic figure in which three or more dancers weave between one another, passing by left and right shoulder alternately."
     ],
     "highlight": [
-     2,
+     1,
      3
     ],
     "audio": [
@@ -544,7 +544,7 @@
      "Alternative form of eh."
     ],
     "highlight": [
-     2,
+     1,
      3
     ],
     "audio": [
@@ -630,7 +630,7 @@
     ],
     "highlight": [
      1,
-     4
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/b/b2/En-us-late.ogg"
@@ -656,7 +656,7 @@
     ],
     "highlight": [
      1,
-     3
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/2/21/En-us-let.ogg"
@@ -712,7 +712,7 @@
     ],
     "highlight": [
      1,
-     3
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/a/a4/En-us-letter.ogg"
@@ -798,7 +798,7 @@
     ],
     "highlight": [
      1,
-     4
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/b/b9/En-us-mate.ogg"
@@ -822,7 +822,7 @@
     ],
     "highlight": [
      1,
-     3
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/f/f9/En-us-met.ogg"
@@ -989,7 +989,7 @@
     ],
     "highlight": [
      1,
-     3
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/c/c4/En-us-sell.ogg"
@@ -1073,7 +1073,7 @@
     ],
     "highlight": [
      1,
-     4
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/5/5b/En-us-sale.ogg"
@@ -1098,7 +1098,7 @@
     ],
     "highlight": [
      1,
-     4
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/c/c4/En-us-sell.ogg"
@@ -1155,7 +1155,7 @@
     ],
     "highlight": [
      1,
-     3
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/a/a9/En-us-tell.ogg"
@@ -1185,7 +1185,7 @@
     ],
     "highlight": [
      1,
-     5
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/5/59/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-taste.wav"
@@ -1211,7 +1211,7 @@
     ],
     "highlight": [
      1,
-     4
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/4/4c/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-test.wav"
@@ -1299,7 +1299,7 @@
     ],
     "highlight": [
      1,
-     5
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/7/74/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-waste.wav"
@@ -1325,7 +1325,7 @@
     ],
     "highlight": [
      1,
-     4
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/f/f8/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-west.wav"

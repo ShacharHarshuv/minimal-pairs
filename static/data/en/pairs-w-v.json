@@ -18,7 +18,7 @@
     ],
     "highlight": [
      0,
-     2
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/c/c7/En-us-wail.ogg"
@@ -43,7 +43,7 @@
     ],
     "highlight": [
      0,
-     2
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/6/62/En-us-veil.ogg"
@@ -73,7 +73,7 @@
     ],
     "highlight": [
      0,
-     4
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/c/c7/En-us-wail.ogg"
@@ -97,7 +97,7 @@
     ],
     "highlight": [
      0,
-     4
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/b/b8/En-us-vale.ogg"
@@ -175,6 +175,60 @@
    "position": 0,
    "wordInitial": true,
    "w": {
+    "word": "wicker",
+    "pron": "wicker",
+    "glosses": [
+     "A flexible branch or twig of a plant such as willow, used in weaving baskets and furniture.",
+     "Made of wickerwork."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/ff/LL-Q1860_%28eng%29-Wodencafe-wicker.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈ<b>w</b>ɪkɚ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-wicker.wav"
+     }
+    ]
+   },
+   "v": {
+    "word": "vicar",
+    "pron": "vicar",
+    "glosses": [
+     "In the Church of England, the priest of a parish"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/22/LL-Q1860_%28eng%29-Wodencafe-vicar.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈ<b>v</b>ɪkɚ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-vicar.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "w": {
     "word": "wine",
     "pron": "wine",
     "glosses": [
@@ -239,7 +293,7 @@
     ],
     "highlight": [
      0,
-     2
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/8/83/En-us-worse.ogg"
@@ -265,7 +319,7 @@
     ],
     "highlight": [
      0,
-     2
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/a/a9/En-us-verse.ogg"

@@ -63,7 +63,7 @@
    "level": "intermediate"
   },
   {
-   "position": 0,
+   "position": 3,
    "wordInitial": false,
    "s": {
     "word": "cease",
@@ -72,7 +72,61 @@
      "To stop."
     ],
     "highlight": [
-     0,
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/41/En-us-cease.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/si<b>s</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-cease.ogg"
+     }
+    ]
+   },
+   "z": {
+    "word": "sees",
+    "pron": "sees",
+    "glosses": [
+     "he/she/it form of see (To perceive or detect someone or something with the eyes, or as if by sight.)",
+     "plural of see (To perceive or detect someone or something with the eyes, or as if by sight.)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/02/En-us-sees.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/si<b>z</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-sees.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "s": {
+    "word": "cease",
+    "pron": "cease",
+    "glosses": [
+     "To stop."
+    ],
+    "highlight": [
+     3,
      4
     ],
     "audio": [
@@ -96,7 +150,7 @@
      "To deliberately take hold of"
     ],
     "highlight": [
-     0,
+     3,
      4
     ],
     "audio": [
@@ -110,6 +164,59 @@
       "license": "CC BY-SA 3.0",
       "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
       "href": "https://commons.wikimedia.org/wiki/File:En-us-seize.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "s": {
+    "word": "cease",
+    "pron": "cease",
+    "glosses": [
+     "To stop."
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/41/En-us-cease.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/si<b>s</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-cease.ogg"
+     }
+    ]
+   },
+   "z": {
+    "word": "seas",
+    "pron": "seas",
+    "glosses": [
+     "plural of sea (A large body of salt water.)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/ea/En-us-seas.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/si<b>z</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-seas.ogg"
      }
     ]
    },
@@ -152,7 +259,7 @@
      "plural of die (To stop living)"
     ],
     "highlight": [
-     2,
+     3,
      4
     ],
     "audio": [
@@ -172,7 +279,7 @@
    "level": "intermediate"
   },
   {
-   "position": 0,
+   "position": 2,
    "wordInitial": false,
    "s": {
     "word": "face",
@@ -183,8 +290,8 @@
      "Intensely."
     ],
     "highlight": [
-     0,
-     3
+     2,
+     4
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/7/73/En-us-face.ogg"
@@ -209,7 +316,7 @@
      "Alternative spelling of faze"
     ],
     "highlight": [
-     0,
+     3,
      4
     ],
     "audio": [
@@ -241,7 +348,7 @@
     ],
     "highlight": [
      3,
-     5
+     4
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/2/21/En-us-false.ogg"
@@ -266,7 +373,7 @@
      "he/she/it form of fall"
     ],
     "highlight": [
-     3,
+     4,
      5
     ],
     "audio": [
@@ -286,6 +393,61 @@
    "level": "beginner"
   },
   {
+   "position": 4,
+   "wordInitial": false,
+   "s": {
+    "word": "fierce",
+    "pron": "fierce",
+    "glosses": [
+     "Exceedingly violent, severe",
+     "Extremely"
+    ],
+    "highlight": [
+     4,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/89/En-us-fierce.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/fɪɹ<b>s</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-fierce.ogg"
+     }
+    ]
+   },
+   "z": {
+    "word": "fears",
+    "pron": "fears",
+    "glosses": [
+     "plural of fear (A strong, unpleasant emotion or feeling caused by actual or perceived danger or threat.)",
+     "he/she/it form of fear (A strong, unpleasant emotion or feeling caused by actual or perceived danger or threat.)"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/2b/En-us-fears.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/fɪɹ<b>z</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-fears.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
    "position": 3,
    "wordInitial": false,
    "s": {
@@ -298,7 +460,7 @@
     ],
     "highlight": [
      3,
-     4
+     5
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/0/07/En-us-gross.ogg"
@@ -321,8 +483,8 @@
      "he/she/it form of grow (To become larger, to increase in magnitude.)"
     ],
     "highlight": [
-     3,
-     4
+     4,
+     5
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/e/e3/En-us-grows.ogg"
@@ -397,7 +559,7 @@
    "level": "advanced"
   },
   {
-   "position": 0,
+   "position": 1,
    "wordInitial": false,
    "s": {
     "word": "ice",
@@ -407,7 +569,7 @@
      "To become ice"
     ],
     "highlight": [
-     0,
+     1,
      3
     ],
     "audio": [
@@ -432,7 +594,7 @@
      "he/she/it form of eye (An organ through which animals see.)"
     ],
     "highlight": [
-     0,
+     3,
      4
     ],
     "audio": [
@@ -487,7 +649,7 @@
      "he/she/it form of lay (To place down in a position of rest, or in a horizontal position.)"
     ],
     "highlight": [
-     2,
+     3,
      4
     ],
     "audio": [
@@ -507,7 +669,7 @@
    "level": "advanced"
   },
   {
-   "position": 1,
+   "position": 3,
    "wordInitial": false,
    "s": {
     "word": "loose",
@@ -518,8 +680,8 @@
      "The release of an arrow."
     ],
     "highlight": [
-     1,
-     3
+     3,
+     4
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/f/fd/LL-Q1860_%28eng%29-Wodencafe-loose.wav"
@@ -543,8 +705,8 @@
      "Alternative form of loos."
     ],
     "highlight": [
-     1,
-     2
+     2,
+     3
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/4/4f/LL-Q1860_%28eng%29-Wodencafe-lose.wav"
@@ -563,7 +725,7 @@
    "level": "beginner"
   },
   {
-   "position": 1,
+   "position": 2,
    "wordInitial": false,
    "s": {
     "word": "loss",
@@ -573,8 +735,8 @@
      "Alternative spelling of lost."
     ],
     "highlight": [
-     1,
-     3
+     2,
+     4
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/9/9f/LL-Q1860_%28eng%29-Wodencafe-loss.wav"
@@ -598,8 +760,8 @@
      "he/she/it form of law"
     ],
     "highlight": [
-     1,
-     3
+     3,
+     4
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/8/8a/LL-Q1860_%28eng%29-Wodencafe-laws.wav"
@@ -612,6 +774,60 @@
       "license": "CC0",
       "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-laws.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "s": {
+    "word": "niece",
+    "pron": "niece",
+    "glosses": [
+     "A daughter of one’s sibling, brother-in-law"
+    ],
+    "highlight": [
+     3,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/74/En-us-niece.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ni<b>s</b>/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-niece.ogg"
+     }
+    ]
+   },
+   "z": {
+    "word": "knees",
+    "pron": "knees",
+    "glosses": [
+     "plural of knee (In humans, the joint or the region of the joint in the middle part of the leg between the thigh and the shank.)",
+     "he/she/it form of knee (In humans, the joint or the region of the joint in the middle part of the leg between the thigh and the shank.)"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/9e/En-us-knees.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ni<b>z</b>/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-knees.ogg"
      }
     ]
    },
@@ -654,7 +870,7 @@
      "he/she/it form of one (The number represented by the Arabic numeral 1)"
     ],
     "highlight": [
-     2,
+     3,
      4
     ],
     "audio": [
@@ -710,7 +926,7 @@
      "plural of pay (To give money or other compensation to in exchange for goods or services.)"
     ],
     "highlight": [
-     2,
+     3,
      4
     ],
     "audio": [
@@ -785,7 +1001,7 @@
    "level": "intermediate"
   },
   {
-   "position": 1,
+   "position": 3,
    "wordInitial": false,
    "s": {
     "word": "piece",
@@ -795,7 +1011,7 @@
      "To assemble."
     ],
     "highlight": [
-     1,
+     3,
      5
     ],
     "audio": [
@@ -819,7 +1035,7 @@
      "plural of pea (Any of certain plants of the family Fabaceae)"
     ],
     "highlight": [
-     1,
+     3,
      4
     ],
     "audio": [
@@ -874,7 +1090,7 @@
      "he/she/it form of play (To act in a manner such that one has fun)"
     ],
     "highlight": [
-     3,
+     4,
      5
     ],
     "audio": [
@@ -905,7 +1121,7 @@
     ],
     "highlight": [
      3,
-     4
+     5
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/0/04/En-us-price.ogg"
@@ -962,7 +1178,7 @@
     ],
     "highlight": [
      2,
-     3
+     4
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/5/51/LL-Q1860_%28eng%29-Wodencafe-race.wav"
@@ -987,7 +1203,7 @@
      "A cairn or pile of stones."
     ],
     "highlight": [
-     2,
+     3,
      4
     ],
     "audio": [
@@ -1018,7 +1234,7 @@
     ],
     "highlight": [
      2,
-     3
+     4
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/f/f9/En-us-rice.ogg"
@@ -1120,173 +1336,6 @@
    "level": "advanced"
   },
   {
-   "position": 0,
-   "wordInitial": true,
-   "s": {
-    "word": "sea",
-    "pron": "sea",
-    "glosses": [
-     "A large body of salt water."
-    ],
-    "highlight": [
-     0,
-     3
-    ],
-    "audio": [
-     "https://upload.wikimedia.org/wikipedia/commons/6/6e/En-us-sea.ogg"
-    ],
-    "level": "beginner",
-    "ipa": "/<b>s</b>i/",
-    "credits": [
-     {
-      "author": "Dvortygirl",
-      "license": "CC BY-SA 3.0",
-      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
-      "href": "https://commons.wikimedia.org/wiki/File:En-us-sea.ogg"
-     }
-    ]
-   },
-   "z": {
-    "word": "zee",
-    "pron": "zee",
-    "glosses": [
-     "The name of the Latin script letter Z/z.",
-     "To sleep or nap.",
-     "Pronunciation spelling of the, representing primarily French or German accented English."
-    ],
-    "highlight": [
-     0,
-     3
-    ],
-    "audio": [
-     "https://upload.wikimedia.org/wikipedia/commons/1/19/En-us-zee.ogg"
-    ],
-    "level": "advanced",
-    "ipa": "/<b>z</b>i/",
-    "credits": [
-     {
-      "author": "Dvortygirl",
-      "license": "CC BY-SA 3.0",
-      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
-      "href": "https://commons.wikimedia.org/wiki/File:En-us-zee.ogg"
-     }
-    ]
-   },
-   "level": "advanced"
-  },
-  {
-   "position": 0,
-   "wordInitial": true,
-   "s": {
-    "word": "seal",
-    "pron": "seal",
-    "glosses": [
-     "A pinniped, particularly an earless seal or eared seal.",
-     "To hunt seals.",
-     "A stamp used to impress a design on a soft substance such as wax."
-    ],
-    "highlight": [
-     0,
-     1
-    ],
-    "audio": [
-     "https://upload.wikimedia.org/wikipedia/commons/2/2d/En-us-seal.ogg"
-    ],
-    "level": "intermediate",
-    "ipa": "/<b>s</b>il/",
-    "credits": [
-     {
-      "author": "Dvortybot",
-      "license": "CC BY-SA 3.0",
-      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
-      "href": "https://commons.wikimedia.org/wiki/File:En-us-seal.ogg"
-     }
-    ]
-   },
-   "z": {
-    "word": "zeal",
-    "pron": "zeal",
-    "glosses": [
-     "The fervour or tireless devotion for a person, cause"
-    ],
-    "highlight": [
-     0,
-     1
-    ],
-    "audio": [
-     "https://upload.wikimedia.org/wikipedia/commons/f/fd/En-us-zeal.ogg"
-    ],
-    "level": "advanced",
-    "ipa": "/<b>z</b>il/",
-    "credits": [
-     {
-      "author": "Dvortybot",
-      "license": "CC BY-SA 3.0",
-      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
-      "href": "https://commons.wikimedia.org/wiki/File:En-us-zeal.ogg"
-     }
-    ]
-   },
-   "level": "advanced"
-  },
-  {
-   "position": 0,
-   "wordInitial": true,
-   "s": {
-    "word": "see",
-    "pron": "see",
-    "glosses": [
-     "To perceive or detect someone or something with the eyes, or as if by sight.",
-     "Introducing an explanation.",
-     "A diocese or archdiocese"
-    ],
-    "highlight": [
-     0,
-     1
-    ],
-    "audio": [
-     "https://upload.wikimedia.org/wikipedia/commons/a/a2/En-us-see.ogg"
-    ],
-    "level": "beginner",
-    "ipa": "/<b>s</b>i/",
-    "credits": [
-     {
-      "author": "Dvortygirl",
-      "license": "CC BY-SA 3.0",
-      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
-      "href": "https://commons.wikimedia.org/wiki/File:En-us-see.ogg"
-     }
-    ]
-   },
-   "z": {
-    "word": "zee",
-    "pron": "zee",
-    "glosses": [
-     "The name of the Latin script letter Z/z.",
-     "To sleep or nap.",
-     "Pronunciation spelling of the, representing primarily French or German accented English."
-    ],
-    "highlight": [
-     0,
-     1
-    ],
-    "audio": [
-     "https://upload.wikimedia.org/wikipedia/commons/1/19/En-us-zee.ogg"
-    ],
-    "level": "advanced",
-    "ipa": "/<b>z</b>i/",
-    "credits": [
-     {
-      "author": "Dvortygirl",
-      "license": "CC BY-SA 3.0",
-      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
-      "href": "https://commons.wikimedia.org/wiki/File:En-us-zee.ogg"
-     }
-    ]
-   },
-   "level": "advanced"
-  },
-  {
    "position": 3,
    "wordInitial": false,
    "s": {
@@ -1341,60 +1390,6 @@
     ]
    },
    "level": "intermediate"
-  },
-  {
-   "position": 0,
-   "wordInitial": true,
-   "s": {
-    "word": "sink",
-    "pron": "sink",
-    "glosses": [
-     "To descend or submerge into a liquid or similar substance.",
-     "A basin used for holding water for washing."
-    ],
-    "highlight": [
-     0,
-     4
-    ],
-    "audio": [
-     "https://upload.wikimedia.org/wikipedia/commons/d/d4/En-us-sink.ogg"
-    ],
-    "level": "intermediate",
-    "ipa": "/<b>s</b>ɪŋk/",
-    "credits": [
-     {
-      "author": "Dvortygirl",
-      "license": "CC BY-SA 3.0",
-      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
-      "href": "https://commons.wikimedia.org/wiki/File:En-us-sink.ogg"
-     }
-    ]
-   },
-   "z": {
-    "word": "zinc",
-    "pron": "zinc",
-    "glosses": [
-     "A chemical element with an atomic number of 30, a blue-silvery metal that is slightly brittle at room temperature and tarnishes slightly in moist air."
-    ],
-    "highlight": [
-     0,
-     4
-    ],
-    "audio": [
-     "https://upload.wikimedia.org/wikipedia/commons/8/84/En-us-zinc.ogg"
-    ],
-    "level": "advanced",
-    "ipa": "/<b>z</b>ɪŋk/",
-    "credits": [
-     {
-      "author": "Dvortybot",
-      "license": "CC BY-SA 3.0",
-      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
-      "href": "https://commons.wikimedia.org/wiki/File:En-us-zinc.ogg"
-     }
-    ]
-   },
-   "level": "advanced"
   }
  ]
 }

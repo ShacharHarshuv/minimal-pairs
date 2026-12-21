@@ -7,7 +7,7 @@
  "source": "IPA from CMUdict (Carnegie Mellon University, BSD licence), converted to IPA by rule; definitions from Wiktionary via kaikki.org — CC BY-SA 4.0; recordings from Wikimedia Commons (Lingua Libre and Wiktionary contributors), credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
  "pairs": [
   {
-   "position": 3,
+   "position": 4,
    "wordInitial": false,
    "ð": {
     "word": "breathe",
@@ -16,7 +16,7 @@
      "To draw air into, and expel air from"
     ],
     "highlight": [
-     3,
+     4,
      7
     ],
     "audio": [
@@ -41,7 +41,7 @@
      "All animals or plants of the same species or subspecies."
     ],
     "highlight": [
-     3,
+     4,
      5
     ],
     "audio": [
@@ -61,7 +61,7 @@
    "level": "intermediate"
   },
   {
-   "position": 1,
+   "position": 2,
    "wordInitial": false,
    "ð": {
     "word": "father",
@@ -71,7 +71,7 @@
      "To be a father to"
     ],
     "highlight": [
-     1,
+     2,
      4
     ],
     "audio": [
@@ -95,7 +95,7 @@
      "Food for animals"
     ],
     "highlight": [
-     1,
+     2,
      4
     ],
     "audio": [
@@ -113,6 +113,61 @@
     ]
    },
    "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "ð": {
+    "word": "their",
+    "pron": "their",
+    "glosses": [
+     "Belonging to, from"
+    ],
+    "highlight": [
+     0,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/6b/LL-Q1860_%28eng%29-Wodencafe-their.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ð</b>ɛɹ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-their.wav"
+     }
+    ]
+   },
+   "d": {
+    "word": "dare",
+    "pron": "dare",
+    "glosses": [
+     "To have enough courage.",
+     "A challenge to prove courage.",
+     "A small fish, the dace"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/03/LL-Q1860_%28eng%29-Wodencafe-dare.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>d</b>ɛɹ/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-dare.wav"
+     }
+    ]
+   },
+   "level": "beginner"
   },
   {
    "position": 0,
@@ -184,7 +239,7 @@
     ],
     "highlight": [
      0,
-     3
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/1/12/LL-Q1860_%28eng%29-Wodencafe-there.wav"
@@ -210,7 +265,7 @@
     ],
     "highlight": [
      0,
-     2
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/0/03/LL-Q1860_%28eng%29-Wodencafe-dare.wav"
@@ -240,7 +295,7 @@
     ],
     "highlight": [
      0,
-     3
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/1/1a/LL-Q1860_%28eng%29-Wodencafe-they.wav"
@@ -264,7 +319,7 @@
     ],
     "highlight": [
      0,
-     2
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/2/2a/LL-Q1860_%28eng%29-Wodencafe-day.wav"
@@ -293,7 +348,7 @@
     ],
     "highlight": [
      0,
-     4
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/2/2b/En-us-those.ogg"
@@ -319,7 +374,7 @@
     ],
     "highlight": [
      0,
-     3
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/c/c1/En-us-doze.ogg"

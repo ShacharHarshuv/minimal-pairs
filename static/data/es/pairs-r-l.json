@@ -4,7 +4,7 @@
   "ɾ",
   "l"
  ],
- "source": "Wiktionary via kaikki.org — CC BY-SA 4.0 (IPA is the Latin American, seseo variant); recordings from Lingua Libre on Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "source": "Wiktionary via kaikki.org — CC BY-SA 4.0 (phonetic IPA, Latin American seseo variant); recordings from Lingua Libre on Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
  "pairs": [
   {
    "position": 8,
@@ -23,7 +23,7 @@
      "https://upload.wikimedia.org/wikipedia/commons/6/69/LL-Q1321_%28spa%29-Marreromarco-adicionar.wav"
     ],
     "level": "advanced",
-    "ipa": "/adisjoˈna<b>ɾ</b>/",
+    "ipa": "[a.ð̞i.sjoˈna<b>ɾ</b>]",
     "credits": [
      {
       "author": "Marreromarco",
@@ -47,7 +47,7 @@
      "https://upload.wikimedia.org/wikipedia/commons/f/f0/LL-Q1321_%28spa%29-Marreromarco-adicional.wav"
     ],
     "level": "intermediate",
-    "ipa": "/adisjoˈna<b>l</b>/",
+    "ipa": "[a.ð̞i.sjoˈna<b>l</b>]",
     "credits": [
      {
       "author": "Marreromarco",
@@ -77,7 +77,7 @@
      "https://upload.wikimedia.org/wikipedia/commons/6/65/LL-Q1321_%28spa%29-Marreromarco-arado.wav"
     ],
     "level": "advanced",
-    "ipa": "/aˈ<b>ɾ</b>ado/",
+    "ipa": "[aˈ<b>ɾ</b>a.ð̞o]",
     "credits": [
      {
       "author": "Marreromarco",
@@ -101,7 +101,7 @@
      "https://upload.wikimedia.org/wikipedia/commons/9/9a/LL-Q1321_%28spa%29-Marreromarco-alado.wav"
     ],
     "level": "advanced",
-    "ipa": "/aˈ<b>l</b>ado/",
+    "ipa": "[aˈ<b>l</b>a.ð̞o]",
     "credits": [
      {
       "author": "Marreromarco",
@@ -130,7 +130,7 @@
      "https://upload.wikimedia.org/wikipedia/commons/d/d6/LL-Q1321_%28spa%29-Marreromarco-bar%C3%B3n.wav"
     ],
     "level": "intermediate",
-    "ipa": "/baˈ<b>ɾ</b>on/",
+    "ipa": "[baˈ<b>ɾ</b>õn]",
     "credits": [
      {
       "author": "Marreromarco",
@@ -154,7 +154,7 @@
      "https://upload.wikimedia.org/wikipedia/commons/a/af/LL-Q1321_%28spa%29-Marreromarco-bal%C3%B3n.wav"
     ],
     "level": "intermediate",
-    "ipa": "/baˈ<b>l</b>on/",
+    "ipa": "[baˈ<b>l</b>õn]",
     "credits": [
      {
       "author": "Marreromarco",
@@ -183,7 +183,7 @@
      "https://upload.wikimedia.org/wikipedia/commons/e/ec/LL-Q1321_%28spa%29-Marreromarco-centrar.wav"
     ],
     "level": "advanced",
-    "ipa": "/senˈtɾa<b>ɾ</b>/",
+    "ipa": "[sẽn̪ˈt̪ɾa<b>ɾ</b>]",
     "credits": [
      {
       "author": "Marreromarco",
@@ -209,68 +209,13 @@
      "https://upload.wikimedia.org/wikipedia/commons/0/03/LL-Q1321_%28spa%29-Marreromarco-central.wav"
     ],
     "level": "beginner",
-    "ipa": "/senˈtɾa<b>l</b>/",
+    "ipa": "[sẽn̪ˈt̪ɾa<b>l</b>]",
     "credits": [
      {
       "author": "Marreromarco",
       "license": "CC BY-SA 4.0",
       "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
       "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-central.wav"
-     }
-    ]
-   },
-   "level": "advanced"
-  },
-  {
-   "position": 2,
-   "wordInitial": false,
-   "ɾ": {
-    "word": "cerda",
-    "pron": "cerda",
-    "glosses": [
-     "sow",
-     "bristle",
-     "feminine of cerdo (dirty)"
-    ],
-    "highlight": [
-     2,
-     3
-    ],
-    "audio": [
-     "https://upload.wikimedia.org/wikipedia/commons/3/37/LL-Q1321_%28spa%29-Marreromarco-cerda.wav"
-    ],
-    "level": "advanced",
-    "ipa": "/ˈse<b>ɾ</b>da/",
-    "credits": [
-     {
-      "author": "Marreromarco",
-      "license": "CC BY-SA 4.0",
-      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
-      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-cerda.wav"
-     }
-    ]
-   },
-   "l": {
-    "word": "celda",
-    "pron": "celda",
-    "glosses": [
-     "prison cell"
-    ],
-    "highlight": [
-     2,
-     3
-    ],
-    "audio": [
-     "https://upload.wikimedia.org/wikipedia/commons/0/03/LL-Q1321_%28spa%29-Marreromarco-celda.wav"
-    ],
-    "level": "intermediate",
-    "ipa": "/ˈse<b>l</b>da/",
-    "credits": [
-     {
-      "author": "Marreromarco",
-      "license": "CC BY-SA 4.0",
-      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
-      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-celda.wav"
      }
     ]
    },
@@ -293,7 +238,7 @@
      "https://upload.wikimedia.org/wikipedia/commons/c/c1/LL-Q1321_%28spa%29-Marreromarco-comerciar.wav"
     ],
     "level": "advanced",
-    "ipa": "/komeɾˈsja<b>ɾ</b>/",
+    "ipa": "[ko.meɾˈsja<b>ɾ</b>]",
     "credits": [
      {
       "author": "Marreromarco",
@@ -319,7 +264,7 @@
      "https://upload.wikimedia.org/wikipedia/commons/1/1b/LL-Q1321_%28spa%29-Marreromarco-comercial.wav"
     ],
     "level": "intermediate",
-    "ipa": "/komeɾˈsja<b>l</b>/",
+    "ipa": "[ko.meɾˈsja<b>l</b>]",
     "credits": [
      {
       "author": "Marreromarco",
@@ -349,7 +294,7 @@
      "https://upload.wikimedia.org/wikipedia/commons/d/d6/LL-Q1321_%28spa%29-Marreromarco-dirigente.wav"
     ],
     "level": "advanced",
-    "ipa": "/di<b>ɾ</b>iˈxente/",
+    "ipa": "[d̪i.<b>ɾ</b>iˈxẽn̪.t̪e]",
     "credits": [
      {
       "author": "Marreromarco",
@@ -373,7 +318,7 @@
      "https://upload.wikimedia.org/wikipedia/commons/2/2b/LL-Q1321_%28spa%29-Marreromarco-diligente.wav"
     ],
     "level": "advanced",
-    "ipa": "/di<b>l</b>iˈxente/",
+    "ipa": "[d̪i.<b>l</b>iˈxẽn̪.t̪e]",
     "credits": [
      {
       "author": "Marreromarco",
@@ -402,7 +347,7 @@
      "https://upload.wikimedia.org/wikipedia/commons/c/c5/LL-Q1321_%28spa%29-Marreromarco-documentar.wav"
     ],
     "level": "advanced",
-    "ipa": "/dokumenˈta<b>ɾ</b>/",
+    "ipa": "[d̪o.ku.mẽn̪ˈt̪a<b>ɾ</b>]",
     "credits": [
      {
       "author": "Marreromarco",
@@ -426,7 +371,7 @@
      "https://upload.wikimedia.org/wikipedia/commons/1/13/LL-Q1321_%28spa%29-Marreromarco-documental.wav"
     ],
     "level": "intermediate",
-    "ipa": "/dokumenˈta<b>l</b>/",
+    "ipa": "[d̪o.ku.mẽn̪ˈt̪a<b>l</b>]",
     "credits": [
      {
       "author": "Marreromarco",
@@ -455,7 +400,7 @@
      "https://upload.wikimedia.org/wikipedia/commons/b/bc/LL-Q1321_%28spa%29-Marreromarco-emocionar.wav"
     ],
     "level": "advanced",
-    "ipa": "/emosjoˈna<b>ɾ</b>/",
+    "ipa": "[e.mo.sjoˈna<b>ɾ</b>]",
     "credits": [
      {
       "author": "Marreromarco",
@@ -479,7 +424,7 @@
      "https://upload.wikimedia.org/wikipedia/commons/f/fd/LL-Q1321_%28spa%29-Marreromarco-emocional.wav"
     ],
     "level": "intermediate",
-    "ipa": "/emosjoˈna<b>l</b>/",
+    "ipa": "[e.mo.sjoˈna<b>l</b>]",
     "credits": [
      {
       "author": "Marreromarco",
@@ -508,7 +453,7 @@
      "https://upload.wikimedia.org/wikipedia/commons/4/44/LL-Q1321_%28spa%29-Marreromarco-marta.wav"
     ],
     "level": "intermediate",
-    "ipa": "/ˈma<b>ɾ</b>ta/",
+    "ipa": "[ˈma<b>ɾ</b>.t̪a]",
     "credits": [
      {
       "author": "Marreromarco",
@@ -532,7 +477,7 @@
      "https://upload.wikimedia.org/wikipedia/commons/e/ec/LL-Q1321_%28spa%29-Marreromarco-malta.wav"
     ],
     "level": "advanced",
-    "ipa": "/ˈma<b>l</b>ta/",
+    "ipa": "[ˈma<b>l̪</b>.t̪a]",
     "credits": [
      {
       "author": "Marreromarco",
@@ -561,7 +506,7 @@
      "https://upload.wikimedia.org/wikipedia/commons/2/2b/LL-Q1321_%28spa%29-Marreromarco-mentar.wav"
     ],
     "level": "advanced",
-    "ipa": "/menˈta<b>ɾ</b>/",
+    "ipa": "[mẽn̪ˈt̪a<b>ɾ</b>]",
     "credits": [
      {
       "author": "Marreromarco",
@@ -585,7 +530,7 @@
      "https://upload.wikimedia.org/wikipedia/commons/e/e5/LL-Q1321_%28spa%29-Marreromarco-mental.wav"
     ],
     "level": "intermediate",
-    "ipa": "/menˈta<b>l</b>/",
+    "ipa": "[mẽn̪ˈt̪a<b>l</b>]",
     "credits": [
      {
       "author": "Marreromarco",
@@ -614,7 +559,7 @@
      "https://upload.wikimedia.org/wikipedia/commons/2/23/LL-Q1321_%28spa%29-Marreromarco-morar.wav"
     ],
     "level": "advanced",
-    "ipa": "/moˈɾa<b>ɾ</b>/",
+    "ipa": "[moˈɾa<b>ɾ</b>]",
     "credits": [
      {
       "author": "Marreromarco",
@@ -640,7 +585,7 @@
      "https://upload.wikimedia.org/wikipedia/commons/e/ea/LL-Q1321_%28spa%29-Marreromarco-moral.wav"
     ],
     "level": "intermediate",
-    "ipa": "/moˈɾa<b>l</b>/",
+    "ipa": "[moˈɾa<b>l</b>]",
     "credits": [
      {
       "author": "Marreromarco",
@@ -669,7 +614,7 @@
      "https://upload.wikimedia.org/wikipedia/commons/2/23/LL-Q1321_%28spa%29-Marreromarco-morar.wav"
     ],
     "level": "advanced",
-    "ipa": "/moˈ<b>ɾ</b>aɾ/",
+    "ipa": "[moˈ<b>ɾ</b>aɾ]",
     "credits": [
      {
       "author": "Marreromarco",
@@ -694,7 +639,7 @@
      "https://upload.wikimedia.org/wikipedia/commons/5/51/LL-Q1321_%28spa%29-Marreromarco-molar.wav"
     ],
     "level": "advanced",
-    "ipa": "/moˈ<b>l</b>aɾ/",
+    "ipa": "[moˈ<b>l</b>aɾ]",
     "credits": [
      {
       "author": "Marreromarco",
@@ -723,7 +668,7 @@
      "https://upload.wikimedia.org/wikipedia/commons/a/ad/LL-Q1321_%28spa%29-Marreromarco-orar.wav"
     ],
     "level": "advanced",
-    "ipa": "/oˈɾa<b>ɾ</b>/",
+    "ipa": "[oˈɾa<b>ɾ</b>]",
     "credits": [
      {
       "author": "Marreromarco",
@@ -747,7 +692,7 @@
      "https://upload.wikimedia.org/wikipedia/commons/e/e6/LL-Q1321_%28spa%29-Marreromarco-oral.wav"
     ],
     "level": "advanced",
-    "ipa": "/oˈɾa<b>l</b>/",
+    "ipa": "[oˈɾa<b>l</b>]",
     "credits": [
      {
       "author": "Marreromarco",
@@ -778,7 +723,7 @@
      "https://upload.wikimedia.org/wikipedia/commons/5/53/LL-Q1321_%28spa%29-Marreromarco-pira.wav"
     ],
     "level": "advanced",
-    "ipa": "/ˈpi<b>ɾ</b>a/",
+    "ipa": "[ˈpi.<b>ɾ</b>a]",
     "credits": [
      {
       "author": "Marreromarco",
@@ -804,7 +749,7 @@
      "https://upload.wikimedia.org/wikipedia/commons/c/c7/LL-Q1321_%28spa%29-Marreromarco-pila.wav"
     ],
     "level": "intermediate",
-    "ipa": "/ˈpi<b>l</b>a/",
+    "ipa": "[ˈpi.<b>l</b>a]",
     "credits": [
      {
       "author": "Marreromarco",
@@ -834,7 +779,7 @@
      "https://upload.wikimedia.org/wikipedia/commons/a/a2/LL-Q1321_%28spa%29-Marreromarco-tiro.wav"
     ],
     "level": "beginner",
-    "ipa": "/ˈti<b>ɾ</b>o/",
+    "ipa": "[ˈt̪i.<b>ɾ</b>o]",
     "credits": [
      {
       "author": "Marreromarco",
@@ -858,7 +803,7 @@
      "https://upload.wikimedia.org/wikipedia/commons/c/cf/LL-Q1321_%28spa%29-Marreromarco-tilo.wav"
     ],
     "level": "advanced",
-    "ipa": "/ˈti<b>l</b>o/",
+    "ipa": "[ˈt̪i.<b>l</b>o]",
     "credits": [
      {
       "author": "Marreromarco",

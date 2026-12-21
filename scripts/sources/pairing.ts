@@ -4,6 +4,7 @@
  */
 import { markIpa, sounds, type Tok } from "../lib/phonemes.ts";
 import { commonsFiles } from "../lib/commons.ts";
+import { trainAligner, type Aligner } from "../lib/align.ts";
 import type { Clip, Level, SourcePair, SourceSide } from "./types.ts";
 
 /** Frequency rank → level. Rank 1 is the most common word. */
@@ -28,8 +29,8 @@ export type Speaker = {
 export type PairingOptions = {
   contrast: [string, string];
   /**
-   * How each sound can be spelled, lower case, longest first. Only used to color the right
-   * letters, and to skip words with an unexpected spelling (mostly loanwords).
+   * How each sound can be spelled, lower case. Words where the letters aligned to the sound are
+   * none of these are skipped (mostly loanwords).
    */
   spellings?: [string[], string[]];
   lexicon: Iterable<LexWord>;
@@ -91,34 +92,38 @@ export function contrasting(
   return out;
 }
 
+/** One aligner per lexicon: training takes a few seconds, and every drill reuses it. */
+const aligners = new WeakMap<object, Aligner>();
+
+function alignerFor(o: PairingOptions): Aligner {
+  let aligner = aligners.get(o.lexicon);
+  if (!aligner) {
+    const r = (w: LexWord) => o.rank.get(w.word.toLowerCase()) ?? Infinity;
+    // Common words first: their spellings are the regular ones.
+    const words = [...o.lexicon].sort((x, y) => r(x) - r(y));
+    aligner = trainAligner(words.map((w) => ({ word: w.word, sounds: sounds(w.toks) })));
+    aligners.set(o.lexicon, aligner);
+  }
+  return aligner;
+}
+
 /**
- * Letters that spell the contrasting sound in each word, as [start, end]. They lie where the two
- * spellings differ; null if that is empty, long, or (with `spellings`) not an expected spelling.
+ * Letters that spell sound number `at` in each word, as [start, end], from a letter/sound
+ * alignment. Null if either can't be aligned or (with `spellings`) is not an expected spelling.
  */
 export function locateSpelling(
-  a: string,
-  b: string,
+  aligner: Aligner,
+  f: Found,
   spellings?: [string[], string[]]
 ): [[number, number], [number, number]] | null {
-  const [la, lb] = [a.toLowerCase(), b.toLowerCase()];
-  const shorter = Math.min(la.length, lb.length);
-  let start = 0;
-  while (start < shorter && la[start] === lb[start]) start++;
-  let tail = 0;
-  while (tail < shorter - start && la.at(-1 - tail) === lb.at(-1 - tail)) tail++;
-  // One word has an extra letter (pero / perro): take the letter before it as well.
-  if (start > 0 && (la.length - tail === start || lb.length - tail === start)) start--;
-  const find = (w: string, options?: string[]): [number, number] | null => {
-    const part = w.slice(start, w.length - tail);
-    if (!options) return part && part.length <= 4 ? [start, w.length - tail] : null;
-    for (const o of options) {
-      const i = part.indexOf(o);
-      if (i >= 0) return [start + i, start + i + o.length];
-    }
-    return null;
+  const find = (w: LexWord, options?: string[]) => {
+    const r = aligner.lettersOf(w.word, sounds(w.toks), f.at);
+    if (!r) return null;
+    const letters = [...w.word.toLowerCase()].slice(...r).join("");
+    return !options || options.includes(letters) ? r : null;
   };
-  const ra = find(la, spellings?.[0]);
-  const rb = find(lb, spellings?.[1]);
+  const ra = find(f.a, spellings?.[0]);
+  const rb = find(f.b, spellings?.[1]);
   return ra && rb && [ra, rb];
 }
 
@@ -134,6 +139,7 @@ function candidatesOf(o: PairingOptions): Candidate[] {
   // Keyed by lower-cased spelling: gute/Güte and Gute/Güte sound the same.
   const byKey = new Map<string, Candidate & { sameCase: boolean }>();
   const all = contrasting(o.contrast, o.lexicon, o.prevocalic?.vowels);
+  const aligner = alignerFor(o);
   const stages = { all: all.length, ranked: 0, spelled: 0, recorded: 0 };
   for (const f of all) {
     const [la, lb] = [f.a.word.toLowerCase(), f.b.word.toLowerCase()];
@@ -141,7 +147,7 @@ function candidatesOf(o: PairingOptions): Candidate[] {
     const [ra, rb] = [o.rank.get(la) ?? o.unranked, o.rank.get(lb) ?? o.unranked];
     if (ra === undefined || rb === undefined) continue;
     stages.ranked++;
-    const highlight = locateSpelling(f.a.word, f.b.word, o.spellings);
+    const highlight = locateSpelling(aligner, f, o.spellings);
     if (!highlight) continue;
     stages.spelled++;
     const [byA, byB] = [o.recorded(f.a.word), o.recorded(f.b.word)];

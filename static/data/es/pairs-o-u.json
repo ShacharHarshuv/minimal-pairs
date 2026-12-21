@@ -4,7 +4,7 @@
   "o",
   "u"
  ],
- "source": "Wiktionary via kaikki.org — CC BY-SA 4.0 (IPA is the Latin American, seseo variant); recordings from Lingua Libre on Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "source": "Wiktionary via kaikki.org — CC BY-SA 4.0 (phonetic IPA, Latin American seseo variant); recordings from Lingua Libre on Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
  "pairs": [
   {
    "position": 1,
@@ -17,13 +17,13 @@
     ],
     "highlight": [
      1,
-     3
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/0/02/LL-Q1321_%28spa%29-Marreromarco-bos%C3%B3n.wav"
     ],
     "level": "advanced",
-    "ipa": "/b<b>o</b>ˈson/",
+    "ipa": "[b<b>o</b>ˈsõn]",
     "credits": [
      {
       "author": "Marreromarco",
@@ -41,13 +41,13 @@
     ],
     "highlight": [
      1,
-     3
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/d/db/LL-Q1321_%28spa%29-Marreromarco-buz%C3%B3n.wav"
     ],
     "level": "intermediate",
-    "ipa": "/b<b>u</b>ˈson/",
+    "ipa": "[b<b>u</b>ˈsõn]",
     "credits": [
      {
       "author": "Marreromarco",
@@ -76,7 +76,7 @@
      "https://upload.wikimedia.org/wikipedia/commons/8/8d/LL-Q1321_%28spa%29-Marreromarco-escritora.wav"
     ],
     "level": "intermediate",
-    "ipa": "/eskɾiˈt<b>o</b>ɾa/",
+    "ipa": "[es.kɾiˈt̪<b>o</b>.ɾa]",
     "credits": [
      {
       "author": "Marreromarco",
@@ -101,7 +101,7 @@
      "https://upload.wikimedia.org/wikipedia/commons/8/8a/LL-Q1321_%28spa%29-Marreromarco-escritura.wav"
     ],
     "level": "intermediate",
-    "ipa": "/eskɾiˈt<b>u</b>ɾa/",
+    "ipa": "[es.kɾiˈt̪<b>u</b>.ɾa]",
     "credits": [
      {
       "author": "Marreromarco",
@@ -130,7 +130,7 @@
      "https://upload.wikimedia.org/wikipedia/commons/4/4d/LL-Q1321_%28spa%29-Marreromarco-moda.wav"
     ],
     "level": "intermediate",
-    "ipa": "/ˈm<b>o</b>da/",
+    "ipa": "[ˈm<b>o</b>.ð̞a]",
     "credits": [
      {
       "author": "Marreromarco",
@@ -156,7 +156,7 @@
      "https://upload.wikimedia.org/wikipedia/commons/7/7d/LL-Q1321_%28spa%29-Marreromarco-muda.wav"
     ],
     "level": "intermediate",
-    "ipa": "/ˈm<b>u</b>da/",
+    "ipa": "[ˈm<b>u</b>.ð̞a]",
     "credits": [
      {
       "author": "Marreromarco",
@@ -186,7 +186,7 @@
      "https://upload.wikimedia.org/wikipedia/commons/7/77/LL-Q1321_%28spa%29-Marreromarco-osado.wav"
     ],
     "level": "advanced",
-    "ipa": "/<b>o</b>ˈsado/",
+    "ipa": "[<b>o</b>ˈsa.ð̞o]",
     "credits": [
      {
       "author": "Marreromarco",
@@ -211,7 +211,7 @@
      "https://upload.wikimedia.org/wikipedia/commons/5/5b/LL-Q1321_%28spa%29-Marreromarco-usado.wav"
     ],
     "level": "intermediate",
-    "ipa": "/<b>u</b>ˈsado/",
+    "ipa": "[<b>u</b>ˈsa.ð̞o]",
     "credits": [
      {
       "author": "Marreromarco",
@@ -240,7 +240,7 @@
      "https://upload.wikimedia.org/wikipedia/commons/d/d2/LL-Q1321_%28spa%29-Marreromarco-romano.wav"
     ],
     "level": "intermediate",
-    "ipa": "/r<b>o</b>ˈmano/",
+    "ipa": "[r<b>o</b>ˈma.no]",
     "credits": [
      {
       "author": "Marreromarco",
@@ -265,66 +265,13 @@
      "https://upload.wikimedia.org/wikipedia/commons/6/69/LL-Q1321_%28spa%29-Marreromarco-rumano.wav"
     ],
     "level": "advanced",
-    "ipa": "/r<b>u</b>ˈmano/",
+    "ipa": "[r<b>u</b>ˈma.no]",
     "credits": [
      {
       "author": "Marreromarco",
       "license": "CC BY-SA 4.0",
       "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
       "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-rumano.wav"
-     }
-    ]
-   },
-   "level": "advanced"
-  },
-  {
-   "position": 1,
-   "wordInitial": false,
-   "o": {
-    "word": "rombo",
-    "pron": "rombo",
-    "glosses": [
-     "rhombus"
-    ],
-    "highlight": [
-     1,
-     2
-    ],
-    "audio": [
-     "https://upload.wikimedia.org/wikipedia/commons/d/d3/LL-Q1321_%28spa%29-Marreromarco-rombo.wav"
-    ],
-    "level": "advanced",
-    "ipa": "/ˈr<b>o</b>mbo/",
-    "credits": [
-     {
-      "author": "Marreromarco",
-      "license": "CC BY-SA 4.0",
-      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
-      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-rombo.wav"
-     }
-    ]
-   },
-   "u": {
-    "word": "rumbo",
-    "pron": "rumbo",
-    "glosses": [
-     "course"
-    ],
-    "highlight": [
-     1,
-     2
-    ],
-    "audio": [
-     "https://upload.wikimedia.org/wikipedia/commons/6/61/LL-Q1321_%28spa%29-Marreromarco-rumbo.wav"
-    ],
-    "level": "intermediate",
-    "ipa": "/ˈr<b>u</b>mbo/",
-    "credits": [
-     {
-      "author": "Marreromarco",
-      "license": "CC BY-SA 4.0",
-      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
-      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-rumbo.wav"
      }
     ]
    },
@@ -348,7 +295,7 @@
      "https://upload.wikimedia.org/wikipedia/commons/7/7b/LL-Q1321_%28spa%29-Marreromarco-rota.wav"
     ],
     "level": "intermediate",
-    "ipa": "/ˈr<b>o</b>ta/",
+    "ipa": "[ˈr<b>o</b>.t̪a]",
     "credits": [
      {
       "author": "Marreromarco",
@@ -372,7 +319,7 @@
      "https://upload.wikimedia.org/wikipedia/commons/6/61/LL-Q1321_%28spa%29-Marreromarco-ruta.wav"
     ],
     "level": "intermediate",
-    "ipa": "/ˈr<b>u</b>ta/",
+    "ipa": "[ˈr<b>u</b>.t̪a]",
     "credits": [
      {
       "author": "Marreromarco",

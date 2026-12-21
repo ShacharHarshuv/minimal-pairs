@@ -76,7 +76,7 @@
     ],
     "highlight": [
      0,
-     3
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/e/e3/LL-Q1860_%28eng%29-Wodencafe-pace.wav"
@@ -102,7 +102,7 @@
     ],
     "highlight": [
      0,
-     3
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/8/8d/LL-Q1860_%28eng%29-Wodencafe-base.wav"
@@ -188,7 +188,7 @@
     ],
     "highlight": [
      0,
-     3
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/f/fa/LL-Q1860_%28eng%29-Wodencafe-pair.wav"
@@ -214,7 +214,7 @@
     ],
     "highlight": [
      0,
-     3
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/a/a2/LL-Q1860_%28eng%29-Wodencafe-bear.wav"
@@ -244,7 +244,7 @@
     ],
     "highlight": [
      0,
-     4
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/d/d4/En-us-pair.ogg"
@@ -270,7 +270,7 @@
     ],
     "highlight": [
      0,
-     4
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/a/a5/En-us-bare.ogg"
@@ -414,7 +414,7 @@
     ],
     "highlight": [
      0,
-     3
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/2/20/LL-Q1860_%28eng%29-Wodencafe-paul.wav"
@@ -440,7 +440,7 @@
     ],
     "highlight": [
      0,
-     3
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/d/d8/LL-Q1860_%28eng%29-Wodencafe-ball.wav"
@@ -526,7 +526,7 @@
     ],
     "highlight": [
      0,
-     4
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/d/d4/LL-Q1860_%28eng%29-Wodencafe-pete.wav"
@@ -552,7 +552,7 @@
     ],
     "highlight": [
      0,
-     4
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/b/bc/LL-Q1860_%28eng%29-Wodencafe-beat.wav"
@@ -583,7 +583,7 @@
     ],
     "highlight": [
      0,
-     3
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/6/61/En-us-pie.ogg"
@@ -609,7 +609,7 @@
     ],
     "highlight": [
      0,
-     2
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/c/c8/En-us-by.ogg"
@@ -640,7 +640,7 @@
     ],
     "highlight": [
      0,
-     2
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/6/61/En-us-pie.ogg"
@@ -666,7 +666,7 @@
     ],
     "highlight": [
      0,
-     2
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/7/77/En-us-bye.ogg"
@@ -697,7 +697,7 @@
     ],
     "highlight": [
      0,
-     3
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/6/61/En-us-pie.ogg"
@@ -722,7 +722,7 @@
     ],
     "highlight": [
      0,
-     3
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/c/cf/En-us-buy.ogg"
@@ -915,6 +915,60 @@
    "position": 0,
    "wordInitial": true,
    "p": {
+    "word": "played",
+    "pron": "played",
+    "glosses": [
+     "past participle of play (To act in a manner such that one has fun)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/76/En-us-played.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>p</b>leɪd/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-played.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "blade",
+    "pron": "blade",
+    "glosses": [
+     "The part of a knife, sword",
+     "To skate on rollerblades."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/bc/En-us-blade.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>b</b>leɪd/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-blade.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "p": {
     "word": "pole",
     "pron": "pole",
     "glosses": [
@@ -924,7 +978,7 @@
     ],
     "highlight": [
      0,
-     4
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/7/74/En-us-Pole.ogg"
@@ -950,7 +1004,7 @@
     ],
     "highlight": [
      0,
-     4
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/6/63/En-us-bowl.ogg"
@@ -963,62 +1017,6 @@
       "license": "CC BY-SA 3.0",
       "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
       "href": "https://commons.wikimedia.org/wiki/File:En-us-bowl.ogg"
-     }
-    ]
-   },
-   "level": "intermediate"
-  },
-  {
-   "position": 0,
-   "wordInitial": true,
-   "p": {
-    "word": "pond",
-    "pron": "pond",
-    "glosses": [
-     "An inland body of standing water, either natural or man-made",
-     "To block the flow of water so that it can escape only through evaporation or seepage"
-    ],
-    "highlight": [
-     0,
-     1
-    ],
-    "audio": [
-     "https://upload.wikimedia.org/wikipedia/commons/3/38/En-us-pond.ogg"
-    ],
-    "level": "intermediate",
-    "ipa": "/<b>p</b>ɑnd/",
-    "credits": [
-     {
-      "author": "Dvortybot",
-      "license": "CC BY-SA 3.0",
-      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
-      "href": "https://commons.wikimedia.org/wiki/File:En-us-pond.ogg"
-     }
-    ]
-   },
-   "b": {
-    "word": "bond",
-    "pron": "bond",
-    "glosses": [
-     "A document constituting evidence of a long-term debt, by which the bond issuer is obliged to pay interest when due",
-     "To connect, secure or tie with a bond",
-     "A peasant"
-    ],
-    "highlight": [
-     0,
-     1
-    ],
-    "audio": [
-     "https://upload.wikimedia.org/wikipedia/commons/0/00/En-us-bond.ogg"
-    ],
-    "level": "intermediate",
-    "ipa": "/<b>b</b>ɑnd/",
-    "credits": [
-     {
-      "author": "Dvortygirl",
-      "license": "CC BY-SA 3.0",
-      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
-      "href": "https://commons.wikimedia.org/wiki/File:En-us-bond.ogg"
      }
     ]
    },
@@ -1076,62 +1074,6 @@
       "license": "CC0",
       "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-bound.wav"
-     }
-    ]
-   },
-   "level": "intermediate"
-  },
-  {
-   "position": 0,
-   "wordInitial": true,
-   "p": {
-    "word": "pour",
-    "pron": "pour",
-    "glosses": [
-     "To cause to flow in a stream, either out of a container or into it.",
-     "The act of pouring."
-    ],
-    "highlight": [
-     0,
-     4
-    ],
-    "audio": [
-     "https://upload.wikimedia.org/wikipedia/commons/1/1d/En-us-pour.ogg"
-    ],
-    "level": "intermediate",
-    "ipa": "/<b>p</b>ɔɹ/",
-    "credits": [
-     {
-      "author": "Dvortybot",
-      "license": "CC BY-SA 3.0",
-      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
-      "href": "https://commons.wikimedia.org/wiki/File:En-us-pour.ogg"
-     }
-    ]
-   },
-   "b": {
-    "word": "bore",
-    "pron": "bore",
-    "glosses": [
-     "To inspire boredom in somebody.",
-     "A hole drilled, bored",
-     "A sudden and rapid flow of tide occurring in certain rivers and estuaries which rolls up as a wave."
-    ],
-    "highlight": [
-     0,
-     4
-    ],
-    "audio": [
-     "https://upload.wikimedia.org/wikipedia/commons/e/e6/En-us-bore.ogg"
-    ],
-    "level": "intermediate",
-    "ipa": "/<b>b</b>ɔɹ/",
-    "credits": [
-     {
-      "author": "Dvortybot",
-      "license": "CC BY-SA 3.0",
-      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
-      "href": "https://commons.wikimedia.org/wiki/File:En-us-bore.ogg"
      }
     ]
    },
@@ -1411,6 +1353,61 @@
       "license": "CC BY-SA 3.0",
       "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
       "href": "https://commons.wikimedia.org/wiki/File:En-us-bush.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "p": {
+    "word": "simple",
+    "pron": "simple",
+    "glosses": [
+     "Uncomplicated",
+     "A herbal preparation made from one plant, as opposed to something made from more than one plant."
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b0/En-us-simple.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈsɪm<b>p</b>əl/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-simple.ogg"
+     }
+    ]
+   },
+   "b": {
+    "word": "symbol",
+    "pron": "symbol",
+    "glosses": [
+     "A character or glyph representing an idea, concept or object.",
+     "To symbolize."
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e6/En-us-symbol.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈsɪm<b>b</b>əl/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-symbol.ogg"
      }
     ]
    },

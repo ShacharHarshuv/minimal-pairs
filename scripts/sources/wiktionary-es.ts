@@ -75,18 +75,24 @@ const tokenize = makeTokenizer({
   },
 });
 
-/** The one Latin American phonemic transcription of a word, or null if there isn't just one. */
+/**
+ * The one Latin American phonetic transcription of a word, or null if there isn't just one.
+ *
+ * Phonetic, not phonemic: Spanish /b d ɡ/ are stops only after a pause or a nasal (and /d/ after
+ * l), and approximants [β ð ɣ] elsewhere. "hado" is /ˈado/ but [ˈa.ð̞o], so it is no [d] word. Each
+ * of Wiktionary's /…/ transcriptions comes with its […] form; those are what a drill compares.
+ */
 function pronunciation(entries: Entry[]): Pick<LexWord, "toks" | "delims"> | null {
   const distinct = new Map<string, ReturnType<typeof tokenize>>();
   for (const s of entries.flatMap((e) => e.sounds)) {
-    if (!s.ipa?.startsWith("/") || s.tags?.includes("uncommon")) continue;
+    if (!s.ipa?.startsWith("[") || s.tags?.includes("uncommon")) continue;
     const body = s.ipa.slice(1, -1);
     if (!SAFE_IPA.test(body) || NOT_LATIN_AMERICAN.test(body)) continue;
     const toks = tokenize(body);
     distinct.set(toks.flatMap((t) => (t.norm ? [t.norm] : [])).join(""), toks);
   }
   if (distinct.size !== 1) return null;
-  return { toks: [...distinct.values()][0]!, delims: ["/", "/"] };
+  return { toks: [...distinct.values()][0]!, delims: ["[", "]"] };
 }
 
 let lexicon: LexWord[] = [];
@@ -96,7 +102,7 @@ let recorded = new Map<string, Map<string, string[]>>();
 /** Spanish: Wiktionary for words, IPA and glosses; Lingua Libre (on Commons) for audio. */
 export const wiktionaryEs: PairSource<IpaDrill> = {
   credit:
-    "Wiktionary via kaikki.org — CC BY-SA 4.0 (IPA is the Latin American, seseo variant); recordings from Lingua Libre on Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+    "Wiktionary via kaikki.org — CC BY-SA 4.0 (phonetic IPA, Latin American seseo variant); recordings from Lingua Libre on Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
 
   download: { concurrency: 1, delayMs: 4_000 },
 

@@ -1,0 +1,116 @@
+{
+ "drillId": "es-n-ny",
+ "contrast": [
+  "n",
+  "ɲ"
+ ],
+ "source": "Wiktionary via kaikki.org — CC BY-SA 4.0 (phonetic IPA, Latin American seseo variant); recordings from Lingua Libre on Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 3,
+   "wordInitial": false,
+   "n": {
+    "word": "acunar",
+    "pron": "acunar",
+    "glosses": [
+     "to rock"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/05/LL-Q1321_%28spa%29-Marreromarco-acunar.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[a.kuˈ<b>n</b>aɾ]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-acunar.wav"
+     }
+    ]
+   },
+   "ɲ": {
+    "word": "acuñar",
+    "pron": "acuñar",
+    "glosses": [
+     "to mint"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/89/LL-Q1321_%28spa%29-Marreromarco-acu%C3%B1ar.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[a.kuˈ<b>ɲ</b>aɾ]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-acu%C3%B1ar.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "n": {
+    "word": "panal",
+    "pron": "panal",
+    "glosses": [
+     "honeycomb"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/54/LL-Q1321_%28spa%29-Marreromarco-panal.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[paˈ<b>n</b>al]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-panal.wav"
+     }
+    ]
+   },
+   "ɲ": {
+    "word": "pañal",
+    "pron": "pañal",
+    "glosses": [
+     "diaper, nappy"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/24/LL-Q1321_%28spa%29-Marreromarco-pa%C3%B1al.wav"
+    ],
+    "level": "advanced",
+    "ipa": "[paˈ<b>ɲ</b>al]",
+    "credits": [
+     {
+      "author": "Marreromarco",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-pa%C3%B1al.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  }
+ ]
+}

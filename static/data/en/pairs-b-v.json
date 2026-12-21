@@ -131,7 +131,7 @@
     ],
     "highlight": [
      0,
-     3
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/0/08/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-berry.wav"
@@ -156,7 +156,7 @@
     ],
     "highlight": [
      0,
-     2
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/a/ae/LL-Q1860_%28eng%29-Naomi_Persephone_Amethyst_%28NaomiAmethyst%29-very.wav"
@@ -187,7 +187,7 @@
     ],
     "highlight": [
      0,
-     3
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/3/3f/En-us-berry.ogg"
@@ -211,7 +211,7 @@
     ],
     "highlight": [
      0,
-     2
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/5/51/En-us-vary.ogg"
@@ -289,6 +289,59 @@
    "position": 0,
    "wordInitial": true,
    "b": {
+    "word": "bigger",
+    "pron": "bigger",
+    "glosses": [
+     "comparative of big (Of great size, large.)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5c/En-us-bigger.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈ<b>b</b>ɪɡɚ/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-bigger.ogg"
+     }
+    ]
+   },
+   "v": {
+    "word": "vigor",
+    "pron": "vigor",
+    "glosses": [
+     "Alternative form of vigour."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/82/En-us-vigor.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈ<b>v</b>ɪɡɚ/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-vigor.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "b": {
     "word": "boat",
     "pron": "boat",
     "glosses": [
@@ -297,7 +350,7 @@
     ],
     "highlight": [
      0,
-     4
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/d/db/LL-Q1860_%28eng%29-Wodencafe-boat.wav"
@@ -322,7 +375,7 @@
     ],
     "highlight": [
      0,
-     4
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/9/9c/LL-Q1860_%28eng%29-Wodencafe-vote.wav"
@@ -377,7 +430,7 @@
     ],
     "highlight": [
      0,
-     2
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/d/dd/En-us-varied.ogg"
@@ -432,7 +485,7 @@
     ],
     "highlight": [
      0,
-     2
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/8/88/En-us-very.ogg"
@@ -485,7 +538,7 @@
     ],
     "highlight": [
      0,
-     2
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/5/51/En-us-vary.ogg"
@@ -515,7 +568,7 @@
     ],
     "highlight": [
      3,
-     7
+     5
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/1/16/En-us-dribble.ogg"
@@ -540,7 +593,7 @@
     ],
     "highlight": [
      3,
-     6
+     4
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/e/e7/En-us-drivel.ogg"
@@ -571,7 +624,7 @@
     ],
     "highlight": [
      3,
-     6
+     4
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/a/a5/En-us-marble.ogg"
@@ -596,7 +649,7 @@
     ],
     "highlight": [
      3,
-     6
+     4
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/3/3f/En-us-marvel.ogg"

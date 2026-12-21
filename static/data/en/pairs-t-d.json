@@ -174,7 +174,7 @@
    "level": "beginner"
   },
   {
-   "position": 2,
+   "position": 3,
    "wordInitial": false,
    "t": {
     "word": "coat",
@@ -184,7 +184,7 @@
      "To cover with a coating of some material."
     ],
     "highlight": [
-     2,
+     3,
      4
     ],
     "audio": [
@@ -211,7 +211,7 @@
     ],
     "highlight": [
      2,
-     4
+     3
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/9/98/LL-Q1860_%28eng%29-Wodencafe-code.wav"
@@ -395,7 +395,7 @@
    "level": "beginner"
   },
   {
-   "position": 1,
+   "position": 4,
    "wordInitial": false,
    "t": {
     "word": "heart",
@@ -405,7 +405,7 @@
      "To be fond of. Often bracketed or abbreviated with a heart symbol."
     ],
     "highlight": [
-     1,
+     4,
      5
     ],
     "audio": [
@@ -431,7 +431,7 @@
      "A firm or paved beach or slope convenient for hauling vessels out of the water."
     ],
     "highlight": [
-     1,
+     3,
      4
     ],
     "audio": [
@@ -451,7 +451,7 @@
    "level": "beginner"
   },
   {
-   "position": 1,
+   "position": 3,
    "wordInitial": false,
    "t": {
     "word": "hurt",
@@ -462,7 +462,7 @@
      "An emotional or psychological humiliation or bad experience."
     ],
     "highlight": [
-     1,
+     3,
      4
     ],
     "audio": [
@@ -488,7 +488,7 @@
      "past participle of hear (To perceive sounds through the ear.)"
     ],
     "highlight": [
-     1,
+     4,
      5
     ],
     "audio": [
@@ -508,7 +508,7 @@
    "level": "beginner"
   },
   {
-   "position": 2,
+   "position": 4,
    "wordInitial": false,
    "t": {
     "word": "light",
@@ -519,7 +519,7 @@
      "Having light"
     ],
     "highlight": [
-     2,
+     4,
      5
     ],
     "audio": [
@@ -544,7 +544,7 @@
      "past participle of lie (To rest in a horizontal position on a surface.)"
     ],
     "highlight": [
-     2,
+     3,
      4
     ],
     "audio": [
@@ -619,62 +619,7 @@
    "level": "beginner"
   },
   {
-   "position": 2,
-   "wordInitial": false,
-   "t": {
-    "word": "matt",
-    "pron": "matt",
-    "glosses": [
-     "Alternative spelling of matte.",
-     "Alternative form of matte."
-    ],
-    "highlight": [
-     2,
-     4
-    ],
-    "audio": [
-     "https://upload.wikimedia.org/wikipedia/commons/d/d5/LL-Q1860_%28eng%29-Wodencafe-matt.wav"
-    ],
-    "level": "beginner",
-    "ipa": "/mæ<b>t</b>/",
-    "credits": [
-     {
-      "author": "Wodencafe",
-      "license": "CC0",
-      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-matt.wav"
-     }
-    ]
-   },
-   "d": {
-    "word": "mad",
-    "pron": "mad",
-    "glosses": [
-     "Insane",
-     "To madden, to anger"
-    ],
-    "highlight": [
-     2,
-     3
-    ],
-    "audio": [
-     "https://upload.wikimedia.org/wikipedia/commons/a/a4/LL-Q1860_%28eng%29-Wodencafe-mad.wav"
-    ],
-    "level": "beginner",
-    "ipa": "/mæ<b>d</b>/",
-    "credits": [
-     {
-      "author": "Wodencafe",
-      "license": "CC0",
-      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-mad.wav"
-     }
-    ]
-   },
-   "level": "beginner"
-  },
-  {
-   "position": 2,
+   "position": 4,
    "wordInitial": false,
    "t": {
     "word": "right",
@@ -685,7 +630,7 @@
      "Yes, that is correct"
     ],
     "highlight": [
-     2,
+     4,
      5
     ],
     "audio": [
@@ -711,7 +656,7 @@
     ],
     "highlight": [
      2,
-     4
+     3
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/4/41/LL-Q1860_%28eng%29-Wodencafe-ride.wav"
@@ -785,7 +730,7 @@
    "level": "beginner"
   },
   {
-   "position": 1,
+   "position": 2,
    "wordInitial": false,
    "t": {
     "word": "set",
@@ -796,7 +741,7 @@
      "Fixed in position."
     ],
     "highlight": [
-     1,
+     2,
      3
     ],
     "audio": [
@@ -821,7 +766,7 @@
      "past participle of say (To pronounce.)"
     ],
     "highlight": [
-     1,
+     3,
      4
     ],
     "audio": [
@@ -841,7 +786,7 @@
    "level": "beginner"
   },
   {
-   "position": 2,
+   "position": 4,
    "wordInitial": false,
    "t": {
     "word": "sight",
@@ -851,7 +796,7 @@
      "To see"
     ],
     "highlight": [
-     2,
+     4,
      5
     ],
     "audio": [
@@ -878,7 +823,7 @@
     ],
     "highlight": [
      2,
-     4
+     3
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/0/0b/LL-Q1860_%28eng%29-Wodencafe-side.wav"
@@ -897,7 +842,7 @@
    "level": "beginner"
   },
   {
-   "position": 1,
+   "position": 3,
    "wordInitial": false,
    "t": {
     "word": "sort",
@@ -907,7 +852,7 @@
      "To separate items into different categories according to certain criteria that determine their sorts."
     ],
     "highlight": [
-     1,
+     3,
      4
     ],
     "audio": [
@@ -931,7 +876,7 @@
      "A long bladed weapon with a grip and typically a pommel and crossguard, which is designed to cut"
     ],
     "highlight": [
-     1,
+     4,
      5
     ],
     "audio": [
@@ -1017,7 +962,7 @@
     ],
     "highlight": [
      3,
-     5
+     4
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/f/f5/En-us-state.ogg"
@@ -1040,7 +985,7 @@
      "past participle of stay (To remain in a particular place, especially for a definite or short period of time)"
     ],
     "highlight": [
-     3,
+     5,
      6
     ],
     "audio": [
@@ -1074,16 +1019,16 @@
      1
     ],
     "audio": [
-     "https://upload.wikimedia.org/wikipedia/commons/7/76/LL-Q1860_%28eng%29-Wodencafe-tie.wav"
+     "https://upload.wikimedia.org/wikipedia/commons/8/81/En-us-tie.ogg"
     ],
     "level": "beginner",
     "ipa": "/<b>t</b>aɪ/",
     "credits": [
      {
-      "author": "Wodencafe",
-      "license": "CC0",
-      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-tie.wav"
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-tie.ogg"
      }
     ]
    },
@@ -1100,16 +1045,16 @@
      1
     ],
     "audio": [
-     "https://upload.wikimedia.org/wikipedia/commons/2/23/LL-Q1860_%28eng%29-Wodencafe-die.wav"
+     "https://upload.wikimedia.org/wikipedia/commons/e/ed/En-us-die.ogg"
     ],
     "level": "beginner",
     "ipa": "/<b>d</b>aɪ/",
     "credits": [
      {
-      "author": "Wodencafe",
-      "license": "CC0",
-      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-die.wav"
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-die.ogg"
      }
     ]
    },
@@ -1126,7 +1071,7 @@
     ],
     "highlight": [
      0,
-     2
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/0/07/LL-Q1860_%28eng%29-Wodencafe-too.wav"
@@ -1293,7 +1238,7 @@
     ],
     "highlight": [
      0,
-     2
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/e/e8/LL-Q1860_%28eng%29-Wodencafe-two.wav"
@@ -1338,7 +1283,7 @@
    "level": "beginner"
   },
   {
-   "position": 0,
+   "position": 3,
    "wordInitial": false,
    "t": {
     "word": "write",
@@ -1348,7 +1293,7 @@
      "The act or style of writing."
     ],
     "highlight": [
-     0,
+     3,
      4
     ],
     "audio": [
@@ -1373,7 +1318,7 @@
      "An instance of riding."
     ],
     "highlight": [
-     0,
+     2,
      3
     ],
     "audio": [
@@ -1387,6 +1332,60 @@
       "license": "CC0",
       "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-ride.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "t": {
+    "word": "wrote",
+    "pron": "wrote",
+    "glosses": [
+     "past tense of write (To form letters, words or symbols on a surface in order to communicate.)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/27/LL-Q1860_%28eng%29-Wodencafe-wrote.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ɹoʊ<b>t</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-wrote.wav"
+     }
+    ]
+   },
+   "d": {
+    "word": "road",
+    "pron": "road",
+    "glosses": [
+     "A way used for travelling between places, originally one wide enough to allow foot passengers and horses to travel",
+     "At the venue of the opposing team or competitor"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/6a/LL-Q1860_%28eng%29-Wodencafe-road.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ɹoʊ<b>d</b>/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-road.wav"
      }
     ]
    },

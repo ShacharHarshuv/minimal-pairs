@@ -43,7 +43,12 @@ the voices of a drill take turns, so no drill is one person only.
 
 IPA comes from a dictionary, not from the audio. It shows the careful citation form: English from
 CMUdict (General American, converted by fixed rules, stress mark placed by rule), Spanish and German
-from Wiktionary (Spanish: the variant without θ, ʎ, ʃ, ʒ, i.e. Latin American seseo and yeísmo).
+from Wiktionary (Spanish: the phonetic […] transcription, so allophones count: *hado* has [ð], not
+[d]; and the variant without θ, ʎ, ʃ, ʒ, i.e. Latin American seseo and yeísmo).
+
+The colored letters are the ones that spell the contrasting sound. `scripts/lib/align.ts` learns
+which letters spell which sounds from each language's lexicon (*those* = th·o·s·e). Pairs where it
+cannot place the sound with confidence are left out.
 
 ## Layout
 
@@ -81,8 +86,8 @@ Add an entry to `drills` in `languages/<id>.ts`, then build it with `--drill <id
 - **Korean:** two jamo and `position` (`onset`, `coda` or `vowel`).
 - **English, Spanish, German:** a line in `ipaDrills(...)` in `languages/<id>.ts`: id, the two sounds in
   IPA exactly as the source writes them (see `tokenize` / `ARPA` in the source file), example words.
-  `spellings` (optional) says how each sound can be written; without it the letters that differ
-  between the two words are colored. Pairs are the 25 easiest (most frequent) words with a common
+  `spellings` (optional) lists how each sound may be written; words whose aligned letters are none of
+  them are left out (mostly loanwords). Pairs are the 25 easiest (most frequent) words with a common
   speaker; a drill with no pairs gets no data file and should be removed again.
 
 **A drill tests exactly two sounds, not two letters.** Korean spelling maps to sounds consistently, so

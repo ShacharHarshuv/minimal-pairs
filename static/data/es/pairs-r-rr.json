@@ -4,7 +4,7 @@
   "ɾ",
   "r"
  ],
- "source": "Wiktionary via kaikki.org — CC BY-SA 4.0 (IPA is the Latin American, seseo variant); recordings from Lingua Libre on Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "source": "Wiktionary via kaikki.org — CC BY-SA 4.0 (phonetic IPA, Latin American seseo variant); recordings from Lingua Libre on Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
  "pairs": [
   {
    "position": 3,
@@ -25,7 +25,7 @@
      "https://upload.wikimedia.org/wikipedia/commons/0/07/LL-Q1321_%28spa%29-Marreromarco-amara.wav"
     ],
     "level": "advanced",
-    "ipa": "/aˈma<b>ɾ</b>a/",
+    "ipa": "[aˈma.<b>ɾ</b>a]",
     "credits": [
      {
       "author": "Marreromarco",
@@ -50,7 +50,7 @@
      "https://upload.wikimedia.org/wikipedia/commons/7/7f/LL-Q1321_%28spa%29-Marreromarco-amarra.wav"
     ],
     "level": "advanced",
-    "ipa": "/aˈma<b>r</b>a/",
+    "ipa": "[aˈma.<b>r</b>a]",
     "credits": [
      {
       "author": "Marreromarco",
@@ -81,7 +81,7 @@
      "https://upload.wikimedia.org/wikipedia/commons/0/0e/LL-Q1321_%28spa%29-Marreromarco-coral.wav"
     ],
     "level": "advanced",
-    "ipa": "/koˈ<b>ɾ</b>al/",
+    "ipa": "[koˈ<b>ɾ</b>al]",
     "credits": [
      {
       "author": "Marreromarco",
@@ -105,7 +105,7 @@
      "https://upload.wikimedia.org/wikipedia/commons/5/5a/LL-Q1321_%28spa%29-Marreromarco-corral.wav"
     ],
     "level": "advanced",
-    "ipa": "/koˈ<b>r</b>al/",
+    "ipa": "[koˈ<b>r</b>al]",
     "credits": [
      {
       "author": "Marreromarco",
@@ -118,7 +118,7 @@
    "level": "advanced"
   },
   {
-   "position": 3,
+   "position": 2,
    "wordInitial": false,
    "ɾ": {
     "word": "derivar",
@@ -127,14 +127,14 @@
      "to derive"
     ],
     "highlight": [
-     3,
-     5
+     2,
+     3
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/8/87/LL-Q1321_%28spa%29-Marreromarco-derivar.wav"
     ],
     "level": "advanced",
-    "ipa": "/de<b>ɾ</b>iˈbaɾ/",
+    "ipa": "[d̪e.<b>ɾ</b>iˈβ̞aɾ]",
     "credits": [
      {
       "author": "Marreromarco",
@@ -151,14 +151,14 @@
      "to bring down, to shoot down"
     ],
     "highlight": [
-     3,
-     6
+     2,
+     4
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/d/d2/LL-Q1321_%28spa%29-Marreromarco-derribar.wav"
     ],
     "level": "intermediate",
-    "ipa": "/de<b>r</b>iˈbaɾ/",
+    "ipa": "[d̪e.<b>r</b>iˈβ̞aɾ]",
     "credits": [
      {
       "author": "Marreromarco",
@@ -171,7 +171,7 @@
    "level": "advanced"
   },
   {
-   "position": 0,
+   "position": 2,
    "wordInitial": false,
    "ɾ": {
     "word": "vara",
@@ -182,14 +182,14 @@
      "he/she form of varar (to beach)"
     ],
     "highlight": [
-     0,
-     2
+     2,
+     3
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/f/f5/LL-Q1321_%28spa%29-Marreromarco-vara.wav"
     ],
     "level": "advanced",
-    "ipa": "/ˈba<b>ɾ</b>a/",
+    "ipa": "[ˈba.<b>ɾ</b>a]",
     "credits": [
      {
       "author": "Marreromarco",
@@ -207,14 +207,14 @@
      "yo form of barrer (to sweep)"
     ],
     "highlight": [
-     0,
-     3
+     2,
+     4
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/2/29/LL-Q1321_%28spa%29-Marreromarco-barra.wav"
     ],
     "level": "intermediate",
-    "ipa": "/ˈba<b>r</b>a/",
+    "ipa": "[ˈba.<b>r</b>a]",
     "credits": [
      {
       "author": "Marreromarco",

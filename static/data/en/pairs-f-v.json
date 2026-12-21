@@ -41,7 +41,7 @@
     ],
     "highlight": [
      5,
-     7
+     6
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/9/99/En-us-believe.ogg"
@@ -72,7 +72,7 @@
     ],
     "highlight": [
      0,
-     2
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/1/1b/En-us-fail.ogg"
@@ -97,7 +97,7 @@
     ],
     "highlight": [
      0,
-     2
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/6/62/En-us-veil.ogg"
@@ -128,7 +128,7 @@
     ],
     "highlight": [
      0,
-     4
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/1/1b/En-us-fail.ogg"
@@ -152,7 +152,7 @@
     ],
     "highlight": [
      0,
-     4
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/b/b8/En-us-vale.ogg"
@@ -182,7 +182,7 @@
     ],
     "highlight": [
      0,
-     3
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/f/fa/En-us-fairy.ogg"
@@ -207,7 +207,7 @@
     ],
     "highlight": [
      0,
-     2
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/8/88/En-us-very.ogg"
@@ -236,7 +236,7 @@
     ],
     "highlight": [
      0,
-     3
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/f/fa/En-us-fairy.ogg"
@@ -260,7 +260,7 @@
     ],
     "highlight": [
      0,
-     2
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/5/51/En-us-vary.ogg"
@@ -458,7 +458,7 @@
     ],
     "highlight": [
      0,
-     3
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/6/6d/En-us-feel.ogg"
@@ -483,7 +483,7 @@
     ],
     "highlight": [
      0,
-     3
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/c/c8/En-us-veal.ogg"
@@ -505,6 +505,61 @@
    "position": 0,
    "wordInitial": true,
    "f": {
+    "word": "fender",
+    "pron": "fender",
+    "glosses": [
+     "panel of a car which encloses the wheel area, especially the front wheels.",
+     "To use fenders to protect the side of a boat"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/8a/En-us-fender.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈ<b>f</b>ɛndɚ/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-fender.ogg"
+     }
+    ]
+   },
+   "v": {
+    "word": "vendor",
+    "pron": "vendor",
+    "glosses": [
+     "A person or a company that vends or sells.",
+     "To bundle third-party dependencies with the source code for one's own program."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/60/En-us-vendor.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈ<b>v</b>ɛndɚ/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-vendor.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "f": {
     "word": "ferry",
     "pron": "ferry",
     "glosses": [
@@ -513,7 +568,7 @@
     ],
     "highlight": [
      0,
-     3
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/f/f2/En-us-ferry.ogg"
@@ -538,7 +593,7 @@
     ],
     "highlight": [
      0,
-     2
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/8/88/En-us-very.ogg"
@@ -567,7 +622,7 @@
     ],
     "highlight": [
      0,
-     3
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/f/f2/En-us-ferry.ogg"
@@ -591,7 +646,7 @@
     ],
     "highlight": [
      0,
-     2
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/5/51/En-us-vary.ogg"
@@ -776,6 +831,62 @@
    "level": "advanced"
   },
   {
+   "position": 0,
+   "wordInitial": true,
+   "f": {
+    "word": "fuse",
+    "pron": "fuse",
+    "glosses": [
+     "A wick or cord used to convey flame to gunpowder, a bomb",
+     "To furnish with a fuse, to install a fuse on.",
+     "A device to prevent excessive overcurrent from overload or short circuit in an electrical circuit, containing a component that melts and interrupts the current when too high a load is passed through it."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/32/LL-Q1860_%28eng%29-Wodencafe-fuse.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>f</b>juz/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-fuse.wav"
+     }
+    ]
+   },
+   "v": {
+    "word": "views",
+    "pron": "views",
+    "glosses": [
+     "plural of view (The act of seeing or looking at something.)",
+     "he/she/it form of view (The act of seeing or looking at something.)"
+    ],
+    "highlight": [
+     0,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e7/LL-Q1860_%28eng%29-Wodencafe-views.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>v</b>juz/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-views.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
    "position": 4,
    "wordInitial": false,
    "f": {
@@ -812,7 +923,7 @@
     ],
     "highlight": [
      4,
-     6
+     5
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/3/33/En-us-grieve.ogg"
@@ -831,7 +942,7 @@
    "level": "advanced"
   },
   {
-   "position": 2,
+   "position": 3,
    "wordInitial": false,
    "f": {
     "word": "half",
@@ -842,7 +953,7 @@
      "In two equal parts or to an equal degree."
     ],
     "highlight": [
-     2,
+     3,
      4
     ],
     "audio": [
@@ -869,7 +980,7 @@
     ],
     "highlight": [
      2,
-     4
+     3
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/4/43/LL-Q1860_%28eng%29-Wodencafe-have.wav"
@@ -925,7 +1036,7 @@
     ],
     "highlight": [
      3,
-     5
+     4
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/7/7a/LL-Q1860_%28eng%29-Wodencafe-leave.wav"
@@ -944,7 +1055,7 @@
    "level": "intermediate"
   },
   {
-   "position": 3,
+   "position": 4,
    "wordInitial": false,
    "f": {
     "word": "proof",
@@ -955,7 +1066,7 @@
      "To proofread."
     ],
     "highlight": [
-     3,
+     4,
      5
     ],
     "audio": [
@@ -982,7 +1093,7 @@
     ],
     "highlight": [
      3,
-     5
+     4
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/0/0e/LL-Q1860_%28eng%29-Wodencafe-prove.wav"
@@ -1012,7 +1123,7 @@
     ],
     "highlight": [
      2,
-     5
+     3
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/8/83/En-us-rifle.ogg"
@@ -1038,7 +1149,7 @@
     ],
     "highlight": [
      2,
-     5
+     3
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/c/c6/En-us-rival.ogg"
@@ -1114,6 +1225,61 @@
    "level": "beginner"
   },
   {
+   "position": 3,
+   "wordInitial": false,
+   "f": {
+    "word": "shuffle",
+    "pron": "shuffle",
+    "glosses": [
+     "The act of mixing cards or mah-jong tiles so as to randomize them.",
+     "To put in a random order."
+    ],
+    "highlight": [
+     3,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/77/En-us-shuffle.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈʃʌ<b>f</b>əl/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-shuffle.ogg"
+     }
+    ]
+   },
+   "v": {
+    "word": "shovel",
+    "pron": "shovel",
+    "glosses": [
+     "A hand tool with a handle, used for moving portions of material such as earth",
+     "To move materials with a shovel."
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/67/En-us-shovel.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈʃʌ<b>v</b>əl/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-shovel.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
    "position": 4,
    "wordInitial": false,
    "f": {
@@ -1167,7 +1333,7 @@
    "level": "advanced"
   },
   {
-   "position": 1,
+   "position": 3,
    "wordInitial": false,
    "f": {
     "word": "surf",
@@ -1177,7 +1343,7 @@
      "To ride a wave on a surfboard"
     ],
     "highlight": [
-     1,
+     3,
      4
     ],
     "audio": [
@@ -1202,8 +1368,8 @@
      "An act of putting the ball or shuttlecock in play in various games."
     ],
     "highlight": [
-     1,
-     5
+     3,
+     4
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/3/3f/LL-Q1860_%28eng%29-Wodencafe-serve.wav"

@@ -10,173 +10,6 @@
    "position": 2,
    "wordInitial": false,
    "k": {
-    "word": "anchor",
-    "pron": "anchor",
-    "glosses": [
-     "A tool used to moor a vessel to the bottom of a sea or river to resist movement.",
-     "To connect an object, especially a ship or a boat",
-     "Alternative form of anker."
-    ],
-    "highlight": [
-     2,
-     5
-    ],
-    "audio": [
-     "https://upload.wikimedia.org/wikipedia/commons/8/88/En-us-anchor.ogg"
-    ],
-    "level": "intermediate",
-    "ipa": "/ˈæŋ<b>k</b>ɚ/",
-    "credits": [
-     {
-      "author": "Dvortygirl",
-      "license": "CC BY-SA 3.0",
-      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
-      "href": "https://commons.wikimedia.org/wiki/File:En-us-anchor.ogg"
-     }
-    ]
-   },
-   "ɡ": {
-    "word": "anger",
-    "pron": "anger",
-    "glosses": [
-     "A strong and unpleasant feeling of displeasure, hostility",
-     "To cause such a feeling of antagonism in."
-    ],
-    "highlight": [
-     2,
-     4
-    ],
-    "audio": [
-     "https://upload.wikimedia.org/wikipedia/commons/d/dc/En-us-anger.ogg"
-    ],
-    "level": "intermediate",
-    "ipa": "/ˈæŋ<b>ɡ</b>ɚ/",
-    "credits": [
-     {
-      "author": "Dvortybot",
-      "license": "CC BY-SA 3.0",
-      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
-      "href": "https://commons.wikimedia.org/wiki/File:En-us-anger.ogg"
-     }
-    ]
-   },
-   "level": "intermediate"
-  },
-  {
-   "position": 2,
-   "wordInitial": false,
-   "k": {
-    "word": "ankle",
-    "pron": "ankle",
-    "glosses": [
-     "The skeletal joint which connects the foot with the leg",
-     "To walk."
-    ],
-    "highlight": [
-     2,
-     3
-    ],
-    "audio": [
-     "https://upload.wikimedia.org/wikipedia/commons/a/a8/En-us-ankle.ogg"
-    ],
-    "level": "intermediate",
-    "ipa": "/ˈæŋ<b>k</b>əl/",
-    "credits": [
-     {
-      "author": "Dvortybot",
-      "license": "CC BY-SA 3.0",
-      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
-      "href": "https://commons.wikimedia.org/wiki/File:En-us-ankle.ogg"
-     }
-    ]
-   },
-   "ɡ": {
-    "word": "angle",
-    "pron": "angle",
-    "glosses": [
-     "A figure formed by two rays which start from a common point or by three planes that intersect.",
-     "To place at an angle.",
-     "A fishhook"
-    ],
-    "highlight": [
-     2,
-     3
-    ],
-    "audio": [
-     "https://upload.wikimedia.org/wikipedia/commons/1/11/En-us-angle.ogg"
-    ],
-    "level": "intermediate",
-    "ipa": "/ˈæŋ<b>ɡ</b>əl/",
-    "credits": [
-     {
-      "author": "Dvortygirl",
-      "license": "CC BY-SA 3.0",
-      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
-      "href": "https://commons.wikimedia.org/wiki/File:En-us-angle.ogg"
-     }
-    ]
-   },
-   "level": "intermediate"
-  },
-  {
-   "position": 2,
-   "wordInitial": false,
-   "k": {
-    "word": "ankles",
-    "pron": "ankles",
-    "glosses": [
-     "plural of ankle (The skeletal joint which connects the foot with the leg)",
-     "he/she/it form of ankle (The skeletal joint which connects the foot with the leg)"
-    ],
-    "highlight": [
-     2,
-     3
-    ],
-    "audio": [
-     "https://upload.wikimedia.org/wikipedia/commons/2/20/LL-Q1860_%28eng%29-Wodencafe-ankles.wav"
-    ],
-    "level": "advanced",
-    "ipa": "/ˈæŋ<b>k</b>əlz/",
-    "credits": [
-     {
-      "author": "Wodencafe",
-      "license": "CC0",
-      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-ankles.wav"
-     }
-    ]
-   },
-   "ɡ": {
-    "word": "angles",
-    "pron": "angles",
-    "glosses": [
-     "plural of angle (A figure formed by two rays which start from a common point or by three planes that intersect.)",
-     "he/she/it form of angle (A figure formed by two rays which start from a common point or by three planes that intersect.)"
-    ],
-    "highlight": [
-     2,
-     3
-    ],
-    "audio": [
-     "https://upload.wikimedia.org/wikipedia/commons/5/50/LL-Q1860_%28eng%29-Wodencafe-angles.wav"
-    ],
-    "level": "advanced",
-    "ipa": "/ˈæŋ<b>ɡ</b>əlz/",
-    "credits": [
-     {
-      "author": "Wodencafe",
-      "license": "CC0",
-      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-angles.wav"
-     }
-    ]
-   },
-   "level": "advanced"
-  },
-  {
-   "position": 2,
-   "wordInitial": false,
-   "k": {
     "word": "back",
     "pron": "back",
     "glosses": [
@@ -241,7 +74,7 @@
     ],
     "highlight": [
      0,
-     2
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/6/61/En-us-cage.ogg"
@@ -266,7 +99,7 @@
     ],
     "highlight": [
      0,
-     3
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/4/47/En-us-gauge.ogg"
@@ -353,7 +186,7 @@
     ],
     "highlight": [
      0,
-     4
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/e/e4/En-us-cane.ogg"
@@ -379,7 +212,7 @@
     ],
     "highlight": [
      0,
-     4
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/5/5a/En-us-gain.ogg"
@@ -492,7 +325,7 @@
     ],
     "highlight": [
      0,
-     2
+     3
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/4/44/LL-Q1860_%28eng%29-Wodencafe-guard.wav"
@@ -689,7 +522,7 @@
     ],
     "highlight": [
      0,
-     3
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/b/b9/LL-Q1860_%28eng%29-Wodencafe-coast.wav"
@@ -715,7 +548,7 @@
     ],
     "highlight": [
      0,
-     3
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/f/fd/LL-Q1860_%28eng%29-Wodencafe-ghost.wav"
@@ -858,7 +691,7 @@
     ],
     "highlight": [
      0,
-     4
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/d/d9/En-us-come.ogg"
@@ -884,7 +717,7 @@
     ],
     "highlight": [
      0,
-     3
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/c/c8/En-us-gum.ogg"
@@ -954,6 +787,63 @@
       "license": "CC BY-SA 3.0",
       "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
       "href": "https://commons.wikimedia.org/wiki/File:En-us-grab.ogg"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "k": {
+    "word": "crane",
+    "pron": "crane",
+    "glosses": [
+     "Any bird of the family Gruidae, large birds with long legs and a long neck which is extended during flight.",
+     "To extend.",
+     "Alternative form of cran."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e0/En-us-crane.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>k</b>ɹeɪn/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-crane.ogg"
+     }
+    ]
+   },
+   "ɡ": {
+    "word": "grain",
+    "pron": "grain",
+    "glosses": [
+     "The harvested seeds of various grass food crops, especially wheat",
+     "To feed grain to.",
+     "A branch of a tree"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/42/En-us-grain.ogg"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>ɡ</b>ɹeɪn/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-grain.ogg"
      }
     ]
    },
@@ -1069,6 +959,117 @@
     ]
    },
    "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "k": {
+    "word": "crowned",
+    "pron": "crowned",
+    "glosses": [
+     "Wearing a crown.",
+     "past participle of crown (A royal, imperial or princely headdress)"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/3b/En-us-crowned.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>k</b>ɹaʊnd/",
+    "credits": [
+     {
+      "author": "Dvortybot",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-crowned.ogg"
+     }
+    ]
+   },
+   "ɡ": {
+    "word": "ground",
+    "pron": "ground",
+    "glosses": [
+     "The surface of the Earth, as opposed to the sky or water or underground.",
+     "To connect to a ground.",
+     "Crushed, or reduced to small particles."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/23/En-us-ground.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ɡ</b>ɹaʊnd/",
+    "credits": [
+     {
+      "author": "Dvortygirl",
+      "license": "CC BY-SA 3.0",
+      "licenseHref": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "href": "https://commons.wikimedia.org/wiki/File:En-us-ground.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "k": {
+    "word": "curl",
+    "pron": "curl",
+    "glosses": [
+     "A curving piece or lock of hair",
+     "To cause to move in a curve."
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/f/f1/LL-Q1860_%28eng%29-Wodencafe-curl.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/<b>k</b>ɝl/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-curl.wav"
+     }
+    ]
+   },
+   "ɡ": {
+    "word": "girl",
+    "pron": "girl",
+    "glosses": [
+     "A female child.",
+     "To feminize or girlify"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/ce/LL-Q1860_%28eng%29-Wodencafe-girl.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>ɡ</b>ɝl/",
+    "credits": [
+     {
+      "author": "Wodencafe",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-girl.wav"
+     }
+    ]
+   },
+   "level": "advanced"
   },
   {
    "position": 0,
