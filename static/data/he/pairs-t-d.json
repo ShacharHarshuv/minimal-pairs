@@ -1,0 +1,398 @@
+{
+ "drillId": "he-t-d",
+ "contrast": [
+  "t",
+  "d"
+ ],
+ "source": "Hebrew Wiktionary (pointed words, pronunciation) and English Wiktionary via kaikki.org (definitions) — CC BY-SA 4.0; recordings from Lingua Libre and WikiSayIt on Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 3,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "t": {
+    "word": "בַּת",
+    "pron": "בַּת",
+    "glosses": [
+     "daughter",
+     "a liquid measure of about 40 litres"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/6f/LL-Q9288_%28heb%29-Buffer-%D7%91%D7%AA.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/ba<b>t</b>/",
+    "credits": [
+     {
+      "author": "Buffer",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q9288_(heb)-Buffer-%D7%91%D7%AA.wav"
+     }
+    ]
+   },
+   "d": {
+    "word": "בַּד",
+    "pron": "בַּד",
+    "glosses": [
+     "fabric, cloth",
+     "liars"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b2/LL-Q9288_%28heb%29-YaronSh-%D7%91%D7%93.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ba<b>d</b>/",
+    "credits": [
+     {
+      "author": "YaronSh",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q9288_(heb)-YaronSh-%D7%91%D7%93.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "sameSpeaker": true,
+   "t": {
+    "word": "גַּת",
+    "pron": "גַּת",
+    "glosses": [
+     "wine press",
+     "vat",
+     "sinus"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/02/LL-Q9288_%28heb%29-YaronSh-%D7%92%D7%AA.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ɡa<b>t</b>/",
+    "credits": [
+     {
+      "author": "YaronSh",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q9288_(heb)-YaronSh-%D7%92%D7%AA.wav"
+     }
+    ]
+   },
+   "d": {
+    "word": "גָּד",
+    "pron": "גָּד",
+    "glosses": [
+     "luck",
+     "coriander"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/7c/LL-Q9288_%28heb%29-YaronSh-%D7%92%D7%93.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ɡa<b>d</b>/",
+    "credits": [
+     {
+      "author": "YaronSh",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q9288_(heb)-YaronSh-%D7%92%D7%93.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": false,
+   "t": {
+    "word": "טוֹב",
+    "pron": "טוֹב",
+    "glosses": [
+     "goodness, fairness",
+     "good, fair",
+     "well, good"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/e0/LL-Q9288_%28heb%29-Buffer-%D7%98%D7%95%D7%91.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>t</b>ov/",
+    "credits": [
+     {
+      "author": "Buffer",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q9288_(heb)-Buffer-%D7%98%D7%95%D7%91.wav"
+     }
+    ]
+   },
+   "d": {
+    "word": "דֹּב",
+    "pron": "דֹּב",
+    "glosses": [
+     "bear"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/2b/LL-Q9288_%28heb%29-YaronSh-%D7%93%D7%91.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>d</b>ov/",
+    "credits": [
+     {
+      "author": "YaronSh",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q9288_(heb)-YaronSh-%D7%93%D7%91.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 5,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "t": {
+    "word": "יָדִית",
+    "pron": "יָדִית",
+    "glosses": [
+     "handle"
+    ],
+    "highlight": [
+     5,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/57/LL-Q9288_%28heb%29-YaronSh-%D7%99%D7%93%D7%99%D7%AA.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/jaˈdi<b>t</b>/",
+    "credits": [
+     {
+      "author": "YaronSh",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q9288_(heb)-YaronSh-%D7%99%D7%93%D7%99%D7%AA.wav"
+     }
+    ]
+   },
+   "d": {
+    "word": "יָדִיד",
+    "pron": "יָדִיד",
+    "glosses": [
+     "A friend."
+    ],
+    "highlight": [
+     5,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/77/LL-Q9288_%28heb%29-Buffer-%D7%99%D7%93%D7%99%D7%93.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/jaˈdi<b>d</b>/",
+    "credits": [
+     {
+      "author": "Buffer",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q9288_(heb)-Buffer-%D7%99%D7%93%D7%99%D7%93.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 5,
+   "wordInitial": false,
+   "sameSpeaker": true,
+   "t": {
+    "word": "עָמִית",
+    "pron": "עָמִית",
+    "glosses": [
+     "colleague"
+    ],
+    "highlight": [
+     5,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c1/LL-Q9288_%28heb%29-Ijon-%D7%A2%D7%9E%D7%99%D7%AA.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/aˈmi<b>t</b>/",
+    "credits": [
+     {
+      "author": "Ijon",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q9288_(heb)-Ijon-%D7%A2%D7%9E%D7%99%D7%AA.wav"
+     }
+    ]
+   },
+   "d": {
+    "word": "אָמִיד",
+    "pron": "אָמִיד",
+    "glosses": [
+     "wealthy"
+    ],
+    "highlight": [
+     5,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/32/He-%D7%90%D6%B8%D7%9E%D6%B4%D7%99%D7%93.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/aˈmi<b>d</b>/",
+    "credits": [
+     {
+      "author": "Ijon",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:He-%D7%90%D6%B8%D7%9E%D6%B4%D7%99%D7%93.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": false,
+   "t": {
+    "word": "תָּג",
+    "pron": "תָּג",
+    "glosses": [
+     "serif, tag"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/6/6a/LL-Q9288_%28heb%29-YaronSh-%D7%AA%D7%92.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>t</b>aɡ/",
+    "credits": [
+     {
+      "author": "YaronSh",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q9288_(heb)-YaronSh-%D7%AA%D7%92.wav"
+     }
+    ]
+   },
+   "d": {
+    "word": "דָּג",
+    "pron": "דָּג",
+    "glosses": [
+     "fish",
+     "to fish"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/84/LL-Q9288_%28heb%29-Buffer-%D7%93%D7%92.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>d</b>aɡ/",
+    "credits": [
+     {
+      "author": "Buffer",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q9288_(heb)-Buffer-%D7%93%D7%92.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 0,
+   "wordInitial": true,
+   "sameSpeaker": true,
+   "t": {
+    "word": "תַּן",
+    "pron": "תַּן",
+    "glosses": [
+     "jackal"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/23/LL-Q9288_%28heb%29-YaronSh-%D7%AA%D7%9F.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>t</b>an/",
+    "credits": [
+     {
+      "author": "YaronSh",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q9288_(heb)-YaronSh-%D7%AA%D7%9F.wav"
+     }
+    ]
+   },
+   "d": {
+    "word": "דָּן",
+    "pron": "דָּן",
+    "glosses": [
+     "discuss",
+     "judge",
+     "Dan"
+    ],
+    "highlight": [
+     0,
+     1
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/5f/LL-Q9288_%28heb%29-YaronSh-%D7%93%D7%9F.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>d</b>an/",
+    "credits": [
+     {
+      "author": "YaronSh",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q9288_(heb)-YaronSh-%D7%93%D7%9F.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  }
+ ]
+}

@@ -4,111 +4,168 @@
   "a",
   "o"
  ],
- "source": "Wiktionary via kaikki.org — CC BY-SA 4.0 (Modern Israeli IPA); recordings from Lingua Libre and WikiSayIt on Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "source": "Hebrew Wiktionary (pointed words, pronunciation) and English Wiktionary via kaikki.org (definitions) — CC BY-SA 4.0; recordings from Lingua Libre and WikiSayIt on Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
  "pairs": [
   {
-   "position": 3,
-   "wordInitial": false,
+   "position": 1,
+   "wordInitial": true,
    "sameSpeaker": true,
    "a": {
-    "word": "אָדָם",
-    "pron": "אָדָם",
+    "word": "אָב",
+    "pron": "אָב",
     "glosses": [
-     "a man, a human"
+     "father",
+     "wish"
     ],
     "highlight": [
-     3,
-     4
+     1,
+     2
     ],
     "audio": [
-     "https://upload.wikimedia.org/wikipedia/commons/5/5c/He-%D7%90%D6%B8%D7%93%D6%B7%D7%9D.ogg"
+     "https://upload.wikimedia.org/wikipedia/commons/b/bd/He-%D7%90%D6%B7%D7%91.ogg"
     ],
-    "level": "beginner",
-    "ipa": "/(ʔ)aˈd<b>a</b>m/",
+    "level": "intermediate",
+    "ipa": "/<b>a</b>v/",
     "credits": [
      {
       "author": "Ijon",
       "license": "CC0",
       "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "href": "https://commons.wikimedia.org/wiki/File:He-%D7%90%D6%B8%D7%93%D6%B7%D7%9D.ogg"
+      "href": "https://commons.wikimedia.org/wiki/File:He-%D7%90%D6%B7%D7%91.ogg"
      }
     ]
    },
    "o": {
-    "word": "אֱדוֹם",
-    "pron": "אֱדוֹם",
-    "glosses": [
-     "red"
-    ],
+    "word": "אֹב",
+    "pron": "אֹב",
+    "glosses": [],
     "highlight": [
-     4,
-     5
+     1,
+     2
     ],
     "audio": [
-     "https://upload.wikimedia.org/wikipedia/commons/4/4f/He-%D7%90%D6%B8%D7%93%D7%95%D7%9D.ogg"
+     "https://upload.wikimedia.org/wikipedia/commons/f/f3/He-%D7%90%D6%B9%D7%91.ogg"
     ],
-    "level": "beginner",
-    "ipa": "/(ʔ)aˈd<b>o</b>m/",
+    "level": "intermediate",
+    "ipa": "/<b>o</b>v/",
     "credits": [
      {
       "author": "Ijon",
       "license": "CC0",
       "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "href": "https://commons.wikimedia.org/wiki/File:He-%D7%90%D6%B8%D7%93%D7%95%D7%9D.ogg"
+      "href": "https://commons.wikimedia.org/wiki/File:He-%D7%90%D6%B9%D7%91.ogg"
      }
     ]
    },
-   "level": "beginner"
+   "level": "intermediate"
   },
   {
-   "position": 3,
-   "wordInitial": false,
+   "position": 1,
+   "wordInitial": true,
    "sameSpeaker": true,
    "a": {
-    "word": "אַחַת",
-    "pron": "אַחַת",
+    "word": "אָב",
+    "pron": "אָב",
     "glosses": [
-     "feminine of אֶחָד"
+     "father",
+     "wish"
     ],
     "highlight": [
-     3,
-     4
+     1,
+     2
     ],
     "audio": [
-     "https://upload.wikimedia.org/wikipedia/commons/5/54/He-%D7%90%D6%B6%D7%97%D6%B8%D7%AA.ogg"
+     "https://upload.wikimedia.org/wikipedia/commons/b/bd/He-%D7%90%D6%B7%D7%91.ogg"
     ],
-    "level": "beginner",
-    "ipa": "/(ʔ)aˈχ<b>a</b>t/",
+    "level": "intermediate",
+    "ipa": "/<b>a</b>v/",
     "credits": [
      {
       "author": "Ijon",
       "license": "CC0",
       "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "href": "https://commons.wikimedia.org/wiki/File:He-%D7%90%D6%B6%D7%97%D6%B8%D7%AA.ogg"
+      "href": "https://commons.wikimedia.org/wiki/File:He-%D7%90%D6%B7%D7%91.ogg"
      }
     ]
    },
    "o": {
-    "word": "אָחוֹת",
-    "pron": "אָחוֹת",
+    "word": "אוֹב",
+    "pron": "אוֹב",
     "glosses": [
-     "sister"
+     "a waterskin"
     ],
     "highlight": [
-     4,
-     5
+     1,
+     3
     ],
     "audio": [
-     "https://upload.wikimedia.org/wikipedia/commons/8/86/LL-Q9288_%28heb%29-Ijon-%D7%90%D7%97%D7%95%D7%AA.wav"
+     "https://upload.wikimedia.org/wikipedia/commons/b/ba/He-%D7%90%D7%95%D6%B9%D7%91.ogg"
     ],
-    "level": "beginner",
-    "ipa": "/(ʔ)aˈχ<b>o</b>t/",
+    "level": "advanced",
+    "ipa": "/<b>o</b>v/",
     "credits": [
      {
       "author": "Ijon",
-      "license": "CC BY-SA 4.0",
-      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
-      "href": "https://commons.wikimedia.org/wiki/File:LL-Q9288_(heb)-Ijon-%D7%90%D7%97%D7%95%D7%AA.wav"
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:He-%D7%90%D7%95%D6%B9%D7%91.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 1,
+   "wordInitial": true,
+   "sameSpeaker": true,
+   "a": {
+    "word": "אֲנִי",
+    "pron": "אֲנִי",
+    "glosses": [
+     "me",
+     "I"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/59/He-%D7%90%D6%B2%D7%A0%D6%B4%D7%99.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>a</b>ˈni/",
+    "credits": [
+     {
+      "author": "Ijon",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:He-%D7%90%D6%B2%D7%A0%D6%B4%D7%99.ogg"
+     }
+    ]
+   },
+   "o": {
+    "word": "אֳנִי",
+    "pron": "אֳנִי",
+    "glosses": [
+     "ship",
+     "seagoing ship",
+     "shipping"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/7/73/He-%D7%90%D6%B3%D7%A0%D6%B4%D7%99.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>o</b>ˈni/",
+    "credits": [
+     {
+      "author": "Ijon",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:He-%D7%90%D6%B3%D7%A0%D6%B4%D7%99.ogg"
      }
     ]
    },
@@ -149,7 +206,7 @@
      "Day"
     ],
     "highlight": [
-     2,
+     1,
      3
     ],
     "audio": [
@@ -171,52 +228,53 @@
   {
    "position": 1,
    "wordInitial": false,
-   "sameSpeaker": true,
+   "sameSpeaker": false,
    "a": {
-    "word": "שָׂנֵא",
-    "pron": "שָׂנֵא",
+    "word": "שָׁעָה",
+    "pron": "שָׁעָה",
     "glosses": [
-     "to hate"
+     "hour",
+     "To look, gaze at or about."
     ],
     "highlight": [
      1,
-     3
+     2
     ],
     "audio": [
-     "https://upload.wikimedia.org/wikipedia/commons/b/bd/LL-Q9288_%28heb%29-YaronSh-%D7%A9%D7%A0%D7%90.wav"
+     "https://upload.wikimedia.org/wikipedia/commons/6/6e/LL-Q9288_%28heb%29-Buffer-%D7%A9%D7%A2%D7%94.wav"
     ],
-    "level": "advanced",
-    "ipa": "/s<b>a</b>ˈne/",
+    "level": "beginner",
+    "ipa": "/ʃ<b>a</b>ˈa/",
     "credits": [
      {
-      "author": "YaronSh",
-      "license": "CC0",
-      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "href": "https://commons.wikimedia.org/wiki/File:LL-Q9288_(heb)-YaronSh-%D7%A9%D7%A0%D7%90.wav"
+      "author": "Buffer",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q9288_(heb)-Buffer-%D7%A9%D7%A2%D7%94.wav"
      }
     ]
    },
    "o": {
-    "word": "שׂוֹנֵא",
-    "pron": "שׂוֹנֵא",
+    "word": "שׁוֹאָה",
+    "pron": "שׁוֹאָה",
     "glosses": [
-     "hater, enemy"
+     "A catastrophe, a ruin."
     ],
     "highlight": [
-     3,
+     2,
      4
     ],
     "audio": [
-     "https://upload.wikimedia.org/wikipedia/commons/4/43/LL-Q9288_%28heb%29-YaronSh-%D7%A9%D7%95%D7%A0%D7%90.wav"
+     "https://upload.wikimedia.org/wikipedia/commons/f/f3/LL-Q9288_%28heb%29-YaronSh-%D7%A9%D7%95%D7%90%D7%94.wav"
     ],
-    "level": "beginner",
-    "ipa": "/s<b>o</b>ˈne/",
+    "level": "advanced",
+    "ipa": "/ʃ<b>o</b>ˈa/",
     "credits": [
      {
       "author": "YaronSh",
       "license": "CC0",
       "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "href": "https://commons.wikimedia.org/wiki/File:LL-Q9288_(heb)-YaronSh-%D7%A9%D7%95%D7%A0%D7%90.wav"
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q9288_(heb)-YaronSh-%D7%A9%D7%95%D7%90%D7%94.wav"
      }
     ]
    },

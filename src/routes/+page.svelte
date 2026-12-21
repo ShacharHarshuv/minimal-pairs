@@ -12,7 +12,8 @@
 		makeSides,
 		shuffle,
 		speakersOf,
-		syllableChars
+		syllableChars,
+		withoutBelow
 	} from '#lib/quiz.ts';
 	import { readStored, writeStored } from '#lib/storage.ts';
 	import { goto } from '$app/navigation';
@@ -504,15 +505,33 @@
 								dir="auto"
 							>
 								{#each chars as { ch, color }, j (j)}
-									{#if color === 'all'}<em class="not-italic text-[var(--accent)]">{ch}</em>{:else}{ch}{/if}
+									{#if color === 'all' || color === 'above'}<em class="not-italic text-[var(--accent)]">{ch}</em>{:else}{ch}{/if}
 								{/each}
-								{#if chars.some((c) => c.color === 'below')}
-									<!-- Same word on top, only the points under highlighted letters visible. -->
+								{#if chars.some((c) => c.color === 'below' || c.color === 'above')}
+									<!-- The same word on top, clipped below the baseline: the points under a
+									     highlighted vowel in the accent, those under a highlighted consonant in
+									     the text color (browsers draw a point in its letter's color). -->
 									<span aria-hidden="true" class="pointer-events-none absolute inset-0" use:belowBaseline>
 										{#each chars as { ch, color }, j (j)}
-											<span class={color === 'below' ? 'text-[var(--accent)]' : 'text-transparent'}>{ch}</span>
+											<span
+												class={color === 'below'
+													? 'text-[var(--accent)]'
+													: color === 'above'
+														? ''
+														: 'text-transparent'}>{ch}</span
+											>
 										{/each}
 									</span>
+									{#if chars.some((c) => c.color === 'above')}
+										<!-- …and the letter's own descender (ק, ן) back in the accent. -->
+										<span aria-hidden="true" class="pointer-events-none absolute inset-0" use:belowBaseline>
+											{#each chars as { ch, color }, j (j)}
+												<span class={color === 'above' ? 'text-[var(--accent)]' : 'text-transparent'}
+													>{color === 'above' ? withoutBelow(ch) : ch}</span
+												>
+											{/each}
+										</span>
+									{/if}
 								{/if}
 							</span>
 							<span

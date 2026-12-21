@@ -4,65 +4,66 @@
   "i",
   "u"
  ],
- "source": "Wiktionary via kaikki.org — CC BY-SA 4.0 (Modern Israeli IPA); recordings from Lingua Libre and WikiSayIt on Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "source": "Hebrew Wiktionary (pointed words, pronunciation) and English Wiktionary via kaikki.org (definitions) — CC BY-SA 4.0; recordings from Lingua Libre and WikiSayIt on Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
  "pairs": [
   {
    "position": 3,
    "wordInitial": false,
-   "sameSpeaker": true,
+   "sameSpeaker": false,
    "i": {
-    "word": "אָסִיר",
-    "pron": "אָסִיר",
+    "word": "אֲנִי",
+    "pron": "אֲנִי",
     "glosses": [
-     "A prisoner, inmate"
+     "me",
+     "I"
     ],
     "highlight": [
      3,
      5
     ],
     "audio": [
-     "https://upload.wikimedia.org/wikipedia/commons/a/ae/LL-Q9288_%28heb%29-YaronSh-%D7%90%D7%A1%D7%99%D7%A8.wav"
+     "https://upload.wikimedia.org/wikipedia/commons/5/59/He-%D7%90%D6%B2%D7%A0%D6%B4%D7%99.ogg"
     ],
-    "level": "intermediate",
-    "ipa": "/(ʔ)aˈs<b>i</b>ʁ/",
+    "level": "beginner",
+    "ipa": "/aˈn<b>i</b>/",
     "credits": [
      {
-      "author": "YaronSh",
+      "author": "Ijon",
       "license": "CC0",
       "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "href": "https://commons.wikimedia.org/wiki/File:LL-Q9288_(heb)-YaronSh-%D7%90%D7%A1%D7%99%D7%A8.wav"
+      "href": "https://commons.wikimedia.org/wiki/File:He-%D7%90%D6%B2%D7%A0%D6%B4%D7%99.ogg"
      }
     ]
    },
    "u": {
-    "word": "אָסוּר",
-    "pron": "אָסוּר",
+    "word": "אָנוּ",
+    "pron": "אָנוּ",
     "glosses": [
-     "forbidden"
+     "we"
     ],
     "highlight": [
      3,
      5
     ],
     "audio": [
-     "https://upload.wikimedia.org/wikipedia/commons/5/52/LL-Q9288_%28heb%29-YaronSh-%D7%90%D7%A1%D7%95%D7%A8.wav"
+     "https://upload.wikimedia.org/wikipedia/commons/4/41/LL-Q9288_%28heb%29-Buffer-%D7%90%D7%A0%D7%95.wav"
     ],
     "level": "beginner",
-    "ipa": "/aˈs<b>u</b>ʁ/",
+    "ipa": "/aˈn<b>u</b>/",
     "credits": [
      {
-      "author": "YaronSh",
-      "license": "CC0",
-      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "href": "https://commons.wikimedia.org/wiki/File:LL-Q9288_(heb)-YaronSh-%D7%90%D7%A1%D7%95%D7%A8.wav"
+      "author": "Buffer",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q9288_(heb)-Buffer-%D7%90%D7%A0%D7%95.wav"
      }
     ]
    },
-   "level": "intermediate"
+   "level": "beginner"
   },
   {
    "position": 1,
-   "wordInitial": true,
+   "wordInitial": false,
    "sameSpeaker": true,
    "i": {
     "word": "הִיא",
@@ -78,7 +79,7 @@
      "https://upload.wikimedia.org/wikipedia/commons/c/ca/LL-Q9288_%28heb%29-Buffer-%D7%94%D7%99%D7%90.wav"
     ],
     "level": "beginner",
-    "ipa": "/(h)<b>i</b>/",
+    "ipa": "/h<b>i</b>/",
     "credits": [
      {
       "author": "Buffer",
@@ -102,7 +103,7 @@
      "https://upload.wikimedia.org/wikipedia/commons/3/3d/LL-Q9288_%28heb%29-Buffer-%D7%94%D7%95%D7%90.wav"
     ],
     "level": "beginner",
-    "ipa": "/(h)<b>u</b>/",
+    "ipa": "/h<b>u</b>/",
     "credits": [
      {
       "author": "Buffer",
@@ -113,60 +114,6 @@
     ]
    },
    "level": "beginner"
-  },
-  {
-   "position": 3,
-   "wordInitial": false,
-   "sameSpeaker": true,
-   "i": {
-    "word": "עָשִׁיר",
-    "pron": "עָשִׁיר",
-    "glosses": [
-     "rich, wealthy"
-    ],
-    "highlight": [
-     3,
-     6
-    ],
-    "audio": [
-     "https://upload.wikimedia.org/wikipedia/commons/2/2d/LL-Q9288_%28heb%29-YaronSh-%D7%A2%D7%A9%D7%99%D7%A8.wav"
-    ],
-    "level": "beginner",
-    "ipa": "/(ʔ)aˈʃ<b>i</b>ʁ/",
-    "credits": [
-     {
-      "author": "YaronSh",
-      "license": "CC0",
-      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "href": "https://commons.wikimedia.org/wiki/File:LL-Q9288_(heb)-YaronSh-%D7%A2%D7%A9%D7%99%D7%A8.wav"
-     }
-    ]
-   },
-   "u": {
-    "word": "אַשּׁוּר",
-    "pron": "אַשּׁוּר",
-    "glosses": [
-     "boxwood, box tree"
-    ],
-    "highlight": [
-     5,
-     7
-    ],
-    "audio": [
-     "https://upload.wikimedia.org/wikipedia/commons/9/94/LL-Q9288_%28heb%29-YaronSh-%D7%90%D7%A9%D7%95%D7%A8.wav"
-    ],
-    "level": "advanced",
-    "ipa": "/(ʔ)aˈʃ<b>u</b>ʁ/",
-    "credits": [
-     {
-      "author": "YaronSh",
-      "license": "CC0",
-      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "href": "https://commons.wikimedia.org/wiki/File:LL-Q9288_(heb)-YaronSh-%D7%90%D7%A9%D7%95%D7%A8.wav"
-     }
-    ]
-   },
-   "level": "advanced"
   },
   {
    "position": 4,
@@ -217,6 +164,60 @@
       "license": "CC0",
       "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "href": "https://commons.wikimedia.org/wiki/File:LL-Q9288_(heb)-YaronSh-%D7%A9%D7%98%D7%95%D7%97.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 4,
+   "wordInitial": false,
+   "sameSpeaker": true,
+   "i": {
+    "word": "תָּאִית",
+    "pron": "תָּאִית",
+    "glosses": [
+     "cellulose"
+    ],
+    "highlight": [
+     4,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/bf/LL-Q9288_%28heb%29-YaronSh-%D7%AA%D7%90%D7%99%D7%AA.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/taˈ<b>i</b>t/",
+    "credits": [
+     {
+      "author": "YaronSh",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q9288_(heb)-YaronSh-%D7%AA%D7%90%D7%99%D7%AA.wav"
+     }
+    ]
+   },
+   "u": {
+    "word": "טָעוּת",
+    "pron": "טָעוּת",
+    "glosses": [
+     "error, mistake"
+    ],
+    "highlight": [
+     3,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/bf/LL-Q9288_%28heb%29-YaronSh-%D7%98%D7%A2%D7%95%D7%AA.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/taˈ<b>u</b>t/",
+    "credits": [
+     {
+      "author": "YaronSh",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q9288_(heb)-YaronSh-%D7%98%D7%A2%D7%95%D7%AA.wav"
      }
     ]
    },

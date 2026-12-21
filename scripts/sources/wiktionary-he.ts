@@ -1,20 +1,22 @@
-import fs from "node:fs";
+import { spawn } from "node:child_process";
 import path from "node:path";
 import { createInterface } from "node:readline";
-import { createGunzip } from "node:zlib";
 import type { IpaDrill } from "../../languages/types.ts";
 import { filesByPrefix, filesByUploader } from "../lib/commons.ts";
 import { ensureFile } from "../lib/download.ts";
+import { align, bare, clean, LETTERS, onlyReading, POINTS, soundsOf, spell, type Reading } from "../lib/hebrew.ts";
 import { loadRanks, makeGlosser, readKaikki, type Entry } from "../lib/kaikki.ts";
-import { makeTokenizer, sounds, type Tok } from "../lib/phonemes.ts";
 import { selectPairs, type LexWord, type Speaker } from "./pairing.ts";
 import type { PairSource } from "./types.ts";
 
-const DICT_URL = "https://kaikki.org/dictionary/Hebrew/kaikki.org-dictionary-Hebrew.jsonl.gz";
+const HEWIKT_URL =
+  "https://dumps.wikimedia.org/hewiktionary/latest/hewiktionary-latest-pages-articles.xml.bz2";
+/** English Wiktionary: English glosses, and a second opinion on which spellings are homographs. */
+const KAIKKI_URL = "https://kaikki.org/dictionary/Hebrew/kaikki.org-dictionary-Hebrew.jsonl.gz";
 const FREQUENCY_URL =
   "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/he/he_50k.txt";
 
-/** Few words are both recorded and transcribed, so words beyond the frequency list count too, as advanced. */
+/** Few words are recorded at all, so words beyond the frequency list count too, as advanced. */
 const UNRANKED = 100000;
 const MAX_PAIRS = 25;
 
@@ -35,7 +37,7 @@ const MAX_PAIRS = 25;
  * (TalyaNe: 19 files, mostly phrases).
  *
  * Not used, because no page says whose voice it is or that they are native:
- *   Dafna3.bot  640 vocalized "He-<word>.ogg" files, described as "Native Israeli pronunciation".
+ *   Dafna3.bot  640 pointed "He-<word>.ogg" files, described as "Native Israeli pronunciation".
  *               A bot that uploads a folder of recordings (github.com/eranroz/hewiktionary_checker,
  *               upload.py); neither its page nor its operator's says who was recorded.
  *   Uziel302, Yuvalyan, Cyber124  no statement of native language found.
@@ -55,214 +57,208 @@ const FORM_LABELS: [tags: string[], label: string][] = [
 ];
 const BLOCKED = new Set(["זונה", "זין", "כוס", "חרא", "מזדיין"]);
 
-/** Hebrew letters only: no spaces, punctuation, geresh or Latin. */
-const LETTERS = /^[\u05D0-\u05EA]+$/;
-/** Niqqud and cantillation, which spelled words may or may not carry. */
-const POINTS = /[\u0591-\u05C7]/g;
-const bare = (w: string) => w.normalize("NFC").replace(POINTS, "");
+/** One word of a Hebrew Wiktionary page: a "==pointed headword==" section. */
+type Section = { pointed: string; rom?: string; english: string[] };
 
-/**
- * Wiktionary's Modern Israeli transcriptions are phonemic (/…/) and put sounds that many speakers
- * leave out in parentheses: /(ʔ)aˈni/, /ʃaˈvua(ʕ)/, /(h)aˈja/. Those are shown but not compared:
- * a pair must differ in a sound everyone says.
- */
-const OPTIONAL = /\([^)]*\)/g;
-const tokenizeSounds = makeTokenizer({
-  multi: ["ts", "tʃ", "dʒ"],
-  norm(raw) {
-    if (/^[ˈˌ.]$/.test(raw)) return null;
-    // Wiktionary writes the same rhotic both ways; [ŋ] only occurs before [ɡ k] (an allophone of /n/).
-    return raw.replace(/^r$/, "ʁ").replace(/^ŋ$/, "n").replace(/^g$/, "ɡ");
-  },
-});
-function tokenize(ipa: string): Tok[] {
-  const out: Tok[] = [];
-  let at = 0;
-  for (const m of ipa.matchAll(OPTIONAL)) {
-    out.push(...tokenizeSounds(ipa.slice(at, m.index)), { raw: m[0], norm: null });
-    at = m.index! + m[0].length;
+/** Hebrew Wiktionary pages: unpointed title → its words. Homographs are separate sections. */
+export async function readHewiktionary(file: string): Promise<Map<string, Section[]>> {
+  const out = new Map<string, Section[]>();
+  const proc = spawn("bzip2", ["-dc", file], { stdio: ["ignore", "pipe", "inherit"] });
+  let title = "";
+  let ns = "";
+  let text: string[] | null = null;
+  const unescape = (s: string) =>
+    s.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&amp;/g, "&");
+  for await (const line of createInterface({ input: proc.stdout })) {
+    const t = /<title>(.*)<\/title>/.exec(line);
+    if (t) title = unescape(t[1]!);
+    const n = /<ns>(\d+)<\/ns>/.exec(line);
+    if (n) ns = n[1]!;
+    if (text === null) {
+      const open = /<text[^>]*>(.*)$/.exec(line);
+      if (!open || ns !== "0" || !LETTERS.test(title)) continue;
+      text = [open[1]!];
+    } else text.push(line);
+    if (!line.includes("</text>")) continue;
+    const body = unescape(text.join("\n").replace(/<\/text>.*$/s, ""));
+    text = null;
+    const parts = body.split(/^==([^=].*?)==\s*$/m);
+    const sections: Section[] = [];
+    for (let k = 1; k < parts.length; k += 2) {
+      const pointed = clean(parts[k]!.replace(/\{\{.*?\}\}|\(.*?\)/g, "").trim());
+      if (bare(pointed) !== title) continue;
+      const rom = /הגייה\s*=\s*([^|\n}]*)/.exec(parts[k + 1]!)?.[1]?.trim();
+      const english = [...parts[k + 1]!.matchAll(/\{\{ת\|אנגלית\|([^}]*)\}\}/g)].flatMap((m) =>
+        m[1]!.split("|").map((x) => x.trim()).filter(Boolean)
+      );
+      sections.push({ pointed, rom: rom || undefined, english });
+    }
+    if (sections.length) out.set(title, sections);
   }
-  out.push(...tokenizeSounds(ipa.slice(at)));
   return out;
 }
-/** Like SAFE_IPA, plus the parentheses of optional sounds; the IPA ends up in the page as HTML. */
-const SAFE = /^[\p{L}\p{M}ːˈˌ.()]+$/u;
 
 /**
- * The one Modern Israeli pronunciation of a spelling, or null.
- *
- * Recordings are named without vowel points (LL-Q9288 (heb)-YaronSh-ספר.wav), and an unpointed
- * spelling often stands for several words (ספר: sefer, sapar, sipur…). A spelling is only used
- * if every Wiktionary entry for it has a Modern Israeli transcription and they all agree, so the
- * speaker can only have said that. Wiktionary may still lack a rarer reading.
+ * The readings of a section: one per romanization it gives ("a, b" and "a או b" are variants),
+ * or null if any of them does not line up with the points (or there is none).
  */
-function pronunciation(entries: Entry[]): Pick<LexWord, "toks" | "delims"> | null {
-  const distinct = new Map<string, Tok[]>();
-  for (const e of entries) {
-    const own = e.sounds.filter(
-      (s) => s.tags?.includes("Modern-Israeli") && s.ipa?.startsWith("/") && s.ipa.endsWith("/")
-    );
-    if (!own.length) return null;
-    for (const s of own) {
-      const body = s.ipa!.slice(1, -1);
-      if (!SAFE.test(body)) return null;
-      const toks = tokenize(body);
-      distinct.set(toks.flatMap((t) => (t.norm ? [t.norm] : [])).join(" "), toks);
-    }
-  }
-  if (distinct.size !== 1) return null;
-  return { toks: [...distinct.values()][0]!, delims: ["/", "/"] };
+function readingsOf(s: Section): Reading[] | null {
+  const roms = s.rom?.split(/[,;/]|\s+או\s+/).map((r) => r.trim()).filter(Boolean) ?? [];
+  if (!roms.length || roms.some((r) => /\s/.test(r))) return null;
+  const out = roms.map((r) => align(s.pointed, r));
+  return out.every((r) => r) ? (out as Reading[]) : null;
 }
 
-/**
- * The pointed spelling to show, from the headword lines; the bare spelling if there is none.
- * Pointing makes the word unambiguous to a reader; the drill is about hearing it.
- * Several are the same word (מִלָּה, מִילָה) since the pronunciation is one; the first is kept.
- */
-function pointed(word: string, raw: Map<string, string[]>): string {
-  return (raw.get(word) ?? []).find((f) => bare(f) === word) ?? word;
-}
-
-const VOWELS = new Set(["a", "e", "i", "o", "u"]);
-/** Vowel points → the vowels they can stand for in Modern Israeli Hebrew (qamats is also o). */
-const VOWEL_POINTS: Record<string, string> = {
-  "\u05B1": "e", // hataf segol
-  "\u05B2": "a", // hataf patah
-  "\u05B3": "o", // hataf qamats
-  "\u05B4": "i", // hiriq
-  "\u05B5": "e", // tsere
-  "\u05B6": "e", // segol
-  "\u05B7": "a", // patah
-  "\u05B8": "ao", // qamats (qamats katan is o)
-  "\u05B9": "o", // holam
-  "\u05BA": "o", // holam for vav
-  "\u05BB": "u", // qubuts
-};
-const DAGESH = "\u05BC";
-const isMark = (c: string | undefined) => !!c && /\p{M}/u.test(c);
-
-/**
- * Where vowel number `at` is written: the nth vowel sound is the nth vowel point (shuruk, a vav
- * with a dagesh and no other vowel, counts as u). A silent letter right after it (the yod of
- * טִיל, the alef of הִיא) is colored with it. Null if the points and the transcription don't line
- * up one to one, e.g. where a shva is pronounced, or for words written without points.
- *
- * Consonants are not located yet: no consonant drill has enough pairs (see languages/he.ts).
- */
-function locateVowel(w: LexWord, at: number): [number, number] | null {
-  const s = sounds(w.toks);
-  if (!VOWELS.has(s[at]!)) return null;
-  const nth = s.slice(0, at).filter((x) => VOWELS.has(x)).length;
-  const cps = [...w.word];
-  const found: { at: number; vowel: string }[] = [];
-  for (let i = 0; i < cps.length; ) {
-    // One letter and the points on it.
-    let end = i + 1;
-    while (isMark(cps[end])) end++;
-    const marks = cps.slice(i + 1, end);
-    for (const [k, c] of marks.entries())
-      if (VOWEL_POINTS[c]) found.push({ at: i + 1 + k, vowel: VOWEL_POINTS[c] });
-    if (cps[i] === "ו" && marks.includes(DAGESH) && !marks.some((c) => VOWEL_POINTS[c]))
-      found.push({ at: i, vowel: "u" });
-    i = end;
-  }
-  if (found.length !== s.filter((x) => VOWELS.has(x)).length) return null;
-  const mark = found[nth]!;
-  if (!mark.vowel.includes(s[at]!)) return null;
-  let end = mark.at + 1;
-  while (isMark(cps[end])) end++;
-  // A following silent letter: a base letter with no marks of its own.
-  while (end < cps.length && "אהיו".includes(cps[end]!) && !isMark(cps[end + 1])) end++;
-  return [mark.at, end];
+/** Distinct pronunciations in English Wiktionary's Modern Israeli transcriptions of a spelling. */
+function englishReadings(entries: Entry[] | undefined) {
+  const ipas = new Set<string>();
+  for (const e of entries ?? [])
+    for (const s of e.sounds)
+      if (s.tags?.includes("Modern-Israeli") && s.ipa?.startsWith("/"))
+        ipas.add(s.ipa.replace(/\([^)]*\)|[ˈˌ./\u0361]/g, "").replace(/r/g, "ʁ").replace(/g/g, "ɡ"));
+  return ipas.size;
 }
 
 let lexicon: LexWord[] = [];
 let rank = new Map<string, number>();
 /** Shown (pointed) word → speaker → Commons files. */
 let recorded = new Map<string, Map<string, string[]>>();
+let spans = new Map<string, [number, number][]>();
 
-/** Hebrew: Wiktionary for words, IPA and glosses; Lingua Libre and WikiSayIt (on Commons) for audio. */
+/**
+ * Hebrew: Hebrew Wiktionary for pointed words and pronunciation, English Wiktionary for glosses;
+ * Lingua Libre and WikiSayIt (on Commons) for audio.
+ *
+ * Which word is a recording? Unpointed spellings are often several words (ספר: sefer, sapar,
+ * sipur). A file named with points (WikiSayIt: He-אֶחָת.ogg) is the reading whose pronunciation
+ * those points spell: He-אֶחָת.ogg is colloquial [eˈχat], so it is not אַחַת /aˈχat/. A file
+ * without points (Lingua Libre) is used only if neither Wiktionary knows two pronunciations of
+ * its spelling, and no Hebrew Wiktionary section for it lacks a romanization. The speaker may
+ * still have meant a reading neither dictionary has; that risk is left.
+ */
 export const wiktionaryHe: PairSource<IpaDrill> = {
   credit:
-    "Wiktionary via kaikki.org — CC BY-SA 4.0 (Modern Israeli IPA); recordings from Lingua Libre and WikiSayIt on Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+    "Hebrew Wiktionary (pointed words, pronunciation) and English Wiktionary via kaikki.org (definitions) — CC BY-SA 4.0; recordings from Lingua Libre and WikiSayIt on Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
 
   download: { concurrency: 1, delayMs: 4_000 },
 
   async load(dataDir) {
     const dir = path.join(dataDir, "wiktionary-he");
-    const dict = path.join(dir, path.basename(DICT_URL));
-    ensureFile(dict, DICT_URL);
+    const hewikt = path.join(dir, path.basename(HEWIKT_URL));
+    const kaikki = path.join(dir, path.basename(KAIKKI_URL));
+    ensureFile(hewikt, HEWIKT_URL);
+    ensureFile(kaikki, KAIKKI_URL);
     const bareRank = loadRanks(dir, FREQUENCY_URL);
-
-    const entries = await readKaikki(dict, (w) => LETTERS.test(w));
+    const pages = await readHewiktionary(hewikt);
+    const entries = await readKaikki(kaikki, (w) => LETTERS.test(w));
     const glossesOf = makeGlosser(entries, { formLabels: FORM_LABELS });
-    const canonical = await canonicalForms(dict);
 
-    // Recordings by bare spelling first: that is what the files are named by.
-    const byBare = new Map<string, Map<string, string[]>>();
-    const add = (word: string, speaker: string, file: string) => {
-      const w = bare(word);
-      if (!LETTERS.test(w)) return;
-      const bySpeaker = byBare.get(w) ?? new Map<string, string[]>();
-      bySpeaker.set(speaker, [...(bySpeaker.get(speaker) ?? []), file]);
-      byBare.set(w, bySpeaker);
+    // Readings per spelling, from sections whose romanization lines up with their points.
+    const readings = new Map<string, Reading[]>();
+    const unread = new Map<string, Section[]>();
+    for (const [title, sections] of pages) {
+      for (const s of sections) {
+        const rs = readingsOf(s);
+        if (rs) readings.set(title, [...(readings.get(title) ?? []), ...rs]);
+        else unread.set(title, [...(unread.get(title) ?? []), s]);
+      }
+    }
+    const key = (r: Reading) => soundsOf(r).join(" ");
+    // Spellings with a section we cannot read, unless its points also spell a pronunciation we know
+    // (a second meaning of the same word, often without a romanization of its own).
+    const unknown = new Set<string>();
+    for (const [title, sections] of unread) {
+      const known = readings.get(title) ?? [];
+      if (!sections.every((s) => known.some((r) => spell(s.pointed, soundsOf(r))))) unknown.add(title);
+    }
+    const englishOf = new Map<string, string[]>();
+    for (const [title, sections] of pages)
+      for (const s of sections)
+        if (s.english.length) englishOf.set(clean(s.pointed), [...(englishOf.get(clean(s.pointed)) ?? []), ...s.english]);
+
+    /** The reading a recording of `name` is, or null. `name` is pointed or not. */
+    const readingOf = (name: string): Reading | null => {
+      const spelling = bare(name);
+      const all = readings.get(spelling) ?? [];
+      if (name.normalize("NFC").replace(POINTS, "") !== name.normalize("NFC")) {
+        // Pointed: the readings these very points can spell.
+        const fits = all.filter((r) => spell(name, soundsOf(r)));
+        const distinct = new Set(fits.map(key));
+        if (distinct.size === 1) return fits[0]!;
+        // No dictionary reading fits: the points themselves, where they allow only one reading.
+        return distinct.size === 0 ? onlyReading(name) : null;
+      }
+      const distinct = new Set(all.map(key));
+      if (distinct.size !== 1 || unknown.has(spelling) || englishReadings(entries.get(spelling)) > 1)
+        return null;
+      return all[0]!;
     };
-    for (const { id } of SPEAKERS) {
-      const prefix = `LL-Q9288 (heb)-${id}-`;
-      for (const f of await filesByPrefix(prefix))
-        add(f.slice(prefix.length).replace(/\.\w+$/, ""), id, f);
-    }
-    // WikiSayIt: "He-<word>.ogg" or "He-L123-<word>-Ijon.ogg"; "He-Q…" files are names of people.
-    for (const f of await filesByUploader("Ijon")) {
-      const m = /^He-(?:L\d+-)?(.+?)(?:-Ijon)?\.(?:ogg|wav|mp3|flac)$/.exec(f);
-      if (m && !/^He-Q\d/.test(f)) add(m[1]!, "Ijon", f);
-    }
 
     lexicon = [];
     rank = new Map();
     recorded = new Map();
-    // Every word with one pronunciation, recorded or not: the letter/sound aligner learns from all of them.
-    for (const [word, es] of entries) {
-      const pron = BLOCKED.has(word) ? null : pronunciation(es);
-      const shown = pointed(word, canonical);
-      // Without points the learner can't read which word it is.
-      if (!pron || shown === word) continue;
-      lexicon.push({ word: shown, ...pron, glosses: glossesOf(word) });
-      const r = bareRank.get(word);
-      if (r !== undefined) rank.set(shown, r);
-      const bySpeaker = byBare.get(word);
-      if (bySpeaker) recorded.set(shown, bySpeaker);
+    spans = new Map();
+    const byWord = new Map<string, LexWord>();
+    const add = (name: string, speaker: string, file: string) => {
+      const spelling = bare(name);
+      if (!LETTERS.test(spelling) || BLOCKED.has(spelling)) return;
+      const r = readingOf(name);
+      if (!r) return;
+      if (!byWord.has(r.word)) {
+        // English Wiktionary glosses are by unpointed spelling, so they would mix homographs: use them
+        // only if Hebrew Wiktionary knows no differently pointed word with this spelling.
+        const onlyWord = (pages.get(spelling) ?? []).every((s) => clean(s.pointed) === r.word);
+        const glosses =
+          onlyWord && entries.has(spelling) ? glossesOf(spelling) : (englishOf.get(r.word) ?? []).slice(0, 3);
+        const w: LexWord = {
+          word: r.word,
+          toks: r.toks,
+          delims: ["/", "/"],
+          // Hebrew Wiktionary's English fields hold some transliterations (ꜣbwt); cut stray brackets.
+          glosses: glosses
+            .map((g) => g.replace(/^[^(]*\)$/, (x) => x.slice(0, -1)).trim())
+            .filter((g) => g && /^[\x20-\x7E]+$/.test(g)),
+        };
+        byWord.set(r.word, w);
+        lexicon.push(w);
+        spans.set(r.word, r.spans);
+        const rk = bareRank.get(spelling);
+        if (rk !== undefined) rank.set(r.word, rk);
+      }
+      const bySpeaker = recorded.get(r.word) ?? new Map<string, string[]>();
+      bySpeaker.set(speaker, [...(bySpeaker.get(speaker) ?? []), file]);
+      recorded.set(r.word, bySpeaker);
+    };
+    let files = 0;
+    for (const { id } of SPEAKERS) {
+      const prefix = `LL-Q9288 (heb)-${id}-`;
+      for (const f of await filesByPrefix(prefix)) {
+        files++;
+        add(f.slice(prefix.length).replace(/\.\w+$/, ""), id, f);
+      }
+    }
+    // WikiSayIt: "He-<word>.ogg" or "He-L123-<word>-Ijon.ogg"; "He-Q…" files are names of people.
+    for (const f of await filesByUploader("Ijon")) {
+      const m = /^He-(?:L\d+-)?(.+?)(?:-Ijon)?\.(?:ogg|wav|mp3|flac)$/.exec(f);
+      if (!m || /^He-Q\d/.test(f)) continue;
+      files++;
+      add(m[1]!, "Ijon", f);
     }
     console.error(
-      `${lexicon.length} words with one Modern Israeli pronunciation; ${byBare.size} spellings recorded by an allowed speaker, ${recorded.size} of them usable`
+      `${readings.size} spellings with a reading; ${files} recordings by allowed speakers, ${lexicon.length} words identified`
     );
   },
 
-  async findPairs({ contrast, spellings }) {
+  async findPairs({ contrast }) {
     return selectPairs({
       contrast,
-      spellings,
       lexicon,
       rank,
       unranked: UNRANKED,
       speakers: SPEAKERS,
       recorded: (w) => recorded.get(w),
       maxPairs: MAX_PAIRS,
-      locate: locateVowel,
+      locate: (w, at) => spans.get(w.word)?.[at] ?? null,
     });
   },
 };
-
-/** Bare spelling → pointed headwords ("canonical" forms), read straight from the dump. */
-async function canonicalForms(file: string): Promise<Map<string, string[]>> {
-  const out = new Map<string, string[]>();
-  const lines = createInterface({ input: fs.createReadStream(file).pipe(createGunzip()) });
-  for await (const line of lines) {
-    const raw = JSON.parse(line) as { word: string; forms?: { form: string; tags?: string[] }[] };
-    if (!LETTERS.test(raw.word)) continue;
-    for (const f of raw.forms ?? [])
-      if (f.tags?.includes("canonical"))
-        out.set(raw.word, [...(out.get(raw.word) ?? []), f.form.normalize("NFC")]);
-  }
-  return out;
-}

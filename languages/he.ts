@@ -10,7 +10,14 @@ export const he = {
 		'Modern Israeli Hebrew minimal-pair listening drill with native-speaker recordings from Wikimedia Commons.',
 	attributions: [
 		{
-			what: 'Pronunciations and definitions',
+			what: 'Pointed words and pronunciations',
+			name: 'Hebrew Wiktionary',
+			href: 'https://he.wiktionary.org/',
+			license: 'CC BY-SA 4.0',
+			licenseHref: 'https://creativecommons.org/licenses/by-sa/4.0/'
+		},
+		{
+			what: 'Definitions',
 			name: 'English Wiktionary (via kaikki.org)',
 			href: 'https://kaikki.org/dictionary/Hebrew/',
 			license: 'CC BY-SA 4.0',
@@ -24,13 +31,15 @@ export const he = {
 			licenseHref: 'https://creativecommons.org/licenses/by-sa/4.0/'
 		}
 	],
-	// Only drills with at least 3 pairs read by one speaker. Few words are both recorded by a confirmed
-	// native speaker and transcribed in Wiktionary, so consonant drills (χ/k, ts/s, ʃ/s, b/v, l/ʁ…)
-	// have 0–2 such pairs for now; see scripts/sources/wiktionary-he.ts.
 	drills: ipaDrills('he', [
+		['kh-k', ['χ', 'k'], 'חֵן / קֵן'],
+		['l-r', ['l', 'ʁ'], 'אֵבֶל / אֵבֶר'],
+		['t-d', ['t', 'd'], 'תַּן / דָּן'],
+		['m-n', ['m', 'n'], 'אוּם / אוּן'],
 		['a-o', ['a', 'o'], 'יָם / יוֹם'],
-		['a-e', ['a', 'e'], 'תָּא / תֵּה'],
-		['e-i', ['e', 'i'], 'אֵשׁ / אִישׁ'],
+		['a-e', ['a', 'e'], 'אַל / אֶל'],
+		['a-i', ['a', 'i'], 'גָּד / גִּיד'],
+		['o-u', ['o', 'u'], 'לֹא / לוּ'],
 		['i-u', ['i', 'u'], 'הִיא / הוּא']
 	])
 } satisfies Language;

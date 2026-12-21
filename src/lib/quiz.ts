@@ -51,23 +51,34 @@ const BELOW = /^[\u05B0-\u05B8\u05BB\u05BD\u05C7]+$/;
  * - 'below': only the points under the letter, as when [start, end) starts at a hiriq or qamats
  *   and leaves out the consonant it sits under. Browsers draw a point in its letter's color
  *   whatever element it is in, so the page colors these with a clipped overlay (see +page.svelte);
+ * - 'above': the letter but not the points under it (a consonant highlighted, its vowel not);
+ *   colored whole, then the overlay paints those points back in the text color;
  * - 'none'.
  */
-export type Coloring = 'all' | 'below' | 'none';
+export type Coloring = 'all' | 'below' | 'above' | 'none';
+
+/** A character without the points drawn under its letter. */
+export const withoutBelow = (ch: string) => [...ch].filter((c, k) => k === 0 || !BELOW.test(c)).join('');
 
 export function syllableChars(word: string, [start, end]: [number, number]) {
 	let at = 0;
 	return [...graphemes.segment(word)].map(({ segment: ch }) => {
 		const cps = [...ch];
-		const inRange = cps.filter((_, k) => at + k >= start && at + k < end).join('');
+		const inside = (k: number) => at + k >= start && at + k < end;
+		const inRange = cps.filter((_, k) => inside(k)).join('');
+		const outBelow = cps.some((c, k) => k > 0 && !inside(k) && BELOW.test(c));
 		const color: Coloring =
 			inRange === ''
 				? 'none'
 				: inRange.length === ch.length
 					? 'all'
-					: !(at >= start && at < end) && BELOW.test(inRange)
-						? 'below'
-						: 'all';
+					: inside(0)
+						? outBelow
+							? 'above'
+							: 'all'
+						: BELOW.test(inRange)
+							? 'below'
+							: 'all';
 		at += cps.length;
 		return { ch, color };
 	});

@@ -33,7 +33,7 @@ Links: `?lang=de&drill=de-long-u-ue`. A drill id alone is enough.
 | English  | Native-speaker audio                                         | Wikimedia Commons: Lingua Libre and Wiktionary recordings by American speakers, credited per clip                                                              | CC0, CC BY, CC BY-SA                 |
 | Spanish  | Words, IPA (Latin American variant), definitions, word levels | English Wiktionary (kaikki.org); [FrequencyWords](https://github.com/hermitdave/FrequencyWords)                                                               | CC BY-SA 4.0                         |
 | Spanish  | Native-speaker audio                                         | Wikimedia Commons: Lingua Libre recordings by speakers from Colombia, Peru, Costa Rica and Mexico, credited per clip                                          | CC0, CC BY, CC BY-SA                 |
-| Hebrew   | Words, pointed spellings, Modern Israeli IPA, definitions, word levels | English Wiktionary (kaikki.org); [FrequencyWords](https://github.com/hermitdave/FrequencyWords)                                                      | CC BY-SA 4.0                         |
+| Hebrew   | Pointed words, pronunciation, definitions, word levels | Hebrew Wiktionary (dump); English Wiktionary (kaikki.org); [FrequencyWords](https://github.com/hermitdave/FrequencyWords)                                                      | CC BY-SA 4.0                         |
 | Hebrew   | Native-speaker audio                                         | Wikimedia Commons: Lingua Libre and WikiSayIt recordings by three native Israeli speakers, credited per clip                                                 | CC0, CC BY-SA                        |
 
 Anyone can upload to Commons, so a clip is only used when its speaker is on the `SPEAKERS` list of
@@ -48,15 +48,25 @@ IPA comes from a dictionary, not from the audio. It shows the careful citation f
 CMUdict (General American, converted by fixed rules, stress mark placed by rule), Spanish and German
 from Wiktionary (Spanish: the phonetic […] transcription, so allophones count: *hado* has [ð], not
 [d]; and the variant without θ, ʎ, ʃ, ʒ, i.e. Latin American seseo and yeísmo). Hebrew uses
-Wiktionary's Modern Israeli /…/ transcription; sounds it puts in parentheses, like the (ʔ) of
-/(ʔ)aˈni/, are shown but not compared.
+Hebrew Wiktionary's romanization (the הגייה field: kadu'''re'''gel, bold = stress), accepted only
+where it can be spelled letter by letter by the word's vowel points (`scripts/lib/hebrew.ts`). For
+a file named with points that no dictionary reading fits, the points themselves are read, if they
+allow only one reading (no stress mark then). Glottal stops are not shown or compared.
 
-**Hebrew** recordings are named without vowel points, and one unpointed spelling is often several
-words (ספר: sefer, sapar, sipur). A recording is only used when every Wiktionary entry for its
-spelling has the same Modern Israeli pronunciation, and the word is shown with its points. Few words
-pass both that and the speaker check, so Hebrew has four vowel drills with 3–6 pairs each and no
-consonant drills yet; the colored letters come from the vowel points by fixed rules
-(`locateVowel`), not from `align.ts`.
+**Hebrew**: one unpointed spelling is often several words (ספר: sefer, sapar, sipur), and Hebrew
+Wiktionary gives each its own pointed section. Which word a recording is:
+
+- File named with points (WikiSayIt, some Lingua Libre): the reading those very points spell. He-אֶחָת.ogg
+  is colloquial [eˈχat], so it is not אַחַת /aˈχat/.
+- File without points: only if every Hebrew Wiktionary section of the spelling has the same sounds
+  (a section without a romanization counts if its points spell a known one), and English Wiktionary
+  does not know a second pronunciation either.
+
+Only three speakers are confirmed native (see `SPEAKERS`), so about 1,100 words are usable and the
+drills are the nine contrasts with at least two same-speaker pairs (2–7 pairs each). ש/s, b/v,
+p/f and k/g have none yet. The colored letters come from the same letter-by-letter alignment, not
+from `align.ts`: a vowel's points with the silent letters after them (hiriq + yod, qamats + hey), or
+a consonant letter.
 
 The colored letters are the ones that spell the contrasting sound. `scripts/lib/align.ts` learns
 which letters spell which sounds from each language's lexicon (*those* = th·o·s·e). Pairs where it
@@ -73,7 +83,7 @@ cannot place the sound with confidence are left out.
 
 ## Rebuild
 
-Needs `ffmpeg`. Dictionary downloads (Korean ~400 MB, German ~100 MB, Spanish ~100 MB, English ~500 MB, Hebrew ~9 MB)
+Needs `ffmpeg`. Dictionary downloads (Korean ~400 MB, German ~100 MB, Spanish ~100 MB, English ~500 MB, Hebrew ~25 MB)
 happen once, into `data/`, and so do Commons listings (`data/commons/`; delete it to refresh them).
 
 **Wikimedia clips (English, Spanish, German, Hebrew) are streamed, not downloaded.** Build them with

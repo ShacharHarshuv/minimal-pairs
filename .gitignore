@@ -37,6 +37,5 @@ vite.config.ts.timestamp-*
 data/wiktionary-en/
 data/wiktionary-es/
 data/wiktionary-he/
-data/hewiktionary/
 data/cmudict/
 data/commons/

@@ -1,0 +1,277 @@
+{
+ "drillId": "he-l-r",
+ "contrast": [
+  "l",
+  "ʁ"
+ ],
+ "source": "Hebrew Wiktionary (pointed words, pronunciation) and English Wiktionary via kaikki.org (definitions) — CC BY-SA 4.0; recordings from Lingua Libre and WikiSayIt on Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 4,
+   "wordInitial": false,
+   "sameSpeaker": true,
+   "l": {
+    "word": "אֵבֶל",
+    "pron": "אֵבֶל",
+    "glosses": [
+     "mourning"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/0/0f/He-%D7%90%D6%B5%D7%91%D6%B6%D7%9C.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/ˈeve<b>l</b>/",
+    "credits": [
+     {
+      "author": "Ijon",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:He-%D7%90%D6%B5%D7%91%D6%B6%D7%9C.ogg"
+     }
+    ]
+   },
+   "ʁ": {
+    "word": "אֵבֶר",
+    "pron": "אֵבֶר",
+    "glosses": [
+     "member",
+     "organ"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/9a/He-%D7%90%D6%B5%D7%91%D6%B6%D7%A8.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/ˈeve<b>ʁ</b>/",
+    "credits": [
+     {
+      "author": "Ijon",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:He-%D7%90%D6%B5%D7%91%D6%B6%D7%A8.ogg"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "sameSpeaker": true,
+   "l": {
+    "word": "אַלּוֹן",
+    "pron": "אַלּוֹן",
+    "glosses": [
+     "oak"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d0/LL-Q9288_%28heb%29-Buffer-%D7%90%D7%9C%D7%95%D7%9F.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/aˈ<b>l</b>on/",
+    "credits": [
+     {
+      "author": "Buffer",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q9288_(heb)-Buffer-%D7%90%D7%9C%D7%95%D7%9F.wav"
+     }
+    ]
+   },
+   "ʁ": {
+    "word": "אָרוֹן",
+    "pron": "אָרוֹן",
+    "glosses": [
+     "cupboard, closet"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/ec/LL-Q9288_%28heb%29-Buffer-%D7%90%D7%A8%D7%95%D7%9F.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/aˈ<b>ʁ</b>on/",
+    "credits": [
+     {
+      "author": "Buffer",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q9288_(heb)-Buffer-%D7%90%D7%A8%D7%95%D7%9F.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "l": {
+    "word": "אַלְמוֹן",
+    "pron": "אַלְמוֹן",
+    "glosses": [],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/8/89/He-%D7%90%D6%B7%D7%9C%D6%B0%D7%9E%D7%95%D6%B9%D7%9F.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/a<b>l</b>ˈmon/",
+    "credits": [
+     {
+      "author": "Ijon",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:He-%D7%90%D6%B7%D7%9C%D6%B0%D7%9E%D7%95%D6%B9%D7%9F.ogg"
+     }
+    ]
+   },
+   "ʁ": {
+    "word": "עַרְמוֹן",
+    "pron": "עַרְמוֹן",
+    "glosses": [
+     "chestnut tree"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/2a/LL-Q9288_%28heb%29-YaronSh-%D7%A2%D7%A8%D7%9E%D7%95%D7%9F.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/a<b>ʁ</b>ˈmon/",
+    "credits": [
+     {
+      "author": "YaronSh",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q9288_(heb)-YaronSh-%D7%A2%D7%A8%D7%9E%D7%95%D7%9F.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 2,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "l": {
+    "word": "אֶלֶץ",
+    "pron": "אֶלֶץ",
+    "glosses": [],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d3/He-%D7%90%D6%B6%D7%9C%D6%B6%D7%A5.ogg"
+    ],
+    "level": "advanced",
+    "ipa": "/e<b>l</b>et͡s/",
+    "credits": [
+     {
+      "author": "Ijon",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:He-%D7%90%D6%B6%D7%9C%D6%B6%D7%A5.ogg"
+     }
+    ]
+   },
+   "ʁ": {
+    "word": "אֶרֶץ",
+    "pron": "אֶרֶץ",
+    "glosses": [
+     "country, land"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b1/LL-Q9288_%28heb%29-Buffer-%D7%90%D7%A8%D7%A5.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/ˈe<b>ʁ</b>et͡s/",
+    "credits": [
+     {
+      "author": "Buffer",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q9288_(heb)-Buffer-%D7%90%D7%A8%D7%A5.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 7,
+   "wordInitial": false,
+   "sameSpeaker": false,
+   "l": {
+    "word": "עִנְבָּל",
+    "pron": "עִנְבָּל",
+    "glosses": [
+     "clapper of a bell"
+    ],
+    "highlight": [
+     7,
+     8
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/ea/LL-Q9288_%28heb%29-Ijon-%D7%A2%D7%A0%D7%91%D7%9C.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/inˈba<b>l</b>/",
+    "credits": [
+     {
+      "author": "Ijon",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q9288_(heb)-Ijon-%D7%A2%D7%A0%D7%91%D7%9C.wav"
+     }
+    ]
+   },
+   "ʁ": {
+    "word": "עִנְבָּר",
+    "pron": "עִנְבָּר",
+    "glosses": [
+     "amber"
+    ],
+    "highlight": [
+     7,
+     8
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/21/LL-Q9288_%28heb%29-YaronSh-%D7%A2%D7%A0%D7%91%D7%A8.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/inˈba<b>ʁ</b>/",
+    "credits": [
+     {
+      "author": "YaronSh",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q9288_(heb)-YaronSh-%D7%A2%D7%A0%D7%91%D7%A8.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  }
+ ]
+}

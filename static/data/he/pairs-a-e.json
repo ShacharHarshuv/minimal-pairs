@@ -4,111 +4,282 @@
   "a",
   "e"
  ],
- "source": "Wiktionary via kaikki.org — CC BY-SA 4.0 (Modern Israeli IPA); recordings from Lingua Libre and WikiSayIt on Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "source": "Hebrew Wiktionary (pointed words, pronunciation) and English Wiktionary via kaikki.org (definitions) — CC BY-SA 4.0; recordings from Lingua Libre and WikiSayIt on Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
  "pairs": [
   {
    "position": 1,
-   "wordInitial": false,
-   "sameSpeaker": true,
+   "wordInitial": true,
+   "sameSpeaker": false,
    "a": {
-    "word": "טַל",
-    "pron": "טַל",
+    "word": "אָז",
+    "pron": "אָז",
     "glosses": [
-     "dew"
+     "So, therefore",
+     "then"
     ],
     "highlight": [
      1,
      2
     ],
     "audio": [
-     "https://upload.wikimedia.org/wikipedia/commons/c/ca/LL-Q9288_%28heb%29-YaronSh-%D7%98%D7%9C.wav"
+     "https://upload.wikimedia.org/wikipedia/commons/b/bf/He-%D7%90%D6%B8%D7%96.ogg"
     ],
-    "level": "advanced",
-    "ipa": "/t<b>a</b>l/",
+    "level": "beginner",
+    "ipa": "/<b>a</b>z/",
+    "credits": [
+     {
+      "author": "Ijon",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:He-%D7%90%D6%B8%D7%96.ogg"
+     }
+    ]
+   },
+   "e": {
+    "word": "עֵז",
+    "pron": "עֵז",
+    "glosses": [
+     "goat"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/96/LL-Q9288_%28heb%29-YaronSh-%D7%A2%D6%B5%D7%96.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/<b>e</b>z/",
     "credits": [
      {
       "author": "YaronSh",
       "license": "CC0",
       "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "href": "https://commons.wikimedia.org/wiki/File:LL-Q9288_(heb)-YaronSh-%D7%98%D7%9C.wav"
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q9288_(heb)-YaronSh-%D7%A2%D6%B5%D7%96.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": true,
+   "sameSpeaker": true,
+   "a": {
+    "word": "אָח",
+    "pron": "אָח",
+    "glosses": [
+     "siblings",
+     "brother",
+     "fireplace"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/9d/He-%D7%90%D6%B7%D7%97.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>a</b>χ/",
+    "credits": [
+     {
+      "author": "Ijon",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:He-%D7%90%D6%B7%D7%97.ogg"
      }
     ]
    },
    "e": {
-    "word": "תֵּל",
-    "pron": "תֵּל",
+    "word": "אֵיךְ",
+    "pron": "אֵיךְ",
     "glosses": [
-     "tell"
+     "how"
     ],
     "highlight": [
      1,
      3
     ],
     "audio": [
-     "https://upload.wikimedia.org/wikipedia/commons/4/47/LL-Q9288_%28heb%29-YaronSh-%D7%AA%D7%9C.wav"
+     "https://upload.wikimedia.org/wikipedia/commons/2/22/He-%D7%90%D6%B5%D7%99%D7%9A%D6%B0.ogg"
     ],
-    "level": "advanced",
-    "ipa": "/t<b>e</b>l/",
+    "level": "beginner",
+    "ipa": "/<b>e</b>χ/",
     "credits": [
      {
-      "author": "YaronSh",
+      "author": "Ijon",
       "license": "CC0",
       "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "href": "https://commons.wikimedia.org/wiki/File:LL-Q9288_(heb)-YaronSh-%D7%AA%D7%9C.wav"
+      "href": "https://commons.wikimedia.org/wiki/File:He-%D7%90%D6%B5%D7%99%D7%9A%D6%B0.ogg"
      }
     ]
    },
-   "level": "advanced"
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": true,
+   "sameSpeaker": true,
+   "a": {
+    "word": "אַךְ",
+    "pron": "אַךְ",
+    "glosses": [
+     "Only.",
+     "But."
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/d5/He-%D7%90%D6%B7%D7%9A%D6%B0.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>a</b>χ/",
+    "credits": [
+     {
+      "author": "Ijon",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:He-%D7%90%D6%B7%D7%9A%D6%B0.ogg"
+     }
+    ]
+   },
+   "e": {
+    "word": "אֵיךְ",
+    "pron": "אֵיךְ",
+    "glosses": [
+     "how"
+    ],
+    "highlight": [
+     1,
+     3
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/22/He-%D7%90%D6%B5%D7%99%D7%9A%D6%B0.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>e</b>χ/",
+    "credits": [
+     {
+      "author": "Ijon",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:He-%D7%90%D6%B5%D7%99%D7%9A%D6%B0.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 1,
+   "wordInitial": true,
+   "sameSpeaker": true,
+   "a": {
+    "word": "אַל",
+    "pron": "אַל",
+    "glosses": [
+     "don't"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/b/b5/He-%D7%90%D6%B7%D7%9C.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>a</b>l/",
+    "credits": [
+     {
+      "author": "Ijon",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:He-%D7%90%D6%B7%D7%9C.ogg"
+     }
+    ]
+   },
+   "e": {
+    "word": "אֶל",
+    "pron": "אֶל",
+    "glosses": [
+     "to",
+     "towards"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/d/da/He-%D7%90%D6%B5%D7%9C.ogg"
+    ],
+    "level": "beginner",
+    "ipa": "/<b>e</b>l/",
+    "credits": [
+     {
+      "author": "Ijon",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:He-%D7%90%D6%B5%D7%9C.ogg"
+     }
+    ]
+   },
+   "level": "beginner"
   },
   {
    "position": 3,
    "wordInitial": false,
    "sameSpeaker": true,
    "a": {
-    "word": "יָרָה",
-    "pron": "יָרָה",
+    "word": "אָמָּן",
+    "pron": "אָמָּן",
     "glosses": [
-     "To flow as water."
+     "craftsman",
+     "artisan",
+     "artist"
     ],
     "highlight": [
      3,
-     5
+     4
     ],
     "audio": [
-     "https://upload.wikimedia.org/wikipedia/commons/5/50/LL-Q9288_%28heb%29-YaronSh-%D7%99%D7%A8%D7%94.wav"
+     "https://upload.wikimedia.org/wikipedia/commons/3/3c/He-%D7%90%D6%B8%D7%9E%D6%B7%D7%9F.ogg"
     ],
     "level": "beginner",
-    "ipa": "/jaˈʁ<b>a</b>/",
+    "ipa": "/oˈm<b>a</b>n/",
     "credits": [
      {
-      "author": "YaronSh",
+      "author": "Ijon",
       "license": "CC0",
       "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "href": "https://commons.wikimedia.org/wiki/File:LL-Q9288_(heb)-YaronSh-%D7%99%D7%A8%D7%94.wav"
+      "href": "https://commons.wikimedia.org/wiki/File:He-%D7%90%D6%B8%D7%9E%D6%B7%D7%9F.ogg"
      }
     ]
    },
    "e": {
-    "word": "יָרֵא",
-    "pron": "יָרֵא",
+    "word": "אוֹמֵן",
+    "pron": "אוֹמֵן",
     "glosses": [
-     "to fear, be afraid"
+     "craftsman, artisan",
+     "artist",
+     "to be trained, to be coached"
     ],
     "highlight": [
-     3,
+     4,
      5
     ],
     "audio": [
-     "https://upload.wikimedia.org/wikipedia/commons/e/e2/LL-Q9288_%28heb%29-YaronSh-%D7%99%D7%A8%D7%90.wav"
+     "https://upload.wikimedia.org/wikipedia/commons/2/24/He-%D7%90%D7%95%D6%B9%D7%9E%D6%B5%D7%9F.ogg"
     ],
     "level": "advanced",
-    "ipa": "/jaˈʁ<b>e</b>/",
+    "ipa": "/oˈm<b>e</b>n/",
     "credits": [
      {
-      "author": "YaronSh",
+      "author": "Ijon",
       "license": "CC0",
       "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "href": "https://commons.wikimedia.org/wiki/File:LL-Q9288_(heb)-YaronSh-%D7%99%D7%A8%D7%90.wav"
+      "href": "https://commons.wikimedia.org/wiki/File:He-%D7%90%D7%95%D6%B9%D7%9E%D6%B5%D7%9F.ogg"
      }
     ]
    },
@@ -174,114 +345,6 @@
    "wordInitial": false,
    "sameSpeaker": false,
    "a": {
-    "word": "מַדָּע",
-    "pron": "מַדָּע",
-    "glosses": [
-     "science"
-    ],
-    "highlight": [
-     1,
-     2
-    ],
-    "audio": [
-     "https://upload.wikimedia.org/wikipedia/commons/3/3d/LL-Q9288_%28heb%29-Buffer-%D7%9E%D7%93%D7%A2.wav"
-    ],
-    "level": "intermediate",
-    "ipa": "/m<b>a</b>ˈda(ʕ)/",
-    "credits": [
-     {
-      "author": "Buffer",
-      "license": "CC BY-SA 4.0",
-      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
-      "href": "https://commons.wikimedia.org/wiki/File:LL-Q9288_(heb)-Buffer-%D7%9E%D7%93%D7%A2.wav"
-     }
-    ]
-   },
-   "e": {
-    "word": "מֵידָע",
-    "pron": "מֵידָע",
-    "glosses": [
-     "Information, data."
-    ],
-    "highlight": [
-     1,
-     3
-    ],
-    "audio": [
-     "https://upload.wikimedia.org/wikipedia/commons/5/5f/LL-Q9288_%28heb%29-YaronSh-%D7%9E%D7%99%D7%93%D7%A2.wav"
-    ],
-    "level": "beginner",
-    "ipa": "/m<b>e</b>(j)ˈda/",
-    "credits": [
-     {
-      "author": "YaronSh",
-      "license": "CC0",
-      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "href": "https://commons.wikimedia.org/wiki/File:LL-Q9288_(heb)-YaronSh-%D7%9E%D7%99%D7%93%D7%A2.wav"
-     }
-    ]
-   },
-   "level": "intermediate"
-  },
-  {
-   "position": 1,
-   "wordInitial": true,
-   "sameSpeaker": false,
-   "a": {
-    "word": "עָשׁ",
-    "pron": "עָשׁ",
-    "glosses": [
-     "moth"
-    ],
-    "highlight": [
-     1,
-     2
-    ],
-    "audio": [
-     "https://upload.wikimedia.org/wikipedia/commons/0/0a/LL-Q9288_%28heb%29-YaronSh-%D7%A2%D7%A9.wav"
-    ],
-    "level": "advanced",
-    "ipa": "/<b>a</b>ʃ/",
-    "credits": [
-     {
-      "author": "YaronSh",
-      "license": "CC0",
-      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "href": "https://commons.wikimedia.org/wiki/File:LL-Q9288_(heb)-YaronSh-%D7%A2%D7%A9.wav"
-     }
-    ]
-   },
-   "e": {
-    "word": "אֵשׁ",
-    "pron": "אֵשׁ",
-    "glosses": [
-     "fire"
-    ],
-    "highlight": [
-     1,
-     2
-    ],
-    "audio": [
-     "https://upload.wikimedia.org/wikipedia/commons/0/09/LL-Q9288_%28heb%29-Buffer-%D7%90%D7%A9.wav"
-    ],
-    "level": "beginner",
-    "ipa": "/ˈ(ʔ)<b>e</b>ʃ/",
-    "credits": [
-     {
-      "author": "Buffer",
-      "license": "CC BY-SA 4.0",
-      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
-      "href": "https://commons.wikimedia.org/wiki/File:LL-Q9288_(heb)-Buffer-%D7%90%D7%A9.wav"
-     }
-    ]
-   },
-   "level": "advanced"
-  },
-  {
-   "position": 1,
-   "wordInitial": false,
-   "sameSpeaker": false,
-   "a": {
     "word": "תָּא",
     "pron": "תָּא",
     "glosses": [
@@ -306,8 +369,8 @@
     ]
    },
    "e": {
-    "word": "תֵּה",
-    "pron": "תֵּה",
+    "word": "תֶּה",
+    "pron": "תֶּה",
     "glosses": [
      "tea"
     ],
