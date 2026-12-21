@@ -1,10 +1,10 @@
 @import 'tailwindcss';
 
 @theme {
-	/* Noto covers Latin, IPA and Hangul in one family, so no glyph falls back to a
+	/* Noto covers Latin, IPA, Hangul and Hebrew in one family, so no glyph falls back to a
 	   different font or gets a synthesized bold. */
-	--font-sans: 'Noto Sans', 'Noto Sans KR', system-ui, sans-serif;
-	--font-display: 'Noto Sans', 'Noto Sans KR', sans-serif;
+	--font-sans: 'Noto Sans', 'Noto Sans KR', 'Noto Sans Hebrew', system-ui, sans-serif;
+	--font-display: 'Noto Sans', 'Noto Sans KR', 'Noto Sans Hebrew', sans-serif;
 }
 
 :root {

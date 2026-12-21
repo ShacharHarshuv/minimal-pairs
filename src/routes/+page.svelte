@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { onMount, untrack } from 'svelte';
 	import { drillById, languageById, languages } from '../../languages/index.ts';
+	import { exampleText } from '../../languages/ipa-drills.ts';
 	import { audioUrls } from '#lib/audio.ts';
 	import { flagUrl } from '#lib/flags.ts';
 	import type { Pair, Prefs, Round, WordSide } from '#lib/pairs.ts';
@@ -29,7 +30,7 @@
 		icon: flagUrl(l.id)
 	}));
 	const drillOptions = $derived(
-		language.drills.map((d) => ({ value: d.id, label: d.heading, detail: d.example }))
+		language.drills.map((d) => ({ value: d.id, label: d.heading, detail: d.example && exampleText(d.example) }))
 	);
 	const pairsData = $derived(data.data);
 	const speakers = $derived(speakersOf(pairsData));
@@ -498,6 +499,7 @@
 								class="font-[family-name:var(--font-display)] leading-[1.1] font-extrabold tracking-wide"
 								style:font-size={fitText('clamp(40px, 9vw, 68px)', side.word)}
 								lang={language.id}
+								dir="auto"
 							>
 								{#each syllableChars(side.word, side.highlight ?? [cur.pair.position, cur.pair.position + 1]) as { ch, highlight }, j (j)}
 									{#if highlight}<em class="not-italic text-[var(--accent)]">{ch}</em>{:else}{ch}{/if}

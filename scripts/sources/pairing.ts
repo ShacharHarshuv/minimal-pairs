@@ -47,6 +47,11 @@ export type PairingOptions = {
   prevocalic?: { vowels: Set<string> };
   /** Words that must not show up (offensive, or confusing for learners). */
   blocked?: Set<string>;
+  /**
+   * Letters that spell sound number `at` of a word, as [start, end] in code points, or null to
+   * skip the word. Replaces the learned aligner where spelling follows fixed rules (Hebrew points).
+   */
+  locate?: (w: LexWord, at: number) => [number, number] | null;
 };
 
 export function levelOf(rank: number): Level {
@@ -127,6 +132,14 @@ export function locateSpelling(
   return ra && rb && [ra, rb];
 }
 
+function locateBoth(
+  locate: NonNullable<PairingOptions["locate"]>,
+  f: Found
+): [[number, number], [number, number]] | null {
+  const [ra, rb] = [locate(f.a, f.at), locate(f.b, f.at)];
+  return ra && rb && [ra, rb];
+}
+
 const isUpper = (w: string) => w[0] !== w[0]!.toLowerCase();
 
 type Candidate = Found & {
@@ -143,7 +156,7 @@ function candidatesOf(o: PairingOptions): Candidate[] {
   const byKey = new Map<string, Candidate & { sameCase: boolean }>();
   const score = (sameVoice: boolean, sameCase: boolean) => (sameVoice ? 2 : 0) + (sameCase ? 1 : 0);
   const all = contrasting(o.contrast, o.lexicon, o.prevocalic?.vowels);
-  const aligner = alignerFor(o);
+  const aligner = o.locate ? undefined : alignerFor(o);
   const stages = { all: all.length, ranked: 0, spelled: 0, recorded: 0, sameVoice: 0 };
   for (const f of all) {
     const [la, lb] = [f.a.word.toLowerCase(), f.b.word.toLowerCase()];
@@ -151,7 +164,7 @@ function candidatesOf(o: PairingOptions): Candidate[] {
     const [ra, rb] = [o.rank.get(la) ?? o.unranked, o.rank.get(lb) ?? o.unranked];
     if (ra === undefined || rb === undefined) continue;
     stages.ranked++;
-    const highlight = locateSpelling(aligner, f, o.spellings);
+    const highlight = o.locate ? locateBoth(o.locate, f) : locateSpelling(aligner!, f, o.spellings);
     if (!highlight) continue;
     stages.spelled++;
     const [byA, byB] = [o.recorded(f.a.word), o.recorded(f.b.word)];

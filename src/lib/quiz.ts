@@ -40,8 +40,21 @@ export function chanceCorrected(right: number, total: number) {
 	return Math.round((Math.max(0, Math.min(1, (p - 1 / CHOICES) / (1 - 1 / CHOICES))) * 100));
 }
 
+const graphemes = new Intl.Segmenter(undefined, { granularity: 'grapheme' });
+
+/**
+ * The word as user-perceived characters, each colored if any of its code points falls in
+ * [start, end). A combining mark must stay with its letter: Hebrew vowel points colored on
+ * their own would be drawn apart from it (or on a dotted circle).
+ */
 export function syllableChars(word: string, [start, end]: [number, number]) {
-	return [...word].map((ch, j) => ({ ch, highlight: j >= start && j < end }));
+	let at = 0;
+	return [...graphemes.segment(word)].map(({ segment: ch }) => {
+		const n = [...ch].length;
+		const highlight = at < end && at + n > start;
+		at += n;
+		return { ch, highlight };
+	});
 }
 
 /** Everyone whose recordings appear in a drill. */

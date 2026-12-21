@@ -4,7 +4,7 @@ A listening drill. You hear a word recorded by a native speaker and pick which o
 you heard. Each drill contrasts two sounds (e.g. Korean syllable-final ㄴ vs ㅇ, German [uː] vs [yː], English [i] vs [ɪ]).
 Wrong answers play the word you picked so you can compare both before moving on.
 
-Languages: **Korean**, **American English**, **Latin American Spanish** and **German**. The flag in the header switches between them.
+Languages: **Korean**, **American English**, **Latin American Spanish**, **German** and **Hebrew** (Modern Israeli). The flag in the header switches between them.
 
 ## Run
 
@@ -33,9 +33,11 @@ Links: `?lang=de&drill=de-long-u-ue`. A drill id alone is enough.
 | English  | Native-speaker audio                                         | Wikimedia Commons: Lingua Libre and Wiktionary recordings by American speakers, credited per clip                                                              | CC0, CC BY, CC BY-SA                 |
 | Spanish  | Words, IPA (Latin American variant), definitions, word levels | English Wiktionary (kaikki.org); [FrequencyWords](https://github.com/hermitdave/FrequencyWords)                                                               | CC BY-SA 4.0                         |
 | Spanish  | Native-speaker audio                                         | Wikimedia Commons: Lingua Libre recordings by speakers from Colombia, Peru, Costa Rica and Mexico, credited per clip                                          | CC0, CC BY, CC BY-SA                 |
+| Hebrew   | Words, pointed spellings, Modern Israeli IPA, definitions, word levels | English Wiktionary (kaikki.org); [FrequencyWords](https://github.com/hermitdave/FrequencyWords)                                                      | CC BY-SA 4.0                         |
+| Hebrew   | Native-speaker audio                                         | Wikimedia Commons: Lingua Libre and WikiSayIt recordings by three native Israeli speakers, credited per clip                                                 | CC0, CC BY-SA                        |
 
 Anyone can upload to Commons, so a clip is only used when its speaker is on the `SPEAKERS` list of
-the language's source (`scripts/sources/wiktionary-de.ts`, `cmudict-en.ts`, `wiktionary-es.ts`).
+the language's source (`scripts/sources/wiktionary-de.ts`, `cmudict-en.ts`, `wiktionary-es.ts`, `wiktionary-he.ts`).
 Each entry says how the speaker was checked: a Lingua Libre profile with "native" language level and
 a place of residence in the right region, or a user page that says so. German also drops Austrian,
 Swiss and Bavarian files. **A pair uses one speaker for both words whenever one recorded both.** If none did, the
@@ -45,7 +47,16 @@ the learner picks "Any voices". The voices of a drill take turns, so no drill is
 IPA comes from a dictionary, not from the audio. It shows the careful citation form: English from
 CMUdict (General American, converted by fixed rules, stress mark placed by rule), Spanish and German
 from Wiktionary (Spanish: the phonetic […] transcription, so allophones count: *hado* has [ð], not
-[d]; and the variant without θ, ʎ, ʃ, ʒ, i.e. Latin American seseo and yeísmo).
+[d]; and the variant without θ, ʎ, ʃ, ʒ, i.e. Latin American seseo and yeísmo). Hebrew uses
+Wiktionary's Modern Israeli /…/ transcription; sounds it puts in parentheses, like the (ʔ) of
+/(ʔ)aˈni/, are shown but not compared.
+
+**Hebrew** recordings are named without vowel points, and one unpointed spelling is often several
+words (ספר: sefer, sapar, sipur). A recording is only used when every Wiktionary entry for its
+spelling has the same Modern Israeli pronunciation, and the word is shown with its points. Few words
+pass both that and the speaker check, so Hebrew has four vowel drills with 3–6 pairs each and no
+consonant drills yet; the colored letters come from the vowel points by fixed rules
+(`locateVowel`), not from `align.ts`.
 
 The colored letters are the ones that spell the contrasting sound. `scripts/lib/align.ts` learns
 which letters spell which sounds from each language's lexicon (*those* = th·o·s·e). Pairs where it
@@ -62,10 +73,10 @@ cannot place the sound with confidence are left out.
 
 ## Rebuild
 
-Needs `ffmpeg`. Dictionary downloads (Korean ~400 MB, German ~100 MB, Spanish ~100 MB, English ~500 MB)
+Needs `ffmpeg`. Dictionary downloads (Korean ~400 MB, German ~100 MB, Spanish ~100 MB, English ~500 MB, Hebrew ~9 MB)
 happen once, into `data/`, and so do Commons listings (`data/commons/`; delete it to refresh them).
 
-**Wikimedia clips (English, Spanish, German) are streamed, not downloaded.** Build them with
+**Wikimedia clips (English, Spanish, German, Hebrew) are streamed, not downloaded.** Build them with
 `--no-download`: the data files point at upload.wikimedia.org and browsers play them from there.
 Wikimedia answers "429, retry after 10 minutes" to scripts that fetch more than a few files, so
 downloading and converting is impractical. Without `--no-download` the downloader waits as told
@@ -85,7 +96,7 @@ npm run build:pairs -- --contrast ㄱ ㅋ   # one-off Korean file, not in the co
 Add an entry to `drills` in `languages/<id>.ts`, then build it with `--drill <id>`.
 
 - **Korean:** two jamo and `position` (`onset`, `coda` or `vowel`).
-- **English, Spanish, German:** a line in `ipaDrills(...)` in `languages/<id>.ts`: id, the two sounds in
+- **English, Spanish, German, Hebrew:** a line in `ipaDrills(...)` in `languages/<id>.ts`: id, the two sounds in
   IPA exactly as the source writes them (see `tokenize` / `ARPA` in the source file), example words.
   `spellings` (optional) lists how each sound may be written; words whose aligned letters are none of
   them are left out (mostly loanwords). Pairs are the 25 easiest (most frequent) words with a common

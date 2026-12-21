@@ -1,0 +1,226 @@
+{
+ "drillId": "he-i-u",
+ "contrast": [
+  "i",
+  "u"
+ ],
+ "source": "Wiktionary via kaikki.org — CC BY-SA 4.0 (Modern Israeli IPA); recordings from Lingua Libre and WikiSayIt on Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
+ "pairs": [
+  {
+   "position": 3,
+   "wordInitial": false,
+   "sameSpeaker": true,
+   "i": {
+    "word": "אָסִיר",
+    "pron": "אָסִיר",
+    "glosses": [
+     "A prisoner, inmate"
+    ],
+    "highlight": [
+     3,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/ae/LL-Q9288_%28heb%29-YaronSh-%D7%90%D7%A1%D7%99%D7%A8.wav"
+    ],
+    "level": "intermediate",
+    "ipa": "/(ʔ)aˈs<b>i</b>ʁ/",
+    "credits": [
+     {
+      "author": "YaronSh",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q9288_(heb)-YaronSh-%D7%90%D7%A1%D7%99%D7%A8.wav"
+     }
+    ]
+   },
+   "u": {
+    "word": "אָסוּר",
+    "pron": "אָסוּר",
+    "glosses": [
+     "forbidden"
+    ],
+    "highlight": [
+     3,
+     5
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/5/52/LL-Q9288_%28heb%29-YaronSh-%D7%90%D7%A1%D7%95%D7%A8.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/aˈs<b>u</b>ʁ/",
+    "credits": [
+     {
+      "author": "YaronSh",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q9288_(heb)-YaronSh-%D7%90%D7%A1%D7%95%D7%A8.wav"
+     }
+    ]
+   },
+   "level": "intermediate"
+  },
+  {
+   "position": 1,
+   "wordInitial": true,
+   "sameSpeaker": true,
+   "i": {
+    "word": "הִיא",
+    "pron": "הִיא",
+    "glosses": [
+     "she, it"
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/ca/LL-Q9288_%28heb%29-Buffer-%D7%94%D7%99%D7%90.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/(h)<b>i</b>/",
+    "credits": [
+     {
+      "author": "Buffer",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q9288_(heb)-Buffer-%D7%94%D7%99%D7%90.wav"
+     }
+    ]
+   },
+   "u": {
+    "word": "הוּא",
+    "pron": "הוּא",
+    "glosses": [
+     "he"
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/3/3d/LL-Q9288_%28heb%29-Buffer-%D7%94%D7%95%D7%90.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/(h)<b>u</b>/",
+    "credits": [
+     {
+      "author": "Buffer",
+      "license": "CC BY-SA 4.0",
+      "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q9288_(heb)-Buffer-%D7%94%D7%95%D7%90.wav"
+     }
+    ]
+   },
+   "level": "beginner"
+  },
+  {
+   "position": 3,
+   "wordInitial": false,
+   "sameSpeaker": true,
+   "i": {
+    "word": "עָשִׁיר",
+    "pron": "עָשִׁיר",
+    "glosses": [
+     "rich, wealthy"
+    ],
+    "highlight": [
+     3,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/2/2d/LL-Q9288_%28heb%29-YaronSh-%D7%A2%D7%A9%D7%99%D7%A8.wav"
+    ],
+    "level": "beginner",
+    "ipa": "/(ʔ)aˈʃ<b>i</b>ʁ/",
+    "credits": [
+     {
+      "author": "YaronSh",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q9288_(heb)-YaronSh-%D7%A2%D7%A9%D7%99%D7%A8.wav"
+     }
+    ]
+   },
+   "u": {
+    "word": "אַשּׁוּר",
+    "pron": "אַשּׁוּר",
+    "glosses": [
+     "boxwood, box tree"
+    ],
+    "highlight": [
+     5,
+     7
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/9/94/LL-Q9288_%28heb%29-YaronSh-%D7%90%D7%A9%D7%95%D7%A8.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/(ʔ)aˈʃ<b>u</b>ʁ/",
+    "credits": [
+     {
+      "author": "YaronSh",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q9288_(heb)-YaronSh-%D7%90%D7%A9%D7%95%D7%A8.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  },
+  {
+   "position": 4,
+   "wordInitial": false,
+   "sameSpeaker": true,
+   "i": {
+    "word": "שָׁטִיחַ",
+    "pron": "שָׁטִיחַ",
+    "glosses": [
+     "A carpet, a rug."
+    ],
+    "highlight": [
+     4,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/c/c6/LL-Q9288_%28heb%29-YaronSh-%D7%A9%D7%98%D7%99%D7%97.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ʃaˈt<b>i</b>aχ/",
+    "credits": [
+     {
+      "author": "YaronSh",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q9288_(heb)-YaronSh-%D7%A9%D7%98%D7%99%D7%97.wav"
+     }
+    ]
+   },
+   "u": {
+    "word": "שָׁטוּחַ",
+    "pron": "שָׁטוּחַ",
+    "glosses": [
+     "flat"
+    ],
+    "highlight": [
+     4,
+     6
+    ],
+    "audio": [
+     "https://upload.wikimedia.org/wikipedia/commons/4/45/LL-Q9288_%28heb%29-YaronSh-%D7%A9%D7%98%D7%95%D7%97.wav"
+    ],
+    "level": "advanced",
+    "ipa": "/ʃaˈt<b>u</b>aχ/",
+    "credits": [
+     {
+      "author": "YaronSh",
+      "license": "CC0",
+      "licenseHref": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "href": "https://commons.wikimedia.org/wiki/File:LL-Q9288_(heb)-YaronSh-%D7%A9%D7%98%D7%95%D7%97.wav"
+     }
+    ]
+   },
+   "level": "advanced"
+  }
+ ]
+}

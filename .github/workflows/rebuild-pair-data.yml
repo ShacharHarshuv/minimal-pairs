@@ -43,6 +43,11 @@ jobs:
               data/wiktionary-de
               data/commons
             audio: static/audio/de
+          - lang: he
+            source: |
+              data/wiktionary-he
+              data/commons
+            audio: static/audio/he
     steps:
       - uses: actions/checkout@v4
 

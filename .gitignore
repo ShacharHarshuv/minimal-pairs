@@ -36,5 +36,6 @@ vite.config.ts.timestamp-*
 # More dictionary sources and cached Commons lookups
 data/wiktionary-en/
 data/wiktionary-es/
+data/wiktionary-he/
 data/cmudict/
 data/commons/

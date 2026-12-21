@@ -9,12 +9,13 @@
 import { de } from './de.ts';
 import { en } from './en.ts';
 import { es } from './es.ts';
+import { he } from './he.ts';
 import { ko } from './ko.ts';
 import type { Drill, Language } from './types.ts';
 
 export type { Attribution, Drill, IpaDrill, Language, PairFilter } from './types.ts';
 
-export const registry = { ko, en, es, de };
+export const registry = { ko, en, es, de, he };
 
 export type LanguageId = keyof typeof registry;
 
