@@ -47,9 +47,12 @@ CMUdict (General American, converted by fixed rules, stress mark placed by rule)
 from Wiktionary (Spanish: the phonetic […] transcription, so allophones count: *hado* has [ð], not
 [d]; and the variant without θ, ʎ, ʃ, ʒ, i.e. Latin American seseo and yeísmo).
 
-The colored letters are the ones that spell the contrasting sound. `scripts/lib/align.ts` learns
-which letters spell which sounds from each language's lexicon (*those* = th·o·s·e). Pairs where it
-cannot place the sound with confidence are left out.
+The colored letters are the ones that spell the contrasting sound, not the first ones that differ:
+*Kirche* / *Kirsche* differ from the *s* on, but the sounds are Kir·**ch**·e and Kir·**sch**·e.
+`scripts/lib/align.ts` cuts a word into graphemes that account for every sound of its IPA, using the
+language's table in `scripts/spelling/`. Words the table cannot explain are left out. After a change
+there, `npm run rehighlight` updates the committed data without looking for new pairs or audio.
+Korean colors the whole syllable block.
 
 ## Layout
 
@@ -57,8 +60,16 @@ cannot place the sound with confidence are left out.
 | ---------------------- | --------------------------------------------------------------------- |
 | `languages/`           | Registry: one file per language with its drills, filters and credits  |
 | `scripts/sources/`     | One `PairSource` per language: finds pairs and their recordings; `pairing.ts` is shared |
+| `scripts/spelling/`    | Per language: how letters spell sounds, for coloring the right letters |
 | `scripts/build-pairs.ts` | Runs the sources, converts audio, writes `static/data/`             |
 | `src/`                 | The app. Knows nothing about a specific language except its flag      |
+
+## Test
+
+```sh
+npm test            # which letters are colored: the rules, and every pair in static/data/
+npm run test:e2e    # the same in a browser, on a production build (first: npx playwright install chromium)
+```
 
 ## Rebuild
 
@@ -86,7 +97,7 @@ Add an entry to `drills` in `languages/<id>.ts`, then build it with `--drill <id
 
 - **Korean:** two jamo and `position` (`onset`, `coda` or `vowel`).
 - **English, Spanish, German:** a line in `ipaDrills(...)` in `languages/<id>.ts`: id, the two sounds in
-  IPA exactly as the source writes them (see `tokenize` / `ARPA` in the source file), example words.
+  IPA exactly as the source writes them (see `tokenize` in `scripts/spelling/`, `ARPA` for English), example words.
   `spellings` (optional) lists how each sound may be written; words whose aligned letters are none of
   them are left out (mostly loanwords). Pairs are the 25 easiest (most frequent) words with a common
   speaker; a drill with no pairs gets no data file and should be removed again.
@@ -102,7 +113,8 @@ those are separate drills, matched by pronunciation and titled in IPA with examp
 3. `src/lib/flags.ts`: import its flag.
 4. `scripts/sources/`: implement `PairSource` and add it to `sources`. Use freely licensed
    recordings of real native speakers with the standard accent. For languages with good Wiktionary
-   coverage, `wiktionary-es.ts` is the one to start from; `pairing.ts` does the matching.
+   coverage, `wiktionary-es.ts` is the one to start from; `pairing.ts` does the matching. It needs a
+   spelling table in `scripts/spelling/`.
 5. `.github/workflows/rebuild-pair-data.yml`: add it to the matrix.
 
 `npm run check` fails until step 3 is done. Estimate the R2 impact first (`docs/ASSETS.md`).

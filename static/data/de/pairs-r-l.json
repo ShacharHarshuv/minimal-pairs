@@ -551,7 +551,7 @@
     ],
     "highlight": [
      0,
-     4
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/c/c4/De-reif.ogg"
@@ -575,7 +575,7 @@
     ],
     "highlight": [
      0,
-     4
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/7/7f/De-live.ogg"
@@ -839,7 +839,7 @@
      "a chair"
     ],
     "highlight": [
-     3,
+     4,
      5
     ],
     "audio": [
@@ -913,7 +913,7 @@
    "level": "beginner"
   },
   {
-   "position": 0,
+   "position": 3,
    "wordInitial": false,
    "ʁ": {
     "word": "vier",
@@ -922,7 +922,7 @@
      "four"
     ],
     "highlight": [
-     0,
+     3,
      4
     ],
     "audio": [
@@ -946,7 +946,7 @@
      "past tense of fallen (to fall, to drop)"
     ],
     "highlight": [
-     0,
+     3,
      4
     ],
     "audio": [
@@ -1019,7 +1019,7 @@
    "level": "beginner"
   },
   {
-   "position": 2,
+   "position": 3,
    "wordInitial": false,
    "ʁ": {
     "word": "wahr",
@@ -1028,7 +1028,7 @@
      "true, real"
     ],
     "highlight": [
-     2,
+     3,
      4
     ],
     "audio": [
@@ -1082,7 +1082,7 @@
     ],
     "highlight": [
      2,
-     4
+     3
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/9/97/De-Wart.ogg"
@@ -1106,7 +1106,7 @@
     ],
     "highlight": [
      2,
-     4
+     3
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/3/30/De-Wald2.ogg"
@@ -1241,7 +1241,7 @@
     ],
     "highlight": [
      2,
-     4
+     3
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/d/d7/De-Wirt2.ogg"
@@ -1265,7 +1265,7 @@
     ],
     "highlight": [
      2,
-     4
+     3
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/4/43/De-Wild.ogg"

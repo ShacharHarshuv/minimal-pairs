@@ -4,7 +4,7 @@
  */
 import { markIpa, sounds, type Tok } from "../lib/phonemes.ts";
 import { commonsFiles } from "../lib/commons.ts";
-import { trainAligner, type Aligner } from "../lib/align.ts";
+import type { Aligner } from "../lib/align.ts";
 import type { Clip, Level, SourcePair, SourceSide } from "./types.ts";
 
 /** Frequency rank → level. Rank 1 is the most common word. */
@@ -34,6 +34,8 @@ export type PairingOptions = {
    */
   spellings?: [string[], string[]];
   lexicon: Iterable<LexWord>;
+  /** Finds the letters of a sound; words it cannot explain are skipped. */
+  aligner: Aligner;
   /** Lower-cased word → frequency rank. */
   rank: Map<string, number>;
   /** Rank given to words missing from `rank`; without it they are not used. */
@@ -92,21 +94,6 @@ export function contrasting(
   return out;
 }
 
-/** One aligner per lexicon: training takes a few seconds, and every drill reuses it. */
-const aligners = new WeakMap<object, Aligner>();
-
-function alignerFor(o: PairingOptions): Aligner {
-  let aligner = aligners.get(o.lexicon);
-  if (!aligner) {
-    const r = (w: LexWord) => o.rank.get(w.word.toLowerCase()) ?? Infinity;
-    // Common words first: their spellings are the regular ones.
-    const words = [...o.lexicon].sort((x, y) => r(x) - r(y));
-    aligner = trainAligner(words.map((w) => ({ word: w.word, sounds: sounds(w.toks) })));
-    aligners.set(o.lexicon, aligner);
-  }
-  return aligner;
-}
-
 /**
  * Letters that spell sound number `at` in each word, as [start, end], from a letter/sound
  * alignment. Null if either can't be aligned or (with `spellings`) is not an expected spelling.
@@ -143,7 +130,6 @@ function candidatesOf(o: PairingOptions): Candidate[] {
   const byKey = new Map<string, Candidate & { sameCase: boolean }>();
   const score = (sameVoice: boolean, sameCase: boolean) => (sameVoice ? 2 : 0) + (sameCase ? 1 : 0);
   const all = contrasting(o.contrast, o.lexicon, o.prevocalic?.vowels);
-  const aligner = alignerFor(o);
   const stages = { all: all.length, ranked: 0, spelled: 0, recorded: 0, sameVoice: 0 };
   for (const f of all) {
     const [la, lb] = [f.a.word.toLowerCase(), f.b.word.toLowerCase()];
@@ -151,7 +137,7 @@ function candidatesOf(o: PairingOptions): Candidate[] {
     const [ra, rb] = [o.rank.get(la) ?? o.unranked, o.rank.get(lb) ?? o.unranked];
     if (ra === undefined || rb === undefined) continue;
     stages.ranked++;
-    const highlight = locateSpelling(aligner, f, o.spellings);
+    const highlight = locateSpelling(o.aligner, f, o.spellings);
     if (!highlight) continue;
     stages.spelled++;
     const [byA, byB] = [o.recorded(f.a.word), o.recorded(f.b.word)];

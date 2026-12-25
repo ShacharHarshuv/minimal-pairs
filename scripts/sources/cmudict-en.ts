@@ -5,6 +5,7 @@ import { filesByPrefix, filesByUploader } from "../lib/commons.ts";
 import { ensureFile } from "../lib/download.ts";
 import { loadRanks, makeGlosser, readKaikki } from "../lib/kaikki.ts";
 import { type Tok } from "../lib/phonemes.ts";
+import { english } from "../spelling/en.ts";
 import { selectPairs, type LexWord, type Speaker } from "./pairing.ts";
 import type { PairSource } from "./types.ts";
 
@@ -219,6 +220,7 @@ export const cmudictEn: PairSource<IpaDrill> = {
       spellings,
       prevocalic: prevocalic ? { vowels: VOWELS } : undefined,
       lexicon,
+      aligner: english.aligner,
       rank,
       speakers: VOICES,
       recorded: (w) => recorded.get(w),

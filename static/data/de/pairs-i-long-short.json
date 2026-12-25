@@ -167,7 +167,7 @@
    "level": "intermediate"
   },
   {
-   "position": 2,
+   "position": 1,
    "wordInitial": false,
    "iː": {
     "word": "Hieb",
@@ -176,8 +176,8 @@
      "blow, stroke"
     ],
     "highlight": [
-     2,
-     4
+     1,
+     3
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/c/c2/De-Hieb.ogg"
@@ -200,8 +200,8 @@
      "hip, trendy"
     ],
     "highlight": [
-     2,
-     3
+     1,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/b/be/De-hip.ogg"
@@ -220,7 +220,7 @@
    "level": "advanced"
   },
   {
-   "position": 1,
+   "position": 0,
    "wordInitial": true,
    "iː": {
     "word": "ihnen",
@@ -229,7 +229,7 @@
      "form of sie (she)"
     ],
     "highlight": [
-     1,
+     0,
      2
     ],
     "audio": [
@@ -253,8 +253,8 @@
      "within"
     ],
     "highlight": [
-     1,
-     2
+     0,
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/6/62/De-innen.ogg"
@@ -273,7 +273,7 @@
    "level": "intermediate"
   },
   {
-   "position": 1,
+   "position": 0,
    "wordInitial": true,
    "iː": {
     "word": "ihre",
@@ -282,7 +282,7 @@
      "plural of ihr (you, ye)"
     ],
     "highlight": [
-     1,
+     0,
      2
     ],
     "audio": [
@@ -307,8 +307,8 @@
      "form of irren (to wander)"
     ],
     "highlight": [
-     1,
-     2
+     0,
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/7/77/De-irre.ogg"
@@ -327,7 +327,7 @@
    "level": "beginner"
   },
   {
-   "position": 1,
+   "position": 0,
    "wordInitial": true,
    "iː": {
     "word": "ihrer",
@@ -337,7 +337,7 @@
      "dative of ihr (you, ye)"
     ],
     "highlight": [
-     1,
+     0,
      2
     ],
     "audio": [
@@ -361,8 +361,8 @@
      "mentally ill person, lunatic"
     ],
     "highlight": [
-     1,
-     2
+     0,
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/2/2e/De-Irrer.ogg"
@@ -381,7 +381,7 @@
    "level": "intermediate"
   },
   {
-   "position": 1,
+   "position": 0,
    "wordInitial": true,
    "iː": {
     "word": "Ire",
@@ -390,8 +390,8 @@
      "Irishman"
     ],
     "highlight": [
-     1,
-     2
+     0,
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/a/a4/De-Ire.ogg"
@@ -414,8 +414,8 @@
      "the state of being wrong"
     ],
     "highlight": [
-     1,
-     3
+     0,
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/9/9e/De-Irre.ogg"
@@ -434,7 +434,7 @@
    "level": "advanced"
   },
   {
-   "position": 2,
+   "position": 1,
    "wordInitial": false,
    "iː": {
     "word": "ließt",
@@ -443,8 +443,8 @@
      "past tense of lassen (to allow)"
     ],
     "highlight": [
-     2,
-     4
+     1,
+     3
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/7/75/De-lie%C3%9Ft.ogg"
@@ -467,8 +467,8 @@
      "cunning, craft"
     ],
     "highlight": [
-     2,
-     3
+     1,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/1/1f/De-List.ogg"
@@ -487,7 +487,7 @@
    "level": "advanced"
   },
   {
-   "position": 2,
+   "position": 1,
    "wordInitial": false,
    "iː": {
     "word": "mies",
@@ -496,7 +496,7 @@
      "mean, wretched"
     ],
     "highlight": [
-     2,
+     1,
      3
     ],
     "audio": [
@@ -520,8 +520,8 @@
      "imperative of messen (to measure)"
     ],
     "highlight": [
-     2,
-     3
+     1,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/1/18/De-miss.ogg"
@@ -540,7 +540,7 @@
    "level": "intermediate"
   },
   {
-   "position": 2,
+   "position": 1,
    "wordInitial": false,
    "iː": {
     "word": "Miete",
@@ -550,7 +550,7 @@
      "clamp"
     ],
     "highlight": [
-     2,
+     1,
      3
     ],
     "audio": [
@@ -574,8 +574,8 @@
      "middle"
     ],
     "highlight": [
-     2,
-     3
+     1,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/6/61/De-Mitte.ogg"
@@ -594,7 +594,7 @@
    "level": "intermediate"
   },
   {
-   "position": 2,
+   "position": 1,
    "wordInitial": false,
    "iː": {
     "word": "rief",
@@ -603,7 +603,7 @@
      "past tense of rufen (to call out, to shout)"
     ],
     "highlight": [
-     2,
+     1,
      3
     ],
     "audio": [
@@ -628,8 +628,8 @@
      "riff"
     ],
     "highlight": [
-     2,
-     3
+     1,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/1/12/De-Riff.ogg"
@@ -648,7 +648,7 @@
    "level": "advanced"
   },
   {
-   "position": 4,
+   "position": 3,
    "wordInitial": false,
    "iː": {
     "word": "schief",
@@ -658,7 +658,7 @@
      "crookedly, at an angle"
     ],
     "highlight": [
-     4,
+     3,
      5
     ],
     "audio": [
@@ -682,8 +682,8 @@
      "ship"
     ],
     "highlight": [
-     4,
-     5
+     3,
+     4
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/6/69/De-Schiff2.ogg"
@@ -702,7 +702,7 @@
    "level": "intermediate"
   },
   {
-   "position": 3,
+   "position": 2,
    "wordInitial": false,
    "iː": {
     "word": "stieg",
@@ -711,8 +711,8 @@
      "past tense of steigen (to ascend, to climb)"
     ],
     "highlight": [
-     3,
-     5
+     2,
+     4
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/3/39/De-stieg.ogg"
@@ -735,8 +735,8 @@
      "imperative of sticken"
     ],
     "highlight": [
-     3,
-     5
+     2,
+     3
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/2/2b/De-stick.ogg"
@@ -755,7 +755,7 @@
    "level": "advanced"
   },
   {
-   "position": 3,
+   "position": 2,
    "wordInitial": false,
    "iː": {
     "word": "Stiel",
@@ -764,7 +764,7 @@
      "stalk"
     ],
     "highlight": [
-     3,
+     2,
      4
     ],
     "audio": [
@@ -789,8 +789,8 @@
      "quietly, silently"
     ],
     "highlight": [
-     3,
-     4
+     2,
+     3
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/4/4b/De-still.ogg"
@@ -809,7 +809,7 @@
    "level": "advanced"
   },
   {
-   "position": 3,
+   "position": 2,
    "wordInitial": false,
    "iː": {
     "word": "Trieb",
@@ -818,8 +818,8 @@
      "sprout"
     ],
     "highlight": [
-     3,
-     5
+     2,
+     4
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/6/66/De-Trieb.ogg"
@@ -842,8 +842,8 @@
      "trip"
     ],
     "highlight": [
-     3,
-     4
+     2,
+     3
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/2/26/De-Trip.ogg"

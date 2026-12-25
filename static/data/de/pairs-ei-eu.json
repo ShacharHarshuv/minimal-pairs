@@ -7,7 +7,7 @@
  "source": "Wiktionary via kaikki.org — CC BY-SA 4.0; recordings from Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
  "pairs": [
   {
-   "position": 1,
+   "position": 0,
    "wordInitial": true,
    "aɪ̯": {
     "word": "eier",
@@ -16,7 +16,7 @@
      "form of eiern (to wobble)"
     ],
     "highlight": [
-     1,
+     0,
      2
     ],
     "audio": [
@@ -41,7 +41,7 @@
      "form of ihr (you, ye)"
     ],
     "highlight": [
-     1,
+     0,
      2
     ],
     "audio": [
@@ -61,7 +61,7 @@
    "level": "beginner"
   },
   {
-   "position": 2,
+   "position": 1,
    "wordInitial": false,
    "aɪ̯": {
     "word": "feiern",
@@ -70,7 +70,7 @@
      "to celebrate"
     ],
     "highlight": [
-     2,
+     1,
      3
     ],
     "audio": [
@@ -94,7 +94,7 @@
      "to fire"
     ],
     "highlight": [
-     2,
+     1,
      3
     ],
     "audio": [
@@ -114,7 +114,7 @@
    "level": "intermediate"
   },
   {
-   "position": 3,
+   "position": 2,
    "wordInitial": false,
    "aɪ̯": {
     "word": "freien",
@@ -124,7 +124,7 @@
      "form of frei (free)"
     ],
     "highlight": [
-     3,
+     2,
      4
     ],
     "audio": [
@@ -148,7 +148,7 @@
      "to gladden, to make glad"
     ],
     "highlight": [
-     3,
+     2,
      4
     ],
     "audio": [
@@ -178,7 +178,7 @@
     ],
     "highlight": [
      1,
-     2
+     3
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/e/e7/De-Hai.ogg"
@@ -202,7 +202,7 @@
     ],
     "highlight": [
      1,
-     2
+     3
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/2/2b/De-hoi.ogg"
@@ -221,7 +221,7 @@
    "level": "advanced"
   },
   {
-   "position": 2,
+   "position": 1,
    "wordInitial": false,
    "aɪ̯": {
     "word": "heilen",
@@ -230,7 +230,7 @@
      "to heal"
     ],
     "highlight": [
-     2,
+     1,
      3
     ],
     "audio": [
@@ -254,7 +254,7 @@
      "to howl, to whine"
     ],
     "highlight": [
-     2,
+     1,
      3
     ],
     "audio": [
@@ -327,7 +327,7 @@
    "level": "advanced"
   },
   {
-   "position": 0,
+   "position": 1,
    "wordInitial": false,
    "aɪ̯": {
     "word": "hi",
@@ -336,8 +336,8 @@
      "hi"
     ],
     "highlight": [
-     0,
-     1
+     1,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/1/16/De-hi.ogg"
@@ -360,8 +360,8 @@
      "hi! an informal greeting acknowledging someone’s arrival or presence"
     ],
     "highlight": [
-     0,
-     2
+     1,
+     3
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/2/2b/De-hoi.ogg"
@@ -486,7 +486,7 @@
    "level": "intermediate"
   },
   {
-   "position": 2,
+   "position": 1,
    "wordInitial": false,
    "aɪ̯": {
     "word": "nein",
@@ -495,7 +495,7 @@
      "no"
     ],
     "highlight": [
-     2,
+     1,
      3
     ],
     "audio": [
@@ -519,7 +519,7 @@
      "nine"
     ],
     "highlight": [
-     2,
+     1,
      3
     ],
     "audio": [
@@ -592,7 +592,7 @@
    "level": "advanced"
   },
   {
-   "position": 2,
+   "position": 1,
    "wordInitial": false,
    "aɪ̯": {
     "word": "zeigen",
@@ -601,7 +601,7 @@
      "to point"
     ],
     "highlight": [
-     2,
+     1,
      3
     ],
     "audio": [
@@ -625,7 +625,7 @@
      "to beget, father"
     ],
     "highlight": [
-     2,
+     1,
      3
     ],
     "audio": [

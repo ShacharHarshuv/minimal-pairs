@@ -9,7 +9,8 @@ import {
   type Entry,
   type RawSound,
 } from "../lib/kaikki.ts";
-import { makeTokenizer, SAFE_IPA } from "../lib/phonemes.ts";
+import { SAFE_IPA } from "../lib/phonemes.ts";
+import { german } from "../spelling/de.ts";
 import { selectPairs, type LexWord, type Speaker } from "./pairing.ts";
 import type { PairSource } from "./types.ts";
 
@@ -69,19 +70,7 @@ const VOWELS = new Set([
 const BLOCKED = new Set(["scheisse", "scheiße", "fotze", "hure", "arsch", "ficken", "wichser"]);
 const WORD = /^\p{L}+$/u;
 
-/** Wiktionary writes r three ways; the narrow variants (aspiration, syllabic marks) don't matter. */
-const tokenize = makeTokenizer({
-  multi: ["aɪ̯", "aʊ̯", "ɔʏ̯", "ɔɪ̯", "pf", "ts", "tʃ", "dʒ"],
-  norm(raw) {
-    if (/^[ˈˌ.ʔ]$/.test(raw)) return null;
-    const n = raw
-      .replace(/[ʰ\u0325\u032a\u0329]/g, "")
-      .replace(/^[rʀ]$/, "ʁ")
-      .replace(/^ɐ̯$/, "ɐ")
-      .replace(/^g$/, "ɡ");
-    return n || null;
-  },
-});
+const { tokenize } = german;
 
 function isRegional(s: RawSound) {
   return (
@@ -184,6 +173,7 @@ export const wiktionaryDe: PairSource<GermanDrill> = {
       spellings,
       prevocalic: prevocalic ? { vowels: VOWELS } : undefined,
       lexicon,
+      aligner: german.aligner,
       rank,
       speakers: SPEAKERS,
       recorded: (w) => recorded.get(w),

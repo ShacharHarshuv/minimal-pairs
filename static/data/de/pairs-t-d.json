@@ -60,7 +60,7 @@
    "level": "intermediate"
   },
   {
-   "position": 2,
+   "position": 3,
    "wordInitial": false,
    "t": {
     "word": "Booten",
@@ -69,7 +69,7 @@
      "dative plural of Boot (boat)"
     ],
     "highlight": [
-     2,
+     3,
      4
     ],
     "audio": [
@@ -272,7 +272,7 @@
    "level": "advanced"
   },
   {
-   "position": 0,
+   "position": 2,
    "wordInitial": false,
    "t": {
     "word": "entern",
@@ -281,7 +281,7 @@
      "to board"
     ],
     "highlight": [
-     0,
+     2,
      3
     ],
     "audio": [
@@ -305,7 +305,7 @@
      "to change, to alter"
     ],
     "highlight": [
-     0,
+     2,
      3
     ],
     "audio": [
@@ -441,7 +441,7 @@
     ],
     "highlight": [
      2,
-     4
+     3
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/7/7f/De-Motel.ogg"
@@ -465,7 +465,7 @@
     ],
     "highlight": [
      2,
-     5
+     3
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/7/7c/De-Modell.ogg"
@@ -484,7 +484,7 @@
    "level": "intermediate"
   },
   {
-   "position": 3,
+   "position": 4,
    "wordInitial": false,
    "t": {
     "word": "rannte",
@@ -493,7 +493,7 @@
      "past tense of rennen (to run)"
     ],
     "highlight": [
-     3,
+     4,
      5
     ],
     "audio": [
@@ -707,7 +707,7 @@
     ],
     "highlight": [
      0,
-     3
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/6/6d/De-trat.ogg"
@@ -731,7 +731,7 @@
     ],
     "highlight": [
      0,
-     4
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/9/90/De-Draht.ogg"

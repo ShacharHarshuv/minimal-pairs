@@ -7,7 +7,7 @@
  "source": "Wiktionary via kaikki.org — CC BY-SA 4.0; recordings from Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
  "pairs": [
   {
-   "position": 3,
+   "position": 2,
    "wordInitial": false,
    "n": {
     "word": "bann",
@@ -16,7 +16,7 @@
      "imperative of bannen"
     ],
     "highlight": [
-     3,
+     2,
      4
     ],
     "audio": [
@@ -40,7 +40,7 @@
      "scared, frightened"
     ],
     "highlight": [
-     3,
+     2,
      4
     ],
     "audio": [
@@ -60,7 +60,7 @@
    "level": "advanced"
   },
   {
-   "position": 5,
+   "position": 4,
    "wordInitial": false,
    "n": {
     "word": "Beginn",
@@ -69,7 +69,7 @@
      "start, beginning"
     ],
     "highlight": [
-     5,
+     4,
      6
     ],
     "audio": [
@@ -93,7 +93,7 @@
      "past tense of begehen (to commit, perpetrate)"
     ],
     "highlight": [
-     5,
+     4,
      6
     ],
     "audio": [
@@ -113,7 +113,7 @@
    "level": "intermediate"
   },
   {
-   "position": 4,
+   "position": 3,
    "wordInitial": false,
    "n": {
     "word": "drinnen",
@@ -122,7 +122,7 @@
      "inside"
     ],
     "highlight": [
-     4,
+     3,
      5
     ],
     "audio": [
@@ -146,7 +146,7 @@
      "to insist"
     ],
     "highlight": [
-     4,
+     3,
      5
     ],
     "audio": [
@@ -201,7 +201,7 @@
      "narrow, tight"
     ],
     "highlight": [
-     0,
+     1,
      3
     ],
     "audio": [
@@ -274,7 +274,7 @@
    "level": "intermediate"
   },
   {
-   "position": 1,
+   "position": 2,
    "wordInitial": false,
    "n": {
     "word": "Run",
@@ -283,7 +283,7 @@
      "run"
     ],
     "highlight": [
-     1,
+     2,
      3
     ],
     "audio": [
@@ -307,7 +307,7 @@
      "rank, a level in a hierarchy"
     ],
     "highlight": [
-     1,
+     2,
      4
     ],
     "audio": [
@@ -327,7 +327,7 @@
    "level": "advanced"
   },
   {
-   "position": 3,
+   "position": 2,
    "wordInitial": false,
    "n": {
     "word": "Sinne",
@@ -336,7 +336,7 @@
      "dative of Sinn (sense)"
     ],
     "highlight": [
-     3,
+     2,
      4
     ],
     "audio": [
@@ -360,7 +360,7 @@
      "form of singen (to sing)"
     ],
     "highlight": [
-     3,
+     2,
      4
     ],
     "audio": [

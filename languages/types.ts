@@ -22,9 +22,8 @@ export type Drill = {
 /** A drill for a language whose sounds are written in IPA (everything but Korean). */
 export type IpaDrill = Drill & {
 	/**
-	 * How each sound can be spelled, lower case, longest first. Only used to color the right
-	 * letters and to skip words with an unexpected spelling (mostly loanwords). Leave it out where
-	 * spelling is not a reliable guide: the letters where the two words differ are shown instead.
+	 * How each sound can be spelled, lower case. Only used to skip words with an unexpected spelling
+	 * (mostly loanwords); which letters are colored comes from scripts/spelling/.
 	 */
 	spellings?: [string[], string[]];
 	/**
