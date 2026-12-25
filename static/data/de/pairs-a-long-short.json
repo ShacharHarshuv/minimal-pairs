@@ -7,7 +7,7 @@
  "source": "Wiktionary via kaikki.org — CC BY-SA 4.0; recordings from Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
  "pairs": [
   {
-   "position": 1,
+   "position": 0,
    "wordInitial": true,
    "aː": {
     "word": "Aal",
@@ -16,7 +16,7 @@
      "eel"
     ],
     "highlight": [
-     1,
+     0,
      2
     ],
     "audio": [
@@ -40,8 +40,8 @@
      "cosmos"
     ],
     "highlight": [
-     1,
-     2
+     0,
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/b/be/De-All.ogg"
@@ -60,7 +60,7 @@
    "level": "advanced"
   },
   {
-   "position": 1,
+   "position": 0,
    "wordInitial": true,
    "aː": {
     "word": "Aas",
@@ -69,7 +69,7 @@
      "carrion"
     ],
     "highlight": [
-     1,
+     0,
      2
     ],
     "audio": [
@@ -93,8 +93,8 @@
      "ace"
     ],
     "highlight": [
-     1,
-     2
+     0,
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/b/b4/De-Ass.ogg"
@@ -113,7 +113,7 @@
    "level": "advanced"
   },
   {
-   "position": 1,
+   "position": 0,
    "wordInitial": true,
    "aː": {
     "word": "aß",
@@ -122,8 +122,8 @@
      "past tense of essen (to eat)"
     ],
     "highlight": [
-     1,
-     2
+     0,
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/c/c4/De-a%C3%9F.ogg"
@@ -146,8 +146,8 @@
      "ace"
     ],
     "highlight": [
-     1,
-     3
+     0,
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/b/b4/De-Ass.ogg"
@@ -166,7 +166,7 @@
    "level": "intermediate"
   },
   {
-   "position": 2,
+   "position": 1,
    "wordInitial": false,
    "aː": {
     "word": "Bahn",
@@ -175,7 +175,7 @@
      "route, trail"
     ],
     "highlight": [
-     2,
+     1,
      3
     ],
     "audio": [
@@ -199,8 +199,8 @@
      "jurisdiction"
     ],
     "highlight": [
-     2,
-     3
+     1,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/b/bb/De-Bann.ogg"
@@ -219,7 +219,7 @@
    "level": "advanced"
   },
   {
-   "position": 3,
+   "position": 2,
    "wordInitial": false,
    "aː": {
     "word": "blas",
@@ -228,8 +228,8 @@
      "imperative of blasen (to blow)"
     ],
     "highlight": [
-     3,
-     4
+     2,
+     3
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/3/34/De-blas.ogg"
@@ -252,8 +252,8 @@
      "pale"
     ],
     "highlight": [
-     3,
-     5
+     2,
+     3
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/0/01/De-blass.ogg"
@@ -272,7 +272,7 @@
    "level": "advanced"
   },
   {
-   "position": 3,
+   "position": 2,
    "wordInitial": false,
    "aː": {
     "word": "frag",
@@ -281,8 +281,8 @@
      "imperative of fragen (to ask)"
     ],
     "highlight": [
-     3,
-     4
+     2,
+     3
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/e/eb/De-frag.ogg"
@@ -305,8 +305,8 @@
      "tailcoat"
     ],
     "highlight": [
-     3,
-     5
+     2,
+     3
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/3/39/De-Frack.ogg"
@@ -325,7 +325,7 @@
    "level": "advanced"
   },
   {
-   "position": 2,
+   "position": 1,
    "wordInitial": false,
    "aː": {
     "word": "Kahn",
@@ -334,7 +334,7 @@
      "a small flat-bottomed boat such as a punt, used on inland waters"
     ],
     "highlight": [
-     2,
+     1,
      3
     ],
     "audio": [
@@ -358,8 +358,8 @@
      "form of können (to be able, to have the possibility of)"
     ],
     "highlight": [
-     2,
-     3
+     1,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/1/16/De-kann2.ogg"
@@ -378,7 +378,7 @@
    "level": "advanced"
   },
   {
-   "position": 2,
+   "position": 1,
    "wordInitial": false,
    "aː": {
     "word": "kam",
@@ -387,8 +387,8 @@
      "past tense of kommen (to come)"
     ],
     "highlight": [
-     2,
-     3
+     1,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/e/ee/De-kam.ogg"
@@ -411,8 +411,8 @@
      "comb"
     ],
     "highlight": [
-     2,
-     4
+     1,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/b/b8/De-Kamm.ogg"
@@ -431,7 +431,7 @@
    "level": "advanced"
   },
   {
-   "position": 0,
+   "position": 1,
    "wordInitial": false,
    "aː": {
     "word": "Kater",
@@ -441,7 +441,7 @@
      "hangover"
     ],
     "highlight": [
-     0,
+     1,
      2
     ],
     "audio": [
@@ -465,8 +465,8 @@
      "film editor"
     ],
     "highlight": [
-     0,
-     3
+     1,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/8/88/De-Cutter.ogg"
@@ -485,7 +485,7 @@
    "level": "advanced"
   },
   {
-   "position": 1,
+   "position": 2,
    "wordInitial": false,
    "aː": {
     "word": "Khan",
@@ -494,7 +494,7 @@
      "khan"
     ],
     "highlight": [
-     1,
+     2,
      3
     ],
     "audio": [
@@ -519,7 +519,7 @@
     ],
     "highlight": [
      1,
-     3
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/1/16/De-kann2.ogg"
@@ -538,7 +538,7 @@
    "level": "intermediate"
   },
   {
-   "position": 2,
+   "position": 1,
    "wordInitial": false,
    "aː": {
     "word": "lag",
@@ -547,8 +547,8 @@
      "past tense of liegen (to lie)"
     ],
     "highlight": [
-     2,
-     3
+     1,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/b/bf/De-lag.ogg"
@@ -571,8 +571,8 @@
      "varnish, finish"
     ],
     "highlight": [
-     2,
-     4
+     1,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/f/f0/De-Lack.ogg"
@@ -591,7 +591,7 @@
    "level": "advanced"
   },
   {
-   "position": 2,
+   "position": 1,
    "wordInitial": false,
    "aː": {
     "word": "lahm",
@@ -600,7 +600,7 @@
      "lame"
     ],
     "highlight": [
-     2,
+     1,
      3
     ],
     "audio": [
@@ -624,8 +624,8 @@
      "lamb"
     ],
     "highlight": [
-     2,
-     3
+     1,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/6/6e/De-Lamm.ogg"
@@ -644,7 +644,7 @@
    "level": "intermediate"
   },
   {
-   "position": 2,
+   "position": 1,
    "wordInitial": false,
    "aː": {
     "word": "las",
@@ -653,8 +653,8 @@
      "past tense of lesen (to read)"
     ],
     "highlight": [
-     2,
-     3
+     1,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/0/09/De-las.ogg"
@@ -678,8 +678,8 @@
      "imperative of lassen (to allow)"
     ],
     "highlight": [
-     2,
-     4
+     1,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/5/58/De-lass.ogg"
@@ -698,7 +698,7 @@
    "level": "intermediate"
   },
   {
-   "position": 4,
+   "position": 1,
    "wordInitial": false,
    "aː": {
     "word": "Nachtisch",
@@ -707,8 +707,8 @@
      "dessert, pudding"
     ],
     "highlight": [
-     4,
-     5
+     1,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/2/23/De-Nachtisch.ogg"
@@ -731,8 +731,8 @@
      "nightstand, bedside table"
     ],
     "highlight": [
-     4,
-     6
+     1,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/5/5b/De-Nachttisch.ogg"
@@ -751,7 +751,7 @@
    "level": "advanced"
   },
   {
-   "position": 2,
+   "position": 1,
    "wordInitial": false,
    "aː": {
     "word": "rahmen",
@@ -761,7 +761,7 @@
      "to cream"
     ],
     "highlight": [
-     2,
+     1,
      3
     ],
     "audio": [
@@ -785,8 +785,8 @@
      "to ram"
     ],
     "highlight": [
-     2,
-     3
+     1,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/a/a7/De-rammen.ogg"
@@ -805,7 +805,7 @@
    "level": "advanced"
   },
   {
-   "position": 2,
+   "position": 1,
    "wordInitial": false,
    "aː": {
     "word": "Rate",
@@ -814,8 +814,8 @@
      "rate"
     ],
     "highlight": [
-     2,
-     3
+     1,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/0/05/De-Rate.ogg"
@@ -838,8 +838,8 @@
      "rat"
     ],
     "highlight": [
-     2,
-     4
+     1,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/7/7c/De-Ratte.ogg"
@@ -858,7 +858,7 @@
    "level": "intermediate"
   },
   {
-   "position": 4,
+   "position": 3,
    "wordInitial": false,
    "aː": {
     "word": "Schaf",
@@ -867,8 +867,8 @@
      "sheep"
     ],
     "highlight": [
-     4,
-     5
+     3,
+     4
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/6/67/De-Schaf2.ogg"
@@ -891,8 +891,8 @@
      "wooden container, tub"
     ],
     "highlight": [
-     4,
-     6
+     3,
+     4
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/f/f4/De-Schaff.ogg"
@@ -911,7 +911,7 @@
    "level": "intermediate"
   },
   {
-   "position": 4,
+   "position": 3,
    "wordInitial": false,
    "aː": {
     "word": "Schal",
@@ -920,8 +920,8 @@
      "scarf"
     ],
     "highlight": [
-     4,
-     5
+     3,
+     4
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/f/ff/De-Schal.ogg"
@@ -944,8 +944,8 @@
      "sound"
     ],
     "highlight": [
-     4,
-     6
+     3,
+     4
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/2/2b/De-Schall.ogg"
@@ -964,7 +964,7 @@
    "level": "advanced"
   },
   {
-   "position": 5,
+   "position": 4,
    "wordInitial": false,
    "aː": {
     "word": "schlaf",
@@ -973,8 +973,8 @@
      "imperative of schlafen (to sleep)"
     ],
     "highlight": [
-     5,
-     6
+     4,
+     5
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/2/2f/De-schlaf.ogg"
@@ -997,8 +997,8 @@
      "slack, limp"
     ],
     "highlight": [
-     5,
-     7
+     4,
+     5
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/e/ed/De-schlaff.ogg"
@@ -1017,7 +1017,7 @@
    "level": "advanced"
   },
   {
-   "position": 3,
+   "position": 2,
    "wordInitial": false,
    "aː": {
     "word": "Staat",
@@ -1026,7 +1026,7 @@
      "country, state"
     ],
     "highlight": [
-     3,
+     2,
      4
     ],
     "audio": [
@@ -1050,8 +1050,8 @@
      "city"
     ],
     "highlight": [
-     3,
-     4
+     2,
+     3
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/9/96/De-Stadt2.ogg"
@@ -1070,7 +1070,7 @@
    "level": "intermediate"
   },
   {
-   "position": 3,
+   "position": 2,
    "wordInitial": false,
    "aː": {
     "word": "Staat",
@@ -1079,7 +1079,7 @@
      "country, state"
     ],
     "highlight": [
-     3,
+     2,
      4
     ],
     "audio": [
@@ -1104,8 +1104,8 @@
      "instead of, in one's stead"
     ],
     "highlight": [
-     3,
-     4
+     2,
+     3
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/f/f4/De-statt2.ogg"
@@ -1124,7 +1124,7 @@
    "level": "intermediate"
   },
   {
-   "position": 3,
+   "position": 2,
    "wordInitial": false,
    "aː": {
     "word": "Stahl",
@@ -1133,7 +1133,7 @@
      "steel"
     ],
     "highlight": [
-     3,
+     2,
      4
     ],
     "audio": [
@@ -1157,8 +1157,8 @@
      "stable, sty"
     ],
     "highlight": [
-     3,
-     4
+     2,
+     3
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/f/fb/De-Stall.ogg"
@@ -1177,7 +1177,7 @@
    "level": "intermediate"
   },
   {
-   "position": 2,
+   "position": 1,
    "wordInitial": false,
    "aː": {
     "word": "Wahl",
@@ -1186,7 +1186,7 @@
      "choice, selection"
     ],
     "highlight": [
-     2,
+     1,
      3
     ],
     "audio": [
@@ -1210,8 +1210,8 @@
      "rampart, parapet"
     ],
     "highlight": [
-     2,
-     3
+     1,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/5/5d/De-Wall.ogg"
@@ -1230,7 +1230,7 @@
    "level": "intermediate"
   },
   {
-   "position": 2,
+   "position": 1,
    "wordInitial": false,
    "aː": {
     "word": "Wahn",
@@ -1239,7 +1239,7 @@
      "obsession, craze"
     ],
     "highlight": [
-     2,
+     1,
      3
     ],
     "audio": [
@@ -1263,8 +1263,8 @@
      "when"
     ],
     "highlight": [
-     2,
-     3
+     1,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/5/58/De-wann.ogg"
@@ -1283,7 +1283,7 @@
    "level": "advanced"
   },
   {
-   "position": 2,
+   "position": 1,
    "wordInitial": false,
    "aː": {
     "word": "Wal",
@@ -1292,8 +1292,8 @@
      "whale"
     ],
     "highlight": [
-     2,
-     3
+     1,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/8/83/De-Wal2.ogg"
@@ -1316,8 +1316,8 @@
      "rampart, parapet"
     ],
     "highlight": [
-     2,
-     4
+     1,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/5/5d/De-Wall.ogg"

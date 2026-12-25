@@ -38,3 +38,7 @@ data/wiktionary-en/
 data/wiktionary-es/
 data/cmudict/
 data/commons/
+
+# Playwright
+/test-results/
+/playwright-report/

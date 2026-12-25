@@ -7,7 +7,7 @@
  "source": "Wiktionary via kaikki.org — CC BY-SA 4.0; recordings from Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
  "pairs": [
   {
-   "position": 0,
+   "position": 1,
    "wordInitial": false,
    "oː": {
     "word": "Jod",
@@ -17,8 +17,8 @@
      "yod, yodh"
     ],
     "highlight": [
-     0,
-     3
+     1,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/5/5b/De-Jod.ogg"
@@ -63,7 +63,7 @@
    "level": "advanced"
   },
   {
-   "position": 0,
+   "position": 1,
    "wordInitial": false,
    "oː": {
     "word": "Kohl",
@@ -72,7 +72,7 @@
      "cabbage"
     ],
     "highlight": [
-     0,
+     1,
      3
     ],
     "audio": [
@@ -96,8 +96,8 @@
      "call"
     ],
     "highlight": [
-     0,
-     3
+     1,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/7/75/De-Call.ogg"
@@ -116,7 +116,7 @@
    "level": "advanced"
   },
   {
-   "position": 1,
+   "position": 0,
    "wordInitial": true,
    "oː": {
     "word": "Ofen",
@@ -125,8 +125,8 @@
      "clipping of Backofen"
     ],
     "highlight": [
-     1,
-     2
+     0,
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/7/7b/De-Ofen.ogg"
@@ -150,8 +150,8 @@
      "openly"
     ],
     "highlight": [
-     1,
-     3
+     0,
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/d/d7/De-offen.ogg"
@@ -170,7 +170,7 @@
    "level": "intermediate"
   },
   {
-   "position": 2,
+   "position": 1,
    "wordInitial": false,
    "oː": {
     "word": "Polen",
@@ -179,8 +179,8 @@
      "dative of Pole (Pole)"
     ],
     "highlight": [
-     2,
-     3
+     1,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/4/4f/De-Polen2.ogg"
@@ -203,8 +203,8 @@
      "pollen"
     ],
     "highlight": [
-     2,
-     4
+     1,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/8/8b/De-Pollen.ogg"
@@ -223,7 +223,7 @@
    "level": "advanced"
   },
   {
-   "position": 1,
+   "position": 3,
    "wordInitial": false,
    "oː": {
     "word": "schob",
@@ -232,8 +232,8 @@
      "past tense of schieben (to push)"
     ],
     "highlight": [
-     1,
-     5
+     3,
+     4
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/7/76/De-schob.ogg"
@@ -256,8 +256,8 @@
      "shop, store"
     ],
     "highlight": [
-     1,
-     4
+     2,
+     3
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/6/6c/De-Shop.ogg"
@@ -276,7 +276,7 @@
    "level": "advanced"
   },
   {
-   "position": 4,
+   "position": 3,
    "wordInitial": false,
    "oː": {
     "word": "Schoß",
@@ -285,8 +285,8 @@
      "lap"
     ],
     "highlight": [
-     4,
-     5
+     3,
+     4
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/e/eb/De-Scho%C3%9F.ogg"
@@ -309,8 +309,8 @@
      "past tense of schießen (to shoot)"
     ],
     "highlight": [
-     4,
-     6
+     3,
+     4
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/d/d9/De-schoss.ogg"
@@ -329,7 +329,7 @@
    "level": "intermediate"
   },
   {
-   "position": 2,
+   "position": 1,
    "wordInitial": false,
    "oː": {
     "word": "Sohle",
@@ -338,7 +338,7 @@
      "sole"
     ],
     "highlight": [
-     2,
+     1,
      3
     ],
     "audio": [
@@ -362,8 +362,8 @@
      "form of sollen (should)"
     ],
     "highlight": [
-     2,
-     3
+     1,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/a/a6/De-solle.ogg"
@@ -382,7 +382,7 @@
    "level": "advanced"
   },
   {
-   "position": 2,
+   "position": 1,
    "wordInitial": false,
    "oː": {
     "word": "Tone",
@@ -391,8 +391,8 @@
      "plural of Ton (clay)"
     ],
     "highlight": [
-     2,
-     3
+     1,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/2/26/De-Tone.ogg"
@@ -415,8 +415,8 @@
      "for collecting waste or surplus, such as a bin"
     ],
     "highlight": [
-     2,
-     4
+     1,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/e/ef/De-Tonne.ogg"

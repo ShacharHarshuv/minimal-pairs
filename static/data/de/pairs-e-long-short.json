@@ -7,7 +7,7 @@
  "source": "Wiktionary via kaikki.org — CC BY-SA 4.0; recordings from Wikimedia Commons, credited per clip; levels from FrequencyWords — CC BY-SA 4.0",
  "pairs": [
   {
-   "position": 5,
+   "position": 4,
    "wordInitial": false,
    "eː": {
     "word": "bestehlen",
@@ -16,7 +16,7 @@
      "to steal from, to rob"
     ],
     "highlight": [
-     5,
+     4,
      6
     ],
     "audio": [
@@ -40,8 +40,8 @@
      "to order"
     ],
     "highlight": [
-     5,
-     6
+     4,
+     5
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/b/b3/De-bestellen2.ogg"
@@ -60,7 +60,7 @@
    "level": "advanced"
   },
   {
-   "position": 2,
+   "position": 1,
    "wordInitial": false,
    "eː": {
     "word": "bete",
@@ -69,8 +69,8 @@
      "form of beten (to pray)"
     ],
     "highlight": [
-     2,
-     3
+     1,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/d/d9/De-bete.ogg"
@@ -93,8 +93,8 @@
      "form of betten (to bed)"
     ],
     "highlight": [
-     2,
-     4
+     1,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/f/fe/De-bette.ogg"
@@ -113,7 +113,7 @@
    "level": "intermediate"
   },
   {
-   "position": 2,
+   "position": 1,
    "wordInitial": false,
    "eː": {
     "word": "Fehl",
@@ -122,7 +122,7 @@
      "fault"
     ],
     "highlight": [
-     2,
+     1,
      3
     ],
     "audio": [
@@ -146,8 +146,8 @@
      "fur, coat"
     ],
     "highlight": [
-     2,
-     3
+     1,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/8/8d/De-Fell.ogg"
@@ -200,7 +200,7 @@
     ],
     "highlight": [
      1,
-     3
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/8/8d/De-f%C3%A4llen.ogg"
@@ -219,7 +219,7 @@
    "level": "intermediate"
   },
   {
-   "position": 2,
+   "position": 1,
    "wordInitial": false,
    "eː": {
     "word": "Gel",
@@ -228,8 +228,8 @@
      "gel"
     ],
     "highlight": [
-     2,
-     3
+     1,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/9/96/De-Gel.ogg"
@@ -252,8 +252,8 @@
      "shrill"
     ],
     "highlight": [
-     2,
-     4
+     1,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/f/fb/De-gell.ogg"
@@ -272,7 +272,7 @@
    "level": "advanced"
   },
   {
-   "position": 2,
+   "position": 1,
    "wordInitial": false,
    "eː": {
     "word": "Heer",
@@ -281,7 +281,7 @@
      "army"
     ],
     "highlight": [
-     2,
+     1,
      3
     ],
     "audio": [
@@ -305,8 +305,8 @@
      "man, gentleman"
     ],
     "highlight": [
-     2,
-     3
+     1,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/6/6f/De-Herr.ogg"
@@ -325,7 +325,7 @@
    "level": "intermediate"
   },
   {
-   "position": 2,
+   "position": 1,
    "wordInitial": false,
    "eː": {
     "word": "Hehler",
@@ -334,7 +334,7 @@
      "form of hehlen"
     ],
     "highlight": [
-     2,
+     1,
      3
     ],
     "audio": [
@@ -358,8 +358,8 @@
      "heller, a coin made of gold or silver used as currency in Germany during the Middle Ages."
     ],
     "highlight": [
-     2,
-     3
+     1,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/3/32/De-Heller.ogg"
@@ -378,7 +378,7 @@
    "level": "advanced"
   },
   {
-   "position": 2,
+   "position": 1,
    "wordInitial": false,
    "eː": {
     "word": "her",
@@ -387,8 +387,8 @@
      "hither, to this place"
     ],
     "highlight": [
-     2,
-     3
+     1,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/5/55/De-her.ogg"
@@ -411,8 +411,8 @@
      "man, gentleman"
     ],
     "highlight": [
-     2,
-     4
+     1,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/6/6f/De-Herr.ogg"
@@ -431,7 +431,7 @@
    "level": "beginner"
   },
   {
-   "position": 2,
+   "position": 1,
    "wordInitial": false,
    "eː": {
     "word": "leg",
@@ -440,8 +440,8 @@
      "form of legen (to lie down)"
     ],
     "highlight": [
-     2,
-     3
+     1,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/0/0b/De-leg.ogg"
@@ -464,8 +464,8 @@
      "leak"
     ],
     "highlight": [
-     2,
-     4
+     1,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/8/8b/De-Leck.ogg"
@@ -484,7 +484,7 @@
    "level": "intermediate"
   },
   {
-   "position": 3,
+   "position": 2,
    "wordInitial": false,
    "eː": {
     "word": "stehle",
@@ -493,7 +493,7 @@
      "form of stehlen (to steal)"
     ],
     "highlight": [
-     3,
+     2,
      4
     ],
     "audio": [
@@ -517,8 +517,8 @@
      "location, spot"
     ],
     "highlight": [
-     3,
-     4
+     2,
+     3
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/e/ed/De-Stelle.ogg"
@@ -571,7 +571,7 @@
     ],
     "highlight": [
      2,
-     4
+     3
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/2/2c/De-St%C3%A4lle.ogg"
@@ -590,7 +590,7 @@
    "level": "advanced"
   },
   {
-   "position": 2,
+   "position": 1,
    "wordInitial": false,
    "eː": {
     "word": "wen",
@@ -599,8 +599,8 @@
      "form of wer (who)"
     ],
     "highlight": [
-     2,
-     3
+     1,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/9/9d/De-wen.ogg"
@@ -623,8 +623,8 @@
      "when, whenever"
     ],
     "highlight": [
-     2,
-     4
+     1,
+     2
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/d/d4/De-wenn2.ogg"

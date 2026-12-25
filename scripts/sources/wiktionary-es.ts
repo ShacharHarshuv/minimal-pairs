@@ -3,7 +3,8 @@ import type { IpaDrill } from "../../languages/types.ts";
 import { filesByPrefix } from "../lib/commons.ts";
 import { ensureFile } from "../lib/download.ts";
 import { loadRanks, makeGlosser, readKaikki, type Entry } from "../lib/kaikki.ts";
-import { makeTokenizer, SAFE_IPA } from "../lib/phonemes.ts";
+import { SAFE_IPA } from "../lib/phonemes.ts";
+import { spanish } from "../spelling/es.ts";
 import { selectPairs, type LexWord, type Speaker } from "./pairing.ts";
 import type { PairSource } from "./types.ts";
 
@@ -67,13 +68,7 @@ const WORD = /^\p{Ll}+$/u;
 /** Sounds that only some regions have: not Latin American. */
 const NOT_LATIN_AMERICAN = /[θʎʃʒ]/;
 
-const tokenize = makeTokenizer({
-  multi: ["tʃ"],
-  norm(raw) {
-    if (/^[ˈˌ.]$/.test(raw)) return null;
-    return raw.replace(/[\u032a\u031e\u0303]/g, "").replace(/^g$/, "ɡ") || null;
-  },
-});
+const { tokenize } = spanish;
 
 /**
  * The one Latin American phonetic transcription of a word, or null if there isn't just one.
@@ -146,6 +141,7 @@ export const wiktionaryEs: PairSource<IpaDrill> = {
       spellings,
       prevocalic: prevocalic ? { vowels: VOWELS } : undefined,
       lexicon,
+      aligner: spanish.aligner,
       rank,
       unranked: UNRANKED,
       speakers: SPEAKERS,

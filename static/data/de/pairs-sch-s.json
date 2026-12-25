@@ -93,7 +93,7 @@
      "if, in the event that"
     ],
     "highlight": [
-     3,
+     4,
      5
     ],
     "audio": [
@@ -166,7 +166,7 @@
    "level": "advanced"
   },
   {
-   "position": 4,
+   "position": 3,
    "wordInitial": false,
    "ʃ": {
     "word": "frisch",
@@ -176,7 +176,7 @@
      "freshly"
     ],
     "highlight": [
-     4,
+     3,
      6
     ],
     "audio": [
@@ -200,7 +200,7 @@
      "imperative of fressen (to eat)"
     ],
     "highlight": [
-     4,
+     3,
      5
     ],
     "audio": [
@@ -220,7 +220,7 @@
    "level": "advanced"
   },
   {
-   "position": 3,
+   "position": 2,
    "wordInitial": false,
    "ʃ": {
     "word": "Hasch",
@@ -229,7 +229,7 @@
      "clipping of Haschisch"
     ],
     "highlight": [
-     3,
+     2,
      5
     ],
     "audio": [
@@ -253,7 +253,7 @@
      "hatred, hate"
     ],
     "highlight": [
-     3,
+     2,
      4
     ],
     "audio": [
@@ -273,7 +273,7 @@
    "level": "advanced"
   },
   {
-   "position": 3,
+   "position": 2,
    "wordInitial": false,
    "ʃ": {
     "word": "misch",
@@ -282,7 +282,7 @@
      "imperative of mischen (to mix)"
     ],
     "highlight": [
-     3,
+     2,
      5
     ],
     "audio": [
@@ -306,7 +306,7 @@
      "imperative of messen (to measure)"
     ],
     "highlight": [
-     3,
+     2,
      4
     ],
     "audio": [
@@ -326,7 +326,7 @@
    "level": "advanced"
   },
   {
-   "position": 3,
+   "position": 2,
    "wordInitial": false,
    "ʃ": {
     "word": "Rascheln",
@@ -335,7 +335,7 @@
      "rustle"
     ],
     "highlight": [
-     3,
+     2,
      5
     ],
     "audio": [
@@ -359,7 +359,7 @@
      "form of rasseln (to rattle)"
     ],
     "highlight": [
-     3,
+     2,
      4
     ],
     "audio": [
@@ -433,7 +433,7 @@
    "level": "advanced"
   },
   {
-   "position": 2,
+   "position": 0,
    "wordInitial": true,
    "ʃ": {
     "word": "Stand",
@@ -442,8 +442,8 @@
      "standing, state"
     ],
     "highlight": [
-     2,
-     5
+     0,
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/f/f3/De-Stand.ogg"
@@ -466,8 +466,8 @@
      "stunt"
     ],
     "highlight": [
-     2,
-     5
+     0,
+     1
     ],
     "audio": [
      "https://upload.wikimedia.org/wikipedia/commons/8/8a/De-Stunt.ogg"
@@ -486,7 +486,7 @@
    "level": "advanced"
   },
   {
-   "position": 3,
+   "position": 2,
    "wordInitial": false,
    "ʃ": {
     "word": "Tasche",
@@ -495,7 +495,7 @@
      "bag"
     ],
     "highlight": [
-     3,
+     2,
      5
     ],
     "audio": [
@@ -519,7 +519,7 @@
      "cup, mug"
     ],
     "highlight": [
-     3,
+     2,
      4
     ],
     "audio": [
@@ -539,7 +539,7 @@
    "level": "intermediate"
   },
   {
-   "position": 6,
+   "position": 5,
    "wordInitial": false,
    "ʃ": {
     "word": "vermischen",
@@ -548,7 +548,7 @@
      "to mix together"
     ],
     "highlight": [
-     6,
+     5,
      8
     ],
     "audio": [
@@ -572,7 +572,7 @@
      "to miss"
     ],
     "highlight": [
-     6,
+     5,
      7
     ],
     "audio": [

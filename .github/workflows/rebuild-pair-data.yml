@@ -8,6 +8,7 @@ on:
       - scripts/build-pairs.ts
       - scripts/sources/**
       - scripts/lib/**
+      - scripts/spelling/**
       - .github/workflows/rebuild-pair-data.yml
 
 jobs:
